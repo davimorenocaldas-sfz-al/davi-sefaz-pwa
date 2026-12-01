@@ -98,10 +98,11 @@
     }
 
     .brand-logo {
-      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      background: linear-gradient(135deg, #059669, #10b981);
+      border: 1px solid rgba(251, 191, 36, 0.55);
       color: #fff;
       font-weight: 800;
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       padding: 6px 12px;
       border-radius: 8px;
       letter-spacing: 0.5px;
@@ -1311,7 +1312,7 @@
 // Auto-gerado pelo DAVI-SEFAZ Cloud-Sync (Public GitHub Pages PWA Build)
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
-  "gerado_em": "2026-12-01T19:19:42.284335+00:00",
+  "gerado_em": "2026-12-01T19:29:48.517910+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
@@ -23937,10 +23938,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
   <header>
     <div class="header-top">
       <div class="brand">
-        <div class="brand-logo">DAVI-SEFAZ</div>
+        <div class="brand-logo">SEFAZ 2.1</div>
         <div class="brand-title">
           <h1>Plataforma Cebraspe — SEFAZ/AL 2026</h1>
-          <p>Motor de Resolução ($NL = C - E$), Caderno de Erros &amp; Modo Interior 100% Offline</p>
+          <p>Motor Neuro-CIA + Kahneman S1/S2 ($NL = C - E$) &amp; Modo Interior Offline</p>
         </div>
       </div>
 
@@ -23964,7 +23965,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
 
       <div class="toolbar-actions">
         <span id="timerDisplay" class="kpi-badge hidden">⏱️ 00:00:00</span>
-        <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:var(--primary); color:var(--primary); font-weight:700;" title="Instalar Aplicativo 100% Offline na Tela Inicial">📲 Instalar App</button>
+        <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:#10b981; color:#34d399; font-weight:800;" title="Instalar Novo Ícone Verde SEFAZ 2.1 na Tela Inicial">📲 Instalar SEFAZ 2.1</button>
         <button class="btn-sm" onclick="openOfflineModal()" title="Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 Interior</button>
         <button class="btn-sm" onclick="configureCloudGasUrl()" title="Conectar URL do Google Apps Script (Solução 3 — Poco X6 Pro 4G/5G)">☁️ Nuvem 4G</button>
         <button class="btn-sm" onclick="forceCloudSync()" title="Forçar sincronização com Google Drive, Dropbox e Poco X6 Pro">🔄 Sync</button>
@@ -23980,9 +23981,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
 
     <!-- ==================== ABA 1: RESOLVER QUESTÕES ==================== -->
     <section id="viewResolver">
+      <div id="mobilePwaInstallBanner" class="hidden" style="background:linear-gradient(135deg, rgba(5,150,105,0.22), rgba(16,185,129,0.12)); border:1px solid #10b981; border-radius:10px; padding:12px 14px; margin-bottom:12px;"></div>
       <div class="filter-card" id="mainFilterCard">
         <button class="mobile-filter-toggle" onclick="toggleMobileFilters()">
-          <span>🔍 Filtros, Disciplina e Modo de Prova</span>
+          <span>🔍 Filtros, Disciplina &amp; Diagnóstico Neuro-CIA</span>
           <span id="mobileFilterArrow">▲ Recolher</span>
         </button>
         <div class="filter-grid">
@@ -24845,12 +24847,70 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
     // =========================================================================
     // SERVICE WORKER (PWA) & INSTALAÇÃO OFFLINE NA TELA INICIAL
     // =========================================================================
+    function isRunningStandalonePwa() {
+      return Boolean(
+        (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+        window.navigator.standalone === true
+      );
+    }
+
+    function openInAndroidChrome() {
+      const qs = cloudGasUrl ? ("?gas=" + encodeURIComponent(cloudGasUrl)) : "";
+      const pathAndQuery = window.location.host + window.location.pathname + qs;
+      const intentUrl = "intent://" + pathAndQuery + "#Intent;scheme=https;package=com.android.chrome;end";
+      window.location.href = intentUrl;
+    }
+
+    function dismissMobileInstallBanner() {
+      const b = document.getElementById("mobilePwaInstallBanner");
+      if (b) b.classList.add("hidden");
+      try { sessionStorage.setItem("DAVI_HIDE_INSTALL_BANNER", "1"); } catch (e) {}
+    }
+
+    function refreshMobileInstallBanner() {
+      const banner = document.getElementById("mobilePwaInstallBanner");
+      if (!banner) return;
+      const isAndroid = /Android/i.test(navigator.userAgent || "");
+      let dismissed = false;
+      try { dismissed = sessionStorage.getItem("DAVI_HIDE_INSTALL_BANNER") === "1"; } catch (e) {}
+      if (!isAndroid || isRunningStandalonePwa() || window.DAVI_GAS_HOSTED || dismissed) {
+        banner.classList.add("hidden");
+        return;
+      }
+      banner.classList.remove("hidden");
+      if (deferredInstallPrompt) {
+        banner.innerHTML =
+          `<div style="display:flex; flex-direction:column; gap:8px;">` +
+          `<div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">` +
+          `<strong style="color:#34d399; font-size:0.88rem;">✅ Versão SEFAZ 2.1 (935q + Neuro-CIA) pronta!</strong>` +
+          `<button onclick="dismissMobileInstallBanner()" style="background:transparent; border:none; color:var(--text-muted); font-size:1rem; cursor:pointer;">✕</button>` +
+          `</div>` +
+          `<button onclick="triggerPwaInstall()" style="width:100%; padding:11px 14px; border-radius:8px; border:none; background:linear-gradient(135deg,#059669,#10b981); color:#fff; font-weight:800; font-size:0.92rem; cursor:pointer;">📲 INSTALAR ÍCONE VERDE "SEFAZ 2.1" NA TELA INICIAL</button>` +
+          `<span style="font-size:0.75rem; color:var(--text-muted);">Dica: apague o ícone azul antigo ("DAVI-SEFAZ" de 735q) e use sempre o novo ícone <b>verde SEFAZ 2.1</b>!</span>` +
+          `</div>`;
+      } else {
+        banner.innerHTML =
+          `<div style="display:flex; flex-direction:column; gap:8px;">` +
+          `<div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">` +
+          `<strong style="color:#fbbf24; font-size:0.86rem;">📱 Para instalar o novo ícone verde SEFAZ 2.1 (935q):</strong>` +
+          `<button onclick="dismissMobileInstallBanner()" style="background:transparent; border:none; color:var(--text-muted); font-size:1rem; cursor:pointer;">✕</button>` +
+          `</div>` +
+          `<div style="display:flex; gap:8px; flex-wrap:wrap;">` +
+          `<button onclick="openInAndroidChrome()" style="flex:1; min-width:200px; padding:10px 12px; border-radius:8px; border:none; background:linear-gradient(135deg,#059669,#10b981); color:#fff; font-weight:800; font-size:0.86rem; cursor:pointer;">🚀 1º Abrir no Chrome Oficial</button>` +
+          `<button onclick="triggerPwaInstall()" style="padding:10px 12px; border-radius:8px; border:1px solid #10b981; background:rgba(16,185,129,0.14); color:#34d399; font-weight:700; font-size:0.84rem; cursor:pointer;">📲 Como Instalar</button>` +
+          `</div>` +
+          `<span style="font-size:0.74rem; color:var(--text-muted);">O navegador interno do chat bloqueia instalação de apps. Toque em <b>🚀 Abrir no Chrome Oficial</b> e depois em <b>Instalar</b> (e desinstale o ícone azul antigo de 735q).</span>` +
+          `</div>`;
+      }
+    }
+
     function registerOfflineServiceWorker() {
       window.addEventListener("beforeinstallprompt", (e) => {
         e.preventDefault();
         deferredInstallPrompt = e;
         const btnTop = document.getElementById("btnInstallPwa");
         if (btnTop) btnTop.classList.remove("hidden");
+        refreshMobileInstallBanner();
         updateOfflineQueueUI();
       });
 
@@ -24858,6 +24918,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
         deferredInstallPrompt = null;
         const btnTop = document.getElementById("btnInstallPwa");
         if (btnTop) btnTop.classList.add("hidden");
+        dismissMobileInstallBanner();
         updateOfflineQueueUI();
       });
 
@@ -24915,11 +24976,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
         deferredInstallPrompt = null;
         const btnTop = document.getElementById("btnInstallPwa");
         if (btnTop) btnTop.classList.add("hidden");
+        refreshMobileInstallBanner();
         updateOfflineQueueUI();
         return;
       }
-      if (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) {
-        alert("✅ O aplicativo DAVI-SEFAZ já está instalado e rodando em Modo App Offline!");
+      if (isRunningStandalonePwa()) {
+        alert("✅ O aplicativo SEFAZ 2.1 já está instalado e rodando em Modo App Offline!");
         return;
       }
       if (window.DAVI_GAS_HOSTED) {
@@ -24927,13 +24989,16 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
           "📱 DICA IMPORTANTE PARA VIAGEM SEM SINAL:\n\n" +
           "Você está no link direto do Google Apps Script (script.google.com), onde o Google bloqueia cache offline se a aba fechar.\n\n" +
           "Para abrir 100% sem internet mesmo reiniciando o celular no interior:\n" +
-          "• Opção A (Recomendada): hospede a pasta 'pwa_poco_x6' gratuitamente (ex.: app.netlify.com/drop) e instale o PWA;\n" +
-          "• Opção B (Imediata agora): toque em '📦 Baixar HTML Offline Único' neste painel para salvar o app completo na memória do seu Poco X6 Pro!"
+          "• Use o link oficial GitHub Pages SEFAZ 2.1;\n" +
+          "• Ou toque em '📦 Baixar HTML Offline Único' neste painel!"
         );
         return;
       }
       alert(
-        "📲 No Chrome do Poco X6 Pro:\nToque nos 3 pontinhos (⋮) no canto superior direito do Chrome e selecione 'Instalar aplicativo' ou 'Adicionar à tela inicial'."
+        "📲 PASSO A PASSO NO POCO X6 PRO:\n\n" +
+        "1. Se abriu por dentro do chat, toque primeiro em '🚀 1º Abrir no Chrome Oficial' (ou nos 3 pontinhos ⋮ → 'Abrir no navegador Chrome').\n" +
+        "2. No Chrome, toque nos 3 pontinhos (⋮) → 'Instalar aplicativo'.\n" +
+        "3. Procure o novo ícone VERDE 'SEFAZ 2.1' na tela inicial e desinstale o ícone azul antigo ('DAVI-SEFAZ' de 735q)."
       );
     }
 
@@ -24985,6 +25050,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.3", "respostas": {}, "simul
           await idbSet("cloud_gas_url", cloudGasUrl);
         }
       }
+
+      refreshMobileInstallBanner();
 
       try {
         const rawSyncMap = localStorage.getItem(SYNCED_MAP_KEY);

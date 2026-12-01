@@ -1,7 +1,7 @@
 // Auto-gerado pelo DAVI-SEFAZ Cloud-Sync (Public GitHub Pages PWA Build)
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
-  "gerado_em": "2026-12-01T19:19:42.284335+00:00",
+  "gerado_em": "2026-12-01T19:29:48.517910+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
