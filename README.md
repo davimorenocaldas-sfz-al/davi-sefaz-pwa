@@ -2,4 +2,4 @@
 
 - **Banco embarcado**: `935` questões inéditas Cebraspe (`Certo/Errado`)
 - **Motor Metacognitivo**: `NEURO-CIA v2.1 + Kahneman (S1/S2)` + `FSRS Reta Final`
-- **Service Worker Cache**: `davi-sefaz-interior-v13-c3a74f26` (auto-update em segundo plano)
+- **Service Worker Cache**: `davi-sefaz-interior-v13-7ee66f83` (auto-update em segundo plano)
