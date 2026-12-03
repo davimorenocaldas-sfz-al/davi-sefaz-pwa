@@ -2207,7 +2207,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-03T15:15:27.517756+00:00",
+  "gerado_em": "2026-12-03T15:40:38.416643+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
@@ -49286,10 +49286,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function normalizeNotebookLmUrl(raw) {
       const s = String(raw || "").trim();
       if (!s) return "";
-      if (/^https:\/\/(notebooklm\.google\.com|notebook\.google)(\/.*)?$/i.test(s)) {
-        return s;
-      }
-      return "";
+      const m = s.match(/https:\/\/(?:notebooklm\.google(?:\.com)?|notebook\.google(?:\.com)?)(?:\/[^\s"'<>]*)?/i);
+      return m ? m[0] : "";
     }
 
     let nbmLiveDocUrl = "";
@@ -54867,22 +54865,58 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }, 3800);
     }
 
-    async function openInNotebookLM(qid) {
+    function copyTextSyncAndAsync(text) {
+      window.__lastNbmCopiedPrompt = text;
+      let syncOk = false;
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        ta.style.top = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        syncOk = Boolean(document.execCommand("copy"));
+        ta.remove();
+      } catch (e) {}
+      if (typeof navigator !== "undefined" && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        try { navigator.clipboard.writeText(text).catch(() => {}); } catch (e) {}
+      }
+      return syncOk;
+    }
+
+    function openInNotebookLM(qid) {
       const q = (db && Array.isArray(db.questoes)) ? db.questoes.find(item => item.id_unico === qid) : null;
       if (!q) return;
       const r = (progress && progress.respostas && progress.respostas[qid]) ? progress.respostas[qid] : {};
       const prompt = buildNotebookLmSurgicalPrompt(q, r);
-      await copyTextCrossPlatform(prompt);
+      copyTextSyncAndAsync(prompt);
       const slotId = routeQuestionToNbmSlot(q);
       const slotMeta = NBM_SLOTS.find(s => s.id === slotId) || NBM_SLOTS[0];
       const links = (progress && progress.nbm_links) ? progress.nbm_links : {};
       const configuredUrl = normalizeNotebookLmUrl(links[slotId]) || normalizeNotebookLmUrl(links.nbm_00_erros);
       const targetUrl = configuredUrl || "https://notebooklm.google.com/";
       window.__lastNbmOpened = { qid, slotId, targetUrl, prompt };
-      window.open(targetUrl, "_blank", "noopener");
-      let msg = "📋 Prompt copiado! Abrindo " + slotMeta.short + " — basta Colar e Enviar.";
+      let win = null;
+      try {
+        win = window.open(targetUrl, "_blank", "noopener");
+      } catch (e) {}
+      if (!win && typeof document !== "undefined" && document.createElement) {
+        try {
+          const a = document.createElement("a");
+          a.href = targetUrl;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+        } catch (e) {}
+      }
+      let msg = "📋 Pergunta copiada! No NotebookLM: vá na aba 💬 Conversa → Colar → Enviar.";
       if (!configuredUrl) {
-        msg += " (Dica: salve o link direto em 🧠 Cadernos NBM)";
+        msg += " (Salve o link do caderno em 🧠 Cadernos NBM)";
       }
       showNbmToast(msg);
     }
