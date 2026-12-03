@@ -2207,7 +2207,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-03T14:42:21.785807+00:00",
+  "gerado_em": "2026-12-03T14:52:47.153188+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
@@ -55067,6 +55067,33 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       showNbmToast("📦 PACK_00_ESPELHO_VIVO_DAVI.md baixado! Suba no NBM-00 do NotebookLM Plus.");
     }
+
+    const NBM_PUBLIC_PACK_URLS = [
+      "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_01_auditoria.html",
+      "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_02_reforma.html",
+      "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_03_ti_dados.html",
+      "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_04_lteal.html",
+      "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_05_financas_p1.html"
+    ];
+
+    async function copyNbmMobileSourceUrls() {
+      const text = NBM_PUBLIC_PACK_URLS.join("\n");
+      await copyTextCrossPlatform(text);
+      showNbmToast("📲 5 links das 935q copiados! No app Gemini Notebook: + Fonte → Site → Colar tudo de uma vez.");
+    }
+
+    async function copyActiveErrorsTextMobile() {
+      const md = buildActiveErrorsMarkdownPack();
+      window.__lastExportedNbmMarkdown = md;
+      await copyTextCrossPlatform(md);
+      showNbmToast("📋 Texto dos seus erros copiado! No app Gemini Notebook: + Fonte → Texto copiado → Colar.");
+    }
+
+    async function copyNbmAudioPromptMobile() {
+      const audioPrompt = "Façam um duelo direto e sem introdução genérica em português para reta final de Auditor Fiscal SEFAZ/AL (banca Cebraspe, Certo ou Errado). O Apresentador 1 defende exatamente o raciocínio apressado (Sistema 1) que me fez marcar errado nos itens do meu Espelho de Erros; o Apresentador 2 atua como Examinador do Cebraspe desmontando minha falsa certeza com o artigo/regra exata das fontes, contrastando pares confundíveis (X vs Y) e cravando um gatilho curto para eu nunca mais perder -2 pontos líquidos!";
+      await copyTextCrossPlatform(audioPrompt);
+      showNbmToast("🎧 Prompt de Áudio 'Duelo Anti-S1' copiado! Cole em Personalizar Resumo em Áudio.");
+    }
   </script>
 
   <!-- MODAL: ZOOM TELA CHEIA NEURO-VIZ v1.0 -->
@@ -55080,49 +55107,64 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     </div>
   </div>
 
-  <!-- MODAL: CADERNOS PRIVADOS NOTEBOOKLM PLUS (NBM-SYMBIOSIS v2.0) -->
+  <!-- MODAL: CADERNOS PRIVADOS NOTEBOOKLM PLUS (NBM-SYMBIOSIS v2.0 — MOBILE FIRST) -->
   <div id="nbmConfigModal" class="nbm-modal-backdrop hidden" onclick="if(event.target===this) closeNbmConfigModal()">
     <div class="nbm-modal-card">
       <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:12px;">
         <div>
-          <h3 style="font-size:1.05rem;">🧠 Cadernos Privados NotebookLM Plus (6 Slots)</h3>
-          <p style="font-size:0.78rem; color:var(--text-muted);">Links salvos no seu aparelho + Drive privado (nunca publicados no GitHub Pages)</p>
+          <h3 style="font-size:1.05rem;">📱 Gemini Notebook (NotebookLM) — Modo 100% Celular</h3>
+          <p style="font-size:0.78rem; color:var(--text-muted);">Zero PC: crie <b>1 único caderno</b> no app Android e conecte tudo em 3 toques</p>
         </div>
         <button type="button" class="btn-sm" onclick="closeNbmConfigModal()">✖ Fechar</button>
       </div>
 
-      <div class="nbm-slot-row">
-        <label for="nbmInput_nbm_00_erros">🔥 NBM-00 • Espelho Vivo de Erros &amp; Hipercorreções</label>
-        <input id="nbmInput_nbm_00_erros" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
-      </div>
-      <div class="nbm-slot-row">
-        <label for="nbmInput_nbm_01_auditoria">🧾 NBM-01 • Auditoria Fiscal (SPED/EFD/DF-e)</label>
-        <input id="nbmInput_nbm_01_auditoria" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
-      </div>
-      <div class="nbm-slot-row">
-        <label for="nbmInput_nbm_02_reforma">⚖️ NBM-02 • Reforma Tributária 2026</label>
-        <input id="nbmInput_nbm_02_reforma" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
-      </div>
-      <div class="nbm-slot-row">
-        <label for="nbmInput_nbm_03_ti_dados">💻 NBM-03 • TI &amp; Ciência de Dados (50 pts P2)</label>
-        <input id="nbmInput_nbm_03_ti_dados" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
-      </div>
-      <div class="nbm-slot-row">
-        <label for="nbmInput_nbm_04_lteal">🏛️ NBM-04 • LTE/AL Pura (5 Leis + 9.780/25)</label>
-        <input id="nbmInput_nbm_04_lteal" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
-      </div>
-      <div class="nbm-slot-row">
-        <label for="nbmInput_nbm_05_fin_casp_p1">📊 NBM-05 • Finanças, CASP &amp; Núcleo P1</label>
-        <input id="nbmInput_nbm_05_fin_casp_p1" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      <div style="background:rgba(16,185,129,0.09); border:1px solid rgba(16,185,129,0.35); border-radius:9px; padding:10px 12px; margin-bottom:12px;">
+        <div style="font-size:0.8rem; font-weight:700; color:var(--success); margin-bottom:8px;">⚡ Atalhos de 1 Toque p/ App Android (Poco X6 Pro):</div>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;">
+          <button type="button" class="btn-sm btn-nbm-primary" onclick="copyNbmMobileSourceUrls()">📲 1. Copiar 5 Links das 935q (Colar em + Fonte → Site)</button>
+          <button type="button" class="btn-sm" onclick="copyActiveErrorsTextMobile()" style="border-color:var(--warning); color:var(--warning); font-weight:700;">📋 2. Copiar Meus Erros (+ Fonte → Texto copiado)</button>
+          <button type="button" class="btn-sm" onclick="copyNbmAudioPromptMobile()">🎧 Prompt Podcast Anti-S1</button>
+        </div>
       </div>
 
-      <div id="nbmLiveDocBox" style="background:var(--bg-input); border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin:12px 0;"></div>
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_00_erros">🔥 Link do Seu Caderno Único no App Android (ou NBM-00 Geral):</label>
+        <input id="nbmInput_nbm_00_erros" type="url" class="form-control" placeholder="Cole aqui o link https://notebooklm.google.com/notebook/... do seu caderno" />
+      </div>
+
+      <details style="margin:8px 0 10px 0; border:1px solid var(--border); border-radius:8px; padding:8px 10px; background:var(--bg-input);">
+        <summary style="cursor:pointer; font-size:0.79rem; font-weight:600; color:var(--text-muted);">⚙️ Opcional: separar em 5 cadernos específicos por matéria</summary>
+        <div style="margin-top:10px;">
+          <div class="nbm-slot-row">
+            <label for="nbmInput_nbm_01_auditoria">🧾 NBM-01 • Auditoria Fiscal (SPED/EFD/DF-e)</label>
+            <input id="nbmInput_nbm_01_auditoria" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+          </div>
+          <div class="nbm-slot-row">
+            <label for="nbmInput_nbm_02_reforma">⚖️ NBM-02 • Reforma Tributária 2026</label>
+            <input id="nbmInput_nbm_02_reforma" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+          </div>
+          <div class="nbm-slot-row">
+            <label for="nbmInput_nbm_03_ti_dados">💻 NBM-03 • TI &amp; Ciência de Dados (50 pts P2)</label>
+            <input id="nbmInput_nbm_03_ti_dados" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+          </div>
+          <div class="nbm-slot-row">
+            <label for="nbmInput_nbm_04_lteal">🏛️ NBM-04 • LTE/AL Pura (5 Leis + 9.780/25)</label>
+            <input id="nbmInput_nbm_04_lteal" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+          </div>
+          <div class="nbm-slot-row">
+            <label for="nbmInput_nbm_05_fin_casp_p1">📊 NBM-05 • Finanças, CASP &amp; Núcleo P1</label>
+            <input id="nbmInput_nbm_05_fin_casp_p1" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+          </div>
+        </div>
+      </details>
+
+      <div id="nbmLiveDocBox" style="background:var(--bg-input); border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin:10px 0;"></div>
 
       <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; border-top:1px solid var(--border); padding-top:12px;">
-        <button type="button" class="btn-sm" onclick="exportActiveErrorsForNotebookLM()">📦 Baixar Pack Erros (.md)</button>
-        <button type="button" class="btn-sm" onclick="openCurrentQuestionNotebookFromModal()">🎧 Abrir Caderno da Questão Atual</button>
-        <button type="button" class="btn-primary" onclick="saveNbmLinksFromModal()">💾 Salvar Links (Sincroniza na Nuvem 4G)</button>
-        <button type="button" class="btn-sm" onclick="closeNbmConfigModal()">Fechar (Esc)</button>
+        <button type="button" class="btn-sm" onclick="exportActiveErrorsForNotebookLM()">📦 Baixar .md</button>
+        <button type="button" class="btn-sm" onclick="openCurrentQuestionNotebookFromModal()">🎧 Abrir App Agora</button>
+        <button type="button" class="btn-primary" onclick="saveNbmLinksFromModal()">💾 Salvar Link</button>
+        <button type="button" class="btn-sm" onclick="closeNbmConfigModal()">Fechar</button>
       </div>
     </div>
   </div>
