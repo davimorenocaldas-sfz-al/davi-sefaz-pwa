@@ -2207,7 +2207,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-03T14:52:47.153188+00:00",
+  "gerado_em": "2026-12-03T15:15:27.517756+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
@@ -55068,6 +55068,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       showNbmToast("📦 PACK_00_ESPELHO_VIVO_DAVI.md baixado! Suba no NBM-00 do NotebookLM Plus.");
     }
 
+    const NBM_SINGLE_ORACLE_URL = "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/oraculo_sefaz21.html";
+
     const NBM_PUBLIC_PACK_URLS = [
       "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_01_auditoria.html",
       "https://davimorenocaldas-sfz-al.github.io/davi-sefaz-pwa/nbm/pack_02_reforma.html",
@@ -55077,16 +55079,32 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     ];
 
     async function copyNbmMobileSourceUrls() {
-      const text = NBM_PUBLIC_PACK_URLS.join("\n");
-      await copyTextCrossPlatform(text);
-      showNbmToast("📲 5 links das 935q copiados! No app Gemini Notebook: + Fonte → Site → Colar tudo de uma vez.");
+      await copyTextCrossPlatform(NBM_SINGLE_ORACLE_URL);
+      showNbmToast("🔗 1 Link único das 935q copiado! No app Android: + Adicionar uma fonte → Site → Colar.");
+    }
+
+    async function copyNbmSlotTextMobile(slotId, shortName) {
+      const qs = (db && Array.isArray(db.questoes)) ? db.questoes.filter(q => routeQuestionToNbmSlot(q) === slotId) : [];
+      const lines = [
+        "# SEFAZ/AL 2026 (Cebraspe | Corte 25/08/2026) — Base " + shortName + " (" + qs.length + " questões)",
+        ""
+      ];
+      for (const q of qs) {
+        lines.push("## [" + q.id_unico + "] " + (q.bloco_disciplina || "") + " — " + (q.tema_subitem || "") + " (Nível " + (q.nivel_num || 5) + "/10 | Gab: " + q.gabarito + ")");
+        lines.push("Enunciado: " + stripHtmlForPrompt(q.enunciado));
+        lines.push("Pegadinha: " + stripHtmlForPrompt(q.anatomia_pegadinha || ""));
+        lines.push("Pílula: " + stripHtmlForPrompt(q.pilula_flashcard || ""));
+        lines.push("");
+      }
+      await copyTextCrossPlatform(lines.join("\n"));
+      showNbmToast("📋 Texto de " + shortName + " (" + qs.length + "q) copiado! No app: + Adicionar uma fonte → Texto copiado → Colar.");
     }
 
     async function copyActiveErrorsTextMobile() {
       const md = buildActiveErrorsMarkdownPack();
       window.__lastExportedNbmMarkdown = md;
       await copyTextCrossPlatform(md);
-      showNbmToast("📋 Texto dos seus erros copiado! No app Gemini Notebook: + Fonte → Texto copiado → Colar.");
+      showNbmToast("📋 Texto dos seus erros copiado! No app: + Adicionar uma fonte → Texto copiado → Colar.");
     }
 
     async function copyNbmAudioPromptMobile() {
@@ -55113,17 +55131,25 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:12px;">
         <div>
           <h3 style="font-size:1.05rem;">📱 Gemini Notebook (NotebookLM) — Modo 100% Celular</h3>
-          <p style="font-size:0.78rem; color:var(--text-muted);">Zero PC: crie <b>1 único caderno</b> no app Android e conecte tudo em 3 toques</p>
+          <p style="font-size:0.78rem; color:var(--text-muted);">Zero PC: no Android o campo <b>Site</b> aceita <b>1 link por vez</b> (ou use <b>Texto copiado</b> que nunca falha!)</p>
         </div>
         <button type="button" class="btn-sm" onclick="closeNbmConfigModal()">✖ Fechar</button>
       </div>
 
       <div style="background:rgba(16,185,129,0.09); border:1px solid rgba(16,185,129,0.35); border-radius:9px; padding:10px 12px; margin-bottom:12px;">
         <div style="font-size:0.8rem; font-weight:700; color:var(--success); margin-bottom:8px;">⚡ Atalhos de 1 Toque p/ App Android (Poco X6 Pro):</div>
-        <div style="display:flex; flex-wrap:wrap; gap:6px;">
-          <button type="button" class="btn-sm btn-nbm-primary" onclick="copyNbmMobileSourceUrls()">📲 1. Copiar 5 Links das 935q (Colar em + Fonte → Site)</button>
+        <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+          <button type="button" class="btn-sm btn-nbm-primary" onclick="copyNbmMobileSourceUrls()">🔗 1. Copiar 1 Link Único das 935q (+ Fonte → Site)</button>
           <button type="button" class="btn-sm" onclick="copyActiveErrorsTextMobile()" style="border-color:var(--warning); color:var(--warning); font-weight:700;">📋 2. Copiar Meus Erros (+ Fonte → Texto copiado)</button>
           <button type="button" class="btn-sm" onclick="copyNbmAudioPromptMobile()">🎧 Prompt Podcast Anti-S1</button>
+        </div>
+        <div style="font-size:0.74rem; color:var(--text-muted); margin-bottom:5px;">🛡️ <b>Plano B Infalível (100% local, sem Site):</b> toque abaixo e cole em <b>+ Adicionar uma fonte → Texto copiado</b>:</div>
+        <div style="display:flex; flex-wrap:wrap; gap:5px;">
+          <button type="button" class="btn-sm" onclick="copyNbmSlotTextMobile('nbm_01_auditoria','Auditoria')">📋 Auditoria</button>
+          <button type="button" class="btn-sm" onclick="copyNbmSlotTextMobile('nbm_02_reforma','Reforma')">📋 Reforma</button>
+          <button type="button" class="btn-sm" onclick="copyNbmSlotTextMobile('nbm_03_ti_dados','TI & Dados')">📋 TI &amp; Dados</button>
+          <button type="button" class="btn-sm" onclick="copyNbmSlotTextMobile('nbm_04_lteal','LTE/AL')">📋 LTE/AL</button>
+          <button type="button" class="btn-sm" onclick="copyNbmSlotTextMobile('nbm_05_fin_casp_p1','Finanças & P1')">📋 Finanças &amp; P1</button>
         </div>
       </div>
 
