@@ -2096,6 +2096,107 @@
         padding: 10px 11px;
       }
     }
+
+    /* ==================== NBM-SYMBIOSIS v2.0 BRIDGE ==================== */
+    .nbm-bridge-bar {
+      margin: 14px 0;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .nbm-bridge-bar.is-urgent {
+      border-color: rgba(245, 158, 11, 0.72);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(56, 189, 248, 0.08));
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.22);
+    }
+
+    body.light-mode .nbm-bridge-bar.is-urgent {
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.11), rgba(2, 132, 199, 0.07));
+    }
+
+    .btn-nbm-primary {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      border: 1px solid rgba(56, 189, 248, 0.55);
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .btn-nbm-primary:hover {
+      filter: brightness(1.08);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    body.light-mode .btn-nbm-primary {
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      color: #ffffff;
+    }
+
+    .nbm-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9998;
+      background: rgba(2, 6, 23, 0.82);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .nbm-modal-card {
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .nbm-slot-row {
+      margin-bottom: 10px;
+    }
+
+    .nbm-slot-row label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .nbm-toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 10050;
+      max-width: 420px;
+      padding: 11px 16px;
+      border-radius: 10px;
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid var(--primary);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      font-size: 0.84rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    body.light-mode .nbm-toast {
+      background: #ffffff;
+      color: #0f172a;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+    }
   </style>
   <!-- Carrega banco local fallback caso aberto sem servidor HTTP (workspace ou direto da pasta Google Drive/Dropbox) -->
   <script src="dados_sync/questoes_db.js"></script>
@@ -2106,7 +2207,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-02T20:31:01.740345+00:00",
+  "gerado_em": "2026-12-03T14:42:21.785807+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
@@ -48809,7 +48910,7 @@ window.DAVI_QUESTOES_DB = {
     }
   ]
 };
-window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recalibracoes_nivel": {}, "historico_nivel": [], "simulados_finalizados": []};
+window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recalibracoes_nivel": {}, "historico_nivel": [], "simulados_finalizados": [], "nbm_links": {}, "nbm_links_updated_at": ""};
 
 </script>
 <!-- /DAVI_INLINE_BUNDLE -->
@@ -48849,6 +48950,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:#10b981; color:#34d399; font-weight:800;" title="Instalar Novo Ícone Verde SEFAZ 2.1 na Tela Inicial">📲 Instalar SEFAZ 2.1</button>
         <button class="btn-sm" onclick="openOfflineModal()" title="Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 Interior</button>
         <button class="btn-sm" onclick="configureCloudGasUrl()" title="Conectar URL do Google Apps Script (Solução 3 — Poco X6 Pro 4G/5G)">☁️ Nuvem 4G</button>
+        <button class="btn-sm" onclick="openNbmConfigModal()" title="Configurar links privados dos 6 cadernos do NotebookLM Plus e abrir caderno atual">🧠 Cadernos NBM</button>
+        <button class="btn-sm" onclick="exportActiveErrorsForNotebookLM()" title="Baixar pacote Markdown offline com seus erros ativos, hipercorreções e S1 para o NotebookLM">📦 Pack NBM</button>
         <button class="btn-sm" onclick="forceCloudSync()" title="Forçar sincronização com Google Drive, Dropbox e Poco X6 Pro">🔄 Sync</button>
         <button class="btn-sm" onclick="exportProgressJson()" title="Exportar backup manual .json">⬇️ JSON</button>
         <button class="btn-sm" onclick="document.getElementById('importFileInput').click()" title="Importar backup .json">⬆️ Importar</button>
@@ -49141,6 +49244,58 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     const SYNCED_MAP_KEY = "DAVI_SEFAZ_LAST_SYNCED_MAP_V1";
     const IDB_NAME = "DAVI_SEFAZ_OFFLINE_DB_V1";
     const IDB_STORE = "kv";
+    const NBM_LINKS_STORAGE_KEY = "davi_sefaz_nbm_links_v1";
+    const NBM_LIVE_DOC_URL_KEY = "davi_sefaz_nbm_live_doc_url";
+    const NBM_SLOTS = [
+      { id: "nbm_00_erros", short: "NBM-00", label: "🔥 NBM-00 • Espelho Vivo de Erros & Hipercorreções" },
+      { id: "nbm_01_auditoria", short: "NBM-01", label: "🧾 NBM-01 • Auditoria Fiscal (SPED/EFD/DF-e)" },
+      { id: "nbm_02_reforma", short: "NBM-02", label: "⚖️ NBM-02 • Reforma Tributária 2026" },
+      { id: "nbm_03_ti_dados", short: "NBM-03", label: "💻 NBM-03 • TI & Ciência de Dados (50 pts P2)" },
+      { id: "nbm_04_lteal", short: "NBM-04", label: "🏛️ NBM-04 • LTE/AL Pura (5 Leis + 9.780/25)" },
+      { id: "nbm_05_fin_casp_p1", short: "NBM-05", label: "📊 NBM-05 • Finanças, CASP & Núcleo P1" }
+    ];
+
+    function routeQuestionToNbmSlot(q) {
+      if (!q) return "nbm_00_erros";
+      const disc = String(q.bloco_disciplina || "").toLowerCase();
+      const sig = String(q.sigla_bloco || "").toUpperCase();
+      if (sig === "AUD" || disc.includes("auditoria")) return "nbm_01_auditoria";
+      if (sig === "RT" || sig === "REF" || disc.includes("reforma")) return "nbm_02_reforma";
+      if (
+        ["CD", "IA", "DEV", "INF", "INFRA"].includes(sig) ||
+        disc.includes("ciência de dados") ||
+        disc.includes("ciencia de dados") ||
+        disc.includes("inteligência artificial") ||
+        disc.includes("inteligencia artificial") ||
+        disc.includes("desenvolvimento") ||
+        disc.includes("infraestrutura")
+      ) {
+        return "nbm_03_ti_dados";
+      }
+      if (
+        sig === "LTE" ||
+        disc.includes("lte") ||
+        disc.includes("legislação tributária estadual") ||
+        disc.includes("legislacao tributaria estadual")
+      ) {
+        return "nbm_04_lteal";
+      }
+      return "nbm_05_fin_casp_p1";
+    }
+
+    function normalizeNotebookLmUrl(raw) {
+      const s = String(raw || "").trim();
+      if (!s) return "";
+      if (/^https:\/\/(notebooklm\.google\.com|notebook\.google)(\/.*)?$/i.test(s)) {
+        return s;
+      }
+      return "";
+    }
+
+    let nbmLiveDocUrl = "";
+    try {
+      nbmLiveDocUrl = String(localStorage.getItem(NBM_LIVE_DOC_URL_KEY) || "").trim();
+    } catch (e) {}
 
     let db = window.DAVI_QUESTOES_DB || { questoes: [], baterias: [] };
     let progress = window.DAVI_INITIAL_PROGRESS
@@ -49151,13 +49306,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           respostas: {},
           recalibracoes_nivel: {},
           historico_nivel: [],
-          simulados_finalizados: []
+          simulados_finalizados: [],
+          nbm_links: {},
+          nbm_links_updated_at: ""
         };
     progress.schema_version = "2.4";
     if (!progress.respostas || typeof progress.respostas !== "object") progress.respostas = {};
     if (!progress.recalibracoes_nivel || typeof progress.recalibracoes_nivel !== "object") progress.recalibracoes_nivel = {};
     if (!Array.isArray(progress.historico_nivel)) progress.historico_nivel = [];
     if (!Array.isArray(progress.simulados_finalizados)) progress.simulados_finalizados = [];
+    if (!progress.nbm_links || typeof progress.nbm_links !== "object" || Array.isArray(progress.nbm_links)) progress.nbm_links = {};
+    if (typeof progress.nbm_links_updated_at !== "string") progress.nbm_links_updated_at = "";
 
     let filteredQuestions = [];
     let currentIndex = 0;
@@ -49885,6 +50044,36 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         progress.simulados_finalizados = Object.values(byId);
       }
 
+      if (!progress.nbm_links || typeof progress.nbm_links !== "object" || Array.isArray(progress.nbm_links)) {
+        progress.nbm_links = {};
+      }
+      if (typeof progress.nbm_links_updated_at !== "string") {
+        progress.nbm_links_updated_at = "";
+      }
+      if (incomingProg.nbm_links && typeof incomingProg.nbm_links === "object") {
+        const incNbmTs = String(incomingProg.nbm_links_updated_at || incomingProg.updated_at || "");
+        const curNbmTs = String(progress.nbm_links_updated_at || "");
+        const localHasAny = NBM_SLOTS.some(s => Boolean(normalizeNotebookLmUrl(progress.nbm_links[s.id])));
+        if (!localHasAny || !curNbmTs || incNbmTs >= curNbmTs) {
+          for (const slot of NBM_SLOTS) {
+            if (Object.prototype.hasOwnProperty.call(incomingProg.nbm_links, slot.id)) {
+              const normUrl = normalizeNotebookLmUrl(incomingProg.nbm_links[slot.id]);
+              if (normUrl) {
+                if (progress.nbm_links[slot.id] !== normUrl) changed = true;
+                progress.nbm_links[slot.id] = normUrl;
+              } else if (incNbmTs > curNbmTs) {
+                if (progress.nbm_links[slot.id]) changed = true;
+                progress.nbm_links[slot.id] = "";
+              }
+            }
+          }
+          if (incNbmTs && incNbmTs > curNbmTs) {
+            progress.nbm_links_updated_at = incNbmTs;
+          }
+          saveNbmLinksLocalOnly();
+        }
+      }
+
       syncRecalibracoesMapFromRespostas();
       return changed;
     }
@@ -50454,10 +50643,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
                 if (res && res.db) {
                   acceptIncomingDbIfNewer(res.db);
                 }
-                if (res && res.progress && (res.progress.respostas || res.progress.recalibracoes_nivel)) {
+                if (res && res.progress && (res.progress.respostas || res.progress.recalibracoes_nivel || res.progress.nbm_links)) {
                   mergeProgressIntoCurrent(res.progress);
                   markSnapshotConfirmed(null, res.progress);
                   saveLocalFallback();
+                }
+                if (res && ((res.sync_status && res.sync_status.nbm_live_doc_url) || res.nbm_live_doc_url)) {
+                  setNbmLiveDocUrl((res.sync_status && res.sync_status.nbm_live_doc_url) || res.nbm_live_doc_url);
                 }
                 lastSyncError = "";
                 lastSyncClockStr = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
@@ -50497,10 +50689,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         if (data.db) {
           acceptIncomingDbIfNewer(data.db);
         }
-        if (data.progress && (data.progress.respostas || data.progress.recalibracoes_nivel)) {
+        if (data.progress && (data.progress.respostas || data.progress.recalibracoes_nivel || data.progress.nbm_links)) {
           mergeProgressIntoCurrent(data.progress);
           markSnapshotConfirmed(null, data.progress);
           saveLocalFallback();
+        }
+        if (data && data.sync_status && data.sync_status.nbm_live_doc_url) {
+          setNbmLiveDocUrl(data.sync_status.nbm_live_doc_url);
         }
         lastSyncError = "";
         lastSyncClockStr = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
@@ -50539,6 +50734,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
                 clearTimeout(t);
                 if (res && res.progress) {
                   mergeProgressIntoCurrent(res.progress);
+                }
+                if (res && ((res.sync_status && res.sync_status.nbm_live_doc_url) || res.nbm_live_doc_url)) {
+                  setNbmLiveDocUrl((res.sync_status && res.sync_status.nbm_live_doc_url) || res.nbm_live_doc_url);
                 }
                 lastSyncError = "";
                 markSnapshotConfirmed(snapshot, res ? res.progress : null);
@@ -50586,6 +50784,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         if (data && data.progress) {
           mergeProgressIntoCurrent(data.progress);
         }
+        if (data && data.sync_status && data.sync_status.nbm_live_doc_url) {
+          setNbmLiveDocUrl(data.sync_status.nbm_live_doc_url);
+        }
         lastSyncError = "";
         markSnapshotConfirmed(snapshot, data ? data.progress : null);
         saveLocalFallback();
@@ -50602,6 +50803,48 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
     }
 
+    function setNbmLiveDocUrl(url) {
+      const clean = String(url || "").trim();
+      if (!clean) return;
+      nbmLiveDocUrl = clean;
+      try { localStorage.setItem(NBM_LIVE_DOC_URL_KEY, clean); } catch (e) {}
+      updateNbmLiveDocBox();
+    }
+
+    function saveNbmLinksLocalOnly() {
+      try {
+        const cleanMap = {};
+        const src = (progress && progress.nbm_links && typeof progress.nbm_links === "object") ? progress.nbm_links : {};
+        for (const slot of NBM_SLOTS) {
+          const norm = normalizeNotebookLmUrl(src[slot.id]);
+          if (norm) cleanMap[slot.id] = norm;
+        }
+        localStorage.setItem(NBM_LINKS_STORAGE_KEY, JSON.stringify(cleanMap));
+      } catch (e) {}
+    }
+
+    function loadNbmLinksFallback() {
+      try {
+        if (!progress.nbm_links || typeof progress.nbm_links !== "object" || Array.isArray(progress.nbm_links)) {
+          progress.nbm_links = {};
+        }
+        const hasAny = NBM_SLOTS.some(s => Boolean(normalizeNotebookLmUrl(progress.nbm_links[s.id])));
+        if (!hasAny) {
+          const rawNbm = localStorage.getItem(NBM_LINKS_STORAGE_KEY);
+          if (rawNbm) {
+            const parsedNbm = JSON.parse(rawNbm);
+            const mapSrc = (parsedNbm && parsedNbm.links && typeof parsedNbm.links === "object") ? parsedNbm.links : parsedNbm;
+            if (mapSrc && typeof mapSrc === "object") {
+              for (const slot of NBM_SLOTS) {
+                const norm = normalizeNotebookLmUrl(mapSrc[slot.id]);
+                if (norm) progress.nbm_links[slot.id] = norm;
+              }
+            }
+          }
+        }
+      } catch (e) {}
+    }
+
     function loadLocalFallback() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -50612,6 +50855,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           }
         }
       } catch (e) {}
+      loadNbmLinksFallback();
+      try {
+        const storedDoc = String(localStorage.getItem(NBM_LIVE_DOC_URL_KEY) || "").trim();
+        if (storedDoc) nbmLiveDocUrl = storedDoc;
+      } catch (e) {}
     }
 
     function saveLocalFallback() {
@@ -50619,6 +50867,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         progress.schema_version = "2.4";
         progress.updated_at = new Date().toISOString();
         computeDirtyIntoQueue();
+        saveNbmLinksLocalOnly();
         localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
       } catch (e) {}
       idbSet("progress", progress);
@@ -52888,6 +53137,25 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           `;
         }
 
+        const nbmSlotId = routeQuestionToNbmSlot(q);
+        const nbmSlotMeta = NBM_SLOTS.find(s => s.id === nbmSlotId) || NBM_SLOTS[0];
+        const nbmSlotIcon = nbmSlotMeta.label.split(" ")[0];
+        const nbmUrgent = (r.escolha && r.escolha !== q.gabarito) || r.hipercorrecao || r.sistema_kahneman === "S1" || r.acerto_inseguro || String(r.confianca || "").toUpperCase() === "DUVIDA" || String(r.causa_codigo || "").toUpperCase() === "C3";
+        const nbmBridgeHtml = `
+          <div class="nbm-bridge-bar ${nbmUrgent ? "is-urgent" : ""}">
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <span class="tag">${nbmSlotIcon} ${nbmSlotMeta.short}</span>
+              <span style="font-size:0.8rem; color:var(--text-muted); font-weight:600;">
+                ${nbmUrgent ? "🔥 Alvo prioritário para dissecação no Oráculo" : "🧠 Aprofundar ou gerar mutantes nas fontes"}
+              </span>
+            </div>
+            <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap;">
+              <button type="button" class="btn-sm btn-nbm-primary" onclick="openInNotebookLM('${q.id_unico}')" title="Copia prompt telemetrizado e abre o caderno exato da disciplina no NotebookLM Plus (Atalho: L)">🧠 Abrir no NotebookLM (L)</button>
+              <button type="button" class="btn-sm" onclick="copyNotebookLmPromptOnly('${q.id_unico}')" title="Apenas copiar o prompt cirúrgico desta questão">📋 Só Prompt</button>
+            </div>
+          </div>
+        `;
+
         commentaryHtml = `
           <div class="gabarito-panel">
             <div class="feedback-banner ${bannerClass}">
@@ -52896,6 +53164,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </div>
 
             ${diagHtml}
+            ${nbmBridgeHtml}
             ${renderNeuroVizBlock(q, "gabarito")}
 
             <div class="comment-section">
@@ -52988,6 +53257,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <span class="kbd-hint">B = Branco</span>
               <span class="kbd-hint">D = Dúvida</span>
               <span class="kbd-hint"><kbd>N</kbd> Nível</span>
+              <span class="kbd-hint"><kbd>L</kbd> NotebookLM</span>
               <span class="kbd-hint">Enter = Confirmar</span>
               <span class="kbd-hint">←/→ = Navegar</span>
             </div>
@@ -54013,6 +54283,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function setupKeyboardShortcuts() {
       window.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
+          const nbmModal = document.getElementById("nbmConfigModal");
+          if (nbmModal && !nbmModal.classList.contains("hidden")) {
+            e.preventDefault();
+            closeNbmConfigModal();
+            return;
+          }
           const vizModal = document.getElementById("neuroVizZoomModal");
           if (vizModal && !vizModal.classList.contains("hidden")) {
             e.preventDefault();
@@ -54032,6 +54308,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         else if (key === "N" && !e.ctrlKey && !e.metaKey && !e.altKey && filteredQuestions[currentIndex]) {
           e.preventDefault();
           toggleNivelCalibrator(filteredQuestions[currentIndex].id_unico);
+        }
+        else if (key === "L" && !e.ctrlKey && !e.metaKey && !e.altKey && filteredQuestions[currentIndex]) {
+          const curQ = filteredQuestions[currentIndex];
+          const qCont = document.getElementById("questionContainer");
+          const hasPanel = !!(qCont && qCont.querySelector(".gabarito-panel"));
+          const hasAns = !!(progress.respostas[curQ.id_unico] && progress.respostas[curQ.id_unico].escolha);
+          const isGabVisible = hasPanel || (showCommentary && hasAns) || (modoOperacao === "simulado" && typeof blindSimuladoRevealed !== "undefined" && blindSimuladoRevealed && hasAns);
+          if (isGabVisible) {
+            e.preventDefault();
+            openInNotebookLM(curQ.id_unico);
+          }
         }
         else if (e.key === "Enter") { e.preventDefault(); confirmAnswer(); }
         else if (e.key === "ArrowRight") { e.preventDefault(); goToQuestion(currentIndex + 1); }
@@ -54490,6 +54777,296 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         window.print();
       }
     }
+
+    // =========================================================================
+    // NBM-SYMBIOSIS v2.0 — PONTES 1, 2, 3A E 4 (NOTEBOOKLM PLUS + TELEMETRIA)
+    // =========================================================================
+    function stripHtmlForPrompt(s) {
+      if (!s) return "";
+      const str = String(s)
+        .replace(/<br\s*\/?>/gi, "\n")
+        .replace(/<\/(p|div|li|tr|h[1-6])>/gi, "\n");
+      const tmp = document.createElement("div");
+      tmp.innerHTML = str;
+      return (tmp.textContent || tmp.innerText || "")
+        .replace(/\r\n/g, "\n")
+        .replace(/\n{3,}/g, "\n\n")
+        .trim();
+    }
+
+    function buildNotebookLmSurgicalPrompt(q, r) {
+      const qObj = q || {};
+      const rec = r || {};
+      const effNivel = (rec && Number.isInteger(rec.nivel_davi))
+        ? rec.nivel_davi
+        : (typeof getSystemBaseNivelNum === "function" ? getSystemBaseNivelNum(qObj) : (qObj.nivel_num || 5));
+      const escolhaStr = rec.escolha || "NÃO RESPONDIDA";
+      const confStr = rec.confianca || "CERTEZA";
+      const tempoStr = rec.tempo_ms ? Math.max(1, Math.round(rec.tempo_ms / 1000)) + "s" : "n/d";
+      const sisStr = rec.sistema_kahneman || "n/d";
+      const hyperStr = rec.hipercorrecao ? " | 💥 HIPERCORREÇÃO (Errei com Certeza!)" : "";
+      const causaStr = rec.causa_erro || rec.causa_codigo || "Em diagnóstico";
+      const riscadosArr = (Array.isArray(rec.riscados) && rec.riscados.length > 0)
+        ? "\n- Trechos que risquei na leitura: \"" + rec.riscados.join("\" ; \"") + "\""
+        : "";
+
+      return [
+        "[CONTEXTO SEFAZ/AL 2026 - CORTE ESTRITO 25/08/2026 - BANCA CEBRASPE (NL = C - E)]",
+        `ID: ${qObj.id_unico || ""} | Disciplina: ${qObj.bloco_disciplina || ""} | Subitem: ${qObj.tema_subitem || ""} | Nível Cebraspe: ${effNivel}/10`,
+        "",
+        `ENUNCIADO:\n${stripHtmlForPrompt(qObj.enunciado)}`,
+        "",
+        `GABARITO OFICIAL: ${qObj.gabarito || ""}`,
+        "",
+        `MINHA TELEMETRIA NEURO-CIA:\n- Marcação: ${escolhaStr} (${confStr}) | Tempo: ${tempoStr} | Sistema: ${sisStr}${hyperStr} | Causa: ${causaStr}${riscadosArr}`,
+        "",
+        `RESUMO DA PEGADINHA BASE: ${stripHtmlForPrompt(qObj.anatomia_pegadinha || qObj.pilula_flashcard || "")}`,
+        "",
+        "COMANDO AO ORÁCULO NOTEBOOKLM (RESPONDA 100% RESTRITO ÀS FONTES DESTE CADERNO ATÉ 25/08/2026):\n" +
+        "1) Cite o artigo/parágrafo/registro literal [n] nas fontes que crava o gabarito e desmonte exatamente a falsa premissa que induziu meu erro/dúvida;\n" +
+        "2) Monte uma Tabela Contrastiva enxuta comparando os pares confundíveis deste tema, incluindo a coluna 'Onde o Cebraspe Inverte';\n" +
+        "3) Crie 2 itens-clone mutantes inéditos (Certo/Errado, nível >=7/10) alterando apenas 1 condição de fronteira/exceção para testar se curei a lacuna (com gabarito comentado ao final)."
+      ].join("\n");
+    }
+
+    async function copyTextCrossPlatform(text) {
+      window.__lastNbmCopiedPrompt = text;
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e) {}
+      }
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        ta.style.top = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        const ok = document.execCommand("copy");
+        ta.remove();
+        return ok;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    let nbmToastTimer = null;
+    function showNbmToast(msg) {
+      const el = document.getElementById("nbmToast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      if (nbmToastTimer) clearTimeout(nbmToastTimer);
+      nbmToastTimer = setTimeout(() => {
+        el.classList.add("hidden");
+      }, 3800);
+    }
+
+    async function openInNotebookLM(qid) {
+      const q = (db && Array.isArray(db.questoes)) ? db.questoes.find(item => item.id_unico === qid) : null;
+      if (!q) return;
+      const r = (progress && progress.respostas && progress.respostas[qid]) ? progress.respostas[qid] : {};
+      const prompt = buildNotebookLmSurgicalPrompt(q, r);
+      await copyTextCrossPlatform(prompt);
+      const slotId = routeQuestionToNbmSlot(q);
+      const slotMeta = NBM_SLOTS.find(s => s.id === slotId) || NBM_SLOTS[0];
+      const links = (progress && progress.nbm_links) ? progress.nbm_links : {};
+      const configuredUrl = normalizeNotebookLmUrl(links[slotId]) || normalizeNotebookLmUrl(links.nbm_00_erros);
+      const targetUrl = configuredUrl || "https://notebooklm.google.com/";
+      window.__lastNbmOpened = { qid, slotId, targetUrl, prompt };
+      window.open(targetUrl, "_blank", "noopener");
+      let msg = "📋 Prompt copiado! Abrindo " + slotMeta.short + " — basta Colar e Enviar.";
+      if (!configuredUrl) {
+        msg += " (Dica: salve o link direto em 🧠 Cadernos NBM)";
+      }
+      showNbmToast(msg);
+    }
+
+    async function copyNotebookLmPromptOnly(qid) {
+      const q = (db && Array.isArray(db.questoes)) ? db.questoes.find(item => item.id_unico === qid) : null;
+      if (!q) return;
+      const r = (progress && progress.respostas && progress.respostas[qid]) ? progress.respostas[qid] : {};
+      const prompt = buildNotebookLmSurgicalPrompt(q, r);
+      await copyTextCrossPlatform(prompt);
+      showNbmToast("📋 Prompt cirúrgico copiado para o Clipboard!");
+    }
+
+    function updateNbmLiveDocBox() {
+      const box = document.getElementById("nbmLiveDocBox");
+      if (!box) return;
+      if (nbmLiveDocUrl) {
+        box.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span style="font-size:0.79rem; color:var(--text-main);">
+              <strong>Google Doc Vivo sincronizado (<code>SEFAZ21_ESPELHO_NEURO_CIA_VIVO</code>):</strong> adicione este Doc como fonte no <b>NBM-00</b>!
+            </span>
+            <a class="btn-sm" href="${escapeHtmlViz(nbmLiveDocUrl)}" target="_blank" rel="noopener" style="text-decoration:none; border-color:var(--success); color:var(--success); font-weight:700;">📄 Abrir Google Doc Vivo no Drive</a>
+          </div>
+        `;
+      } else {
+        box.innerHTML = `
+          <span style="font-size:0.78rem; color:var(--text-muted);">
+            💡 Quando a <b>☁️ Nuvem 4G</b> sincroniza, o Google Apps Script cria e atualiza automaticamente o documento <code>SEFAZ21_ESPELHO_NEURO_CIA_VIVO</code> no seu Google Drive para você vincular ao <b>NBM-00</b>.
+          </span>
+        `;
+      }
+    }
+
+    function openNbmConfigModal() {
+      const modal = document.getElementById("nbmConfigModal");
+      if (!modal) return;
+      const links = (progress && progress.nbm_links) ? progress.nbm_links : {};
+      for (const slot of NBM_SLOTS) {
+        const inp = document.getElementById(`nbmInput_${slot.id}`);
+        if (inp) inp.value = links[slot.id] || "";
+      }
+      updateNbmLiveDocBox();
+      modal.classList.remove("hidden");
+    }
+
+    function closeNbmConfigModal() {
+      const modal = document.getElementById("nbmConfigModal");
+      if (modal) modal.classList.add("hidden");
+    }
+
+    async function saveNbmLinksFromModal() {
+      if (!progress || typeof progress !== "object") return;
+      if (!progress.nbm_links || typeof progress.nbm_links !== "object") progress.nbm_links = {};
+      const nextLinks = {};
+      const invalidLabels = [];
+      for (const slot of NBM_SLOTS) {
+        const inp = document.getElementById(`nbmInput_${slot.id}`);
+        const raw = inp ? String(inp.value || "").trim() : "";
+        const norm = normalizeNotebookLmUrl(raw);
+        if (raw && !norm) {
+          invalidLabels.push(slot.short);
+        }
+        nextLinks[slot.id] = norm;
+        if (inp) inp.value = norm;
+      }
+      progress.nbm_links = nextLinks;
+      progress.nbm_links_updated_at = new Date().toISOString();
+      saveNbmLinksLocalOnly();
+      closeNbmConfigModal();
+      await pushSyncToServer();
+      if (invalidLabels.length > 0) {
+        showNbmToast(`⚠️ Links salvos (ignorados inválidos em: ${invalidLabels.join(", ")} — use https://notebooklm.google.com/...)`);
+      } else {
+        showNbmToast("✅ Links dos 6 cadernos NotebookLM salvos e sincronizados!");
+      }
+    }
+
+    function openCurrentQuestionNotebookFromModal() {
+      if (filteredQuestions && filteredQuestions[currentIndex]) {
+        const qid = filteredQuestions[currentIndex].id_unico;
+        closeNbmConfigModal();
+        openInNotebookLM(qid);
+      } else {
+        const links = (progress && progress.nbm_links) ? progress.nbm_links : {};
+        const target = normalizeNotebookLmUrl(links.nbm_00_erros) || "https://notebooklm.google.com/";
+        window.open(target, "_blank", "noopener");
+        closeNbmConfigModal();
+      }
+    }
+
+    function buildActiveErrorsMarkdownPack() {
+      const questoes = (db && Array.isArray(db.questoes)) ? db.questoes : [];
+      const respostas = (progress && progress.respostas && typeof progress.respostas === "object") ? progress.respostas : {};
+      const sec1 = [];
+      const sec2 = [];
+      const sec3 = [];
+      const sec4 = [];
+
+      const formatEntryMd = (q, r, extraTag) => {
+        const rec = r || {};
+        const tempoStr = rec.tempo_ms ? Math.max(1, Math.round(rec.tempo_ms / 1000)) + "s" : "n/d";
+        const riscadosStr = (Array.isArray(rec.riscados) && rec.riscados.length > 0)
+          ? `- **Trechos Riscados**: \`${rec.riscados.join(" | ")}\`\n`
+          : "";
+        return [
+          `### [${q.id_unico}] ${q.bloco_disciplina || ""} — ${q.tema_subitem || ""}${extraTag ? ` (${extraTag})` : ""}`,
+          `- **Enunciado**: ${stripHtmlForPrompt(q.enunciado)}`,
+          `- **Telemetria Davi**: Escolha: \`${rec.escolha || "NÃO RESPONDIDA"}\` (\`${rec.confianca || "CERTEZA"}\`) | Tempo: \`${tempoStr}\` | Sistema: \`${rec.sistema_kahneman || "n/d"}\`${rec.hipercorrecao ? " | 💥 **HIPERCORREÇÃO**" : ""} | Causa: \`${rec.causa_erro || rec.causa_codigo || "n/d"}\``,
+          riscadosStr ? riscadosStr.trimEnd() : null,
+          `- **Gabarito Oficial**: **${q.gabarito || ""}**`,
+          `- **Pegadinha Cebraspe**: ${stripHtmlForPrompt(q.anatomia_pegadinha)}`,
+          `- **Pílula Flashcard**: ${stripHtmlForPrompt(q.pilula_flashcard)}`,
+          ""
+        ].filter(x => x !== null).join("\n");
+      };
+
+      for (const q of questoes) {
+        if (!q || !q.id_unico) continue;
+        const r = respostas[q.id_unico];
+        const daviOv = getDaviNivelOverride(q.id_unico);
+        if (daviOv !== null && daviOv >= 8) {
+          sec4.push(formatEntryMd(q, r, `⚖️ Nível Davi ${daviOv}/10`));
+        }
+        if (!r || !r.escolha) continue;
+        if (r.escolha === "BRANCO") {
+          sec3.push(formatEntryMd(q, r, "⚪ Em Branco"));
+        } else if (r.escolha === q.gabarito) {
+          if (r.acerto_inseguro || String(r.confianca || "").toUpperCase() === "DUVIDA") {
+            sec3.push(formatEntryMd(q, r, "🤔 Acerto c/ Dúvida"));
+          }
+        } else {
+          if (r.hipercorrecao || r.sistema_kahneman === "S1") {
+            sec1.push(formatEntryMd(q, r, r.hipercorrecao ? "💥 Hipercorreção" : "⚡ Sistema 1"));
+          } else {
+            sec2.push(formatEntryMd(q, r, r.causa_codigo || "Erro S2"));
+          }
+        }
+      }
+
+      const lines = [
+        "# SEFAZ 2.1 — Espelho Vivo Neuro-CIA & Kahneman para NotebookLM Plus (Corte 25/08/2026)",
+        "",
+        `> Gerado em \`${new Date().toISOString()}\` | Banco: \`${questoes.length}\` questões | Alerta Vermelho: \`${sec1.length}\` | Demais Erros: \`${sec2.length}\` | Dúvida/Branco: \`${sec3.length}\` | Elite N8–N10: \`${sec4.length}\``,
+        "",
+        "## 1. Alerta Vermelho: Hipercorreções (💥 Errei c/ Certeza) & Armadilhas ⚡ Sistema 1",
+        sec1.length > 0 ? sec1.join("\n") : "_Nenhum item nesta categoria até o momento._",
+        "",
+        "## 2. Demais Erros Ativos & Confusões de Pares (🧩 C3 / 📚 C2)",
+        sec2.length > 0 ? sec2.join("\n") : "_Nenhum item nesta categoria até o momento._",
+        "",
+        "## 3. Acertos na Dúvida (🤔 Filtro Anti-Sorte) & Itens em Branco (⚪)",
+        sec3.length > 0 ? sec3.join("\n") : "_Nenhum item nesta categoria até o momento._",
+        "",
+        "## 4. Questões Recalibradas pelo Davi como Elite (⚖️ N8–N10)",
+        sec4.length > 0 ? sec4.join("\n") : "_Nenhuma questão recalibrada para N8–N10 até o momento._"
+      ];
+      return lines.join("\n");
+    }
+
+    function exportActiveErrorsForNotebookLM() {
+      const md = buildActiveErrorsMarkdownPack();
+      window.__lastExportedNbmMarkdown = md;
+      try {
+        const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "PACK_00_ESPELHO_VIVO_DAVI.md";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+      } catch (err) {
+        const dataUrl = "data:text/markdown;charset=utf-8," + encodeURIComponent(md);
+        const a = document.createElement("a");
+        a.href = dataUrl;
+        a.download = "PACK_00_ESPELHO_VIVO_DAVI.md";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      }
+      showNbmToast("📦 PACK_00_ESPELHO_VIVO_DAVI.md baixado! Suba no NBM-00 do NotebookLM Plus.");
+    }
   </script>
 
   <!-- MODAL: ZOOM TELA CHEIA NEURO-VIZ v1.0 -->
@@ -54502,5 +55079,55 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       <div id="neuroVizZoomBody"></div>
     </div>
   </div>
+
+  <!-- MODAL: CADERNOS PRIVADOS NOTEBOOKLM PLUS (NBM-SYMBIOSIS v2.0) -->
+  <div id="nbmConfigModal" class="nbm-modal-backdrop hidden" onclick="if(event.target===this) closeNbmConfigModal()">
+    <div class="nbm-modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:12px;">
+        <div>
+          <h3 style="font-size:1.05rem;">🧠 Cadernos Privados NotebookLM Plus (6 Slots)</h3>
+          <p style="font-size:0.78rem; color:var(--text-muted);">Links salvos no seu aparelho + Drive privado (nunca publicados no GitHub Pages)</p>
+        </div>
+        <button type="button" class="btn-sm" onclick="closeNbmConfigModal()">✖ Fechar</button>
+      </div>
+
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_00_erros">🔥 NBM-00 • Espelho Vivo de Erros &amp; Hipercorreções</label>
+        <input id="nbmInput_nbm_00_erros" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      </div>
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_01_auditoria">🧾 NBM-01 • Auditoria Fiscal (SPED/EFD/DF-e)</label>
+        <input id="nbmInput_nbm_01_auditoria" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      </div>
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_02_reforma">⚖️ NBM-02 • Reforma Tributária 2026</label>
+        <input id="nbmInput_nbm_02_reforma" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      </div>
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_03_ti_dados">💻 NBM-03 • TI &amp; Ciência de Dados (50 pts P2)</label>
+        <input id="nbmInput_nbm_03_ti_dados" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      </div>
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_04_lteal">🏛️ NBM-04 • LTE/AL Pura (5 Leis + 9.780/25)</label>
+        <input id="nbmInput_nbm_04_lteal" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      </div>
+      <div class="nbm-slot-row">
+        <label for="nbmInput_nbm_05_fin_casp_p1">📊 NBM-05 • Finanças, CASP &amp; Núcleo P1</label>
+        <input id="nbmInput_nbm_05_fin_casp_p1" type="url" class="form-control" placeholder="https://notebooklm.google.com/notebook/..." />
+      </div>
+
+      <div id="nbmLiveDocBox" style="background:var(--bg-input); border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin:12px 0;"></div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; border-top:1px solid var(--border); padding-top:12px;">
+        <button type="button" class="btn-sm" onclick="exportActiveErrorsForNotebookLM()">📦 Baixar Pack Erros (.md)</button>
+        <button type="button" class="btn-sm" onclick="openCurrentQuestionNotebookFromModal()">🎧 Abrir Caderno da Questão Atual</button>
+        <button type="button" class="btn-primary" onclick="saveNbmLinksFromModal()">💾 Salvar Links (Sincroniza na Nuvem 4G)</button>
+        <button type="button" class="btn-sm" onclick="closeNbmConfigModal()">Fechar (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NON-BLOCKING NBM -->
+  <div id="nbmToast" class="nbm-toast hidden" role="status" aria-live="polite"></div>
 </body>
 </html>

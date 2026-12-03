@@ -2,7 +2,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-02T20:31:01.740345+00:00",
+  "gerado_em": "2026-12-03T14:42:21.785807+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 935,
   "baterias": [
@@ -46705,4 +46705,4 @@ window.DAVI_QUESTOES_DB = {
     }
   ]
 };
-window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recalibracoes_nivel": {}, "historico_nivel": [], "simulados_finalizados": []};
+window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recalibracoes_nivel": {}, "historico_nivel": [], "simulados_finalizados": [], "nbm_links": {}, "nbm_links_updated_at": ""};
