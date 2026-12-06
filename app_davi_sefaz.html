@@ -2286,10 +2286,18 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-05T14:46:07.823939+00:00",
+  "gerado_em": "2026-12-06T13:15:36.609797+00:00",
   "hostname_gerador": "devbox",
-  "total_questoes": 1235,
+  "total_questoes": 1285,
   "baterias": [
+    {
+      "id": "aud1_sped_dfe_ouro_50q",
+      "titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "arquivo_enunciados": "aud1_sped_dfe_ouro_50q_enunciados.md",
+      "arquivo_gabarito": "aud1_sped_dfe_ouro_50q_gabarito.md",
+      "total_itens": 50
+    },
     {
       "id": "calibracao10_hiperenfase_n1a3_parte3_50q",
       "titulo": "Simulado Cebraspe — Calibração 10 (Parte 3/6): 50 Itens Recalibrada OMEGA v3.1 — Hiperênfase Cumulativa Notion & ROI P2 Top 5 (Rodada A)",
@@ -2508,6 +2516,2650 @@ window.DAVI_QUESTOES_DB = {
     }
   ],
   "questoes": [
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q01",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 1,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC NF-e v7.0: Modalidades de Contingência e Prazo do EPEC `[📑 MOC NF-e/NFC-e v7.0]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na impossibilidade técnica de comunicação com o autorizador da unidade federada de origem, o emitente de NF-e (modelo 55) pode optar pela emissão em contingência off-line, com impressão do DANFE e transmissão do arquivo XML até o final do primeiro dia útil subsequente, ou adotar o EPEC com envio do XML completo em até 168 horas.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0:** O MOC da NF-e e NFC-e versão 7.0 (Ajuste SINIEF 07/2005 e 19/2016) estabelece que a contingência off-line (tpEmis = 9), com transmissão posterior até o final do primeiro dia útil subsequente, é modalidade exclusiva da NFC-e (modelo 65), sendo vedada para a NF-e (modelo 55). Na NF-e modelo 55, as contingências admitidas são SVC-AN/SVC-RS, FS-DA ou EPEC — este último exigindo a transmissão do XML completo à SEFAZ de origem em até 168 horas (7 dias).",
+      "anatomia_pegadinha": "O Cebraspe transplanta a regra operacional do varejo (NFC-e off-line com envio até o 1º dia útil seguinte) para a NF-e modelo 55, mesclando-a com informação verdadeira sobre o prazo de 168 horas do EPEC para induzir o candidato ao erro.",
+      "pilula_flashcard": "Contingência off-line (tpEmis=9, envio até o 1º dia útil seguinte) é exclusiva da NFC-e (65) e proibida na NF-e (55); no EPEC da NF-e, o XML completo vai em até 168h.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Contingência NF-e (55) vs. NFC-e (65)",
+        "cols": [
+          "Modalidade",
+          "NF-e (Mod. 55)",
+          "NFC-e (Mod. 65)"
+        ],
+        "rows": [
+          [
+            "SVC-AN / SVC-RS",
+            "Permitida (ativa pela UF)",
+            "Não utilizada em regra"
+          ],
+          [
+            "EPEC",
+            "Permitida (XML completo até 168h)",
+            "Restrita (EPEC NFC-e SP)"
+          ],
+          [
+            "Off-line (tpEmis=9)",
+            "PROIBIDA na NF-e 55!",
+            "Permitida (enviar até 1º dia útil seg.)"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "A contingência off-line é exclusiva do varejo (NFC-e mod. 65, transmissão até o 1º dia útil seguinte) e jamais se aplica à NF-e mod. 55."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q02",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 2,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC CT-e v4.00: Rito de Substituição e Evento de Desacordo `[📑 MOC CT-e/CT-e OS v4.00]`",
+      "topicos_edital": "4 Manual de Orientação ao Contribuinte do CT-e e CT-e OS (versão 4.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No leiaute vigente do CT-e (versão 4.00), para sanar erro de valor a maior ou de indicação do tomador, o tomador original deve registrar o evento de Prestação de Serviço em Desacordo em até 45 dias da autorização do CT-e original — exigência dispensada ao tomador domiciliado no exterior —, cabendo ao transportador emitir um único CT-e de Substituição, incancelável, em até 60 dias contados da mesma autorização original.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC CT-e/CT-e OS v4.00:** Com a extinção do CT-e de Anulação e da NF de anulação pelo Ajuste SINIEF 31/2022 no leiaute 4.00, as Cláusulas 17ª e 17ª-A do Ajuste SINIEF 09/2007 passaram a reger integralmente a correção de valor a maior ou troca de tomador: o tomador indicado no CT-e original registra o evento 610110 (Prestação de Serviço em Desacordo) em até 45 dias da autorização de uso (dispensado se domiciliado no exterior), e a transportadora emite um único CT-e de Substituição (tpCTe = 3), irrevogável/incancelável, em até 60 dias contados da mesma autorização do CT-e original.",
+      "anatomia_pegadinha": "A banca explora a contagem simultânea dos prazos (45 dias e 60 dias correm ambos a partir da autorização original, e não sucessivamente), além da dispensa do evento ao tomador no exterior e da vedação absoluta de cancelamento do substituto.",
+      "pilula_flashcard": "CT-e v4.00: desacordo (610110) em até 45 dias (dispensado p/ exterior) e 1 único CT-e substituto incancelável em até 60 dias, ambos contados da autorização original.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TIMELINE",
+        "title": "Rito do CT-e de Substituição (MOC v4.00)",
+        "marks": [
+          {
+            "t": "Dia 0",
+            "lbl": "Autorização do CT-e Original com valor a maior/tomador errado",
+            "st": "normal"
+          },
+          {
+            "t": "Até 45 dias",
+            "lbl": "Tomador registra Evento de Desacordo (610110)",
+            "st": "ok"
+          },
+          {
+            "t": "Até 60 dias (do Dia 0!)",
+            "lbl": "Transportadora autoriza 1 único Substituto (incancelável!)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "Os prazos de 45 dias (desacordo do tomador) e 60 dias (CT-e substituto único e incancelável) contam ambos da data de autorização do CT-e original."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q03",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 3,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Ajustes nos Registros C197, E111 e E110 `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na escrituração da EFD ICMS/IPI, eventual estorno de débito ou outro crédito vinculado diretamente a documento fiscal e lançado no registro C197, conforme tabela estadual própria, deve ser adicionalmente replicado pelo contribuinte no registro E111 da apuração mensal para que seu montante integre a totalização do registro E110.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Conforme o Guia Prático da EFD ICMS/IPI versão 3.2.2, o registro C197 (vinculado ao C195 por documento fiscal, usando a Tabela 5.3 de cada UF) migra automaticamente para campos específicos de totalização do registro E110 (Apuração do ICMS). Já o registro E111 (Tabela 5.1.1) destina-se apenas a ajustes da apuração por período não vinculados a um documento fiscal individualizado. Lançar o mesmo ajuste em C197 e em E111 gera duplicidade indevida de crédito ou débito na apuração.",
+      "anatomia_pegadinha": "O examinador confunde o candidato sugerindo que o Bloco E exigiria retranscrição manual dos ajustes detalhados no Bloco C para fechar o E110, quando a consolidação é automática e a repetição configura erro fiscal de duplicidade.",
+      "pilula_flashcard": "EFD v3.2.2: ajustes por documento no C197 (Tab. 5.3) migram automaticamente para o E110; repeti-los no E111 (Tab. 5.1.1) duplica indevidamente o crédito ou débito.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Migração de Ajustes: C197 vs. E111 -> E110",
+        "nodes": [
+          {
+            "lbl": "C197 (Tabela 5.3 por Nota Fiscal)",
+            "st": "ok"
+          },
+          {
+            "lbl": "Migra automático p/ campo próprio do E110",
+            "st": "ok"
+          },
+          {
+            "lbl": "Repetir o mesmo valor no E111 (Tab. 5.1.1)",
+            "st": "trap"
+          },
+          {
+            "lbl": "Erro Fiscal: Duplicidade de Crédito/Débito!",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "Os valores escriturados no C197 já alimentam campos específicos do E110; repeti-los no E111 causa duplicidade indevida na apuração do ICMS."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q04",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 4,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC MDF-e v3.00b: Hipóteses de Emissão e Segregação por UF `[📑 MOC MDF-e v3.00b]`",
+      "topicos_edital": "5 Manual de Orientação ao Contribuinte do MDF-e (versão 3.0b)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 4/10 — Quase Fácil",
+      "nivel_num": 4,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "A emissão do MDF-e (modelo 58) é obrigatória tanto ao contribuinte emitente de CT-e quanto ao emitente de NF-e no transporte de carga própria em veículo próprio, arrendado ou via transportador autônomo de cargas, mesmo quando a viagem acobertar apenas um único CT-e ou uma única NF-e, devendo ser emitido, em regra, um MDF-e distinto para cada unidade federada de descarregamento.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC MDF-e v3.00b:** Nos termos da Cláusula 3ª do Ajuste SINIEF 21/2010 e do MOC MDF-e versão 3.00b, o MDF-e é exigido do emitente de CT-e no transporte de carga fracionada ou lotação (inclusive com 1 único CT-e) e do emitente de NF-e no transporte de bens ou mercadorias próprios realizado em veículo próprio, arrendado ou mediante contratação de TAC (ainda que com 1 única NF-e). Como regra geral (Cl. 3ª, § 2º), deve ser emitido um MDF-e distinto para cada unidade federada de descarregamento.",
+      "anatomia_pegadinha": "Candidatos costumam errar acreditando que o MDF-e só é exigido em carga fracionada com múltiplos documentos, quando na realidade a carga lotação com 1 único CT-e ou 1 única NF-e em veículo próprio ou TAC também obriga a emissão.",
+      "pilula_flashcard": "MDF-e (58) é obrigatório p/ emitente de CT-e e de NF-e (veículo próprio/arrendado ou TAC), mesmo com 1 único DF-e na carga, emitindo-se em regra 1 MDF-e por UF de descarga.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Obrigatoriedade do MDF-e (Modelo 58)",
+        "root": "Transporte Intermunicipal / Interestadual",
+        "branches": [
+          {
+            "cond": "Prestador Emitente de CT-e",
+            "out": "Emite MDF-e (mesmo c/ 1 único CT-e!)",
+            "st": "ok"
+          },
+          {
+            "cond": "Emitente NF-e (Veículo Próprio ou TAC)",
+            "out": "Emite MDF-e (mesmo c/ 1 única NF-e!)",
+            "st": "ok"
+          },
+          {
+            "cond": "Múltiplas UFs de Descarga",
+            "out": "Regra: 1 MDF-e separado por UF de destino",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "O MDF-e é obrigatório mesmo para carga lotação com um único CT-e ou uma única NF-e (veículo próprio/arrendado ou TAC), segregado por UF de descarga."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q05",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 5,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Tabela CSOSN no Simples Nacional e Convergência ao IBS/CBS `[📑 Tabela CSOSN (Ajuste SINIEF 07/05) + Reforma Tributária]`",
+      "topicos_edital": "6 Tabelas nacionais CFOP, CST, CSOSN e cBenef",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 5/10 — Fácil-Médio",
+      "nivel_num": 5,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No Simples Nacional, o CSOSN 101 habilita o destinatário do regime normal a apropriar crédito de ICMS correspondente ao percentual efetivo devido no DAS e informado na NF-e, ao passo que os códigos 102 (sem permissão de crédito) e 500 (ICMS cobrado anteriormente por ST ou antecipação) vedam tal transferência de crédito, coexistindo na transição com o CST-IBS/CBS e o cClassTrib.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Tabela CSOSN (Ajuste SINIEF 07/05) + Reforma Tributária:** Pela tabela do Ajuste SINIEF 07/2005 combinada com o art. 23 da LC nº 123/2006, a empresa do Simples Nacional (CRT 1) utiliza CSOSN 101 quando a operação permite ao adquirente não optante apropriar crédito de ICMS limitado ao percentual efetivamente pago no DAS e destacado em campo próprio da NF-e. O CSOSN 102 identifica operação tributada sem permissão de crédito e o CSOSN 500 indica ICMS cobrado anteriormente por substituição tributária ou antecipação, sem destaque próprio. Durante a transição tributária, tais códigos coexistem com a estrutura de CST-IBS/CBS e cClassTrib.",
+      "anatomia_pegadinha": "O item testa a leitura precisa da função do CSOSN 101 em contraste com 102 e 500, além de cobrar a coexistência operacional entre os códigos do ICMS e a nova codificação da transição para IBS/CBS.",
+      "pilula_flashcard": "Simples: CSOSN 101 gera crédito pelo percentual no DAS; 102 (sem crédito) e 500 (ST anterior) não transferem; na transição coexistem com CST-IBS/CBS e cClassTrib.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "CSOSN no Simples Nacional e Crédito ao Destinatário",
+        "cols": [
+          "CSOSN",
+          "Significado Técnico",
+          "Crédito ao Comprador Regular"
+        ],
+        "rows": [
+          [
+            "101",
+            "Tributada pelo Simples c/ permissão de crédito",
+            "SIM (limitado à alíquota efetiva do ICMS no DAS)"
+          ],
+          [
+            "102",
+            "Tributada pelo Simples sem permissão de crédito",
+            "NÃO permite crédito de ICMS"
+          ],
+          [
+            "500",
+            "ICMS cobrado anteriormente por ST ou antecipação",
+            "NÃO destaca ICMS próprio na saída"
+          ]
+        ],
+        "trap_row": 0,
+        "takeaway": "No Simples Nacional, o CSOSN 101 habilita o destinatário do regime normal a apropriar o ICMS efetivamente devido no DAS pelo remetente (LC 123, art. 23)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q06",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 6,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC CT-e v4.00: Subcontratação, Redespacho e Modalidades `[📑 MOC CT-e/CT-e OS v4.00]`",
+      "topicos_edital": "4 Manual de Orientação ao Contribuinte do CT-e e CT-e OS (versão 4.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 5/10 — Fácil-Médio",
+      "nivel_num": 5,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No âmbito do CT-e, configura-se subcontratação quando a transportadora contratada na origem executa parte do trajeto por meios próprios e contrata outra transportadora apenas para realizar o trecho final da entrega, caracterizando-se o redespacho somente quando a contratada original terceiriza integralmente o percurso.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC CT-e/CT-e OS v4.00:** O MOC do CT-e versão 4.00 (Ajuste SINIEF 09/2007) define exatamente o oposto na classificação do tipo de serviço (tpServ): ocorre subcontratação quando a transportadora contratada na origem opta por não realizar nenhum trecho do transporte por meios próprios, contratando outra para executar 100% do trajeto; ocorre redespacho quando a contratada executa parte do percurso e contrata terceira transportadora para cumprir o trecho inicial ou final restante (havendo ainda o redespacho intermediário, exclusivamente no meio do trajeto).",
+      "anatomia_pegadinha": "Inversão binária clássica do Cebraspe: a assertiva troca literalmente as definições de subcontratação (terceirização total na origem) e de redespacho (execução parcial com repasse do trecho restante).",
+      "pilula_flashcard": "CT-e tpServ: Subcontratação = contratada não faz nenhum trecho (terceiriza 100%); Redespacho = faz parte e repassa trecho inicial/final; Intermediário = atua só no meio.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Tipologia de Contratação entre Transportadoras",
+        "cols": [
+          "Tipo (tpServ)",
+          "Atuação da Contratada Original",
+          "Trecho Terceirizado"
+        ],
+        "rows": [
+          [
+            "Subcontratação",
+            "NÃO executa nenhum trecho próprio",
+            "100% do trajeto (origem ao destino)"
+          ],
+          [
+            "Redespacho",
+            "Executa parte do percurso",
+            "Trecho parcial (inicial ou final)"
+          ],
+          [
+            "Redespacho Interm.",
+            "Atua só no meio entre duas outras",
+            "Sem origem inicial nem destino final"
+          ]
+        ],
+        "trap_row": 0,
+        "takeaway": "Subcontratação transfere a totalidade do trajeto na origem; se a transportadora faz parte do trecho e repassa o restante, configura-se Redespacho."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q07",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 7,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "ICMS e LC nº 87/1996: Créditos de Uso, Consumo e Imobilizado `[📑 Lei Complementar nº 87/1996 (Arts. 20 e 33)]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 2/10 — Muito Fácil",
+      "nivel_num": 2,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No regime vigente do ICMS disciplinado pela Lei Complementar nº 87/1996, é vedado o aproveitamento de crédito sobre mercadorias destinadas ao uso ou consumo do estabelecimento, assim como a apropriação integral, em parcela única no mês da entrada, do imposto incidente sobre bens destinados ao ativo permanente.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Lei Complementar nº 87/1996 (Arts. 20 e 33):** Nos termos do art. 33, inciso I, da Lei Complementar nº 87/1996, o direito ao crédito relativo às mercadorias destinadas ao uso ou consumo do estabelecimento foi sucessivamente postergado até a extinção gradual do imposto, permanecendo vedado em agosto de 2026. Quanto aos bens destinados ao ativo permanente, o art. 20, § 5º, da mesma lei proíbe a apropriação integral imediata em parcela única, impondo o fracionamento mensal à razão de 1/48 por mês e controlado no Bloco G (CIAP) da EFD.",
+      "anatomia_pegadinha": "Questão de base estrutural que exige atenção à distinção entre insumos/revenda (crédito imediato), ativo imobilizado (crédito fracionado em 48 meses) e material de uso ou consumo (crédito vedado no ICMS).",
+      "pilula_flashcard": "ICMS (LC 87/96): material de uso/consumo tem crédito vedado; ativo permanente não permite crédito integral imediato, devendo ser apropriado à razão mensal de 1/48 no CIAP.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Regime de Créditos Físicos vs. Financeiros no ICMS",
+        "root": "Entrada de Mercadoria / Bem no ICMS",
+        "branches": [
+          {
+            "cond": "Mercadoria p/ Revenda ou Insumo Industrial",
+            "out": "Crédito imediato admitido",
+            "st": "ok"
+          },
+          {
+            "cond": "Ativo Permanente (Imobilizado)",
+            "out": "Fracionado à razão de 1/48 ao mês (Bloco G)",
+            "st": "normal"
+          },
+          {
+            "cond": "Material de Uso ou Consumo (LC 87, art. 33, I)",
+            "out": "Crédito VEDADO até o fim da transição!",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "No ICMS vigente até 25/08/2026, bens de uso e consumo não dão direito a crédito e bens do imobilizado exigem apropriação em 48 parcelas mensais."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q08",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 8,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC CT-e v4.00: CT-e Complementar e CT-e Simplificado (2026) `[📑 MOC CT-e/CT-e OS v4.00 (Ajuste SINIEF 04/2026)]`",
+      "topicos_edital": "4 Manual de Orientação ao Contribuinte do CT-e e CT-e OS (versão 4.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Enquanto o CT-e complementar ordinário pode ser emitido em até doze meses da autorização do original (ou vinte e quatro meses nos modais ferroviário e multimodal), no CT-e Simplificado o erro de valor destacado a menor deve igualmente ser sanado mediante emissão de CT-e complementar vinculado ao documento original.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC CT-e/CT-e OS v4.00 (Ajuste SINIEF 04/2026):** Embora no CT-e ordinário o CT-e Complementar (tpCTe = 1) seja realmente o instrumento adequado para correção de valor a menor dentro de 12 meses (ou 24 meses no ferroviário e multimodal), o Ajuste SINIEF 04/2026 (vigente desde 01/06/2026) alterou a Cláusula 3ª-B do Ajuste SINIEF 09/2007 para vedar expressamente a emissão de CT-e complementar no caso de CT-e Simplificado. Nesse documento simplificado, qualquer erro de valor — inclusive a menor — corrige-se exclusivamente por CT-e de Substituição, dispensado o evento de desacordo.",
+      "anatomia_pegadinha": "Armadilha de atualização normativa 2026: o item inicia com uma premissa verdadeira sobre os prazos de 12 e 24 meses do CT-e complementar comum para validar falsamente a sua aplicação ao CT-e Simplificado, que possui vedação expressa desde junho de 2026.",
+      "pilula_flashcard": "CT-e Complementar (12m geral; 24m ferrov./multimodal) é VEDADO no CT-e Simplificado (Aj. SINIEF 04/26): erro a menor no Simplificado corrige-se por Substituição sem desacordo.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Erro de Valor a Menor: CT-e Normal vs. Simplificado",
+        "cols": [
+          "Modalidade do CT-e",
+          "Saneamento de Valor a Menor",
+          "Evento Desacordo"
+        ],
+        "rows": [
+          [
+            "CT-e Normal (Rodoviário)",
+            "CT-e Complementar (até 12 meses)",
+            "Não se aplica"
+          ],
+          [
+            "CT-e Ferroviário / Multimodal",
+            "CT-e Complementar (até 24 meses)",
+            "Não se aplica"
+          ],
+          [
+            "CT-e Simplificado (Aj. 04/26)",
+            "VEDADO Complementar! Usa Substituição",
+            "Dispensado (§ 4º)"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "Desde 01/06/2026 (Ajuste SINIEF 04/26), o CT-e Simplificado veda emissão de CT-e Complementar: valor a menor corrige-se por Substituição sem desacordo."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q09",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 9,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "DF-e e Split Payment na Resolução CGIBS nº 6/2026 (Arts. 29–30) `[📑 MOC NF-e/NFC-e v7.0 + Res. CGIBS nº 6/2026]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Caso uma indústria sujeita ao regime regular do IBS e da CBS adquira insumos de fornecedor que adote a modalidade de split payment simplificado, nos termos da Resolução CGIBS nº 6/2026, a vinculação da chave do documento fiscal eletrônico à liquidação financeira autoriza a adquirente a apropriar o crédito integral destacado na operação.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0 + Res. CGIBS nº 6/2026:** Nos termos dos arts. 29 e 30 da Resolução CGIBS nº 6/2026, apenas o split payment padrão consulta a apuração em tempo real e assegura a apropriação de crédito ao adquirente pela extinção do débito vinculado ao DF-e. O split payment simplificado (art. 30) é opção restrita a fornecedores que operam preponderantemente com consumidores finais não contribuintes, mediante retenção por percentual predefinido, sendo expressamente vedada a apropriação de créditos de IBS e CBS pelo adquirente sujeito ao regime regular (art. 30, § 7º, II).",
+      "anatomia_pegadinha": "O examinador confunde os efeitos jurídicos do split payment padrão (art. 29, que habilita crédito na apuração assistida) com os do split payment simplificado (art. 30), cuja essência operacional B2C impede o aproveitamento de crédito por contribuinte regular.",
+      "pilula_flashcard": "Split Payment Padrão (Art. 29 Res. CGIBS 6/26) gera crédito ao adquirente; Split Payment Simplificado (Art. 30, § 7º, II) VEDA apropriação de créditos de IBS/CBS pelo regime regular.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "DF-e e Split Payment (Res. CGIBS 6/2026)",
+        "root": "Vinculação DF-e × Liquidação Financeira",
+        "branches": [
+          {
+            "cond": "Split Padrão (Art. 29)",
+            "out": "Consulta apuração em tempo real; garante crédito ao adquirente",
+            "st": "ok"
+          },
+          {
+            "cond": "Split Simplificado (Art. 30, §7º)",
+            "out": "Percentual fixo B2C; VEDA crédito ao adquirente regular!",
+            "st": "trap"
+          },
+          {
+            "cond": "Excedente Retido (Art. 32)",
+            "out": "Devolução automática em até 3 dias úteis",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "No Split Payment Simplificado (Art. 30, § 7º, II da Res. CGIBS 6/2026), é vedada a apropriação de créditos de IBS e CBS pelo adquirente do regime regular."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q10",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 10,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Estorno de Crédito de ICMS e Notas Inidôneas (Súmula 509/STJ) `[📑 CF Art. 155, § 2º, II, b + LC 87/96 Art. 21 + Súmula 509/STJ]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na auditoria de créditos de ICMS, o furto ou o perecimento de mercadoria já entrada no estoque dispensa o estorno do imposto creditado quando comprovado por boletim de ocorrência, ao passo que a declaração posterior de inidoneidade do emitente torna absolutamente incabível o creditamento pelo adquirente, ainda que este comprove a efetiva operação e o pagamento.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: CF Art. 155, § 2º, II, b + LC 87/96 Art. 21 + Súmula 509/STJ:** Ambos os comandos da assertiva contrariam o ordenamento vigente: primeiro, o art. 21, inciso IV, da LC nº 87/1996 impõe o estorno obrigatório do crédito de ICMS sempre que a mercadoria entrada no estabelecimento vier a perecer, deteriorar-se ou ser objeto de furto, roubo ou extravio (mesmo com boletim de ocorrência); segundo, a Súmula 509 do STJ assegura ao comerciante de boa-fé o aproveitamento dos créditos decorrentes de nota fiscal posteriormente declarada inidônea, desde que demonstrada a veracidade da compra e venda e o efetivo pagamento.",
+      "anatomia_pegadinha": "Pegadinha dupla com inversão simétrica: flexibiliza indevidamente a exigência legal de estorno em sinistros de estoque e endurece contra a jurisprudência consolidada do STJ o tratamento da boa-fé em notas inidôneas.",
+      "pilula_flashcard": "Furto/perecimento em estoque exige estorno (LC 87, art. 21, IV); nota declarada inidônea depois mantém crédito ao comprador de boa-fé que prove operação e pgto (Súm. 509/STJ).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Estorno Obrigatório vs. Boa-Fé (Súmula 509/STJ)",
+        "cols": [
+          "Evento Fiscal",
+          "Regra do Crédito de ICMS",
+          "Fundamento"
+        ],
+        "rows": [
+          [
+            "Perecimento, Deterioração, Furto ou Roubo",
+            "ESTORNO OBRIGATÓRIO do crédito!",
+            "LC 87/96, art. 21, IV"
+          ],
+          [
+            "Saída Subsequente Isenta / Não Tributada",
+            "ESTORNO (salvo exportação ou lei expressa)",
+            "CF, art. 155, § 2º, II, b"
+          ],
+          [
+            "Nota declarada inidônea pós-operação",
+            "Lícito o crédito SE provar boa-fé + operação + pgto",
+            "Súmula 509/STJ"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "Perecimento/roubo obriga ao estorno (LC 87, art. 21, IV), mas nota declarada inidônea permite manter crédito ao comerciante de boa-fé que prove a operação (Súm. 509/STJ)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q11",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 11,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Escrituração do Bloco D e Controle do Bloco 9 `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 4/10 — Quase Fácil",
+      "nivel_num": 4,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na EFD ICMS/IPI, o Bloco D destina-se à escrituração de documentos fiscais de serviços sujeitos ao ICMS — como CT-e (57), CT-e OS (67), BP-e (63) e NFCom (62) — por prestadores e tomadores contribuintes, enquanto o Bloco 9 realiza o controle estrutural do arquivo, totalizando as ocorrências por registro no 9900 e a quantidade global de linhas no 9999.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Segundo o Guia Prático da EFD ICMS/IPI versão 3.2.2, o Bloco D concentra a escrituração dos documentos fiscais relativos a serviços de transporte intermunicipal/interestadual e de comunicação tributados pelo ICMS (incluindo CT-e modelo 57, CT-e OS modelo 67, BP-e modelo 63 e NFCom modelo 62), abrangendo tanto os prestadores quanto os tomadores contribuintes para fins de crédito. Por sua vez, o Bloco 9 encerra o arquivo digital com a contagem detalhada de linhas por código de registro no registro 9900 e o total geral de linhas no 9999.",
+      "anatomia_pegadinha": "Item de verificação direta que exige não confundir o Bloco C (mercadorias, energia elétrica e NF3e) com o Bloco D (transporte e comunicação), nem a função de controle do Bloco 9.",
+      "pilula_flashcard": "EFD v3.2.2: Bloco D escritura serviços de ICMS (CT-e 57, CT-e OS 67, BP-e 63, NFCom 62) por prestadores e tomadores; Bloco 9 totaliza linhas por registro (9900) e total geral (9999).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Blocos D (Serviços ICMS) e 9 (Controle)",
+        "hub": "EFD Blocos D & 9",
+        "branches": [
+          {
+            "lbl": "D100/D190: CT-e (57), CT-e OS (67) e BP-e (63)",
+            "st": "ok"
+          },
+          {
+            "lbl": "NFCom (62): Serviços de Comunicação",
+            "st": "normal"
+          },
+          {
+            "lbl": "9900: Totalizador por código de registro",
+            "st": "ok"
+          },
+          {
+            "lbl": "9999: Quantidade total de linhas do arquivo",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "O Bloco D concentra prestações/aquisições de transporte transmunicipal e comunicação (ICMS), enquanto o Bloco 9 audita a integridade estrutural de linhas."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q12",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 12,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Confronto ECD × EFD: Tratamento de Descontos na Base do ICMS `[📑 ECD + Guia Prático EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No confronto entre a DRE da ECD e a apuração da EFD ICMS/IPI, eventuais descontos condicionais concedidos por pontualidade após o faturamento devem ser excluídos da base de cálculo do ICMS nos registros C190 e E110, justificando regularmente que a receita bruta contábil supere a base tributável declarada ao Fisco.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: ECD + Guia Prático EFD ICMS/IPI v3.2.2:** Conforme o art. 13, § 1º, II, alínea a, da LC nº 87/1996 e a jurisprudência pacífica do STJ, apenas os descontos incondicionais (concedidos na própria nota fiscal sem depender de evento futuro e incerto) são excluídos da base de cálculo do ICMS. Os descontos condicionais (financeiros, vinculados a evento posterior como pagamento antecipado ou pontualidade de duplicata) integram obrigatoriamente a base de cálculo do ICMS, não podendo ser abatidos nos registros C190/E110 da EFD.",
+      "anatomia_pegadinha": "Troca sutil entre desconto incondicional (comercial, dedutível da base do ICMS) e desconto condicional (financeiro, que integra a base do ICMS), travestida de justificativa contábil no cruzamento ECD × EFD.",
+      "pilula_flashcard": "Base do ICMS: desconto INCONDICIONAL (na NF-e) exclui da BC; desconto CONDICIONAL (pontualidade/financeiro pós-emissão) INTEGRA a BC e não pode ser abatido na EFD.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Descontos no Confronto ECD × EFD (Base do ICMS)",
+        "cols": [
+          "Espécie de Desconto",
+          "Condição Futura?",
+          "Integra a BC do ICMS?"
+        ],
+        "rows": [
+          [
+            "Incondicional (Comercial na Nota)",
+            "NÃO depende de evento posterior",
+            "NÃO integra (exclui da BC)"
+          ],
+          [
+            "Condicional (Financeiro / Pontualidade)",
+            "SIM (ex.: pagar até dia 5)",
+            "INTEGRA a BC do ICMS!"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "Descontos condicionais (financeiros pós-faturamento) não reduzem a base do ICMS; abater tais valores na EFD gera divergência ilícita e glosa fiscal."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q13",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 13,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC MDF-e v3.00b: Autorização Síncrona, Contingência e CIOT `[📑 MOC MDF-e v3.00b (Ajuste SINIEF 03/2026)]`",
+      "topicos_edital": "5 Manual de Orientação ao Contribuinte do MDF-e (versão 3.0b)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "O MDF-e (modelo 58) opera exclusivamente com autorização de uso síncrona pela administração tributária, admitindo emissão prévia em contingência com transmissão em até 168 horas, sendo exigida, desde junho de 2026 (Ajuste SINIEF 03/2026), a informação do CIOT nas prestações rodoviárias de transporte de cargas realizadas por conta de terceiros e mediante remuneração.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC MDF-e v3.00b (Ajuste SINIEF 03/2026):** Nos termos do MOC MDF-e versão 3.00b e do Ajuste SINIEF 21/2010, o processamento de autorização do MDF-e passou a ser 100% síncrono desde 30/06/2024; em caso de problemas técnicos, admite-se emissão prévia em contingência (FS-DA / off-line) com transmissão em até 168 horas. Ademais, o Ajuste SINIEF 03/2026 (com efeitos a partir de 01/06/2026) consolidou a obrigatoriedade de informar o Código Identificador da Operação de Transporte (CIOT) no MDF-e quando se tratar de prestação rodoviária remunerada por conta de terceiros.",
+      "anatomia_pegadinha": "O item testa simultaneamente três regras operacionais de alta cobrança do MDF-e v3.00b: processamento estritamente síncrono (sem lote assíncrono), prazo de 168h na contingência e exigência atualizada do CIOT em 2026.",
+      "pilula_flashcard": "MDF-e v3.00b: autorização 100% síncrona; contingência transmitida em até 168h; CIOT obrigatório desde 01/06/2026 (Aj. 03/26) no transporte rodoviário remunerado p/ terceiros.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Fluxo Síncrono e CIOT no MDF-e (2026)",
+        "nodes": [
+          {
+            "lbl": "Término do Carregamento + Seguro + CIOT (Aj. 03/26)",
+            "st": "trap"
+          },
+          {
+            "lbl": "Transmissão em Lote Único Síncrono",
+            "st": "ok"
+          },
+          {
+            "lbl": "Se Contingência FS-DA/Off-line: enviar até 168h",
+            "st": "normal"
+          },
+          {
+            "lbl": "Encerramento Obrigatório ao fim da descarga",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "O MDF-e opera em autorização 100% síncrona e, pelo Ajuste SINIEF 03/2026, exige informar o CIOT nas prestações rodoviárias remuneradas para terceiros."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q14",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 14,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Prazos e Efeitos Jurídicos da Retificação `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 5/10 — Fácil-Médio",
+      "nivel_num": 5,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "De acordo com o Ajuste SINIEF 02/2009, o contribuinte pode retificar livremente a EFD ICMS/IPI após o terceiro mês subsequente ao encerramento da apuração independentemente de autorização fazendária, produzindo a retificadora plenos efeitos jurídicos para reduzir débito declarado mesmo quando transmitida após o início de procedimento fiscal relativo ao período.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** A Cláusula 13ª do Ajuste SINIEF 02/2009 determina que a retificação da EFD só independe de autorização da administração tributária até o último dia do terceiro mês subsequente ao encerramento do mês da apuração; após esse prazo, depende de autorização da SEFAZ nas hipóteses previstas (como erro de fato que reduza débito ou aumente crédito). Além disso, não produz quaisquer efeitos a retificação enviada sem a devida autorização ou durante procedimento de fiscalização relativo ao período, salvo para corrigir erros apontados pelo próprio Fisco.",
+      "anatomia_pegadinha": "A banca ataca simultaneamente o marco temporal de dispensa de autorização (estendendo-o indevidamente para após o 3º mês) e a trava do art. 138, parágrafo único, do CTN (validando falsamente retificação sob ação fiscal).",
+      "pilula_flashcard": "Retificação da EFD (Aj. 02/09): livre até o último dia do 3º mês subsequente; após isso, exige autorização da SEFAZ; sob ação fiscal, NÃO produz efeitos jurídicos (salvo ordem do Fisco).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TIMELINE",
+        "title": "Retificação da EFD ICMS/IPI (Ajuste 02/09)",
+        "marks": [
+          {
+            "t": "Até 3º Mês Seg.",
+            "lbl": "Substituição livre, independente de autorização",
+            "st": "ok"
+          },
+          {
+            "t": "Após 3º Mês Seg.",
+            "lbl": "Depende de autorização da SEFAZ (erro de fato)",
+            "st": "normal"
+          },
+          {
+            "t": "Sob Ação Fiscal",
+            "lbl": "NÃO produz efeitos jurídicos (salvo ordem do Fisco)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "A EFD retificadora enviada durante fiscalização sobre o período auditado (ou sem autorização quando exigida após o 3º mês) não produz efeitos jurídicos."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q15",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 15,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Bloco K e Correção pelo Registro K280 `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na EFD ICMS/IPI, o Bloco K aplica-se a estabelecimentos industriais, equiparados a industrial e atacadistas, permitindo cruzar ordens de produção (K230) e insumos consumidos (K235), sendo admitida a correção de erro de apontamento no estoque escriturado (K200) de período anterior por meio do registro K280 na escrituração corrente, sem retificar o arquivo antigo, desde que antes de procedimento fiscal.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Nos termos do Guia Prático da EFD ICMS/IPI versão 3.2.2, o Bloco K (RCPE) alcança estabelecimentos industriais, equiparados a industrial e atacadistas, possibilitando à auditoria fiscal confrontar o produto acabado em K230 com os insumos requisitados em K235 para detectar omissão de saídas via coeficiente técnico. Excepcionalmente, o registro K280 viabiliza o ajuste de apontamento incorreto no registro K200 de período de apuração anterior na própria EFD corrente, dispensando a retificação do arquivo passado, contanto que anterior a qualquer ação fiscal.",
+      "anatomia_pegadinha": "Questão de alta densidade técnica sobre exceção específica do Guia Prático: muitos candidatos presumem que qualquer correção de estoque do Bloco K exigiria retificação integral da EFD de competência passada.",
+      "pilula_flashcard": "Bloco K (ind./equip./atacad.): K230 × K235 audita produção vs. insumos; K280 corrige erro de K200 anterior na EFD atual s/ retificar a antiga (antes de ação fiscal).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Rastreabilidade no Bloco K e Registro K280",
+        "nodes": [
+          {
+            "lbl": "K200: Estoque Final Mensal (IND_EST 0/1/2)",
+            "st": "normal"
+          },
+          {
+            "lbl": "K230 × K235: Ordem Produção × Insumos",
+            "st": "ok"
+          },
+          {
+            "lbl": "Erro detectado em K200 de mês anterior",
+            "st": "normal"
+          },
+          {
+            "lbl": "K280 corrige s/ retificar EFD (antes de ação fiscal!)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "O registro K280 permite corrigir apontamento de estoque escriturado (K200) de período anterior na EFD corrente, desde que antes de iniciado procedimento fiscal."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q16",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 16,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC CT-e v4.00: Prazo de Cancelamento e Carta de Correção `[📑 MOC CT-e/CT-e OS v4.00]`",
+      "topicos_edital": "4 Manual de Orientação ao Contribuinte do CT-e e CT-e OS (versão 4.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No MOC do CT-e versão 4.00, desde que a prestação do serviço de transporte ainda não tenha sido iniciada e o pedido seja transmitido dentro do prazo regulamentar de 168 horas da autorização de uso, a prévia emissão de Carta de Correção Eletrônica (CC-e) não constitui óbice à homologação do cancelamento do conhecimento.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC CT-e/CT-e OS v4.00:** Embora o prazo nacional para cancelamento do CT-e seja de até 168 horas (7 dias) contadas da autorização de uso quando não iniciada a prestação, a Cláusula 14ª, § 7º, do Ajuste SINIEF 09/2007 proíbe expressamente o cancelamento do CT-e após o registro de Carta de Correção Eletrônica (CC-e) — gerando bloqueio automático pelo autorizador (Rejeição 523), assim como ocorre quando já há vinculação a MDF-e autorizado (Rejeição 528).",
+      "anatomia_pegadinha": "O candidato transfere erroneamente a regra da NF-e (onde a emissão de CC-e não impede o cancelamento tempestivo dentro de 24h) para o CT-e, esquecendo a trava letal da Cláusula 14ª, § 7º, do Ajuste SINIEF 09/2007.",
+      "pilula_flashcard": "No CT-e (Cl. 14ª, § 7º, Aj. 09/07), o prazo de cancelamento é de 168h sem início da prestação, MAS a emissão prévia de CC-e bloqueia definitivamente o cancelamento (Rej. 523).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Travas que Bloqueiam o Cancelamento do CT-e",
+        "root": "Pedido de Cancelamento do CT-e (<= 168h)",
+        "branches": [
+          {
+            "cond": "Sem prestação iniciada e limpo",
+            "out": "Cancelamento Homologado",
+            "st": "ok"
+          },
+          {
+            "cond": "Já possui CC-e autorizada (Rej. 523)",
+            "out": "BLOQUEADO! CC-e impede cancelar CT-e (Cl. 14, §7º)",
+            "st": "trap"
+          },
+          {
+            "cond": "Vinculado a MDF-e ou Comprovante Entrega",
+            "out": "BLOQUEADO (Rej. 528 / 862)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "Atenção máxima: no CT-e (Cl. 14ª, § 7º do Ajuste SINIEF 09/07), registrar uma CC-e bloqueia definitivamente o posterior cancelamento do documento."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q17",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 17,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC NF-e v7.0: Cancelamento, Inutilização e Consolidação de CC-e `[📑 MOC NF-e/NFC-e v7.0]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 5/10 — Fácil-Médio",
+      "nivel_num": 5,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na NF-e (modelo 55), o cancelamento ordinário exige ausência de circulação e prazo nacional de até 24 horas da autorização, a inutilização de numeração quebrada deve ocorrer até o décimo dia do mês subsequente, e a emissão de mais de uma Carta de Correção Eletrônica — limitada a vinte eventos — impõe que a última consolide todas as alterações anteriores, vedada mudança de valores fiscais, partes ou datas.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0:** Conforme o MOC NF-e versão 7.0 e o Ajuste SINIEF 07/2005 (em sintonia com o art. 7º, § 1º-A, do Convênio SINIEF s/nº de 1970), o cancelamento regular da NF-e ocorre em até 24 horas da autorização sem circulação da mercadoria; a inutilização de sequência numérica não utilizada vai até o 10º dia do mês subsequente; e a CC-e (evento 110110) admite até 20 registros por NF-e, devendo a última carta consolidar todas as retificações anteriores, sendo proibido alterar base de cálculo, alíquota, preços, quantidades, partes remetente/destinatário ou datas de emissão/saída.",
+      "anatomia_pegadinha": "Assertiva cumulativa que exige domínio simultâneo dos três prazos/limites (24h, 10º dia do mês seguinte e teto de 20 CC-e com efeito substitutivo consolidado) sem troca cruzada com NFC-e ou CT-e.",
+      "pilula_flashcard": "NF-e (55): cancelamento em 24h (sem circulação); inutilização até o 10º dia do mês seguinte; CC-e até 20 eventos (última consolida todas; proibido alterar valores/imposto, partes ou datas).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Saneamento e Eventos na NF-e (Mod. 55)",
+        "cols": [
+          "Instrumento",
+          "Prazo Nacional",
+          "Regra Crítica"
+        ],
+        "rows": [
+          [
+            "Cancelamento",
+            "Até 24 horas",
+            "Exige ausência de circulação"
+          ],
+          [
+            "Inutilização",
+            "Até 10º dia mês seg.",
+            "Quebra de sequência nunca usada"
+          ],
+          [
+            "CC-e (até 20)",
+            "Sem prazo fixo nac.",
+            "Última consolida todas; veda BC/partes/datas"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "Na NF-e, havendo mais de uma CC-e (limite de 20), a última deve consolidar todas as retificações anteriores, vedado alterar imposto, partes ou datas."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q18",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 18,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria Contábil-Fiscal: Passivo Fictício e Passivo Oculto `[📑 Auditoria Contábil-Fiscal + Lei AL nº 5.900/1996]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 4/10 — Quase Fácil",
+      "nivel_num": 4,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "A manutenção, no passivo circulante da sociedade empresária, de duplicatas já quitadas junto aos fornecedores ou de obrigações cuja exigibilidade não reste comprovada configura a figura do passivo oculto, anomalia meramente formal que não autoriza presunção legal de omissão de receitas.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Auditoria Contábil-Fiscal + Lei AL nº 5.900/1996:** A manutenção no passivo de obrigações já pagas (não baixadas porque liquidadas com caixa paralelo) ou de exigibilidade não comprovada caracteriza Passivo Fictício — e não passivo oculto (que seria a omissão de dívida real). Tanto na legislação estadual alagoana (Lei AL nº 5.900/1996) quanto na teoria geral da auditoria contábil-fiscal, o passivo fictício gera presunção legal relativa (juris tantum) de omissão de receitas, invertendo ao contribuinte o ônus da prova.",
+      "anatomia_pegadinha": "Dupla armadilha conceitual: troca o termo Passivo Fictício por passivo oculto e minimiza sua consequência jurídica como mera falha formal sem presunção de omissão.",
+      "pilula_flashcard": "Obrigação já paga ou inexigível mantida no balanço é PASSIVO FICTÍCIO (não oculto) e gera presunção legal relativa (juris tantum) de omissão de receitas por pagamento via caixa dois.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Anomalias Patrimoniais × Omissão de Receitas",
+        "cols": [
+          "Anomalia Detectada",
+          "Conceito Técnico",
+          "Efeito Fiscal"
+        ],
+        "rows": [
+          [
+            "Obrigação já paga mantida aberta",
+            "Passivo Fictício",
+            "Presume quitação c/ Caixa Dois (Omissão!)"
+          ],
+          [
+            "Compra/Bem não escriturado",
+            "Ativo Oculto / Pagto p/ fora",
+            "Presume aquisição c/ receita omitida"
+          ],
+          [
+            "Dívida real omitida s/ pagamento",
+            "Passivo Oculto",
+            "Verificar se encobre compra sem nota"
+          ]
+        ],
+        "trap_row": 0,
+        "takeaway": "Manter no Passivo obrigações já pagas ou inexigíveis denomina-se Passivo Fictício e gera presunção legal relativa de omissão de receitas."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q19",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 19,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Registro 1601 e Meios de Pagamento `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No Bloco 1 da EFD ICMS/IPI, o registro 1601 exige do contribuinte declarar o valor bruto total das operações liquidadas por instrumentos de pagamentos eletrônicos — como cartões, PIX intermediado, carteiras digitais e marketplaces —, segregando parcelas de ICMS (TOT_VS), ISS (TOT_ISS) e outras operações (TOT_OUTROS), independentemente da emissão de documento fiscal.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** De acordo com o Guia Prático da EFD ICMS/IPI versão 3.2.2, o Registro 1601 (Operações com Instrumentos de Pagamentos Eletrônicos) obriga o informante a declarar o montante bruto das vendas e prestações liquidadas via instituições de pagamento e intermediadores/marketplaces (COD_PART_IP e COD_PART_IT), discriminando as operações tributadas pelo ICMS (TOT_VS), pelo ISS (TOT_ISS) e demais (TOT_OUTROS), ainda que não tenha havido emissão de DF-e — servindo de malha direta contra a omissão de receitas em confronto com a DIMP e o Bloco C.",
+      "anatomia_pegadinha": "Candidatos costumam errar pensando que o registro 1601 abrangeria apenas transações com NF-e/NFC-e emitidas ou apenas cartões de crédito, ignorando PIX intermediado, carteiras digitais e vendas sem nota.",
+      "pilula_flashcard": "EFD Registro 1601 (Bloco 1): declara valor bruto de cartões, PIX intermediado, carteiras e marketplaces, segregando TOT_VS, TOT_ISS e TOT_OUTROS, mesmo quando não houve emissão de DF-e.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Registro 1601 — Pagamentos Eletrônicos (Bloco 1)",
+        "hub": "Registro 1601 (EFD v3.2.2)",
+        "branches": [
+          {
+            "lbl": "COD_PART_IP (Instituição de Pagamento)",
+            "st": "normal"
+          },
+          {
+            "lbl": "COD_PART_IT (Intermediador / Marketplace)",
+            "st": "normal"
+          },
+          {
+            "lbl": "Segrega TOT_VS (ICMS) / TOT_ISS / TOT_OUTROS",
+            "st": "ok"
+          },
+          {
+            "lbl": "Obrigatório MESMO sem emissão de DF-e!",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "O Registro 1601 exige declarar o valor bruto transacionado por meios eletrônicos (cartões/PIX/marketplaces) mesmo para vendas omitidas de DF-e."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q20",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 20,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "SPED (Decreto nº 6.022/2007): Assinatura Digital e Recepção `[📑 Decreto nº 6.022/2007 (SPED)]`",
+      "topicos_edital": "1 Sistema Público de Escrituração Digital (SPED)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 4/10 — Quase Fácil",
+      "nivel_num": 4,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Nos termos do Decreto nº 6.022/2007 e das regras do SPED, cada estabelecimento filial obrigado à entrega da EFD ICMS/IPI deve possuir certificado digital ICP-Brasil exclusivo com seu próprio CNPJ completo, implicando o recibo de entrega validado pelo ambiente nacional a homologação tácita dos créditos e débitos escriturados.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Decreto nº 6.022/2007 (SPED):** A assertiva contém dois erros frontais contra o Decreto nº 6.022/2007 e o Guia Prático da EFD v3.2.2: primeiro, o arquivo digital de qualquer filial pode ser assinado com o certificado digital ICP-Brasil contendo o CNPJ raiz da matriz, por seu representante legal ou por procurador regularmente cadastrado; segundo, a recepção e validação estrutural pelo SPED comprovam apenas autoria, integridade e entrega tempestiva, jamais implicando homologação tácita dos valores apurados ou dispensa de fiscalização ulterior.",
+      "anatomia_pegadinha": "Mistura exigência burocrática inexistente (proibição de o e-CNPJ da matriz assinar pelas filiais) com efeito tributário inválido (atribuir efeito homologatório definitivo ao mero recibo de transmissão eletrônica).",
+      "pilula_flashcard": "SPED (Dec. 6.022/07): e-CNPJ raiz da matriz (ou procurador) pode assinar pelas filiais; o recibo de entrega comprova recepção e integridade, mas NÃO implica homologação tácita do tributo.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Validade Jurídica e Recepção no SPED",
+        "root": "Arquivo Digital Assinado (ICP-Brasil)",
+        "branches": [
+          {
+            "cond": "e-CNPJ Matriz / Procurador",
+            "out": "Válido p/ assinar estabelecimentos filiais",
+            "st": "ok"
+          },
+          {
+            "cond": "Recibo de Entrega SPED",
+            "out": "Comprova recepção, NÃO homologa lançamento!",
+            "st": "trap"
+          },
+          {
+            "cond": "Guarda pelo Contribuinte",
+            "out": "Prazo decadencial/prescricional tributário",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "A recepção do arquivo assinado via ICP-Brasil garante autoria e integridade, mas jamais importa homologação tácita dos valores declarados."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q21",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 21,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Cadastros do Bloco 0 e Escopo do Bloco B `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na EFD ICMS/IPI, o código atribuído ao produto no registro 0200 (COD_ITEM) não pode ser reutilizado para item distinto, cabendo ao registro 0205 registrar alterações de descrição que não descaracterizem o bem e ao 0220 informar fatores de conversão de unidades; quanto ao Bloco B (ISS), sua escrituração detalhada restringe-se ao Distrito Federal, apresentando contribuintes alagoanos apenas abertura sem dados e encerramento.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Conforme o Guia Prático da EFD ICMS/IPI versão 3.2.2, o COD_ITEM no registro 0200 é atribuído pelo informante e possui unicidade permanente, vedada sua reutilização para outro produto; modificações descritivas sem descaracterização do item são historicizadas no registro 0205 e diferenças entre a unidade do XML do fornecedor e a unidade de controle do estoque exigem fator de conversão no registro 0220. Quanto ao Bloco B (apuração do ISS), sua escrituração analítica é exclusiva do Distrito Federal, devendo contribuintes de Alagoas e demais Estados apresentar apenas B001 (sem movimento) e B990.",
+      "anatomia_pegadinha": "Item de precisão cirúrgica sobre os sub-registros do Bloco 0 (0200, 0205 e 0220) associado à particularidade federativa do Bloco B, frequentemente apontado em provas como se fosse obrigatório a todos os municípios.",
+      "pilula_flashcard": "EFD Bloco 0: COD_ITEM (0200) é irreutilizável; 0205 guarda histórico de descrição; 0220 converte unidades. Bloco B (ISS) tem movimento apenas no DF (demais UFs informam B001 vazio + B990).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Cadastros Bloco 0 & Trava do Bloco B (EFD)",
+        "hub": "EFD v3.2.2 (Blocos 0 e B)",
+        "branches": [
+          {
+            "lbl": "0200: COD_ITEM único e irreutilizável",
+            "st": "ok"
+          },
+          {
+            "lbl": "0205: Histórico de alteração da descrição",
+            "st": "normal"
+          },
+          {
+            "lbl": "0220: Fator de conversão (XML -> Estoque)",
+            "st": "ok"
+          },
+          {
+            "lbl": "Bloco B (ISS): Exclusivo do DF (vazio em AL!)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "Na EFD ICMS/IPI, o código de item no 0200 jamais pode ser reaproveitado, o 0220 converte unidades e o Bloco B só tem movimentação no Distrito Federal."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q22",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 22,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC NF-e v7.0: Manifestação do Destinatário e Cancelamento `[📑 MOC NF-e/NFC-e v7.0]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No MOC da NF-e versão 7.0, o registro do evento de Ciência da Emissão (210210) pelo destinatário possui caráter conclusivo de recebimento físico da mercadoria, não impedindo, contudo, que o emitente promova o cancelamento da nota fiscal dentro do prazo ordinário de 24 horas mesmo após a Confirmação da Operação (210200).",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0:** Pelo MOC NF-e versão 7.0 (Ajuste SINIEF 07/2005), dos quatro eventos de Manifestação do Destinatário, a Ciência da Emissão (210210) é o único evento não conclusivo — serve apenas para declarar ciência da existência do documento e liberar o download do XML completo, obrigando manifestação conclusiva posterior em até 180 dias. Ao contrário do afirmado, após o destinatário registrar o evento conclusivo de Confirmação da Operação (210200), a empresa emitente fica expressamente impedida de cancelar a NF-e.",
+      "anatomia_pegadinha": "Inversão dupla nos eventos de manifestação: atribui caráter conclusivo ao evento preparatório (Ciência 210210) e nega o efeito bloqueador de cancelamento ao evento definitivo (Confirmação 210200).",
+      "pilula_flashcard": "NF-e Manifestação: Ciência da Emissão (210210) NÃO é conclusiva (só libera XML); Confirmação da Operação (210200) é conclusiva e BLOQUEIA o cancelamento pelo emitente.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Manifestação do Destinatário (MOC v7.0)",
+        "root": "NF-e Emitida contra CNPJ Destinatário",
+        "branches": [
+          {
+            "cond": "Ciência da Emissão (210210)",
+            "out": "Não conclusivo: libera XML e exige conclusão",
+            "st": "trap"
+          },
+          {
+            "cond": "Confirmação (210200)",
+            "out": "Conclusivo: BLOQUEIA cancelamento pelo emitente",
+            "st": "ok"
+          },
+          {
+            "cond": "Desconhecimento / Não Realizada",
+            "out": "Conclusivos: afastam presunção de entrada/posse",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "Ciência da Emissão não é evento conclusivo; já a Confirmação da Operação pelo destinatário trava definitivamente o cancelamento da NF-e pelo emitente."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q23",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 23,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC NFC-e v7.0: Prazos de Cancelamento, Contingência e CC-e `[📑 MOC NF-e/NFC-e v7.0]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na NFC-e (modelo 65), inexiste Carta de Correção Eletrônica, o prazo ordinário de cancelamento é de até 30 minutos da autorização, a emissão em contingência off-line exige transmissão do XML até o final do primeiro dia útil subsequente e o cancelamento por substituição — aplicável à duplicidade gerada na contingência — dispõe do prazo de até 168 horas.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0:** O Ajuste SINIEF 19/2016 e o MOC versão 7.0 determinam para a NFC-e (modelo 65): inexistência de Carta de Correção Eletrônica (CC-e); prazo nacional de cancelamento ordinário de até 30 minutos contados da autorização (quando não houver circulação); permissão de contingência off-line com transmissão até o fim do 1º dia útil subsequente; e prazo excepcional de até 168 horas para o evento de Cancelamento por Substituição quando emitida outra NFC-e para acobertar a mesma operação de venda.",
+      "anatomia_pegadinha": "Item de alta densidade comparativa: testa simultaneamente as quatro singularidades da NFC-e (sem CC-e, 30 min ordinário, 1º dia útil off-line e 168h no cancelamento por substituição), evitando confusão com as 24h da NF-e modelo 55.",
+      "pilula_flashcard": "NFC-e (65): NÃO tem CC-e; cancelamento comum em 30 min; envio off-line até o fim do 1º dia útil seguinte; Cancelamento por Substituição (duplicidade em contingência) em até 168h.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TIMELINE",
+        "title": "Janelas Críticas da NFC-e (Modelo 65)",
+        "marks": [
+          {
+            "t": "Até 30 min",
+            "lbl": "Cancelamento ordinário (sem saída da mercadoria)",
+            "st": "ok"
+          },
+          {
+            "t": "1º Dia Útil Seg.",
+            "lbl": "Prazo limite p/ transmitir NFC-e emitida Off-line",
+            "st": "normal"
+          },
+          {
+            "t": "Até 168 horas",
+            "lbl": "Cancelamento por Substituição (duplicidade contingência)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "A NFC-e não possui CC-e, admite cancelamento comum em até 30 min e cancelamento por substituição em até 168h nos casos de duplicidade por contingência."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q24",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 24,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria de Estoques: Conversão 0220, IND_PROP e Baixa CFOP 5.927 `[📑 Guia Prático EFD v3.2.2 (0220 + C170 + H010) + MOC NF-e v7.0]`",
+      "topicos_edital": "7 Cruzamento e consistência entre documentos fiscais eletrônicos e EFD ICMS/IPI",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 10/10 — Extremamente Difícil",
+      "nivel_num": 10,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Contribuinte tinha EI próprio (IND_PROP=0) de 1.000 un., comprou via XML 200 caixas com 12 un. (fator 0220), vendeu 2.500 un. com devolução de 100 un., baixou 50 un. por perda (CFOP 5.927) e remeteu 150 un. para conserto pendente (IND_PROP=1). Ao final, havia no galpão 920 un., sendo 200 de terceiros (IND_PROP=2). Esse levantamento apura falta física de 80 unidades próprias, indicando saída desacobertada de documento fiscal.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático EFD v3.2.2 (0220 + C170 + H010) + MOC NF-e v7.0:** Aplicando a equação quantitativa de estoques com os expurgos obrigatórios do Guia Prático da EFD v3.2.2: Estoque Inicial próprio (1.000) + Entradas convertidas pelo registro 0220 (200 × 12 = 2.400) − Saídas líquidas (2.500 − 100 devolvidas = 2.400) − Baixa regular por perecimento com CFOP 5.927 (50) = Estoque Próprio Esperado de 950 unidades. No inventário real (H010), os bens próprios compõem-se das unidades no galpão excluídas as de terceiros (920 − 200 de IND_PROP=2 = 720 de IND_PROP=0) somadas às próprias em poder de terceiros para conserto (150 de IND_PROP=1), totalizando 870 unidades reais. Logo, 870 − 950 = falta física de 80 unidades, configurando presunção de saída desacobertada de DF-e.",
+      "anatomia_pegadinha": "Estudo de caso multi-camadas que pune quem esquece a conversão de unidade (0220), ignora a baixa com CFOP 5.927 ou confunde a tripartição IND_PROP (subtraindo itens de terceiros = 2 e somando itens próprios fora = 1).",
+      "pilula_flashcard": "Auditoria de Estoques: converta no 0220, abata baixa CFOP 5.927 e some H010 (IND_PROP 0 + 1, sem o 2); Próprio Real < Esperado = falta física (omissão de saídas).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FORMULA",
+        "title": "Caso Multi-Camadas: 0220 + IND_PROP 0/1/2 + 5.927",
+        "steps": [
+          {
+            "k": "1. Entradas Convertidas (0220)",
+            "v": "1.000 (EI) + 200 cx × 12 (2.400) = 3.400 un. disponíveis"
+          },
+          {
+            "k": "2. Saídas Líquidas + Baixa",
+            "v": "(2.500 - 100 dev.) + 50 perda (CFOP 5.927) = 2.450 un."
+          },
+          {
+            "k": "3. Estoque Próprio Esperado",
+            "v": "3.400 - 2.450 = 950 un. de propriedade do contribuinte"
+          },
+          {
+            "k": "4. Próprio Real (H010 0+1)",
+            "v": "(920 galpão - 200 IND_PROP=2) + 150 IND_PROP=1 = 870 -> Falta 80!"
+          }
+        ],
+        "takeaway": "Antes de autuar estoque, converta caixas pelo 0220, expurgue bens de terceiros (IND_PROP=2) e some os próprios em poder de terceiros (IND_PROP=1)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q25",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 25,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC MDF-e v3.00b: Bloqueios por Manifesto Não Encerrado `[📑 MOC MDF-e v3.00b]`",
+      "topicos_edital": "5 Manual de Orientação ao Contribuinte do MDF-e (versão 3.0b)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No processamento autorizador do MDF-e versão 3.00b, a existência de manifesto autorizado e não encerrado vincula a restrição estritamente ao veículo envolvido, de modo que um MDF-e em aberto há mais de trinta dias não impede a autorização de novos manifestos para outras placas distintas pertencentes ao mesmo CNPJ emitente.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC MDF-e v3.00b:** Nos termos do MOC MDF-e versão 3.00b (Ajuste SINIEF 21/2010), embora haja bloqueios específicos vinculados à mesma placa — como manifesto aberto para a mesma placa e UF (Rejeição 611), sentido inverso (Rejeição 662) ou aberto há mais de 5 dias até duas UFs (Rejeição 462) —, a permanência de qualquer MDF-e do emitente não encerrado há mais de 30 dias aciona a Rejeição 686, que bloqueia a autorização de novos MDF-e para todo o CNPJ emitente, independentemente da placa do veículo.",
+      "anatomia_pegadinha": "Explora a falsa intuição de que travas de trânsito seriam sempre individualizadas por placa/Renavam, ocultando a trava global por CNPJ da Rejeição 686 após 30 dias sem encerramento.",
+      "pilula_flashcard": "MDF-e não encerrado: > 5 dias (até 2 UFs) trava a mesma placa (Rej. 462); > 30 dias trava QUALQUER placa do CNPJ emitente (Rej. 686).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Travas Automáticas por MDF-e Não Encerrado",
+        "cols": [
+          "Código",
+          "Gatilho de Manifesto Aberto",
+          "Escopo do Bloqueio"
+        ],
+        "rows": [
+          [
+            "Rej. 611 / 662",
+            "Mesma placa + mesma UF ou sentido oposto",
+            "Imediato para aquela placa"
+          ],
+          [
+            "Rej. 462",
+            "Aberto há mais de 5 dias (até 2 UFs)",
+            "Bloqueia a mesma placa"
+          ],
+          [
+            "Rej. 686",
+            "Aberto há mais de 30 dias",
+            "Bloqueia QUALQUER placa do CNPJ emitente!"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "Um MDF-e não encerrado há mais de 30 dias (Rej. 686) trava a autorização de novos MDF-e para todo o estabelecimento emitente, em qualquer placa."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q26",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 26,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Guia Prático EFD v3.2.2 e Lei AL 5.900/1996: Segregação de Apurações no Bloco E `[📑 Guia Prático da EFD v3.2.2 + Lei AL nº 5.900/1996]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na EFD ICMS/IPI v3.2.2 de estabelecimento contribuinte em Alagoas, a apuração do ICMS próprio e dos valores declaratórios associados a benefícios fiscais (E110 e E115) deve permanecer segregada da apuração do ICMS-ST por unidade federada (E200 e E210) e da apuração específica do DIFAL destinado a consumidor final não contribuinte e do adicional do FECOEP/AL (E300 e E310).",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD v3.2.2 + Lei AL nº 5.900/1996:** De acordo com o Guia Prático da EFD ICMS/IPI v3.2.2 e a legislação alagoana (Lei Estadual nº 5.900/1996 e normas do FECOEP/AL), o Bloco E estrutura apurações autônomas para não misturar saldos de naturezas jurídicas distintas: os registros E100, E110 e E115 apuram o ICMS das operações próprias e os valores declaratórios de benefícios (cBenef); os registros E200 e E210 controlam o ICMS-ST por UF; e os registros E300 e E310 segregam, por UF de destino, o DIFAL previsto na EC nº 87/2015 e o respectivo adicional de combate à pobreza (FECOEP/AL) em campos próprios.",
+      "anatomia_pegadinha": "O item está correto ao preservar a compartimentação estrita dos três grupos do Bloco E; em itens errados, o Cebraspe costuma fundir o DIFAL ou o FECOEP dentro do saldo devedor ordinário do registro E110.",
+      "pilula_flashcard": "No Bloco E da EFD: E110/E115 = ICMS próprio e cBenef; E200/E210 = ICMS-ST por UF; E300/E310 = DIFAL não contribuinte e FECOEP/AL segregados.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Segregação de Apurações no Bloco E (EFD)",
+        "root": "Bloco E — Apuração do ICMS",
+        "branches": [
+          {
+            "cond": "E100 / E110 / E115",
+            "out": "Operações Próprias + Declaratórios/cBenef",
+            "st": "ok"
+          },
+          {
+            "cond": "E200 / E210 (por UF)",
+            "out": "Substituição Tributária (ICMS-ST)",
+            "st": "normal"
+          },
+          {
+            "cond": "E300 / E310 (por UF destino)",
+            "out": "DIFAL Não Contribuinte + FCP (FECOEP/AL segregado!)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "No Bloco E, o DIFAL (EC 87/15) e o adicional do FECOEP/AL são apurados separadamente no par E300/E310, jamais se misturando ao saldo do E110."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q27",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 27,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Cruzamento XML de Terceiros e Bloco C da EFD: Omissão de Registro de Entrada `[📑 MOC NF-e v7.0 + Guia Prático EFD v3.2.2]`",
+      "topicos_edital": "7 Cruzamento e consistência entre documentos fiscais eletrônicos e EFD ICMS/IPI",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "A falta de escrituração no registro C100 da EFD ICMS/IPI de NF-e regularmente autorizada contra o estabelecimento adquirente, sem o correspondente registro de desconhecimento da operação, configura infração meramente formal e inofensiva ao erário por representar renúncia tácita a crédito fiscal, razão pela qual não autoriza presunção de omissão de receitas.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e v7.0 + Guia Prático EFD v3.2.2:** Assertiva incorreta. Na auditoria digital (cruzamento entre XMLs de terceiros com cStat 100 e o Bloco C da EFD), a chamada nota esquecida de entrada — sem manifestação conclusiva de Desconhecimento da Operação (210220) ou Operação Não Realizada (210240) — constitui forte indício de aquisição paga com recursos à margem da contabilidade (caixa dois) destinada a posterior revenda sem emissão de documento fiscal de saída, ensejando presunção legal relativa de omissão de receitas e multa.",
+      "anatomia_pegadinha": "A banca adota a tese defensiva falaciosa de que não aproveitar crédito favorece o Fisco, ocultando o efeito econômico real da entrada omitida: financiar vendas posteriores sem nota e esconder compras pagas por fora.",
+      "pilula_flashcard": "NF-e de entrada omitida no C100 sem evento de Desconhecimento não é mera renúncia a crédito: indica compra com caixa dois para venda sem nota.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Malha da 'Nota Esquecida' (XML Entrada × C100)",
+        "nodes": [
+          {
+            "lbl": "Fornecedor emite NF-e (cStat 100) contra o CNPJ",
+            "st": "normal"
+          },
+          {
+            "lbl": "Adquirente não manifesta Desconhecimento nem escritura C100",
+            "st": "trap"
+          },
+          {
+            "lbl": "Indício: compra paga c/ Caixa Dois p/ venda sem nota!",
+            "st": "trap"
+          },
+          {
+            "lbl": "Presunção Fiscal de Omissão de Receitas + Multa",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "Omitir NF-e de entrada na EFD sem manifestar desconhecimento não é 'mera renúncia a crédito': revela compra paga por fora para posterior venda sem nota."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q28",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 28,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Resolução CGIBS nº 6/2026: Omissão de Receitas, Multas de Ofício e REF `[📑 Resolução CGIBS nº 6/2026 (Arts. 578 e 581–590)]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Nos termos da Resolução CGIBS nº 6/2026, o saldo credor de caixa, o passivo fictício e a divergência entre meios de pagamento eletrônicos e DF-e autorizam presunção relativa de omissão de receita sujeita à multa de ofício geral de 75%, reduzida a 50% quando a operação estiver integralmente declarada em DF-e ou DeRE sem pagamento, podendo tais multas ser duplicadas durante Regime Especial de Fiscalização de até 360 dias prorrogáveis.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Resolução CGIBS nº 6/2026 (Arts. 578 e 581–590):** Assertiva integralmente conforme aos arts. 578, 581 a 584 e 589 a 590 da Resolução CGIBS nº 6/2026. O art. 578 elenca hipóteses de presunção juris tantum de omissão de receitas (como saldo credor de caixa, passivo fictício, suprimento sem origem e entrega, diferença quantitativa de estoques e divergência com meios de pagamento). Na dosimetria, a multa de ofício padrão é de 75%, reduzindo-se para 50% quando o tributo impago constar integral e corretamente declarado em DF-e ou DeRE (art. 590, § 1º). Além disso, o Regime Especial de Fiscalização (REF), com duração de até 360 dias prorrogáveis motivadamente, implica a duplicação da multa de ofício no seu escopo (art. 584).",
+      "anatomia_pegadinha": "Item de alta densidade normativa que testa simultaneamente os percentuais exatos de 75% versus 50% (declaração em DF-e/DeRE), a natureza juris tantum das presunções e o teto temporal de 360 dias com duplicação no REF.",
+      "pilula_flashcard": "Res. CGIBS 6/2026: omissão = 75%; declarado em DF-e/DeRE e impago = 50%; sob Regime Especial de Fiscalização (até 360d prorrogáveis), duplica a multa.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Penalidades de Ofício e REF (Res. CGIBS 6/2026)",
+        "cols": [
+          "Hipótese Fiscal",
+          "Multa Base",
+          "Sob REF (até 360d — Art. 584)"
+        ],
+        "rows": [
+          [
+            "Declarado em DF-e/DeRE e não pago",
+            "50% (Art. 590, §1º)",
+            "Duplicada no escopo do REF"
+          ],
+          [
+            "Omissão de Receita (Art. 578)",
+            "75% (Regra Geral)",
+            "150% (Duplicação da multa!)"
+          ],
+          [
+            "Sonegação/Fraude (+ Reincidência 3a)",
+            "100% (ou 150% reinc.)",
+            "Duplicada conforme Art. 584"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "Na Res. CGIBS 6/2026, operação declarada e impaga sofre multa de 50%, omissão geral 75%, e o Regime Especial de Fiscalização (até 360d) duplica a multa."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q29",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 29,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC NF-e v7.0: Composição da Chave de Acesso e Papel do DANFE `[📑 MOC NF-e/NFC-e v7.0]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 2/10 — Muito Fácil",
+      "nivel_num": 2,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na chave de acesso de 44 dígitos da NF-e modelo 55, o campo referente ao código numérico aleatório (cNF), composto por 8 dígitos, deve coincidir exatamente com o número sequencial da nota fiscal (nNF), possuindo o DANFE validade jurídica autônoma capaz de substituir o arquivo XML em eventual extravio.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0:** Assertiva incorreta por reunir dois erros básicos do MOC NF-e v7.0. Primeiro, na chave de acesso de 44 posições, o número do documento fiscal (nNF, com 9 dígitos) não se confunde com o código numérico de segurança (cNF, com 8 dígitos), o qual deve ser gerado de forma aleatória e distinta do nNF para dificultar a descoberta de chaves válidas. Segundo, a validade jurídica da NF-e decorre da assinatura digital ICP-Brasil e da autorização de uso pela administração tributária sobre o arquivo XML, sendo o DANFE mero documento auxiliar gráfico que não substitui o XML.",
+      "anatomia_pegadinha": "O Cebraspe combina duas inversões estruturais básicas: iguala os campos cNF (aleatório, 8 dígitos) e nNF (sequencial, 9 dígitos) e atribui ao DANFE eficácia jurídica própria em substituição ao XML.",
+      "pilula_flashcard": "Na chave de 44 dígitos da NF-e, o cNF (8 dígitos aleatórios) é distinto do nNF (9 dígitos), e o DANFE é mero documento auxiliar que não substitui o XML.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Estrutura da Chave de 44 Dígitos (NF-e)",
+        "nodes": [
+          {
+            "lbl": "cUF(2) + AAMM(4) + CNPJ(14)",
+            "st": "normal"
+          },
+          {
+            "lbl": "mod(2) + serie(3) + nNF(9)",
+            "st": "normal"
+          },
+          {
+            "lbl": "tpEmis(1) + cNF Aleatório(8 ≠ nNF!)",
+            "st": "trap"
+          },
+          {
+            "lbl": "cDV(1) Módulo 11 -> XML Jurídico",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "Na chave de 44 posições, o cNF (8 dígitos) é código aleatório de segurança distinto do nNF (9 dígitos), e o DANFE é mero documento auxiliar."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q30",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 30,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Tabela Nacional CFOP: Classificação das Operações com o Exterior `[📑 Tabelas Nacionais CFOP / Guia EFD v3.2.2]`",
+      "topicos_edital": "6 Tabelas nacionais CFOP, CST, CSOSN e cBenef",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 1/10 — Extremamente Fácil",
+      "nivel_num": 1,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na estrutura do Código Fiscal de Operações e Prestações (CFOP), o primeiro dígito igual a 3 identifica as saídas de mercadorias destinadas à exportação para o exterior, enquanto o primeiro dígito igual a 7 identifica as entradas de mercadorias decorrentes de importação.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Tabelas Nacionais CFOP / Guia EFD v3.2.2:** Assertiva incorreta pela inversão direta dos grupos do CFOP. Na tabela nacional do Convênio SINIEF s/nº de 1970 e do Guia Prático da EFD v3.2.2, os dígitos iniciais 1, 2 e 3 correspondem às entradas ou aquisições de serviços (1 = mesma UF; 2 = outra UF; 3 = exterior/importação), ao passo que os dígitos iniciais 5, 6 e 7 correspondem às saídas ou prestações de serviços (5 = mesma UF; 6 = outra UF; 7 = exterior/exportação).",
+      "anatomia_pegadinha": "Erro clássico de permutação simétrica: a banca troca o código de importação (3.xxx) pelo de exportação (7.xxx) para testar domínio elementar da tabela CFOP.",
+      "pilula_flashcard": "No CFOP, 1, 2 e 3 são Entradas (3.xxx = importação) e 5, 6 e 7 são Saídas (7.xxx = exportação).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Estrutura do 1º Dígito do CFOP",
+        "cols": [
+          "Âmbito da Operação",
+          "Entradas / Aquisições",
+          "Saídas / Prestações"
+        ],
+        "rows": [
+          [
+            "Estadual (Interna)",
+            "1.xxx",
+            "5.xxx"
+          ],
+          [
+            "Interestadual",
+            "2.xxx",
+            "6.xxx"
+          ],
+          [
+            "Exterior (Imp. / Exp.)",
+            "3.xxx (Importação)",
+            "7.xxx (Exportação)"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "No CFOP, 1, 2 e 3 indicam Entradas (3.xxx = importação), enquanto 5, 6 e 7 indicam Saídas (7.xxx = exportação), espelhados na visão do informante."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q31",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 31,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC MDF-e v3.00b: Eventos de Inclusão de Condutor e Inclusão de DF-e `[📑 MOC MDF-e v3.00b]`",
+      "topicos_edital": "5 Manual de Orientação ao Contribuinte do MDF-e (versão 3.0b)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No MDF-e versão 3.00b, a substituição apenas do motorista durante o trajeto exige o registro do evento Inclusão de Condutor (110114) sem encerramento do manifesto, diferentemente da troca do veículo de tração, que demanda encerramento e emissão de novo MDF-e; já o evento Inclusão de DF-e (110115), utilizado no carregamento posterior, restringe-se a NF-e de transporte rodoviário de carga própria na mesma UF, sendo vedado para CT-e.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC MDF-e v3.00b:** Assertiva correta conforme o Ajuste SINIEF 21/2010 e o MOC MDF-e v3.00b. Ocorrendo mera troca ou inclusão de condutor durante o percurso, o emitente registra o evento Inclusão de Condutor (código 110114) antes de prosseguir viagem, mantendo o mesmo MDF-e aberto; ao revés, a substituição do veículo de tração ou o transbordo impõem o evento de Encerramento (110112) e emissão de novo manifesto. Quanto ao evento Inclusão de DF-e (código 110115 — carregamento posterior), ele aplica-se exclusivamente para vincular NF-e em transporte rodoviário de carga própria em operação interna/municipal marcada para carregamento posterior, sendo proibido incluir CT-e.",
+      "anatomia_pegadinha": "A banca explora o contraste entre dois eventos de numeração contígua (110114 vs. 110115) e o contraste entre troca de motorista (mantém MDF-e) e troca de veículo (encerra MDF-e), além da restrição de 110115 somente a NF-e de carga própria.",
+      "pilula_flashcard": "MDF-e v3.00b: troca de motorista usa Inclusão de Condutor (110114) sem encerrar; troca de veículo encerra; Inclusão de DF-e (110115) vale só para NF-e de carga própria.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Eventos Dinâmicos em Trânsito no MDF-e v3.00b",
+        "cols": [
+          "Ocorrência na Viagem",
+          "Procedimento Correto no MDF-e",
+          "Exige Novo MDF-e?"
+        ],
+        "rows": [
+          [
+            "Troca apenas de Motorista",
+            "Evento Inclusão de Condutor (110114)",
+            "NÃO (mantém aberto)"
+          ],
+          [
+            "Troca de Veículo / Transbordo",
+            "Evento Encerramento (110112)",
+            "SIM (emite novo)"
+          ],
+          [
+            "Carregamento Posterior (110115)",
+            "Só NF-e (carga própria municipal); VEDA CT-e",
+            "NÃO (inclui até 168h)"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "Troca de motorista usa apenas Inclusão de Condutor (110114); já a Inclusão de DF-e (110115) vale só para NF-e de carga própria municipal, nunca para CT-e."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q32",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 32,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC CT-e v4.00: Abrangência dos Modelos 57, 67 e 63 no Transporte `[📑 MOC CT-e/CT-e OS v4.00]`",
+      "topicos_edital": "4 Manual de Orientação ao Contribuinte do CT-e e CT-e OS (versão 4.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 3/10 — Fácil",
+      "nivel_num": 3,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Enquanto o CT-e modelo 57 acoberta prestações de serviço de transporte de cargas em qualquer modal, o CT-e OS modelo 67 restringe-se ao transporte de pessoas por agência de turismo ou fretamento, ao transporte de valores integrado à GTV-e modelo 64 e ao excesso de bagagem, utilizando-se o BP-e modelo 63 para o transporte regular de passageiros.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC CT-e/CT-e OS v4.00:** Assertiva integralmente correta segundo o Ajuste SINIEF 09/2007, o Ajuste SINIEF 36/2019 e o MOC CT-e/CT-e OS v4.00. O modelo 57 destina-se ao transporte intermunicipal, interestadual e internacional de cargas em todos os modais (rodoviário, aéreo, aquaviário, ferroviário, dutoviário e multimodal). Já o CT-e para Outros Serviços (modelo 67) possui três hipóteses taxativas: transporte de pessoas sob fretamento ou por agência de turismo, transporte de valores (integrado à GTV-e modelo 64) e excesso de bagagem. Para o transporte público regular de passageiros com bilhete individual, o documento próprio é o BP-e (modelo 63).",
+      "anatomia_pegadinha": "O item apresenta a partição exata entre os modelos 57, 67 (com GTV-e 64) e 63; em alternativas falsas, o Cebraspe costuma incluir o transporte regular de linha dentro do CT-e OS modelo 67.",
+      "pilula_flashcard": "CT-e 57 = cargas; CT-e OS 67 = fretamento/turismo de pessoas, valores (c/ GTV-e 64) e excesso de bagagem; linha regular de passageiros = BP-e 63.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Partição de Modelos no Transporte (ICMS)",
+        "root": "Documento Fiscal de Transporte",
+        "branches": [
+          {
+            "cond": "Cargas (todos os modais)",
+            "out": "CT-e (Modelo 57)",
+            "st": "ok"
+          },
+          {
+            "cond": "Fretamento Pessoas / Valores / Exc. Bagagem",
+            "out": "CT-e OS (Modelo 67) + GTV-e (64)",
+            "st": "ok"
+          },
+          {
+            "cond": "Passageiros de Linha Regular",
+            "out": "BP-e (Modelo 63 — NÃO usa CT-e OS!)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "O CT-e OS (mod. 67) restringe-se a fretamento/turismo de pessoas, transporte de valores (c/ GTV-e 64) e excesso de bagagem; linha regular usa BP-e (63)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q33",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 33,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria de Disponibilidades: Recomposição Cronológica Diária do Caixa `[📑 Auditoria Contábil-Fiscal + Lei AL nº 5.900/1996]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Ainda que a conta Caixa apresente saldo final devedor ao encerramento do mês na escrituração contábil, a reconstituição diária de sua movimentação em ordem estritamente cronológica que evidencie saldo credor em qualquer dia intermediário autoriza a presunção legal relativa de omissão de receitas.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Auditoria Contábil-Fiscal + Lei AL nº 5.900/1996:** Assertiva correta, em consonância com a auditoria contábil-fiscal tradicional, a Lei AL nº 5.900/1996 e a sistemática refletida no art. 578, I, da Resolução CGIBS nº 6/2026. Por ser conta de ativo circulante com natureza estritamente devedora, o Caixa não pode comportar saldo negativo em nenhum momento do período. É prática recorrente tentar encobrir pagamentos efetuados com receitas omitidas mediante lançamentos de ingressos no final do mês; por isso, ao recompor o fluxo diário cronológico e detectar estouro de caixa em data intermediária, o auditor fiscal fundamenta validamente a presunção juris tantum de omissão de receitas.",
+      "anatomia_pegadinha": "A banca testa se o candidato se deixa enganar pelo saldo mensal final positivo (maquiagem contábil de fim de mês), exigindo o conhecimento da técnica de recomposição cronológica diária.",
+      "pilula_flashcard": "Saldo final mensal positivo não salva a conta Caixa: saldo credor em qualquer dia na recomposição cronológica diária presume omissão de receitas.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TIMELINE",
+        "title": "Recomposição Diária do Razão Caixa",
+        "marks": [
+          {
+            "t": "Dia 10",
+            "lbl": "Saldo R$ 5k - Pagamento R$ 20k = Credor (-R$ 15k)!",
+            "st": "trap"
+          },
+          {
+            "t": "Dia 28",
+            "lbl": "Ingresso tardio de vendas R$ 40k mascara saldo final",
+            "st": "normal"
+          },
+          {
+            "t": "Dia 30",
+            "lbl": "Saldo mensal aparente +R$ 25k NÃO elide a omissão do dia 10!",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "A conta Caixa jamais pode ficar credora sequer por um dia: a recomposição diária revela ingressos omitidos usados para pagar despesas no dia 10."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q34",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 34,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Tabela Nacional CST: Origem da Mercadoria e Alíquota Interestadual `[📑 Tabela Nacional CST (Convênio s/nº 1970 / Res. SF 13/2012)]`",
+      "topicos_edital": "6 Tabelas nacionais CFOP, CST, CSOSN e cBenef",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na operação interestadual realizada por contribuinte do regime normal com mercadoria industrializada no Brasil cujo Conteúdo de Importação seja de 45%, o primeiro dígito do CST será 3 e a operação estará sujeita às alíquotas interestaduais ordinárias de 7% ou 12%, conforme o Estado de destino.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Tabela Nacional CST (Convênio s/nº 1970 / Res. SF 13/2012):** Assertiva incorreta. Nos termos da Resolução do Senado Federal nº 13/2012 e do Ajuste SINIEF 20/2012 (Tabela A de Origem do CST), o código de origem 3 identifica mercadoria nacional cuja produção tenha resultado em Conteúdo de Importação (CI) superior a 40% e inferior ou igual a 70%. Como o CI de 45% supera o limite de 40%, aplica-se obrigatoriamente a alíquota interestadual unificada de 4%, e não as alíquotas ordinárias de 7% ou 12% (reservadas às mercadorias nacionais com CI até 40%, origem 0 ou 5, ou hipóteses específicas da Resolução).",
+      "anatomia_pegadinha": "O examinador acerta o código de origem (CST 3 para CI de 45%), criando sensação de veracidade na primeira metade da frase, mas aplica as alíquotas ordinárias de 7%/12% em lugar da alíquota unificada de 4% da Res. SF nº 13/2012.",
+      "pilula_flashcard": "Mercadoria com Conteúdo de Importação acima de 40% (CST Origem 3 ou 8) sofre alíquota interestadual de 4% (Res. SF 13/2012), e não 7% ou 12%.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TREE",
+        "title": "Tabela CST: Origem (A) + Tributação (B)",
+        "root": "CST = 1º Dígito (Origem 0..8) + 2º/3º (Trib. 00..90)",
+        "branches": [
+          {
+            "cond": "Origem 1, 2, 3 (CI > 40% e <=70%) ou 8 (CI > 70%)",
+            "out": "Alíquota interestadual unificada de 4% (Res. SF 13/12)!",
+            "st": "trap"
+          },
+          {
+            "cond": "Tributação 20 vs. 40 vs. 51",
+            "out": "20=Redução BC | 40=Isenta | 51=Diferimento",
+            "st": "ok"
+          },
+          {
+            "cond": "Tributação 10 vs. 60",
+            "out": "10=Cobrança ST (Substituto) | 60=Cobrado ant. ST (Substituído)",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "Bens importados sem similar nacional ou industrializados com Conteúdo de Importação > 40% (Origens 1, 2, 3 e 8) sofrem alíquota interestadual de 4%."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q35",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 35,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Cálculo do Fator Mensal de Apropriação no Bloco G `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Considere estabelecimento que adquiriu máquina para ativo imobilizado com ICMS destacado de R$ 48.000,00 e registrou no mês saídas tributadas de R$ 600.000,00, exportações de R$ 200.000,00 e saídas internas isentas de R$ 200.000,00. Nessa situação, conforme o Bloco G da EFD v3.2.2, o fator de apropriação é 0,80 e o crédito mensal permitido é de R$ 800,00, perdendo-se definitivamente os R$ 200,00 remanescentes.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Assertiva matematicamente e juridicamente correta à luz do art. 20, § 5º, da LC nº 87/1996 e do Guia Prático da EFD v3.2.2 (registros G110 e G125). A cota base mensal equivale a 1/48 de R$ 48.000,00, resultando em R$ 1.000,00. No cálculo do índice de participação (IND_PER_SAI), o numerador inclui tanto as saídas tributadas (R$ 600.000,00) quanto as exportações para o exterior (R$ 200.000,00, por força da imunidade com manutenção de crédito), somando R$ 800.000,00 sobre o total de saídas de R$ 1.000.000,00 (fator 0,80). Logo, apropria-se R$ 800,00 no mês, extinguindo-se definitivamente a fração de R$ 200,00 vinculada às isentas internas sem acúmulo para períodos futuros.",
+      "anatomia_pegadinha": "Questão quantitativa de três passos (quota 1/48, inclusão das exportações no numerador e extinção definitiva da fração não aproveitada no mês), onde a dúvida clássica é tentar excluir a exportação do numerador ou postergar os R$ 200,00 para o 49º mês.",
+      "pilula_flashcard": "CIAP (1/48): Fator = (Tributadas + Exportação) / Total de Saídas; a parcela reduzida pelas isentas internas perde-se no próprio mês e não acumula.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FORMULA",
+        "title": "Cálculo Mensal do CIAP (Bloco G — 1/48)",
+        "steps": [
+          {
+            "k": "1. Quota Base Mensal",
+            "v": "ICMS Bem (R$ 48.000) / 48 = R$ 1.000,00"
+          },
+          {
+            "k": "2. Numerador (G110)",
+            "v": "Tributadas (600k) + Exportação (200k) = 800k"
+          },
+          {
+            "k": "3. Denominador Total",
+            "v": "Total de Saídas (inclui 200k isentas) = 1.000k -> Fator 0,80"
+          },
+          {
+            "k": "4. Crédito Apropriado",
+            "v": "R$ 800,00 (R$ 200,00 perdidos definitivamente!)"
+          }
+        ],
+        "takeaway": "No CIAP (1/48), exportações somam no numerador, saídas isentas reduzem o fator e a diferença não apropriada no mês jamais acumula para o 49º mês."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q36",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 36,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Cruzamento de Trânsito e Bloco K: Auditoria de Rendimento Industrial `[📑 MOC MDF-e v3.00b + Guia Prático EFD v3.2.2 (Bloco K)]`",
+      "topicos_edital": "7 Cruzamento e consistência entre documentos fiscais eletrônicos e EFD ICMS/IPI",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Quando a fiscalização constata, no cruzamento entre os registros K235 e K230 da EFD ICMS/IPI e os fluxos de MDF-e e CT-e de entrada, que o estabelecimento industrial escriturou consumo de insumo essencial em volume expressivamente superior ao compatível pelo coeficiente técnico com a produção acabada declarada, sem perda ou quebra documentada, caracteriza-se presunção de entrada desacobertada de insumos.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC MDF-e v3.00b + Guia Prático EFD v3.2.2 (Bloco K):** Assertiva incorreta pela inversão da direção do ilícito na auditoria de produção (Bloco K). Se a indústria adquiriu e registrou formalmente o consumo dos insumos no registro K235, as entradas já estão acobertadas e contabilizadas; a incongruência entre o alto volume de matéria-prima consumida e a baixa quantidade de produtos acabados declarada no K230 (sem quebra técnica anormal ou sinistro comprovado) indica que os produtos acabados foram efetivamente fabricados e vendidos sem emissão de documento fiscal, caracterizando omissão de saídas de produtos industrializados.",
+      "anatomia_pegadinha": "Armadilha clássica de inversão direcional (entrada vs. saída): a banca descreve um desbalanceamento real do Bloco K (K235 maior que a produção do K230), mas conclui por entrada desacobertada de insumos em vez de omissão de saídas de produtos acabados.",
+      "pilula_flashcard": "Consumo escriturado de insumos (K235) maior que o compatível com a produção declarada (K230), sem quebra comprovada, prova omissão de saídas de acabados.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Auditoria de Rendimento Industrial (K235 × K230)",
+        "nodes": [
+          {
+            "lbl": "K235: Alto consumo escriturado de insumo essencial",
+            "st": "normal"
+          },
+          {
+            "lbl": "Aplicação do Coeficiente Técnico (Ficha Técnica)",
+            "st": "ok"
+          },
+          {
+            "lbl": "K230 + NF-e Saída: Produção declarada muito inferior",
+            "st": "trap"
+          },
+          {
+            "lbl": "Conclusão: Produção vendida s/ nota = Omissão de SAÍDAS!",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "Insumos adquiridos e consumidos no K235 em volume superior à produção escriturada no K230 (sem quebra comprovada) provam saída desacobertada de acabados."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q37",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 37,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria Contábil-Fiscal: Provas no Suprimento de Caixa por Sócios `[📑 Auditoria Contábil-Fiscal + Res. CGIBS nº 6/2026 (Art. 578, IV)]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Em auditoria contábil-fiscal, a apresentação de contrato de mútuo registrado em cartório acompanhada da declaração de imposto de renda do sócio contendo disponibilidade em espécie compatível com o valor aportado é suficiente, por si só, para afastar a presunção de omissão de receitas decorrente de suprimento de caixa, prescindindo da comprovação bancária ou documental da efetiva entrega dos recursos à sociedade.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Auditoria Contábil-Fiscal + Res. CGIBS nº 6/2026 (Art. 578, IV):** Assertiva incorreta. Tanto na jurisprudência administrativo-tributária quanto na legislação estadual e no art. 578, IV, da Resolução CGIBS nº 6/2026, a elisão da presunção relativa de omissão de receitas nos suprimentos de caixa efetuados por sócios ou administradores exige prova cumulativa de dois requisitos: (1) a origem e a capacidade financeira do supridor e (2) a efetiva entrega ou transferência dos numerários à empresa (mediante TED, DOC, PIX ou extrato bancário idôneo coincidente em data e valor). Contrato particular e declaração de saldo em espécie na DIRPF provam no máximo indício de capacidade, mas não demonstram a efetiva entrega.",
+      "anatomia_pegadinha": "Pegadinha de suficiência unilateral: o item valida apenas metade do binômio probatório (origem/capacidade via DIRPF e contrato formal) e dispensa expressamente o segundo requisito obrigatório (efetiva entrega à sociedade).",
+      "pilula_flashcard": "Suprimento de caixa por sócios exige prova cumulativa da origem/capacidade financeira E da efetiva entrega dos recursos; contrato e DIRPF isolados não bastam.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "VENN",
+        "mode": "INTERSECT",
+        "title": "Prova Cumulativa no Suprimento de Caixa",
+        "a": "1. Origem / Capacidade Financeira do Sócio",
+        "b": "2. Efetiva Entrega / Transferência Bancária",
+        "focus": "Só a INTERSEÇÃO (1 + 2 juntos) afasta a Omissão!",
+        "takeaway": "Contrato de mútuo e DIRPF isolados não bastam: afastar a presunção exige prova cumulativa da origem lícita E da efetiva entrega dos recursos."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q38",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 38,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC CT-e v4.00: Tratamento de Anulação e Quebra de Sequência Numérica `[📑 MOC CT-e/CT-e OS v4.00]`",
+      "topicos_edital": "4 Manual de Orientação ao Contribuinte do CT-e e CT-e OS (versão 4.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No leiaute vigente do MOC CT-e versão 4.00, foram extintos tanto o CT-e de Anulação quanto o serviço de pedido de inutilização de numeração, razão pela qual eventual salto na sequência numérica de emissão de CT-e não demanda comunicação à administração tributária e os números não utilizados podem ser aproveitados em emissões futuras.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC CT-e/CT-e OS v4.00:** Assertiva correta nos termos do Ajuste SINIEF nº 31/2022 e do MOC CT-e v4.00. A partir dessa atualização estrutural, suprimiu-se o antigo CT-e de Anulação (tpCTe = 2), passando a correção de valor a maior ou troca de tomador a operar mediante evento de Prestação de Serviço em Desacordo (pelo tomador) seguido de CT-e de Substituição (pela transportadora). Simultaneamente, extinguiu-se o serviço de inutilização de numeração de CT-e, de modo que números pulados por falha técnica não precisam ser inutilizados e permanecem aptos para uso posterior.",
+      "anatomia_pegadinha": "O item explora a assimetria proposital criada pelo legislador do CONFAZ entre NF-e v7.0 (onde a inutilização até o 10º dia do mês seguinte segue ativa) e CT-e v4.00 (onde anulação e inutilização foram abolidas).",
+      "pilula_flashcard": "No CT-e v4.00 foram extintos o CT-e de Anulação e a Inutilização de numeração: números pulados podem ser reutilizados sem aviso ao Fisco.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Contraste Letal: CT-e v4.00 vs. NF-e v7.0",
+        "cols": [
+          "Serviço / Tipo",
+          "CT-e (MOC v4.00)",
+          "NF-e (MOC v7.0)"
+        ],
+        "rows": [
+          [
+            "Documento de Anulação",
+            "EXTINTO (usa Desacordo + Substituto)",
+            "Não existe (usa Devolução / Estorno)"
+          ],
+          [
+            "Inutilização de Número",
+            "EXTINTA (pode reusar nº pulado!)",
+            "OBRIGATÓRIA até 10º dia mês seg."
+          ],
+          [
+            "Prazo Cancelamento",
+            "Até 168 horas (7 dias)",
+            "Até 24 horas"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "No CT-e v4.00 não existem mais CT-e de Anulação nem Inutilização de numeração (números pulados podem ser reutilizados, ao contrário da NF-e)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q39",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 39,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Malha Financeiro-Fiscal: Cruzamento DIMP, Registro 1601 e Bloco C `[📑 Guia Prático EFD v3.2.2 (Reg. 1601) + Convênio ICMS 134/2016 (DIMP)]`",
+      "topicos_edital": "7 Cruzamento e consistência entre documentos fiscais eletrônicos e EFD ICMS/IPI",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No cruzamento entre a Declaração de Informações de Meios de Pagamento (DIMP), o Registro 1601 da EFD ICMS/IPI e os registros C100 de NF-e e NFC-e, caracteriza indício de omissão de receitas o excedente de recebimentos eletrônicos via PIX ou cartões sobre as saídas documentadas por DF-e de mercadorias, após deduzidas as prestações sujeitas exclusivamente ao ISS, os estornos comprovados e os repasses legítimos a terceiros.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático EFD v3.2.2 (Reg. 1601) + Convênio ICMS 134/2016 (DIMP):** Assertiva correta. Conforme o Convênio ICMS nº 134/2016 (DIMP) e o Guia Prático da EFD v3.2.2 (Registro 1601 — Operações com Instrumentos de Pagamentos Eletrônicos), o Fisco confronta os valores brutos informados por bancos, credenciadoras e intermediadores (inclusive PIX e carteiras digitais) com o declarado no 1601 e com o somatório das saídas acobertadas por NF-e (55) e NFC-e (65). Para evitar autuação indevida sobre base estranha ao ICMS, devem ser expurgadas as operações puras de ISS (TOT_ISS), cancelamentos ou estornos efetivos e valores de intermediação comprovadamente repassados a terceiros; remanescendo saldo financeiro superior ao faturado em DF-e, configura-se omissão de receitas.",
+      "anatomia_pegadinha": "A banca exige precisão técnica sobre as deduções obrigatórias do cotejo DIMP/1601 versus DF-e (ISS, estornos e repasses de intermediação), sabendo que candidatos erram ao supor que PIX não entra na malha ou que não há expurgo.",
+      "pilula_flashcard": "Malha DIMP x Registro 1601 x C100: PIX/cartões acima das NF-e/NFC-e, após expurgar ISS puro, estornos e repasses comprovados, indica omissão de receitas.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Malha DIMP (Bancos/Adquirentes) × 1601 × DF-e",
+        "nodes": [
+          {
+            "lbl": "DIMP (Bancos/Credenciadoras) informa PIX + Cartões",
+            "st": "normal"
+          },
+          {
+            "lbl": "Confronto c/ Registro 1601 (Bloco 1 da EFD)",
+            "st": "ok"
+          },
+          {
+            "lbl": "Expurgo de ISS puro, estornos e repasses comprovados",
+            "st": "normal"
+          },
+          {
+            "lbl": "Excesso > (NF-e 55 + NFC-e 65) = Omissão de Receitas!",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "A divergência positiva entre DIMP/Registro 1601 e as NF-e/NFC-e autorizadas (expurgados ISS e estornos legítimos) caracteriza omissão de receitas."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q40",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 40,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria de Créditos na EFD: Cruzamento XML de Entrada e C170/C190 `[📑 MOC NF-e v7.0 + Guia Prático EFD v3.2.2]`",
+      "topicos_edital": "7 Cruzamento e consistência entre documentos fiscais eletrônicos e EFD ICMS/IPI",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na auditoria de consistência entre os XMLs de NF-e de aquisição autorizados e a escrituração da EFD ICMS/IPI, o aproveitamento de crédito de ICMS no registro C190 em montante superior ao legitimamente destacado no documento fiscal de origem, bem como a apropriação sobre mercadoria escriturada sob CFOP de uso e consumo (1.556) ou de substituição tributária (1.403), sujeita a diferença ou o valor integral à glosa fiscal.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e v7.0 + Guia Prático EFD v3.2.2:** Assertiva correta. Pelo princípio da não cumulatividade e pelas regras da LC nº 87/1996 e do Guia Prático da EFD v3.2.2, o crédito escriturado pelo destinatário nos registros C170 e C190 tem como limite o imposto efetivamente devido e destacado na operação anterior, vedada a apropriação de créditos sobre material de uso e consumo (CFOP 1.556, cuja vigência foi sucessivamente postergada até a transição tributária) e sobre aquisições de mercadorias sujeitas ao regime de substituição tributária como substituído (CFOP 1.403 / CST 060). A divergência positiva entre EFD e XML ou uso de CFOP incompatível enseja glosa automática.",
+      "anatomia_pegadinha": "Item técnico que combina os três vetores mais frequentes de glosa automática em malha de entrada: crédito maior que o XML, CFOP 1.556 (uso e consumo) e CFOP 1.403 (substituído ST).",
+      "pilula_flashcard": "Malha XML x C170/C190: crédito maior que o destacado no XML ou lançado em CFOP 1.556 (uso/consumo) e 1.403 (ST) sofre glosa fiscal direta.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "VENN",
+        "mode": "LEFT_ONLY",
+        "title": "Glosa na Malha XML de Entrada × C190",
+        "a": "Crédito Lançado no C190/E110",
+        "b": "ICMS Destacado Legítimo no XML (Insumo/Revenda)",
+        "focus": "Excesso Creditado s/ Lastro no XML ou em Uso/Consumo = Glosa!",
+        "takeaway": "Qualquer valor creditado no C190 que exceda o ICMS legitimamente destacado no XML da operação anterior (ou incida sobre uso/consumo/ST) sofre glosa direta."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q41",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 41,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria Quantitativa de Estoques: Confronto entre XML e Bloco H `[📑 Guia Prático EFD v3.2.2 (Bloco H × XML NF-e)]`",
+      "topicos_edital": "7 Cruzamento e consistência entre documentos fiscais eletrônicos e EFD ICMS/IPI",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Em levantamento quantitativo de mercadoria específica, apurou-se estoque inicial de 500 unidades, entradas por XML de 1.200 unidades e saídas por XML de 1.300 unidades, constatando-se no inventário físico (H010) a existência efetiva de 550 unidades. Nessa situação, conclui-se pela ocorrência de omissão de saídas desacobertadas correspondente a 150 unidades.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Guia Prático EFD v3.2.2 (Bloco H × XML NF-e):** Assertiva incorreta pela inversão da conclusão fiscal da equação de estoques. Aplicando-se a fórmula Estoque Esperado = Estoque Inicial + Entradas - Saídas, tem-se 500 + 1.200 - 1.300 = 400 unidades esperadas ao final do período. Como o inventário físico declarado no registro H010 apontou 550 unidades — ou seja, 150 unidades a mais do que o estoque contábil-fiscal esperado —, verifica-se uma sobra física de mercadorias, que configura presunção de entradas desacobertadas de documento fiscal (aquisição sem nota fiscal), e não omissão de saídas (que ocorreria apenas se o H010 fosse inferior a 400).",
+      "anatomia_pegadinha": "Clássica inversão entre sobra física (H010 maior que o esperado = entrada sem nota) e falta física (H010 menor que o esperado = saída sem nota), exigindo o cálculo prévio de 400 versus 550 unidades.",
+      "pilula_flashcard": "Estoque Físico (H010) > Esperado = SOBRA (entrada sem nota); Estoque Físico < Esperado = FALTA (saída sem nota).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FORMULA",
+        "title": "Auditoria Quantitativa de Estoque (Sobra vs. Falta)",
+        "steps": [
+          {
+            "k": "1. Estoque Esperado",
+            "v": "EI (500) + Compras (1.200) - Vendas (1.300) = 400 un."
+          },
+          {
+            "k": "2. Confronto c/ H010",
+            "v": "Inventário Físico H010 (550) > Esperado (400)"
+          },
+          {
+            "k": "3. Diagnóstico Correto",
+            "v": "SOBRA de 150 un. = ENTRADA Desacobertada!"
+          },
+          {
+            "k": "4. Contraste (Pegadinha)",
+            "v": "Falta Física (H010 < Esperado) é que seria Saída Omitida"
+          }
+        ],
+        "takeaway": "Se H010 > Estoque Esperado, há sobra física (entradas desacobertadas); se H010 < Estoque Esperado, há falta física (saídas desacobertadas)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q42",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 42,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria da Base de Cálculo do ICMS: Frete e Apuração de Subfaturamento `[📑 LC 87/96 (Art. 13) + Súmula 431/STJ + Res. SF 13/2012]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 9/10 — Muito Difícil",
+      "nivel_num": 9,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na saída de mercadoria promovida por contribuinte do ICMS, o valor do frete realizado pelo próprio remetente e cobrado em separado do destinatário exclui-se da base de cálculo do imposto estadual, ao passo que a revenda promocional pontual com margem de lucro negativa configura presunção absoluta (iuris et de iure) de subfaturamento.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: LC 87/96 (Art. 13) + Súmula 431/STJ + Res. SF 13/2012:** Assertiva incorreta por duplo vício jurídico-tributário. Primeiro, nos termos do art. 13, § 1º, II, b, da LC nº 87/1996, integra a base de cálculo do ICMS o valor correspondente a seguros, juros e demais importâncias pagas, recebidas ou debitadas, bem como frete caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem e seja cobrado em separado. Segundo, eventuais indícios de subfaturamento ou venda abaixo do custo geram, no máximo, presunção relativa (iuris tantum), que admite prova documental em contrário pelo contribuinte (como liquidação promocional real ou perecibilidade), jamais presunção absoluta.",
+      "anatomia_pegadinha": "O Cebraspe associa duas armadilhas distintas na mesma assertiva: exclui indevidamente o frete cobrado pelo próprio vendedor e converte presunção tributária relativa (iuris tantum) em absoluta (iuris et de iure).",
+      "pilula_flashcard": "Frete efetuado pelo remetente (ou por sua conta) e cobrado do comprador integra a BC do ICMS; presunções fiscais de subfaturamento são relativas (iuris tantum).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Inconsistências na Base de Cálculo do ICMS",
+        "hub": "Auditoria da BC do ICMS",
+        "branches": [
+          {
+            "lbl": "Cálculo 'por dentro': imposto integra a própria BC",
+            "st": "ok"
+          },
+          {
+            "lbl": "Seguro e Frete cobrados do adquirente INTEGRAM a BC!",
+            "st": "trap"
+          },
+          {
+            "lbl": "IPI: fora da BC se entre contribuintes p/ ind./comerc.",
+            "st": "normal"
+          },
+          {
+            "lbl": "Subfaturamento: presunção é RELATIVA (admite prova)",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "Frete e despesas acessórias cobrados do destinatário integram a base de cálculo do ICMS da mercadoria (LC 87, art. 13, § 1º, II), e presunções fiscais são relativas."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q43",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 43,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC NF-e v7.0: Regras de Irregularidade Cadastral após Agosto de 2024 `[📑 MOC NF-e/NFC-e v7.0]`",
+      "topicos_edital": "2 Manual de Orientação ao Contribuinte da NF-e e NFC-e (MOC – versão 7.0)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "A partir de agosto de 2024, com a produção de efeitos do Ajuste SINIEF nº 43/2023 e das atualizações do MOC da NF-e modelo 55, a constatação de irregularidade fiscal cadastral do emitente ou do destinatário deixou de gerar denegação de uso do documento, passando a ocasionar a rejeição da NF-e sem consumo da numeração.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: MOC NF-e/NFC-e v7.0:** Assertiva correta e atualizada para o corte normativo de 25/08/2026. Por meio do Ajuste SINIEF nº 43/2023 e da Nota Técnica 2024.001, o instituto da Denegação de Uso (antigos cStat 301 e 302) foi extinto na NF-e modelo 55 a partir de 01/08/2024. Atualmente, irregularidades cadastrais do emitente ou do destinatário resultam em Rejeição do arquivo XML, o que impede o armazenamento do documento pela SEFAZ, evita a escrituração no C100 sob situação denegada para emissões atuais e permite ao contribuinte sanar o erro ou reutilizar o número.",
+      "anatomia_pegadinha": "Item de atualização normativa: candidatos que estudam apenas por provas anteriores a 2024 marcam errado por lembrarem da antiga regra de Denegação na NF-e.",
+      "pilula_flashcard": "Desde 01/08/2024 (Ajuste SINIEF 43/23), irregularidade cadastral na NF-e mod. 55 gera Rejeição (não mais Denegação), sem consumir a numeração.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "TIMELINE",
+        "title": "Extinção do Uso Denegado na NF-e (Mod. 55)",
+        "marks": [
+          {
+            "t": "Pré-Ago/2024",
+            "lbl": "Irregularidade cadastral gerava Denegação (301/302)",
+            "st": "normal"
+          },
+          {
+            "t": "01/08/2024",
+            "lbl": "Ajuste SINIEF 43/23: Denegação extinta na NF-e 55",
+            "st": "ok"
+          },
+          {
+            "t": "Regra 2026",
+            "lbl": "Gera Rejeição: não consome número nem vai ao C100",
+            "st": "trap"
+          }
+        ],
+        "takeaway": "Desde 01/08/2024, irregularidade cadastral na NF-e modelo 55 retorna Rejeição (e não mais Denegação), permitindo corrigir e reutilizar o número."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q44",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 44,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Decreto nº 6.022/2007: Objetivos Institucionais e Sigilo Fiscal no SPED `[📑 Decreto nº 6.022/2007 (SPED)]`",
+      "topicos_edital": "1 Sistema Público de Escrituração Digital (SPED)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 3/10 — Fácil",
+      "nivel_num": 3,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "O Sistema Público de Escrituração Digital (SPED), instituído pelo Decreto nº 6.022/2007, visa promover a integração dos fiscos federal, estaduais, distrital e municipais por meio da padronização e do compartilhamento de informações contábeis e fiscais, preservando o sigilo fiscal previsto no Código Tributário Nacional.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Decreto nº 6.022/2007 (SPED):** Assertiva integralmente correta conforme os arts. 2º e 4º do Decreto nº 6.022/2007 combinados com os arts. 198 e 199 do Código Tributário Nacional. O SPED possui como objetivos precípuos promover a atuação integrada dos fiscos das três esferas federativas mediante padronização e compartilhamento de informações contábeis e fiscais, racionalizar e uniformizar as obrigações acessórias e tornar mais célere a identificação de ilícitos tributários, mantendo integral proteção ao sigilo fiscal dos dados compartilhados.",
+      "anatomia_pegadinha": "Item direto de base estrutural que verifica a articulação entre o compartilhamento federativo de dados digitais e a manutenção da garantia do sigilo fiscal prevista no CTN.",
+      "pilula_flashcard": "O SPED integra União, Estados, DF e Municípios no compartilhamento padronizado de arquivos digitais, sem afastar o sigilo fiscal (CTN, arts. 198 e 199).",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Arquitetura Institucional do SPED",
+        "hub": "SPED (Dec. 6.022/07)",
+        "branches": [
+          {
+            "lbl": "Integração RFB + Estados + Municípios",
+            "st": "ok"
+          },
+          {
+            "lbl": "Racionalização de Obrigações Acessórias",
+            "st": "ok"
+          },
+          {
+            "lbl": "Celeridade na Detecção de Ilícitos",
+            "st": "ok"
+          },
+          {
+            "lbl": "Preservação do Sigilo Fiscal (CTN 198)",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "O SPED integra os 3 entes federativos sob compartilhamento protegido pelo sigilo fiscal, sem unificar competências tributárias."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q45",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 45,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "MOC MDF-e v3.00b: Regras de Cancelamento e Legitimados para Encerramento `[📑 MOC MDF-e v3.00b]`",
+      "topicos_edital": "5 Manual de Orientação ao Contribuinte do MDF-e (versão 3.0b)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No âmbito do MOC MDF-e versão 3.00b, encerrada a operação de transporte sem que tenha ocorrido o registro do evento de encerramento (110112), a baixa do manifesto em aberto poderá ser efetuada exclusivamente pelo próprio emitente ou, de ofício, pela administração tributária, sendo vedado ao transportador indicado no documento promover tal encerramento.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: MOC MDF-e v3.00b:** Assertiva incorreta por ignorar a legitimação expressa prevista na Cláusula 14ª, § 3º, do Ajuste SINIEF nº 21/2010 (refletida no MOC MDF-e v3.00b). Embora o encerramento ordinário caiba ao emitente ao término do descarregamento (e possa ser feito de ofício pelo Fisco na omissão), o § 3º autoriza expressamente que, caso o emitente não promova o encerramento, o transportador declarado no MDF-e — na condição de proprietário ou possuidor do veículo de tração — realize o evento de encerramento (110112), evitando bloqueios para novas operações.",
+      "anatomia_pegadinha": "O Cebraspe usa o advérbio restritivo exclusivamente e a vedação expressa ao transportador para esconder a regra protetiva da Cláusula 14ª, § 3º, que permite ao dono ou possuidor do veículo de tração encerrar o MDF-e.",
+      "pilula_flashcard": "Podem encerrar o MDF-e (110112): o emitente, o Fisco de ofício e também o transportador declarado proprietário/possuidor do veículo de tração.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Legitimados p/ Encerrar o MDF-e (Cl. 14ª)",
+        "hub": "Encerramento MDF-e (110112)",
+        "branches": [
+          {
+            "lbl": "1. Emitente do MDF-e (via ordinária)",
+            "st": "ok"
+          },
+          {
+            "lbl": "2. Transportador declarado dono/possuidor da tração (§3º)",
+            "st": "trap"
+          },
+          {
+            "lbl": "3. Fisco de ofício na omissão (§1º)",
+            "st": "normal"
+          },
+          {
+            "lbl": "Cancelamento (110111): só <=24h e SEM viagem iniciada",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "Além do emitente e do Fisco de ofício, o transportador declarado proprietário/possuidor do veículo de tração pode encerrar o MDF-e não baixado (Cl. 14ª, § 3º)."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q46",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 46,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Tabela Nacional cBenef e Lei AL 5.900/1996: Cruzamento NF-e e Bloco E `[📑 Tabela Nacional cBenef (MOC v7.0 + Lei AL nº 5.900/1996)]`",
+      "topicos_edital": "6 Tabelas nacionais CFOP, CST, CSOSN e cBenef",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "A tag cBenef (Código de Benefício Fiscal na Unidade Federada), informada com 8 caracteres no XML da NF-e ou NFC-e, submete-se à validação síncrona pelo autorizador estadual quanto à sua compatibilidade com o CST declarado (como 20, 40 ou 51) e com a legislação da UF, a exemplo da Lei AL nº 5.900/1996, permitindo posterior auditoria automática contra os registros E111 e E115 da EFD ICMS/IPI.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Tabela Nacional cBenef (MOC v7.0 + Lei AL nº 5.900/1996):** Assertiva correta conforme o MOC NF-e/NFC-e v7.0, as Notas Técnicas relativas ao controle de benefícios fiscais e o Guia Prático da EFD v3.2.2 integrados à legislação alagoana (Lei nº 5.900/1996 e tabela estadual de incentivos). A informação do cBenef de 8 caracteres amarra o benefício tributário desde a emissão do documento fiscal: o autorizador da SEFAZ confronta o CST (20 = redução de BC, 40 = isenta, 51 = diferimento) com a tabela vigente de cBenef da UF, rejeitando o XML diante de código inexistente, vencido ou incompatível, além de subsidiar o batimento pós-emissão com os registros E111 e E115.",
+      "anatomia_pegadinha": "Item de malha síncrona e pós-emissão: verifica se o candidato sabe que o controle de cBenef atua em dois tempos (rejeição na autorização do XML por incompatibilidade com o CST e cruzamento na EFD via E111/E115).",
+      "pilula_flashcard": "A tag cBenef (8 caracteres) passa por validação síncrona com o CST na autorização da NF-e/NFC-e e por batimento posterior nos registros E111/E115 da EFD.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Malha Eletrônica Síncrona CST × cBenef × EFD",
+        "nodes": [
+          {
+            "lbl": "XML NF-e/NFC-e informa CST (20/40/51...) + tag cBenef",
+            "st": "normal"
+          },
+          {
+            "lbl": "Autorizador SEFAZ valida compatibilidade CST × Lei UF",
+            "st": "ok"
+          },
+          {
+            "lbl": "Incompatibilidade ou cBenef vencido -> Rejeição imediata",
+            "st": "trap"
+          },
+          {
+            "lbl": "Cruzamento pós-emissão: soma cBenef XML == E111/E115 EFD",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "A tag cBenef amarra o benefício fiscal desde a autorização do XML (rejeitando combinações inválidas com o CST) até a auditoria declaratória em E111/E115."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q47",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 47,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "ADC 49, LC 204/2023 e Convênio ICMS 109/2024: Transferência e Crédito `[📑 ADC 49/STF + LC 204/2023 + Convênio ICMS 109/2024]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 10/10 — Extremamente Difícil",
+      "nivel_num": 10,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Em remessa interestadual de mercadorias da matriz para filial do mesmo titular, a não incidência do ICMS reconhecida pela ADC 49 e positivada pela LC nº 204/2023 acarreta a anulação automática do crédito fiscal apropriado nas aquisições anteriores na origem, salvo se o contribuinte optar expressamente pela equiparação da transferência a operação sujeita à ocorrência do fato gerador.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: ADC 49/STF + LC 204/2023 + Convênio ICMS 109/2024:** Assertiva incorreta por contrariar frontalmente o art. 12, § 4º, da LC nº 87/1996 (com a redação dada pela LC nº 204/2023) e o Convênio ICMS nº 109/2024, editados após o julgamento da ADC nº 49 pelo STF. Embora não incida ICMS na saída de mercadoria para outro estabelecimento de mesmo titular, a LC nº 204/2023 assegura expressamente a manutenção dos créditos relativos às operações e prestações anteriores em favor do contribuinte, inclusive mediante transferência do crédito entre estabelecimentos de UFs distintas, independentemente de o sujeito passivo exercer a faculdade de equiparar a remessa a operação tributada (§ 5º). Caso ocorra perecimento posterior na filial destinatária, o eventual estorno recai sobre a filial detentora do estoque, não havendo anulação automática na origem.",
+      "anatomia_pegadinha": "Questão transversal que explora o regime da LC nº 204/2023: o examinador tenta induzir o candidato a aplicar a regra geral de estorno por saída não tributada às transferências entre matriz e filial, ignorando que a manutenção e transferência do crédito são garantidas por lei mesmo sem equiparação.",
+      "pilula_flashcard": "Pela LC 204/2023 (pós-ADC 49), não incide ICMS entre estabelecimentos do mesmo titular, mas fica assegurada a manutenção e transferência do crédito mesmo sem equiparação.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "FLOW",
+        "title": "Transferência Matriz -> Filial (LC 204/23 & ADC 49)",
+        "nodes": [
+          {
+            "lbl": "Deslocamento entre estabelecimentos do mesmo CNPJ raiz",
+            "st": "normal"
+          },
+          {
+            "lbl": "NÃO incide ICMS (ADC 49 + LC 204/2023)",
+            "st": "ok"
+          },
+          {
+            "lbl": "Manutenção do crédito ASSEGURADA (transfere ou equipa)",
+            "st": "trap"
+          },
+          {
+            "lbl": "Se perecer depois na filial -> estorna na filial detentora!",
+            "st": "normal"
+          }
+        ],
+        "takeaway": "Pela LC 204/2023 (pós-ADC 49), não incide ICMS na transferência entre estabelecimentos do mesmo titular, ficando assegurada a manutenção e transferência do crédito."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q48",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 48,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Escrituração de Saídas Próprias e Notas Canceladas `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 6/10 — Médio",
+      "nivel_num": 6,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Na escrituração do Bloco C da EFD ICMS/IPI v3.2.2, as NF-e modelo 55 de saída de emissão própria devem ser informadas obrigatoriamente com detalhamento completo no registro C170 item a item, devendo as notas fiscais canceladas (COD_SIT = 02) apresentar o registro filho C190 preenchido com valores fiscais zerados.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Assertiva incorreta por dois equívocos clássicos sobre o Bloco C do Guia Prático da EFD v3.2.2. Em primeiro lugar, nas NF-e modelo 55 de saída de emissão própria (e nas NFC-e modelo 65), o registro de itens C170 é dispensado como regra geral, escriturando-se apenas o cabeçalho C100 e o analítico consolidado C190 (pois os itens já constam no XML emitido pelo próprio contribuinte e custodiado pela SEFAZ; o C170 é obrigatório nas entradas de emissão de terceiros). Em segundo lugar, documentos cancelados (COD_SIT = 02) devem ser lançados no C100 exclusivamente com os campos de identificação, sendo vedada a informação de valores monetários ou de registros filhos C170 e C190.",
+      "anatomia_pegadinha": "A banca inverte a regra de assimetria do C170 (obrigatório nas entradas de terceiros, dispensado em regra nas saídas próprias) e inventa a exigência de C190 zerado para documento cancelado, quando a regra proíbe qualquer registro filho.",
+      "pilula_flashcard": "EFD Bloco C: NF-e saída própria dispensa C170 (vai só C100+C190); NF-e cancelada (COD_SIT 02) leva só identificação no C100, sem valores, C170 ou C190.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Escrituração do Bloco C na EFD v3.2.2",
+        "cols": [
+          "Situação da NF-e",
+          "C100 (Pai)",
+          "C170 (Itens) & C190"
+        ],
+        "rows": [
+          [
+            "Entrada Terceiros (Normal)",
+            "Completo",
+            "Exige C170 (visão comprador) + C190"
+          ],
+          [
+            "Saída Emissão Própria (55/65)",
+            "Completo",
+            "DISPENSA C170 em regra; exige só C190"
+          ],
+          [
+            "Cancelada / Inutilizada (02/05)",
+            "Só identificação",
+            "PROIBIDO informar valores, C170 ou C190"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "Em regra geral, NF-e de emissão própria na saída dispensa o registro C170 (usa C100 + C190), e notas canceladas levam apenas identificação no C100."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q49",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 49,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "Auditoria Digital da EFD: Divergências em Bloco C e Registro E111 `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "8 Identificação de omissão de receitas, divergências de escrituração, créditos indevidos e inconsistências fiscais",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 8/10 — Difícil",
+      "nivel_num": 8,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "Configuram divergências relevantes em roteiros de auditoria digital da EFD ICMS/IPI v3.2.2 o lançamento de estorno de débito no registro E111 desprovido de lastro documental idôneo, a escrituração de valores de operação ou crédito de ICMS em registro C100 referente a NF-e cancelada (COD_SIT = 02) e a omissão no Bloco C de NF-e de saída regularmente autorizada na base da SEFAZ.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Assertiva correta, descrevendo três achados típicos de malha fiscal interna e externa sobre a EFD v3.2.2. O lançamento de estorno de débito ou crédito extemporâneo via registro E111 sem lastro documental hábil reduz artificialmente o saldo devedor no E110; a atribuição de valores fiscais ou créditos a NF-e cancelada (COD_SIT = 02) viola frontalmente a vedação do Guia Prático e apropria crédito inexistente; e a supressão no registro C100 de NF-e de saída autorizada (cStat = 100) suprime débitos da apuração mensal, ensejando glosa e lançamento de ofício.",
+      "anatomia_pegadinha": "Item que agrupa três irregularidades reais de escrituração digital (E111 sem lastro, C100 com valor em nota COD_SIT = 02 e omissão de saída autorizada) sem inserir exceções falsas para levar o candidato experiente a procurar um defeito inexistente.",
+      "pilula_flashcard": "Achados clássicos na EFD: estorno de débito no E111 sem lastro, valores/crédito em nota cancelada (COD_SIT 02) e NF-e autorizada omitida no C100.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MINDMAP",
+        "title": "Divergências Clássicas de Escrituração na EFD",
+        "hub": "Malha Interna da EFD",
+        "branches": [
+          {
+            "lbl": "Nota Cancelada (COD_SIT=02) c/ valor ou C190",
+            "st": "trap"
+          },
+          {
+            "lbl": "Estorno de Débito no E111 sem lastro documental",
+            "st": "trap"
+          },
+          {
+            "lbl": "Dupla apropriação simultânea em C197 e E111",
+            "st": "trap"
+          },
+          {
+            "lbl": "NF-e própria autorizada (cStat 100) ausente do C100",
+            "st": "ok"
+          }
+        ],
+        "takeaway": "Qualquer valor monetário em nota cancelada (COD_SIT 02), estorno de débito sem documento hábil no E111 ou NF-e própria omitida no C100 gera autuação imediata."
+      }
+    },
+    {
+      "id_unico": "aud1_sped_dfe_ouro_50q_q50",
+      "bateria_id": "aud1_sped_dfe_ouro_50q",
+      "bateria_titulo": "Simulado Cebraspe — Auditoria Fiscal Ouro: SPED, MOC NF-e/NFC-e v7.0, EFD v3.2.2, CT-e v4.0, MDF-e v3.0b & Malhas (50 Itens)",
+      "numero": 50,
+      "bloco_disciplina": "Auditoria Fiscal",
+      "sigla_bloco": "AUD",
+      "tema_subitem": "EFD ICMS/IPI v3.2.2: Indicadores do Bloco H (Registros H005, H010 e H020) `[📑 Guia Prático da EFD ICMS/IPI v3.2.2]`",
+      "topicos_edital": "3 Guia Prático da EFD ICMS/IPI (versão 3.2.2)",
+      "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
+      "nivel": "Nível 7/10 — Médio-Difícil",
+      "nivel_num": 7,
+      "probabilidade": "MUITO_PROVAVEL",
+      "probabilidade_badge": "🔥 MUITO PROVÁVEL",
+      "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
+      "enunciado": "No Bloco H da EFD ICMS/IPI v3.2.2, o indicador de propriedade e posse (IND_PROP) igual a 1 no registro H010 identifica item de propriedade de terceiros em poder do estabelecimento informante, enquanto o registro H020 é dispensado quando o motivo do inventário (MOT_INV) no H005 corresponder ao código 02 (mudança da forma de tributação da mercadoria).",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**📑 Fonte: Guia Prático da EFD ICMS/IPI v3.2.2:** Assertiva incorreta por dupla inversão de regras do Bloco H no Guia Prático da EFD v3.2.2. Primeiro, no registro H010, o código IND_PROP = 1 indica item de propriedade do próprio informante que se encontra em poder de terceiros (por exemplo, remetido para industrialização ou conserto), ao passo que o código IND_PROP = 2 identifica item de propriedade de terceiros em poder do informante (como mercadoria recebida para armazenagem ou industrialização por encomenda). Segundo, o registro complementar H020 (informações de base de cálculo e ICMS do item) é obrigatório quando MOT_INV no H005 for 02, 03, 04 ou 05 (inclusive na mudança de forma de tributação ou ST — código 02).",
+      "anatomia_pegadinha": "A banca permuta os significados de IND_PROP 1 e 2 (armadilha fatal em cruzamento de estoques) e ainda retira a obrigatoriedade do registro H020 exatamente na hipótese em que ele é mais necessário (MOT_INV = 02).",
+      "pilula_flashcard": "Bloco H da EFD: H010 IND_PROP 1 = próprio em mãos de terceiros; 2 = de terceiros no informante; e MOT_INV 02 a 05 exige o registro H020.",
+      "revisado_por": "pendente",
+      "data_revisao": "pendente",
+      "fonte_conferida": "pendente",
+      "lulu_ref": "",
+      "fonte_origem": "normas_sped_cgibs",
+      "fonte_origem_badge": "📑 Normas / SPED / CGIBS",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Indicador de Posse/Propriedade (H010 / K200)",
+        "cols": [
+          "IND_PROP",
+          "Titularidade Jurídica",
+          "Posse Física na Data"
+        ],
+        "rows": [
+          [
+            "Código 0",
+            "Própria (Informante)",
+            "No estabelecimento do informante"
+          ],
+          [
+            "Código 1",
+            "Própria (Informante)",
+            "Em poder de TERCEIROS (ex.: remessa ind.)"
+          ],
+          [
+            "Código 2",
+            "De TERCEIROS",
+            "Em poder do INFORMANTE (ex.: armazenagem)"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "Não inverta no H010/K200: IND_PROP=1 é estoque próprio em mãos de terceiros; IND_PROP=2 é mercadoria de terceiros guardada no informante."
+      }
+    },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q01",
       "bateria_id": "calibracao10_hiperenfase_n1a3_parte3_50q",
