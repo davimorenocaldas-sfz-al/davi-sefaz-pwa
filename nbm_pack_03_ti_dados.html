@@ -9,13 +9,13 @@
   <main><article>
     <h1>SEFAZ/AL 2026 — Pack 03: TI, Ciência de Dados, IA, Dev e Infra</h1>
     <h2>NBM-03 — Núcleo TI: Ciência de Dados, IA, Dev e Infraestrutura/SegInfo (P2)</h2>
-    <p>&gt; **Concurso:** Auditor Fiscal da Receita Estadual — SEFAZ/AL 2026 (Banca Cebraspe, Certo/Errado, `NL = Certas - Erradas`)<br />&gt; **Corte Normativo:** `25/08/2026` | **Prova Objetiva:** `20/12/2026` (`P1 60 + P2 100 = 160 pts`; desempate item `12.1` = Nota/Acertos em `P2`)<br />&gt; **Total de Itens neste Pack:** `408` questões inéditas recalibradas (`omega-v3.1`)</p>
+    <p>&gt; **Concurso:** Auditor Fiscal da Receita Estadual — SEFAZ/AL 2026 (Banca Cebraspe, Certo/Errado, `NL = Certas - Erradas`)<br />&gt; **Corte Normativo:** `25/08/2026` | **Prova Objetiva:** `20/12/2026` (`P1 60 + P2 100 = 160 pts`; desempate item `12.1` = Nota/Acertos em `P2`)<br />&gt; **Total de Itens neste Pack:** `448` questões inéditas recalibradas (`omega-v3.1`)</p>
     <h2>Score de Foco Bayesiano (SPRINT_REPORT_LATEST)</h2>
     <p>| Rank | Bloco | Disciplina | Peso | Amostra | $D_{\text{ef}}$ Bayes | Score Foco | Ação Tática |<br />|---:|:---:|:---|---:|---:|---:|---:|:---|<br />| 3 | `P2` | Ciência de Dados | `20` | `368` (ALTA)` | `74.6%` | **12.79** | 2. TIRO DE VELOCIDADE &amp; LEI SECA (TEC + PWA) |<br />| 7 | `P2` | Infraestrutura TIC e SegInfo (K8s / ITIL v4 / Zero Trust) | `10` | `373` (ALTA)` | `70.2%` | **5.67** | 1. ATAQUE PROFUNDO (Notebooks) |<br />| 10 | `P2` | Inteligência Artificial (DL / PLN / LLMs / RAG) | `10` | `120` (ALTA)` | `72.3%` | **5.16** | 2. TIRO DE VELOCIDADE &amp; LEI SECA (TEC + PWA) |<br />| 12 | `P2` | Desenvolvimento de Sistemas (DDD / Microsserviços / OWASP / CAP) | `10` | `16` (MEDIA)` | `74.1%` | **4.40** | 2. TIRO DE VELOCIDADE &amp; LEI SECA (TEC + PWA) |</p>
     <h2>Distribuição por Disciplina e Régua Psicométrica (`Nível 1/10..10/10`)</h2>
-    <p>- **Ciência de Dados:** `153` itens<br />- **Infraestrutura TIC e SegInfo:** `103` itens<br />- **Desenvolvimento de Sistemas:** `91` itens<br />- **Inteligência Artificial:** `61` itens<br />- **Curva Psicométrica:** N1=28, N2=43, N3=51, N4=63, N5=54, N6=64, N7=57, N8=32, N9=9, N10=7</p>
+    <p>- **Ciência de Dados:** `167` itens<br />- **Infraestrutura TIC e SegInfo:** `114` itens<br />- **Desenvolvimento de Sistemas:** `102` itens<br />- **Inteligência Artificial:** `65` itens<br />- **Curva Psicométrica:** N1=28, N2=44, N3=51, N4=64, N5=60, N6=74, N7=64, N8=38, N9=16, N10=9</p>
     <p>---</p>
-    <h2>Ciência de Dados (153 itens)</h2>
+    <h2>Ciência de Dados (167 itens)</h2>
     <h2>[calibracao10_hiperenfase_n1a3_parte3_50q_q01] Ciência de Dados (`CD`) — Nível 1/10 — Extremamente Fácil
 - **Tema / Subitem:** SQL — Sublinguagens e Comandos Estruturais `[🔴 Notion Card 6 (TI &amp; Dados)]`
 - **Tópicos do Edital:** 3 Bancos de dados relacionais; 5 Linguagem SQL</h2>
@@ -622,6 +622,90 @@
     <p>**Enunciado:** Considere que, em um banco relacional padrão ANSI SQL, a tabela NFE(id, uf, icms) possua exatamente cinco tuplas: (1, &#x27;AL&#x27;, 100), (2, &#x27;AL&#x27;, NULL), (3, &#x27;AL&#x27;, 100), (4, &#x27;PE&#x27;, 150) e (5, &#x27;PE&#x27;, 250). Caso o administrador execute a instrução de definição de esquema ALTER TABLE NFE ADD status CHAR(1) DEFAULT &#x27;A&#x27; seguida da instrução operacional de manipulação de dados UPDATE NFE SET icms = icms + 50 WHERE uf = &#x27;AL&#x27;, a primeira instrução classifica-se na sublinguagem DDL e a segunda na DML; além disso, após a confirmação dessas operações, uma consulta declarativa SELECT COUNT(*), COUNT(icms), AVG(icms) FROM NFE WHERE uf = &#x27;AL&#x27; retornará respectivamente os valores 3, 2 e 150, ao passo que a consulta SELECT icms FROM NFE WHERE uf = &#x27;AL&#x27; AND icms IS NOT NULL INTERSECT SELECT icms FROM NFE WHERE uf = &#x27;PE&#x27; retornará exatamente 1 tupla.</p>
     <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-08 • Bloco C - D - Consultas, Comandos e… (Pegadinha/Alta Cobrança)):**</p>
     <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q01] Ciência de Dados (`CD`) — Nível 2/10 — Muito Fácil
+- **Tema / Subitem:** Planilhas eletrônicas: funções SOMA, SOMASE e SOMASES `[🖍️ Destaques Bizus: Leidi Meta-11 • Imersão Temática - Planilhas (Marca-Texto)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Em planilhas eletrônicas como Microsoft Excel e LibreOffice Calc, a função SOMASE totaliza os valores de um intervalo mediante o atendimento de um único critério especificado, ao passo que a função SOMASES permite aplicar múltiplos critérios simultaneamente sobre diferentes intervalos correspondentes.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-11 • Imersão Temática - Planilhas (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q02] Ciência de Dados (`CD`) — Nível 8/10 — Difícil
+- **Tema / Subitem:** Clusterização K-Means: convergência por SSE e interpretação métrica do coeficiente de silhueta `[🖍️ Destaques Bizus: Leidi Meta-09 • Bloco F - Aprendizado de Máquina… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Em uma auditoria orientada por dados na SEFAZ/AL, contribuintes varejistas foram segmentados pelo algoritmo K-Means (k = 4), cujas iterações de recálculo de centroides prosseguiram até que o deslocamento posicional ficasse aquém do limiar predefinido de convergência, estabilizando localmente a soma dos erros quadráticos intracluster (SSE). Na avaliação pós-convergência pelo coeficiente de silhueta s(i) = [b(i) - a(i)] / max{a(i), b(i)}, identificou-se um subconjunto de contribuintes com dissimilaridade média intracluster a(i) = 4,2 e menor dissimilaridade média intercluster b(i) = 1,8. Nessa situação, tais contribuintes exibem coeficiente de silhueta próximo de zero — característico de observações situadas na zona neutra de fronteira equidistante entre dois agrupamentos —, visto que a convergência prévia do SSE afasta a ocorrência de silhuetas negativas associadas a erro de alocação.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-09 • Bloco F - Aprendizado de Máquina… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q03] Ciência de Dados (`CD`) — Nível 8/10 — Difícil
+- **Tema / Subitem:** Arquitetura de Data Warehouse: carga incremental por transmissão e operação OLAP de pivoteamento `[🖍️ Destaques Bizus: Leidi Meta-10 • Resolução de questões favoritas (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Na arquitetura analítica de monitoramento quase em tempo real de documentos fiscais eletrônicos da SEFAZ/AL, a etapa de integração pode empregar carregamento incremental por transmissão (streaming), mecanismo pelo qual alterações capturadas nas fontes operacionais são enviadas de modo contínuo e em pequenos volumes de dados ao data warehouse de destino; subsequentemente, na exploração multidimensional OLAP sobre o cubo de arrecadação estruturado por Tempo, Município e CNAE, a execução de um pivoteamento (rotate) alterna a orientação das dimensões exibidas em uma tabulação cruzada, preservando o nível de granularidade das medidas agregadas sem demandar recarga dos fatos.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-10 • Resolução de questões favoritas (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q04] Ciência de Dados (`CD`) — Nível 8/10 — Difícil
+- **Tema / Subitem:** Aprendizado baseado em instâncias: propriedades não paramétricas e mecânica de inferência do k-NN `[🖍️ Destaques Bizus: Leidi Meta-04 • Imersão Temática - Data Mining (Marca-Texto)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Para classificar contribuintes em perfis de risco fiscal a partir de uma base histórica rotulada, a equipe de mineração de dados avalia o emprego do algoritmo k-nearest neighbors (k-NN), método de aprendizado supervisionado não paramétrico que, embora aplicável também a tarefas de regressão, é amplamente utilizado em problemas de classificação fundamentados na hipótese de localidade no espaço de atributos. Nessa abordagem, durante a fase de treinamento, o k-NN ajusta iterativamente k vetores protótipos denominados centroides de modo a minimizar a distância entre cada registro rotulado e o centroide mais próximo, utilizando apenas esses k centros na etapa de predição de novas observações.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-04 • Imersão Temática - Data Mining (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q05] Ciência de Dados (`CD`) — Nível 8/10 — Difícil
+- **Tema / Subitem:** Estratégias de reamostragem e partição de dados: validação tripartida e custo computacional do LOOCV `[🖍️ Destaques Bizus: Leidi Meta-05 • Bloco F - Aprendizado de Máquina (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** No desenvolvimento de arquiteturas com elevado número de parâmetros ajustáveis, a exemplo de redes neurais profundas aplicadas à detecção de fraudes documentais, adota-se recorrentemente a partição em conjuntos de treinamento, validação e teste — cabendo ao subconjunto de validação orientar a seleção de hiperparâmetros e critérios de parada sem assegurar convergência ao ótimo global da função de perda —, mostrando-se computacionalmente proibitiva, em bases volumosas com tais modelos custosos, a substituição desse esquema pela validação cruzada leave-one-out (LOOCV), por exigir n treinamentos completos sobre subconjuntos de cardinalidade n - 1.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-05 • Bloco F - Aprendizado de Máquina (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q06] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Modelo relacional e padrão SQL: ordenação de tuplas e atributos, independência lógica e grau da tabela `[🖍️ Destaques Bizus: Leidi Meta-11 • Blocos A - B - Teoria da… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Na implementação prática do modelo relacional em SGBDs aderentes ao padrão SQL, a tabela constitui uma abstração lógica independente da contiguidade em arquivo físico único, na qual a permutação da ordem das linhas não altera a relação representada — exigindo-se cláusula explícita para ordenação determinística na saída —, ao passo que a sequência posicional das colunas registrada no catálogo impacta comandos como INSERT sem lista nominal de atributos; contudo, para preservar a integridade estrutural chave-valor descritivo no catálogo relacional, toda tabela base válida deve declarar grau mínimo igual a dois atributos atômicos.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-11 • Blocos A - B - Teoria da… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q07] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Governança de dados abertos: taxonomia normativa da Open Knowledge Foundation e licenciamento público `[🖍️ Destaques Bizus: Leidi Meta-06 • Bloco A - Teoria da Informação. Dados (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Ao estruturar o portal estadual de transparência tributária conforme as três normas basilares de Dados Abertos sistematizadas pela Open Knowledge Foundation (OKF), a SEFAZ/AL atende ao requisito de Disponibilidade e Acesso ao publicar séries agregadas não sigilosas em sua integralidade para download na internet, em formato estruturado modificável e sem cobrança superior ao custo razoável de reprodução; cumpre a norma de Reutilização e Redistribuição ao licenciar o acervo sob termos que autorizem sua integração e cruzamento com bases externas; e observa a norma de Participação Universal ao abster-se de impor cláusulas restritivas de uso não comercial que discriminem empresas privadas ou áreas específicas de atuação.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-06 • Bloco A - Teoria da Informação. Dados (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q08] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Subconsultas correlacionadas em SQL: avaliação lógica do operador EXISTS e marcador NULL `[🖍️ Destaques Bizus: Leidi Meta-08 • Bloco C - D - Consultas, Comandos e… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Considere as tabelas CONTRIBUINTE(id_c, ie, regime) — povoada com (10, &#x27;AL10&#x27;, &#x27;NORMAL&#x27;), (20, &#x27;AL20&#x27;, &#x27;NORMAL&#x27;), (30, &#x27;AL30&#x27;, &#x27;SIMPLES&#x27;) e (40, &#x27;AL40&#x27;, &#x27;NORMAL&#x27;) — e AUTUACAO(id_a, id_c, tipo, valor) — povoada com (1, 10, &#x27;OMISSAO_ENTRADA&#x27;, NULL) e (2, 20, &#x27;CREDITO_INDEVIDO&#x27;, 8000). Com o propósito de listar as inscrições estaduais dos contribuintes do regime &#x27;NORMAL&#x27; que não registraram autuação do tipo &#x27;OMISSAO_ENTRADA&#x27;, um analista executou a instrução: SELECT c.ie FROM CONTRIBUINTE c WHERE c.regime = &#x27;NORMAL&#x27; AND EXISTS (SELECT a.valor FROM AUTUACAO a WHERE a.id_c = c.id_c AND a.tipo = &#x27;OMISSAO_ENTRADA&#x27;); nessa execução, a consulta cumpre o objetivo funcional pretendido e retorna {&#x27;AL20&#x27;, &#x27;AL40&#x27;}, uma vez que a projeção de a.valor contendo NULL para id_c = 10 impede a validação positiva do predicado EXISTS.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-08 • Bloco C - D - Consultas, Comandos e… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q09] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Arquitetura interna de SGBD: plano físico de execução de consultas e controle de concorrência ACID `[🖍️ Destaques Bizus: Leidi Meta-02 • Bloco B - Bancos… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Na arquitetura interna de um SGBD relacional transacional, o processador de consultas traduz instruções declarativas submetidas em linguagem de alto nível (SQL) em um plano de execução constituído por operações físicas de baixo nível implementadas sobre o subsistema de armazenamento; paralelamente, na gestão de transações concorrentes segundo o modelo ACID, a aplicação de bloqueios (locks) pelo gerenciador de concorrência visa sustentar diretamente a propriedade de Isolamento — sujeitando o escalonamento à ocorrência de impasses (deadlocks) que demandam mecanismos de prevenção ou detecção —, enquanto a Atomicidade é garantida primordialmente pelo subsistema de recuperação e registro em log para reversão (rollback) de transações incompletas.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-02 • Bloco B - Bancos… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q10] Ciência de Dados (`CD`) — Nível 10/10 — Extremamente Difícil
+- **Tema / Subitem:** Processamento lógico em SQL: interação entre LEFT JOIN, GROUP BY, HAVING e funções COUNT com marcador NULL `[🖍️ Destaques Bizus: Leidi Meta-03 • Bloco D - Consultas e Comandos em SQL (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Considere, em um banco SQL padrão, a tabela MUNICIPIO(cod_mun, regiao) com as 4 tuplas (1, &#x27;LITORAL&#x27;), (2, &#x27;LITORAL&#x27;), (3, &#x27;AGRESTE&#x27;) e (4, &#x27;SERTAO&#x27;), e a tabela NOTA_AVULSA(id_nota, cod_mun, prot_canc) com as 4 tuplas (101, 1, NULL), (102, 1, &#x27;CANC01&#x27;), (103, 2, NULL) e (104, 3, &#x27;CANC02&#x27;). Ao se executar a consulta SELECT m.regiao, COUNT(*) AS qtd_linhas, COUNT(n.id_nota) AS qtd_notas FROM MUNICIPIO m LEFT JOIN NOTA_AVULSA n ON m.cod_mun = n.cod_mun GROUP BY m.regiao HAVING COUNT(n.prot_canc) = 0;, o resultado retornado conterá exatamente uma tupla, correspondente a (&#x27;SERTAO&#x27;, 1, 0).</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-03 • Bloco D - Consultas e Comandos em SQL (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q01] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Árvores de decisão: indução gulosa, variância estrutural e propagação de divisões `[🖍️ Destaques Bizus: Leidi Meta-09 • Bloco F - Aprendizado de Máquina… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Na modelagem preditiva de risco fiscal da SEFAZ/AL, um cientista de dados treinou uma árvore de decisão CART por indução gulosa top-down baseada na redução da impureza de Gini sobre indicadores extraídos da EFD ICMS/IPI e da NF-e. Nessa arquitetura, embora o classificador resultante preserve elevada transparência e interpretabilidade para motivar administrativamente cada rota de seleção desde a raiz até a folha, o algoritmo apresenta alta variância estrutural perante perturbações na amostra de treino, de modo que uma divisão subótima escolhida nas proximidades do nó raiz propaga seus efeitos por todos os nós descendentes daquela subárvore — instabilidade que técnicas de bagging como Random Forest atenuam no desempenho preditivo ao custo de reduzir a interpretabilidade direta de uma árvore isolada.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-09 • Bloco F - Aprendizado de Máquina… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q02] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Regressão linear múltipla: natureza da variável-alvo, MQO e regularização Ridge `[🖍️ Destaques Bizus: Leidi Meta-07 • Resolução de questões favoritas (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Em um pipeline analítico da SEFAZ/AL alimentado por variáveis numéricas consolidadas de faturamento, compras por CFOP e volume de documentos fiscais emitidos, ajustou-se um modelo de regressão linear múltipla para estimar o montante financeiro mensal de recolhimento esperado por contribuinte, comparando-se a estimação por mínimos quadrados ordinários (MQO) com a versão penalizada por norma L2 (Ridge) sob validação cruzada k-fold. Nessa modelagem, embora a regressão linear opere sob paradigma não supervisionado quando estimada analiticamente por MQO sem hiperparâmetro de penalização — passando ao regime supervisionado ao incorporar validação cruzada para calibrar o termo Ridge contra multicolinearidade —, sua formulação nativa destina-se à predição de variável dependente contínua, e não de classes nominais.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-07 • Resolução de questões favoritas (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q03] Ciência de Dados (`CD`) — Nível 9/10 — Muito Difícil
+- **Tema / Subitem:** Ciência de Dados aplicada a fraudes: fontes heterogêneas, Data Lake e modelagem `[🖍️ Destaques Bizus: Leidi Meta-06 • Bloco A - Teoria da Informação. Dados (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Na arquitetura corporativa de combate à fraude fiscal da SEFAZ/AL, iniciativas multidisciplinares de Ciência de Dados combinam modelagem estatística, algoritmos de Ciência da Computação e conhecimento do domínio tributário sobre cubos OLAP do Data Warehouse, arquivos XML semiestruturados de documentos fiscais eletrônicos e relatos textuais não estruturados de fiscalização de mercadorias em trânsito. Todavia, sob a abordagem schema-on-read adotada em Data Lakes, a extração de padrões por algoritmos de mineração de dados sobre esses acervos semiestruturados e não estruturados pressupõe sua prévia conversão e carga em tabelas normalizadas na terceira forma normal (3FN) dentro do Data Warehouse relacional, dado que o escopo operacional da Ciência de Dados restringe-se a matrizes relacionais estruturadas.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-06 • Bloco A - Teoria da Informação. Dados (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q04] Ciência de Dados (`CD`) — Nível 10/10 — Extremamente Difícil
+- **Tema / Subitem:** SQL DDL e DML: comportamento de CREATE TABLE AS SELECT frente a restrições `[🖍️ Destaques Bizus: Leidi Meta-08 • Bloco C - D - Consultas, Comandos e… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Ciência de Dados: Modelagem Relacional/Dimensional, SQL, Data Warehouse, OLAP e Mineração de Dados</h2>
+    <p>**Enunciado:** Considere que, no banco de dados relacional padrão ANSI/PostgreSQL da SEFAZ/AL, a tabela nfe_resumo (chave CHAR(44) PRIMARY KEY, cnpj_emit CHAR(14) REFERENCES contribuinte(cnpj), vl_icms NUMERIC(15,2) CHECK (vl_icms &gt;= 0)) possua exatamente 1.000 linhas com vl_icms &gt; 0, entre as quais figura o registro de chave &#x27;K01&#x27;. Caso o analista execute o comando DDL CREATE TABLE nfe_auditoria AS SELECT chave, cnpj_emit, vl_icms FROM nfe_resumo WHERE vl_icms &gt; 0; e, ato contínuo, submeta em transação explícita a instrução INSERT INTO nfe_auditoria VALUES (&#x27;K01&#x27;, &#x27;99999999000199&#x27;, -25.00); — sabendo-se que o CNPJ informado inexiste na tabela contribuinte —, o SGBD rejeitará a inserção por violação das restrições de chave primária, integridade referencial e verificação de domínio herdadas da tabela base, encerrando a transação com 1.000 linhas em nfe_auditoria.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-08 • Bloco C - D - Consultas, Comandos e… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
     <h2>[lulu1_marcadores_ouro_parte1_50q_q01] Ciência de Dados (`CD`) — Nível 6/10 — Médio
 - **Tema / Subitem:** Modelagem Conceitual — Entidade Associativa e Participação [🗺️ Lulu: TI Geral • p.44]
 - **Tópicos do Edital:** Banco de Dados Relacional (MER, Normalização, Chaves, SGBD) e Linguagem SQL (DDL/DML/JOINs)</h2>
@@ -1056,7 +1140,7 @@
     <p>**Enunciado:** Em projeto CRISP-DM antifraude, a Preparação dos Dados (3ª fase) precede a Modelagem (4ª), admitindo retorno iterativo desta àquela e exigindo que padronizações z-score na validação k-fold sejam ajustadas restritamente nas dobras de treino. Se, em teste retido com 1.000 contribuintes (100 sonegadores reais e 900 regulares), o modelo indicar 150 positivos acertando 90 sonegadores, apura-se na Avaliação (5ª) revocação de 90% e F1-Score de 0,72, cumprindo meta da 1ª fase (revocação &gt;= 85% e F1 &gt;= 0,70) para ir à Implantação (6ª).</p>
     <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🎯 Fonte: Spoilers Guruja (Dados/SQL • Bloco E - F - Business Inteligence. DW.… (#F2)):** Valida 4 camadas: 1) ciclo CRISP-DM (1-Negócio, 2-Dados, 3-Preparação &lt;-&gt; 4-Modelagem, 5-Avaliação, 6-Implantação); 2) fit do z-score restrito ao treino evita data leakage; 3) VP=90, FP=150-90=60, FN=100-90=10 -&gt; Recall = 90/100 = 90% e Precision = 90/150 = 0,60; 4) média harmônica F1 = 2*(0,60*0,90)/(0,60+0,90) = 1,08/1,50 = 0,72 (&gt;= 0,70).<br />- **Anatomia da Pegadinha:** Exige validar a sequência iterativa das 6 fases do CRISP-DM, a regra anti-leakage no k-fold e o cálculo da média harmônica F1 = 0,72 (quem tira média aritmética acha 0,75 e erra julgando o item incorreto).<br />- **Pílula / Flashcard:** CRISP-DM (Negócio-&gt;Dados-&gt;Preparação&lt;-&gt;Modelagem-&gt;Avaliação-&gt;Implantação): fit do scaler só no treino do k-fold; F1 = 2*P*R/(P+R) é média harmônica, não aritmética.</p>
     <p>---</p>
-    <h2>Desenvolvimento de Sistemas (91 itens)</h2>
+    <h2>Desenvolvimento de Sistemas (102 itens)</h2>
     <h2>[calibracao11_hiperenfase_n1a3_parte4_50q_q06] Desenvolvimento de Sistemas (`DEV`) — Nível 3/10 — Fácil
 - **Tema / Subitem:** `BPMN 2.0` — Comportamento do *Gateway* Inclusivo `[🔴 Notion Card 6 (TI &amp; Dados)]`
 - **Tópicos do Edital:** 1 Modelagem de processos de negócio; 1.3 BPMN</h2>
@@ -1346,6 +1430,72 @@
 - **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
     <p>**Enunciado:** Na integração de sistemas fazendários intermediada por API Gateway, embora serviços aderentes ao estilo arquitetural REST trafeguem representações de recursos serializadas em formatos como JSON ou XML, a caracterização técnica da interação entre aplicações como Web Service pressupõe, como requisito conceitual, que os sistemas cliente e provedor estejam hospedados em redes de computadores distintas; adicionalmente, quando exigida a autenticação federada da identidade do usuário final perante o gateway, o protocolo OAuth 2.0 puro atua nativamente como protocolo de autenticação de identidade, prescindindo da camada OpenID Connect (OIDC).</p>
     <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-03 • Integração; API REST e API gateways (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q15] Desenvolvimento de Sistemas (`DEV`) — Nível 5/10 — Fácil-Médio
+- **Tema / Subitem:** Domain-Driven Design: Bounded Context e modelagem de domínio `[🖍️ Destaques Bizus: Davi Meta-02 • Imersão Temática - Testes de… (Marca-Texto)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** No Domain-Driven Design (DDD), o conceito de Bounded Context (Contexto Delimitado) tem como propósito consolidar todas as entidades, regras de negócio e termos da linguagem ubíqua da organização em um único modelo de domínio global e indivisível, eliminando fronteiras semânticas entre diferentes subdomínios.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-02 • Imersão Temática - Testes de… (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q16] Desenvolvimento de Sistemas (`DEV`) — Nível 5/10 — Fácil-Médio
+- **Tema / Subitem:** Controle de versão no GitLab: papéis e proteção de branches `[🖍️ Destaques Bizus: Davi Meta-05 • Ferramentas de versionamento Git e… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Em repositórios gerenciados no GitLab, todo usuário autorizado a criar um novo branch no projeto dispõe automaticamente da permissão para realizar push direto de alterações sobre branches protegidos, visto que ambas as operações decorrem do mesmo nível único de controle de acesso.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-05 • Ferramentas de versionamento Git e… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q17] Desenvolvimento de Sistemas (`DEV`) — Nível 5/10 — Fácil-Médio
+- **Tema / Subitem:** Notação BPMN: semântica visual dos eventos intermediários `[🖍️ Destaques Bizus: Leidi Meta-01 • Modelagem de Processos de Negócio (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Na notação BPMN, os eventos intermediários são representados por círculos de borda dupla e utilizam marcadores internos distintos conforme sua direção no fluxo: o marcador vazado (branco) indica o recebimento ou espera de um gatilho (catch), ao passo que o marcador preenchido (escuro) indica o envio ou lançamento de um gatilho (throw).</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-01 • Modelagem de Processos de Negócio (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q18] Desenvolvimento de Sistemas (`DEV`) — Nível 6/10 — Médio
+- **Tema / Subitem:** JavaScript: operador typeof e tipos primitivos de ausência `[🖍️ Destaques Bizus: Leidi Meta-08 • Javascript (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Em JavaScript, a expressão typeof null retorna a string &quot;object&quot; devido a uma característica histórica da especificação da linguagem, embora Null permaneça classificado como tipo de dado primitivo e não se confunda semanticamente com undefined, que representa variável declarada sem valor atribuído.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-08 • Javascript (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q19] Desenvolvimento de Sistemas (`DEV`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Transações distribuídas: funcionamento e bloqueio no protocolo 2PC `[🖍️ Destaques Bizus: Davi Meta-06 • Imersão Temática - Mensageria… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** O protocolo de confirmação em duas fases (Two-Phase Commit — 2PC) executa duas transações locais independentes em paralelo e caracteriza-se por ser estritamente não bloqueante, pois, caso o coordenador falhe após os participantes votarem favoravelmente na fase de preparação, cada nó decide autonomamente o commit sem aguardar recuperação.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-06 • Imersão Temática - Mensageria… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q20] Desenvolvimento de Sistemas (`DEV`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** Arquitetura orientada a eventos (EDA): desacoplamento assíncrono em ecossistemas distribuídos `[🖍️ Destaques Bizus: Davi Meta-01 • Questões Arquiteturas de Software (Marca-Texto)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Na modernização da plataforma de fiscalização em tempo real da SEFAZ/AL mediante Arquitetura Orientada a Eventos (EDA), o serviço autorizador de documentos fiscais atua como produtor ao emitir notificações de mudança relevante de estado para um canal intermediário de eventos sem reter acoplamento lógico direto nem dependência síncrona sobre a identidade ou a implementação interna dos múltiplos serviços consumidores — como os módulos de conta-corrente fiscal, malha de risco e apuração assistida —, arranjo arquitetural característico de sistemas distribuídos, assíncronos e fracamente acoplados.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-01 • Questões Arquiteturas de Software (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q21] Desenvolvimento de Sistemas (`DEV`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** Gerenciamento de processos de negócio (BPM): notação BPMN 2.0 e etapas de modelagem AS-IS e TO-BE `[🖍️ Destaques Bizus: Davi Meta-05 • Governança de TI - BPM e BPMN (Marca-Texto)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Em uma iniciativa de redesenho do processo de restituição tributária na SEFAZ/AL conduzida sob a disciplina de BPM, a BPMN 2.0 fornece uma notação gráfica padronizada de modelagem — distinta de uma linguagem de programação de propósito geral — capaz de alinhar gestores fazendários e equipes de engenharia de software mediante piscinas (pools), raias (lanes), eventos, atividades e gateways; nessa metodologia, o levantamento fidedigno de como as rotinas são atualmente executadas pelos auditores, destinado a evidenciar gargalos operacionais e retrabalhos existentes antes da intervenção, denomina-se modelagem to-be, reservando-se a modelagem as-is à especificação da arquitetura futura otimizada do fluxo.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-05 • Governança de TI - BPM e BPMN (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q22] Desenvolvimento de Sistemas (`DEV`) — Nível 8/10 — Difícil
+- **Tema / Subitem:** Recursividade em Java: rastreamento de pilha de chamadas (call stack), caso-base e recomputação `[🖍️ Destaques Bizus: Davi Meta-06 • Imersão Temática - Java (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Considere o método recursivo em Java definido por: public static int f(int n) { if (n &lt;= 1) return 2; return f(n - 1) + f(n - 2) - 1; }, executado sem estruturas auxiliares de memoização. Ao se invocar a chamada raiz f(4) em uma thread da JVM, cada invocação alocará seu próprio quadro na pilha de execução (call stack) até alcançar o caso-base, produzindo ao final do desempilhamento o valor de retorno 6 após um total acumulado de exatamente 6 invocações do método f, contabilizada nessa soma a própria chamada inicial f(4).</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-06 • Imersão Temática - Java (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q33] Desenvolvimento de Sistemas (`DEV`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** Integração de microsserviços: API Gateway, REST e serialização binária no gRPC `[🖍️ Destaques Bizus: Davi Meta-03 • Integração; API REST e API gateways (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** Na malha de microsserviços de recepção e auditoria de documentos fiscais da SEFAZ/AL, um API Gateway expõe endpoints RESTful externos com payloads JSON sobre HTTPS para os sistemas dos contribuintes e realiza a transcodificação das chamadas para comunicação interna de baixa latência via gRPC entre os serviços de validação cadastral, motor de regras tributárias e persistência. Nessa arquitetura de integração, diferentemente das APIs REST tradicionais baseadas em representação textual JSON, o framework gRPC emprega por padrão o Protocol Buffers (protobuf) tanto como linguagem de definição de interface (arquivos .proto) quanto como formato nativo de serialização binária fortemente tipada sobre transporte HTTP/2, habilitando multiplexação de fluxos e comunicações unárias ou em streaming bidirecional.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-03 • Integração; API REST e API gateways (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q34] Desenvolvimento de Sistemas (`DEV`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** Gerenciamento de processos de negócio: distinção entre medida, métrica e indicador `[🖍️ Destaques Bizus: Davi Meta-05 • Governança de TI - BPM e BPMN (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** No monitoramento de desempenho de um processo automatizado de análise de restituição tributária modelado em BPMN 2.0 na SEFAZ/AL, o painel de governança de processos coleta três registros distintos ao longo das dimensões fundamentais de tempo, custo, capacidade e qualidade: (i) o número bruto quantificado de 240 processos concluídos no dia; (ii) a razão derivada de 15 processos instruídos por hora-auditor; e (iii) o índice percentual de cumprimento do prazo regulamentar confrontado diretamente com a meta estratégica institucional de 95% de decisões em até 48 horas para orientar ações corretivas. Segundo os fundamentos de BPM (CBOK), o registro (i) define-se tecnicamente como métrica primária de capacidade, o registro (ii) constitui o indicador operacional do fluxo e o registro (iii) representa a medida elementar de qualidade do processo.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-05 • Governança de TI - BPM e BPMN (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q35] Desenvolvimento de Sistemas (`DEV`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** JavaScript: coerção de tipos em operadores de igualdade e pré/pós-incremento `[🖍️ Destaques Bizus: Leidi Meta-08 • Javascript (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Desenvolvimento de Sistemas: BPMN, Metodologias Ágeis, DDD, Microsserviços, Java/JS, API REST, OWASP e CAP</h2>
+    <p>**Enunciado:** No módulo front-end de validação de formulários do portal do contribuinte da SEFAZ/AL, um desenvolvedor implementou em JavaScript (padrão ECMAScript moderno) o seguinte trecho determinístico de código: let x = 1; const a = (x++ == &quot;1&quot;); const b = (x === &quot;2&quot;); const c = (++x % 2 === 1);. Ao término da execução sequencial dessas quatro instruções, as constantes booleanas a, b e c armazenam, respectivamente, os valores true, false e true, enquanto a variável mutável x encerra o bloco com o valor numérico 3.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-08 • Javascript (Pegadinha/Alta Cobrança)):**</p>
     <p>---</p>
     <h2>[lulu2_marcadores_ouro_parte2_50q_q24] Desenvolvimento de Sistemas (`DEV`) — Nível 7/10 — Médio-Difícil
 - **Tema / Subitem:** Modelos iterativos e incrementais integrados a métodos ágeis e CI/CD [🗺️ Lulu: TI Geral • p.39]
@@ -1675,7 +1825,7 @@
     <p>**Enunciado:** O Business Process Management (BPM) configura uma abordagem gerencial voltada à modelagem, análise, execução, monitoramento e melhoria contínua dos processos de negócio de uma organização.</p>
     <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🎯 Fonte: Spoilers Guruja (Dev/EngSW • Revisão Geral (#1)):** Segundo o BPM CBOK (ABPMP), o Business Process Management (BPM) constitui disciplina gerencial voltada a identificar, modelar, analisar, executar, monitorar, controlar e melhorar continuamente os processos de negócio organizacionais.<br />- **Anatomia da Pegadinha:** Confirma o escopo completo do BPM como ciclo contínuo de gestão de processos de negócio.<br />- **Pílula / Flashcard:** BPM abrange modelagem, análise, execução, monitoramento e melhoria contínua dos processos de negócio.</p>
     <p>---</p>
-    <h2>Infraestrutura TIC e SegInfo (103 itens)</h2>
+    <h2>Infraestrutura TIC e SegInfo (114 itens)</h2>
     <h2>[calibracao11_hiperenfase_n1a3_parte4_50q_q12] Infraestrutura TIC e SegInfo (`INF`) — Nível 2/10 — Muito Fácil
 - **Tema / Subitem:** Segurança de Redes — Camada de Atuação do `WAF` `[🔴 Notion Card 6 (TI &amp; Dados)]`
 - **Tópicos do Edital:** 5.1 Firewall e WAF</h2>
@@ -1960,6 +2110,72 @@
 - **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
     <p>**Enunciado:** Conforme o processo de gestão de riscos de segurança da informação estabelecido na norma ABNT NBR ISO/IEC 27005, a etapa de tratamento do risco encerra-se formalmente logo após a primeira implementação dos controles de modificação previstos no plano de tratamento, visto que a aplicação desses controles garante o enquadramento automático do risco residual nos critérios ordinários de aceitação; ademais, nas situações em que o custo financeiro de mitigação seja desproporcionalmente elevado ou envolva oportunidade estratégica de negócio, a norma impõe o compartilhamento do risco com terceiros, pois a decisão gerencial de retenção pressupõe conformidade estrita com os limiares normais de aceitação.</p>
     <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-02 • Gestão de riscos de segurança da… (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q23] Infraestrutura TIC e SegInfo (`INF`) — Nível 4/10 — Quase Fácil
+- **Tema / Subitem:** ISO/IEC 27002: classificação de controles e eventos de segurança `[🖍️ Destaques Bizus: Davi Meta-01 • Gestão de segurança da informação… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Na estrutura da ABNT NBR ISO/IEC 27002:2022, todos os controles de segurança da informação possuem natureza exclusivamente tecnológica e aplicação universal compulsória em qualquer organização, razão pela qual todo evento de segurança detectado já configura automaticamente um incidente de segurança formal.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-01 • Gestão de segurança da informação… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q24] Infraestrutura TIC e SegInfo (`INF`) — Nível 5/10 — Fácil-Médio
+- **Tema / Subitem:** Kubernetes: unidades de recursos e configuração de requests e limits `[🖍️ Destaques Bizus: Leidi Meta-07 • Kubernetes (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Em manifestos Kubernetes, a especificação de CPU em milicores (como 250m, equivalente a 0,25 unidade de CPU) distingue-se da notação binária de memória (como 250Mi), devendo os blocos de requests e limits ser definidos no nível de cada contêiner dentro do template de Pod, e não diretamente no campo spec raiz de um Deployment.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-07 • Kubernetes (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q25] Infraestrutura TIC e SegInfo (`INF`) — Nível 5/10 — Fácil-Médio
+- **Tema / Subitem:** Computação em nuvem: escalabilidade, elasticidade e autoscaling `[🖍️ Destaques Bizus: Leidi Meta-01 • Cloud Computing (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Na computação em nuvem, o conceito de elasticidade refere-se exclusivamente à capacidade estrutural de ampliar permanentemente os recursos computacionais para atender ao crescimento de longo prazo da carga, ao passo que a escalabilidade designa a redução automática e instantânea de instâncias durante períodos de baixa demanda.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-01 • Cloud Computing (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q26] Infraestrutura TIC e SegInfo (`INF`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Gestão de riscos de segurança: probabilidade, consequência e nível de risco `[🖍️ Destaques Bizus: Davi Meta-02 • Gestão de riscos de segurança da… (Marca-Texto)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Conforme a metodologia de gestão de riscos de segurança da informação (ISO/IEC 27005), o nível de risco decorre da combinação entre a probabilidade de ocorrência de um evento e suas consequências sobre os objetivos organizacionais, de modo que dois cenários de risco com idêntica consequência podem apresentar níveis distintos se suas probabilidades diferirem.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-02 • Gestão de riscos de segurança da… (Marca-Texto)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q27] Infraestrutura TIC e SegInfo (`INF`) — Nível 6/10 — Médio
+- **Tema / Subitem:** ITIL v4: métricas de disponibilidade e gerenciamento de capacidade `[🖍️ Destaques Bizus: Leidi Meta-02 • ITIL v4 (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** No contexto das práticas de gerenciamento de serviço da ITIL v4, os indicadores MTBF (tempo médio entre falhas) e MTRS (tempo médio para restaurar o serviço) constituem métricas primárias da prática de gerenciamento de capacidade e desempenho, não integrando a avaliação do gerenciamento de disponibilidade.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-02 • ITIL v4 (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q28] Infraestrutura TIC e SegInfo (`INF`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Arquitetura Zero Trust: componentes lógicos PDP, PE, PA e PEP `[🖍️ Destaques Bizus: Leidi Meta-10 • Segurança da Informação (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Na arquitetura Zero Trust (NIST SP 800-207), o Ponto de Decisão de Políticas (PDP) no plano de controle engloba o Motor de Políticas (Policy Engine) e o Administrador de Políticas (Policy Administrator), cabendo ao Ponto de Aplicação de Políticas (PEP), no plano de dados, habilitar, monitorar ou encerrar efetivamente a conexão entre sujeito e recurso.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-10 • Segurança da Informação (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q29] Infraestrutura TIC e SegInfo (`INF`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** Engenharia DevSecOps: distinção operacional entre entrega contínua e implantação contínua em CI/CD `[🖍️ Destaques Bizus: Davi Meta-06 • Favoritas B (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Na esteira automatizada de engenharia DevSecOps adotada pela SEFAZ/AL para microsserviços em contêineres, controles de segurança como análise estática de código (SAST), verificação de composição de software (SCA) e varredura de imagens são executados continuamente ao longo de todo o ciclo de vida do pipeline, em vez de ficarem restritos a testes manuais isolados ao final do desenvolvimento; nesse contexto, quando o pipeline valida automaticamente o artefato até deixá-lo apto à liberação, mas condiciona a promoção efetiva ao cluster de produção a um gate formal de aprovação humana pela gestão de mudanças, configura-se o modelo de Implantação Contínua (Continuous Deployment), diferenciando-se da Entrega Contínua (Continuous Delivery), na qual toda alteração aprovada nos testes automatizados entra em produção sem intervenção manual.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-06 • Favoritas B (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q30] Infraestrutura TIC e SegInfo (`INF`) — Nível 8/10 — Difícil
+- **Tema / Subitem:** Continuidade de TIC na ISO/IEC 27002:2022: controle 5.30 e aferição prática de métricas RTO e RPO `[🖍️ Destaques Bizus: Leidi Meta-06 • Normas ISO (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Em conformidade com o controle 5.30 (Prontidão das TIC para continuidade de negócios) da ABNT NBR ISO/IEC 27002:2022, a SEFAZ/AL estruturou e submeteu a teste o plano de contingência do serviço autorizador de notas fiscais eletrônicas, cujos parâmetros definidos na análise de impacto nos negócios (BIA) estipulam RPO de 5 minutos, RTO de 30 minutos e nível mínimo aceitável de operação equivalente a 60% da vazão nominal. Durante um exercício simulado de falha severa no sítio primário, a replicação preservou os registros gravados até 3 minutos antes do sinistro, o sítio secundário restabeleceu a autorização aos 22 minutos operando a 65% da vazão nominal e a recomposição de 100% da capacidade original concluiu-se aos 45 minutos. Nessa situação, conquanto o RPO tenha sido atendido, houve descumprimento do RTO, pois essa métrica exige a restauração integral de 100% da capacidade operacional original dentro da janela de 30 minutos.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-06 • Normas ISO (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q36] Infraestrutura TIC e SegInfo (`INF`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Metodologia de gestão de riscos na norma ISO/IEC 27005 `[🖍️ Destaques Bizus: Davi Meta-02 • Gestão de riscos de segurança da… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** A norma ABNT NBR ISO/IEC 27005 estabelece um método único e obrigatório de análise e avaliação de riscos de segurança da informação para todas as organizações que mantenham um Sistema de Gestão de Segurança da Informação (SGSI), vedando a adoção de abordagens alternativas adaptadas ao setor de atuação.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-02 • Gestão de riscos de segurança da… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q37] Infraestrutura TIC e SegInfo (`INF`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Certificados digitais da série A e tipos A1 e A3 na ICP-Brasil `[🖍️ Destaques Bizus: Davi Meta-05 • Infraestrutura de chaves públicas e… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** No âmbito da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), os certificados digitais da série A destinam-se à assinatura digital e à identificação, distinguindo-se o certificado A1, armazenado em arquivo de software passível de cópia em múltiplos dispositivos sem dependência de mídia física dedicada, do certificado A3, mantido em hardware criptográfico como token ou cartão inteligente mediante senha de acesso.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Davi Meta-05 • Infraestrutura de chaves públicas e… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus5_guruja_fechamento_ouro_50q_q38] Infraestrutura TIC e SegInfo (`INF`) — Nível 7/10 — Médio-Difícil
+- **Tema / Subitem:** ISO/IEC 27002 e Zero Trust: classificação, rotulagem e tratamento de ativos sensíveis `[🖍️ Destaques Bizus: Leidi Meta-05 • Normas ISO (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Infraestrutura de TIC e Segurança da Informação: Cloud, Docker/Podman/K8s, DevSecOps, ITIL v4 e Zero Trust</h2>
+    <p>**Enunciado:** Durante a reestruturação da governança de segurança da informação em ambientes multicloud e clusters de contêineres da SEFAZ/AL sob diretrizes de Zero Trust e da norma ABNT NBR ISO/IEC 27002, a equipe implantou um esquema corporativo de classificação da informação acompanhado da rotulagem ostensiva de metadados (&#x27;Público&#x27;, &#x27;Interno&#x27;, &#x27;Confidencial&#x27; e &#x27;Sigilo Fiscal&#x27;) nos repositórios de dados. Consoante as boas práticas da ISO/IEC 27002, a aposição explícita de rótulos de confidencialidade reduz por si só a probabilidade de reconhecimento malicioso dos ativos críticos por ameaças internas ou externas, motivo pelo qual a norma orienta executar e disponibilizar integralmente a rotulagem em produção de maneira desacoplada e anterior à ativação dos controles técnicos de criptografia, controle de acesso e tratamento seguro.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-05 • Normas ISO (Pegadinha/Alta Cobrança)):**</p>
     <p>---</p>
     <h2>[lulu2_marcadores_ouro_parte2_50q_q28] Infraestrutura TIC e SegInfo (`INF`) — Nível 5/10 — Fácil-Médio
 - **Tema / Subitem:** Modelos de serviço em nuvem (IaaS e PaaS) e responsabilidade compartilhada [🗺️ Lulu: TI / Informática • p.12]
@@ -2381,7 +2597,7 @@
     <p>**Enunciado:** A norma ABNT NBR ISO/IEC 27001:2022 restringe a aplicabilidade dos requisitos de um Sistema de Gestão de Segurança da Informação a grandes corporações privadas do setor de tecnologia, excluindo órgãos públicos e organizações de pequeno porte.</p>
     <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🎯 Fonte: Spoilers Guruja (Infra/SegInfo • Gestão de segurança da informação (ISO… (#1)):** Nos termos da cláusula 1 (Escopo) da ABNT NBR ISO/IEC 27001:2022, os requisitos da norma são genéricos e pretendem ser aplicáveis a todas as organizações, independentemente de seu tipo, porte ou natureza (pública ou privada).<br />- **Anatomia da Pegadinha:** Inverte o alcance universal da cláusula 1 da ISO/IEC 27001:2022 ao restringir a norma a grandes empresas privadas de tecnologia.<br />- **Pílula / Flashcard:** ISO/IEC 27001:2022 possui requisitos genéricos aplicáveis a organizações de qualquer tipo, porte ou natureza (pública ou privada).</p>
     <p>---</p>
-    <h2>Inteligência Artificial (61 itens)</h2>
+    <h2>Inteligência Artificial (65 itens)</h2>
     <h2>[calibracao11_hiperenfase_n1a3_parte4_50q_q18] Inteligência Artificial (`IA`) — Nível 6/10 — Médio
 - **Tema / Subitem:** Mineração de Texto — Pesos na Métrica `TF-IDF` `[🔴 Notion Card 6 (TI &amp; Dados)]`
 - **Tópicos do Edital:** 4 PLN; 4.1 Mineração de texto</h2>
@@ -2648,6 +2864,30 @@
 - **Tópicos do Edital:** Inteligência Artificial: Machine Learning, Redes Neurais, Deep Learning, PLN, LLMs e RAG</h2>
     <p>**Enunciado:** No âmbito da governança de sistemas inteligentes aplicados à seleção fiscal aduaneira e tributária, Inteligência Artificial Responsável (Responsible AI) e Inteligência Artificial Explicável (Explainable AI — XAI) constituem conceitos correlatos, porém inconfundíveis: a Responsible AI estrutura-se sobre diretrizes éticas, jurídicas e socioambientais — como equidade, confiabilidade, segurança, privacidade, transparência e responsabilização (accountability), sem incluir a maximização de desempenho computacional bruto (performance) entre seus princípios éticos nucleares —, razão pela qual um modelo preditivo pode estar aderente a um programa de IA Responsável ao longo de seu ciclo de vida ainda que opere internamente como caixa-preta opaca desprovida de explicabilidade intrínseca para cada decisão individual.</p>
     <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-02 • Inteligência Artifical. Conceitos e… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q11] Inteligência Artificial (`IA`) — Nível 5/10 — Fácil-Médio
+- **Tema / Subitem:** Arquitetura Transformer: autoatenção e processamento de sequências `[🖍️ Destaques Bizus: Leidi Meta-08 • PLN. IA Generativa (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Inteligência Artificial: Machine Learning, Redes Neurais, Deep Learning, PLN, LLMs e RAG</h2>
+    <p>**Enunciado:** Diferentemente das arquiteturas recorrentes tradicionais (RNN e LSTM), os modelos baseados em Transformers processam todos os tokens de uma sequência de forma paralela por meio do mecanismo de autoatenção, embora ainda dependam de pré-processamento por tokenização e apresentem complexidade computacional quadrática em relação ao comprimento da sequência.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-08 • PLN. IA Generativa (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q12] Inteligência Artificial (`IA`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Ontologias em IA: representação formal e representação gráfica `[🖍️ Destaques Bizus: Leidi Meta-01 • Inteligência Artifical. Conceitos e… (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Inteligência Artificial: Machine Learning, Redes Neurais, Deep Learning, PLN, LLMs e RAG</h2>
+    <p>**Enunciado:** Na engenharia de conhecimento aplicada à inteligência artificial, a representação formal de uma ontologia por meio de linguagens como RDF e OWL destina-se primordialmente ao processamento automatizado por máquinas, enquanto sua representação gráfica tem por finalidade facilitar a visualização e a compreensão humana das relações conceituais.</p>
+    <p>- **Gabarito Cebraspe:** **CERTO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-01 • Inteligência Artifical. Conceitos e… (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q13] Inteligência Artificial (`IA`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Modelos Transformer: escopo de tarefas em processamento de texto `[🖍️ Destaques Bizus: Leidi Meta-10 • Bloco B - LLM. RAG. PLN. IA Generativa (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Inteligência Artificial: Machine Learning, Redes Neurais, Deep Learning, PLN, LLMs e RAG</h2>
+    <p>**Enunciado:** Por ter sido originalmente concebida para tarefas sequence-to-sequence de tradução automática e sumarização, a arquitetura Transformer é tecnicamente incompatível com tarefas discriminativas em nível de token ou extração, como reconhecimento de entidades nomeadas (NER) e resposta a perguntas (QA).</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-10 • Bloco B - LLM. RAG. PLN. IA Generativa (Pegadinha/Alta Cobrança)):**</p>
+    <p>---</p>
+    <h2>[destbizus4_guruja_ti_dados_p1_ouro_50q_q14] Inteligência Artificial (`IA`) — Nível 6/10 — Médio
+- **Tema / Subitem:** Agentes inteligentes: racionalidade técnica e viés algorítmico `[🖍️ Destaques Bizus: Leidi Meta-06 • Resolução de questões favoritas (Pegadinha/Alta Cobrança)]`
+- **Tópicos do Edital:** Inteligência Artificial: Machine Learning, Redes Neurais, Deep Learning, PLN, LLMs e RAG</h2>
+    <p>**Enunciado:** Um modelo de aprendizado de máquina que maximiza consistentemente a função de utilidade definida em seu projeto, mas reproduz vieses discriminatórios contra contribuintes de regiões com menor IDH presentes nos dados históricos de treinamento, deve ser classificado como agente irracional e constitui evidência de limitação exclusiva da IA simbólica.</p>
+    <p>- **Gabarito Cebraspe:** **ERRADO**<br />- **Fundamentação:** **🖍️ Fonte: Destaques Bizus (Leidi Meta-06 • Resolução de questões favoritas (Pegadinha/Alta Cobrança)):**</p>
     <p>---</p>
     <h2>[lulu2_marcadores_ouro_parte2_50q_q20] Inteligência Artificial (`IA`) — Nível 6/10 — Médio
 - **Tema / Subitem:** Funções de ativação em Deep Learning (ReLU vs. sigmoide) e regularização Dropout [🗺️ Lulu: TI Geral • p.51]
