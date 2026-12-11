@@ -8,7 +8,7 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v13-ab449ae9";
+const CACHE_NAME = "davi-sefaz-interior-v13-700d2a5f";
 
 const CORE_ASSETS = [
   "./",
@@ -138,9 +138,9 @@ self.addEventListener("fetch", (event) => {
       if (netRes) return netRes;
 
       return new Response(
-        "<!DOCTYPE html><html lang='pt-BR'><head><meta charset='UTF-8'><title>DAVI-SEFAZ Offline</title></head>" +
+        "<!DOCTYPE html><html lang='pt-BR'><head><meta charset='UTF-8'><title>FuturoAFE_AL 2.2 Offline</title></head>" +
           "<body style='background:#0b1120;color:#f1f5f9;font-family:sans-serif;padding:24px;text-align:center;'>" +
-          "<h2>📡 Modo Interior Offline</h2><p>Abra o aplicativo uma primeira vez com internet para gravar as 935 questões no aparelho.</p></body></html>",
+          "<h2>📡 Modo Interior Offline</h2><p>Abra o aplicativo FuturoAFE_AL 2.2 uma primeira vez com internet para gravar as questões no aparelho.</p></body></html>",
         { headers: { "Content-Type": "text/html; charset=utf-8" } }
       );
     })()

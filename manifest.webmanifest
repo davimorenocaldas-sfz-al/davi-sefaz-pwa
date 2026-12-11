@@ -1,8 +1,8 @@
 {
   "id": "./?app=sefaz-v21",
-  "name": "SEFAZ 2.1 — Neuro-CIA (935q Auto-Update)",
-  "short_name": "SEFAZ 2.1",
-  "description": "Plataforma Oficial SEFAZ/AL 2026 com Diagnóstico Neuro-CIA v2.1 + Kahneman S1/S2, Modo Interior 100% Offline e Auto-Update.",
+  "name": "FuturoAFE_AL 2.2",
+  "short_name": "FuturoAFE_AL 2.2",
+  "description": "FuturoAFE_AL 2.2 — Plataforma Oficial SEFAZ/AL 2026 com Diagnóstico Neuro-CIA + Kahneman S1/S2, Modo Interior 100% Offline e Auto-Update.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -13,19 +13,19 @@
   "categories": ["education", "productivity"],
   "icons": [
     {
-      "src": "./pwa_icon_192.png?v=21",
+      "src": "./pwa_icon_192.png?v=22",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./pwa_icon_512.png?v=21",
+      "src": "./pwa_icon_512.png?v=22",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./pwa_icon.svg?v=21",
+      "src": "./pwa_icon.svg?v=22",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
