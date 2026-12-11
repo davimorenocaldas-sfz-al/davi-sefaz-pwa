@@ -2628,6 +2628,142 @@
       color: #0f172a;
       box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
     }
+
+    /* === TEC-NAV-INTERLEAVING & FSRS-TURBO v2.2 === */
+    .btn-tec-nav {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-input);
+      color: var(--text-main);
+      font-size: 0.81rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.08s ease;
+      line-height: 1.1;
+    }
+    .btn-tec-nav:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: rgba(56, 189, 248, 0.11);
+      color: var(--primary);
+    }
+    .btn-tec-nav:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+    .btn-tec-nav:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .btn-tec-nav .tec-nav-svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      fill: none;
+    }
+    .btn-tec-nav.is-fsrs-hybrid {
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+    .btn-tec-nav.is-fsrs-hybrid:hover:not(:disabled) {
+      border-color: var(--warning);
+      background: rgba(245, 158, 11, 0.12);
+      color: var(--warning);
+    }
+    .tec-nav-key {
+      font-size: 0.69rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.16);
+      color: var(--text-muted);
+    }
+    .btn-fsrs-quick {
+      border-color: rgba(245, 158, 11, 0.48);
+      color: var(--warning);
+      font-weight: 700;
+    }
+    .btn-fsrs-quick.is-empty {
+      border-color: var(--border);
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .btn-fsrs-quick.is-active {
+      background: rgba(245, 158, 11, 0.18);
+      border-color: var(--warning);
+      color: var(--warning);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.32);
+    }
+    .fsrs-memory-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding: 9px 12px;
+      margin: 8px 0 10px 0;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-input);
+      font-size: 0.79rem;
+    }
+    .fsrs-metrics-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      color: var(--text-muted);
+    }
+    .fsrs-ret-pill {
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      border: 1px solid transparent;
+    }
+    .fsrs-ret-pill.ret-high {
+      color: #10b981;
+      background: rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.32);
+    }
+    .fsrs-ret-pill.ret-mid {
+      color: #f59e0b;
+      background: rgba(245, 158, 11, 0.12);
+      border-color: rgba(245, 158, 11, 0.34);
+    }
+    .fsrs-ret-pill.ret-low {
+      color: #ef4444;
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+    .fsrs-grade-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+    .fsrs-grade-btn {
+      padding: 3px 8px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .fsrs-grade-btn:hover {
+      border-color: var(--primary);
+      color: var(--text-main);
+    }
+    .fsrs-grade-btn.active-g1 { border-color: #ef4444; color: #ef4444; background: rgba(239, 68, 68, 0.11); font-weight: 700; }
+    .fsrs-grade-btn.active-g2 { border-color: #f59e0b; color: #f59e0b; background: rgba(245, 158, 11, 0.11); font-weight: 700; }
+    .fsrs-grade-btn.active-g3 { border-color: #10b981; color: #10b981; background: rgba(16, 185, 129, 0.11); font-weight: 700; }
+    .fsrs-grade-btn.active-g4 { border-color: #38bdf8; color: #38bdf8; background: rgba(56, 189, 248, 0.13); font-weight: 700; }
   </style>
   <!-- Carrega banco local fallback caso aberto sem servidor HTTP (workspace ou direto da pasta Google Drive/Dropbox) -->
   <script src="dados_sync/questoes_db.js"></script>
@@ -2638,7 +2774,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-11T19:09:14.903089+00:00",
+  "gerado_em": "2026-12-11T20:53:00.518935+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -145653,6 +145789,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <div class="score-strip">
           <div class="kpi-pills" id="liveScoreStrip"></div>
           <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+            <button class="btn-sm btn-fsrs-quick is-empty" id="btnQuickFsrsQueue" onclick="toggleQuickFsrsQueue()" title="Entrar/Sair em 1 toque da Fila FSRS Vencendo Hoje — ordenada por risco de esquecimento + intercalação de tópicos (Atalho: J)">🧠 Fila FSRS (0)</button>
             <button class="btn-sm hidden" id="btnFinishSimulado" style="background:var(--warning); color:#000; border:none;" onclick="finishBlindSimulado()">🏁 Finalizar Simulado e Ver Nota Líquida</button>
             <button class="btn-sm hidden" id="btnClearCumulativeFilters" style="border-color:#10b981; color:#34d399;" onclick="resetCumulativeFilters()" title="Limpar todos os filtros cumulativos ativos (mantendo o Filtro de Caderno / Status)">🧹 Limpar Filtros</button>
             <button class="btn-sm" onclick="generateFilteredPdf()" title="Gerar caderno em PDF com as questões do filtro atual">📄 Gerar PDF</button>
@@ -145916,6 +146053,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     let lockedStatusFilter = "UNSOLVED"; // Default fixo: 🆕 Não Resolvidas (só muda quando o usuário altera #fltStatus)
     let tempStatusFilterOverride = "";
     let pinnedDeepLinkQid = "";
+
+    // Estado TEC-NAV-INTERLEAVING & FSRS-TURBO v2.2
+    let sessionRecentTopics = [];        // Últimos 3 tópicos visitados (evita repetição em sequência)
+    let sessionRecentDisciplines = [];   // Últimas 2 disciplinas visitadas (quando fltDisciplina === ALL)
+    let sessionVisitedByFilterSig = {};  // { [filterSig]: { [qid]: true } } p/ Modo Híbrido em filtros já respondidos
+    let prevStateBeforeQuickFsrs = null; // Guarda filtro anterior ao alternar 🧠 Fila FSRS em 1 toque
 
     const EXAM_DATE_UTC_MS = Date.UTC(2026, 11, 20, 12, 0, 0); // 20/12/2026
 
@@ -146214,14 +146357,69 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       return "Q4 Kahneman: 🔬 S2 + 🤔 Dúvida → Risco Analítico Calculado (Monitorado por EV na aba Estatísticas)";
     }
 
-    function computeFsrsRetaFinal(prevFsrs, isHit, isBlank, conf, hyper, causaCode, luckyHit) {
-      const nowMs = Date.now();
+    // =========================================================================
+    // MOTOR FSRS-4.5 PRÁTICO (FSRS-TURBO v2.2) + NAVEGAÇÃO TEC & INTERLEAVING
+    // =========================================================================
+    function computeFsrsRetrievability(elapsedDays, stability) {
+      const t = Math.max(0, Number(elapsedDays) || 0);
+      const s = Math.max(0.15, Number(stability) || 0.6);
+      // FSRS-4.5 Power-Law Forgetting Curve: R(S, S) = 0.90
+      return Math.pow(1 + (19 / 81) * (t / s), -0.5);
+    }
+
+    function getFsrsLastReviewMs(r, fallbackNowMs) {
+      const now = Number.isFinite(fallbackNowMs) ? fallbackNowMs : Date.now();
+      if (!r) return now;
+      if (r.fsrs && Number.isFinite(Number(r.fsrs.last_review_ms)) && Number(r.fsrs.last_review_ms) > 0) {
+        return Number(r.fsrs.last_review_ms);
+      }
+      if (r.updated_at) {
+        const parsed = Date.parse(r.updated_at);
+        if (Number.isFinite(parsed) && parsed > 0) return parsed;
+      }
+      if (Array.isArray(r.historico) && r.historico.length > 0) {
+        const lastH = r.historico[r.historico.length - 1];
+        if (lastH && lastH.timestamp) {
+          const parsedH = Date.parse(lastH.timestamp);
+          if (Number.isFinite(parsedH) && parsedH > 0) return parsedH;
+        }
+      }
+      return now;
+    }
+
+    function hasHistoricoFragility(r) {
+      if (!r || !Array.isArray(r.historico) || r.historico.length === 0) return false;
+      for (const h of r.historico) {
+        if (!h) continue;
+        if (h.acertou === false || h.escolha === "BRANCO" || h.acerto_inseguro === true) return true;
+        if (String(h.confianca || "").toUpperCase() === "DUVIDA") return true;
+      }
+      return false;
+    }
+
+    function computeFsrsRetaFinal(prevFsrs, isHit, isBlank, conf, hyper, causaCode, luckyHit, opts) {
+      const options = (opts && typeof opts === "object") ? opts : {};
+      const nowMs = Number.isFinite(options.nowMs) ? options.nowMs : Date.now();
+      const elapsedMs = Number(options.elapsedMs) || 0;
+      const manualGrade = Number(options.manualGrade) || 0;
+      const isManualRecal = Boolean(options.isManualRecalibration);
       const diffDays = Math.max(1, Math.ceil((EXAM_DATE_UTC_MS - nowMs) / 86400000));
+
       let grade = 3;
-      if (!isHit || isBlank || luckyHit) {
+      if (manualGrade >= 1 && manualGrade <= 4) {
+        grade = manualGrade;
+      } else if (!isHit || isBlank || luckyHit) {
         grade = (hyper || causaCode === "C2" || causaCode === "C3" || !isHit) ? 1 : 2;
-      } else if (conf === "DUVIDA") {
+      } else if (conf === "DUVIDA" || elapsedMs > 75000) {
         grade = 2;
+      } else if (
+        prevFsrs &&
+        Number(prevFsrs.reps) >= 1 &&
+        Number(prevFsrs.lapses || 0) === 0 &&
+        elapsedMs > 0 &&
+        elapsedMs <= 25000
+      ) {
+        grade = 4;
       }
 
       let stability = (prevFsrs && prevFsrs.stability) ? Number(prevFsrs.stability) : 0;
@@ -146229,36 +146427,73 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       let reps = (prevFsrs && prevFsrs.reps) ? Number(prevFsrs.reps) : 0;
       let lapses = (prevFsrs && prevFsrs.lapses) ? Number(prevFsrs.lapses) : 0;
 
-      const initStab = { 1: 0.6, 2: 1.6, 3: 4.2, 4: 8.0 };
-      const initDiff = { 1: 7.9, 2: 6.5, 3: 4.9, 4: 3.5 };
+      const prevLastMs = (prevFsrs && Number(prevFsrs.last_review_ms) > 0) ? Number(prevFsrs.last_review_ms) : 0;
+      const prevElapsedDays = prevLastMs > 0 ? Math.max(0, (nowMs - prevLastMs) / 86400000) : 0;
+      const prevR = stability > 0 ? computeFsrsRetrievability(prevElapsedDays, stability) : 0.9;
 
-      if (reps === 0 || stability <= 0) {
-        stability = initStab[grade] || 1.0;
-        difficulty = initDiff[grade] || 6.0;
-      } else if (grade === 1) {
-        lapses += 1;
-        difficulty = Math.min(10, difficulty + (hyper ? 1.35 : 1.05));
-        stability = Math.max(0.5, stability * 0.3);
+      const initStab = { 1: 0.6, 2: 1.6, 3: 4.2, 4: 12.0 };
+      const initDiff = { 1: 7.9, 2: 6.5, 3: 4.9, 4: 3.4 };
+      let shieldedUntilExam = false;
+
+      if (isManualRecal) {
+        reps = Math.max(1, reps);
+        if (grade === 1) {
+          lapses = Math.max(1, lapses);
+          difficulty = Math.min(10, Math.max(difficulty, 6.8) + 0.6);
+          stability = 0.6;
+        } else if (grade === 2) {
+          difficulty = Math.min(10, Math.max(1, difficulty + 0.25));
+          stability = Math.max(1.3, Math.min(2.2, stability > 0 ? stability * 0.85 : 1.6));
+        } else if (grade === 3) {
+          difficulty = Math.min(10, Math.max(1, difficulty - 0.2));
+          stability = Math.max(3.6, stability > 0 ? stability * 1.25 : 4.2);
+        } else if (grade === 4) {
+          difficulty = Math.min(10, Math.max(1, difficulty - 0.65));
+          stability = Math.max(21.0, stability > 0 ? stability * 2.4 : 21.0);
+          shieldedUntilExam = true;
+        }
       } else {
-        difficulty = Math.min(10, Math.max(1, difficulty - 0.3 * (grade - 2.4)));
-        const growth = 1 + (1.75 * (11 - difficulty) * Math.pow(stability, -0.22)) * (grade === 2 ? 0.6 : 1.0);
-        stability = stability * growth;
+        if (reps === 0 || stability <= 0) {
+          stability = initStab[grade] || 1.0;
+          difficulty = initDiff[grade] || 6.0;
+          if (grade === 1) lapses = Math.max(1, lapses);
+        } else if (grade === 1) {
+          lapses += 1;
+          difficulty = Math.min(10, difficulty + (hyper ? 1.35 : 1.05));
+          stability = Math.max(0.5, stability * 0.3);
+        } else {
+          difficulty = Math.min(10, Math.max(1, difficulty - 0.3 * (grade - 2.4)));
+          const spacingBoost = 1 + 0.35 * Math.max(0, 1 - prevR);
+          const gradeFactor = grade === 2 ? 0.6 : (grade === 4 ? 1.35 : 1.0);
+          const growth = 1 + (1.75 * (11 - difficulty) * Math.pow(stability, -0.22)) * gradeFactor * spacingBoost;
+          stability = stability * growth;
+        }
+        reps += 1;
       }
 
-      reps += 1;
       let intervalDays = 1;
       if (grade === 1) {
         intervalDays = 1;
       } else if (grade === 2) {
         intervalDays = Math.min(2, Math.max(1, diffDays - 1));
+      } else if (grade === 4) {
+        const rawEasy = Math.max(3, Math.round(stability * 0.9));
+        intervalDays = nowMs < EXAM_DATE_UTC_MS ? Math.max(1, Math.min(rawEasy, diffDays - 1)) : rawEasy;
       } else {
         const rawInt = Math.max(1, Math.round(stability * 0.8));
-        const maxCap = Math.max(1, Math.min(diffDays - 1, Math.ceil(diffDays * 0.65)));
+        const maxCap = nowMs < EXAM_DATE_UTC_MS
+          ? Math.max(1, Math.min(diffDays - 1, Math.ceil(diffDays * 0.65)))
+          : 180;
         intervalDays = Math.max(1, Math.min(rawInt, maxCap));
       }
 
-      const nextMs = Math.min(EXAM_DATE_UTC_MS - 43200000, nowMs + intervalDays * 86400000);
+      const examCapMs = EXAM_DATE_UTC_MS - 43200000;
+      const targetMs = nowMs + intervalDays * 86400000;
+      const nextMs = nowMs < examCapMs ? Math.min(examCapMs, targetMs) : targetMs;
       const nextReview = new Date(Math.max(nowMs, nextMs)).toISOString().slice(0, 10);
+      const examDaysAhead = Math.max(0, (EXAM_DATE_UTC_MS - nowMs) / 86400000);
+      const examRet = computeFsrsRetrievability(examDaysAhead, stability);
+
       return {
         grade,
         stability: Number(stability.toFixed(2)),
@@ -146266,19 +146501,483 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         reps,
         lapses,
         interval_days: intervalDays,
-        next_review: nextReview
+        next_review: nextReview,
+        last_review_ms: nowMs,
+        retrievability: 1.0,
+        exam_retrievability: Number(examRet.toFixed(4)),
+        manual_grade: isManualRecal ? grade : 0,
+        shielded_until_exam: shieldedUntilExam
+      };
+    }
+
+    function isFsrsTracked(r, q) {
+      if (!r || !r.escolha) return false;
+      const norm = normalizeDiagRecord(r, q);
+      if (norm && (norm.isMiss || norm.isBlank || norm.luckyHit)) return true;
+      if (r.fsrs && (Number(r.fsrs.lapses) > 0 || Number(r.fsrs.manual_grade) > 0)) return true;
+      return hasHistoricoFragility(r);
+    }
+
+    function getFsrsLiveMetrics(r, q, refNowMs) {
+      const nowMs = Number.isFinite(refNowMs) ? refNowMs : Date.now();
+      const fsrsObj = (r && r.fsrs && typeof r.fsrs === "object") ? r.fsrs : {};
+      const norm = (r && r.escolha) ? normalizeDiagRecord(r, q) : null;
+      const fallbackStab = norm
+        ? (norm.isMiss ? 0.6 : ((norm.isBlank || norm.luckyHit) ? 1.6 : 4.2))
+        : 1.6;
+      const stability = Math.max(0.15, Number(fsrsObj.stability) || fallbackStab);
+      const difficulty = Math.min(10, Math.max(1, Number(fsrsObj.difficulty) || (norm && norm.isMiss ? 7.9 : 5.0)));
+      const reps = Math.max(1, Number(fsrsObj.reps) || (Array.isArray(r && r.historico) ? r.historico.length : 1));
+      const lapses = Math.max(0, Number(fsrsObj.lapses) || (norm && norm.isMiss ? 1 : 0));
+      const grade = Number(fsrsObj.grade) || (norm && norm.isMiss ? 1 : ((norm && (norm.isBlank || norm.luckyHit)) ? 2 : 3));
+      const lastReviewMs = getFsrsLastReviewMs(r, nowMs);
+      const elapsedDays = Math.max(0, (nowMs - lastReviewMs) / 86400000);
+      const retrievability = computeFsrsRetrievability(elapsedDays, stability);
+      const daysFromLastToExam = Math.max(elapsedDays, (EXAM_DATE_UTC_MS - lastReviewMs) / 86400000);
+      const examRetrievability = computeFsrsRetrievability(daysFromLastToExam, stability);
+      const shielded = Boolean(fsrsObj.shielded_until_exam);
+      const nextReview = (r && r.fsrs_next_review) || fsrsObj.next_review || "";
+      return {
+        grade,
+        manualGrade: Number(fsrsObj.manual_grade) || 0,
+        stability,
+        difficulty,
+        reps,
+        lapses,
+        elapsedDays,
+        retrievability,
+        examRetrievability,
+        shielded,
+        nextReview
       };
     }
 
     function isFsrsDueToday(r, q) {
       if (!r || !r.escolha) return false;
-      const norm = normalizeDiagRecord(r, q);
-      if (!norm) return false;
-      const needsReview = norm.isMiss || norm.isBlank || norm.luckyHit;
-      if (!needsReview) return false;
-      if (!r.fsrs_next_review) return true;
       const todayIso = getLocalDateKey(new Date());
-      return String(r.fsrs_next_review) <= todayIso;
+      if (r.fsrs && r.fsrs.shielded_until_exam && todayIso <= "2026-12-20") return false;
+      if (!isFsrsTracked(r, q)) return false;
+      if (!r.fsrs_next_review) return true;
+      if (String(r.fsrs_next_review) <= todayIso) return true;
+      const m = getFsrsLiveMetrics(r, q);
+      return m.elapsedDays >= 0.35 && m.retrievability < 0.88;
+    }
+
+    function isP2HighRoiDiscipline(discText) {
+      const s = String(discText || "").toUpperCase();
+      return /AUDITORIA|REFORMA|DADOS|FINAN|LEGISLA|LTE|INTELIG|SISTEMAS|INFRA|SEGURAN|TI\b|P2\b/.test(s);
+    }
+
+    function computeFsrsUrgencyScore(q, r, refNowMs) {
+      const nowMs = Number.isFinite(refNowMs) ? refNowMs : Date.now();
+      const p2Boost = isP2HighRoiDiscipline(q && q.bloco_disciplina) ? 0.18 : 0;
+      const probBoost = (q && (q.probabilidade || "MUITO_PROVAVEL") === "MUITO_PROVAVEL") ? 0.08 : 0;
+      if (!r || !r.escolha) {
+        return 1.0 + p2Boost + probBoost;
+      }
+      const m = getFsrsLiveMetrics(r, q, nowMs);
+      if (m.shielded) return 0.05 + p2Boost * 0.2;
+      const norm = normalizeDiagRecord(r, q);
+      const dueFlag = isFsrsDueToday(r, q) ? 0.45 : 0;
+      const hyperFlag = (norm && norm.isMiss && norm.hyper) ? 0.38 : 0;
+      const missFlag = (norm && norm.isMiss) ? 0.28 : ((norm && (norm.isBlank || norm.luckyHit)) ? 0.16 : 0);
+      return (
+        2.4 * (1 - m.retrievability) +
+        0.9 * (1 - m.examRetrievability) +
+        dueFlag +
+        hyperFlag +
+        missFlag +
+        0.12 * Math.min(5, m.lapses) +
+        0.04 * m.difficulty +
+        p2Boost +
+        probBoost
+      );
+    }
+
+    function getQuestionTopicKey(q) {
+      if (!q) return "";
+      const raw = String(getQuestionTopicosEdital(q) || q.tema_subitem || "").trim();
+      return raw.split(";")[0].trim().toLowerCase();
+    }
+
+    function getQuestionBaseTextKey(q) {
+      if (!q || !q.texto_base) return "";
+      return String(q.texto_base).trim().slice(0, 120);
+    }
+
+    function getCurrentFilterSessionSig() {
+      const bat = (document.getElementById("fltBateria") || {}).value || "ALL";
+      const disc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+      const topEd = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
+      const niv = (document.getElementById("fltNivel") || {}).value || "ALL";
+      const prob = (document.getElementById("fltProb") || {}).value || "ALL";
+      const mod = (document.getElementById("fltModelo") || {}).value || "ALL";
+      const fonte = (document.getElementById("fltFonteOrigem") || {}).value || "ALL";
+      const marc = (document.getElementById("fltMarcadorLulu") || {}).value || "ALL";
+      const st = tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
+      const diag = (document.getElementById("fltDiagCausa") || {}).value || "ALL";
+      return [bat, disc, topEd, niv, prob, mod, fonte, marc, st, diag].join("|");
+    }
+
+    function recordSessionNavigationVisit(q) {
+      if (!q) return;
+      const tKey = getQuestionTopicKey(q);
+      const dKey = String(q.bloco_disciplina || "").trim().toLowerCase();
+      if (tKey) {
+        sessionRecentTopics = [tKey, ...sessionRecentTopics.filter(x => x !== tKey)].slice(0, 3);
+      }
+      if (dKey) {
+        sessionRecentDisciplines = [dKey, ...sessionRecentDisciplines.filter(x => x !== dKey)].slice(0, 2);
+      }
+      const sig = getCurrentFilterSessionSig();
+      if (!sessionVisitedByFilterSig[sig]) sessionVisitedByFilterSig[sig] = {};
+      sessionVisitedByFilterSig[sig][q.id_unico] = true;
+    }
+
+    function orderFsrsQueueInterleaved(list) {
+      if (!Array.isArray(list) || list.length <= 2) return list;
+      const nowMs = Date.now();
+      const pool = list.map(q => ({
+        q,
+        score: computeFsrsUrgencyScore(q, progress.respostas[q.id_unico], nowMs),
+        tKey: getQuestionTopicKey(q),
+        dKey: String(q.bloco_disciplina || "").trim().toLowerCase()
+      })).sort((a, b) => b.score - a.score);
+
+      const out = [];
+      while (pool.length > 0) {
+        const last = out.length > 0 ? out[out.length - 1] : null;
+        let pickIdx = 0;
+        if (last) {
+          // Busca entre os candidatos mais urgentes (janela top-8) um tópico/disciplina diferente
+          const windowLen = Math.min(pool.length, 8);
+          let bestDiffBoth = -1;
+          let bestDiffTopic = -1;
+          for (let i = 0; i < windowLen; i++) {
+            const cand = pool[i];
+            if (cand.tKey !== last.tKey && cand.dKey !== last.dKey) {
+              bestDiffBoth = i;
+              break;
+            }
+            if (bestDiffTopic < 0 && cand.tKey !== last.tKey) {
+              bestDiffTopic = i;
+            }
+          }
+          if (bestDiffBoth >= 0) pickIdx = bestDiffBoth;
+          else if (bestDiffTopic >= 0) pickIdx = bestDiffTopic;
+        }
+        out.push(pool.splice(pickIdx, 1)[0]);
+      }
+      return out.map(item => item.q);
+    }
+
+    function countTotalFsrsDueToday() {
+      if (!db || !Array.isArray(db.questoes)) return 0;
+      let cnt = 0;
+      for (const q of db.questoes) {
+        const r = progress.respostas[q.id_unico];
+        if (r && r.escolha && isFsrsDueToday(r, q)) cnt++;
+      }
+      return cnt;
+    }
+
+    function updateQuickFsrsButtonUI() {
+      const btn = document.getElementById("btnQuickFsrsQueue");
+      if (!btn) return;
+      const dueCount = countTotalFsrsDueToday();
+      const diagEl = document.getElementById("fltDiagCausa");
+      const isActive = Boolean(diagEl && diagEl.value === "FSRS_DUE");
+      btn.classList.toggle("is-active", isActive);
+      btn.classList.toggle("is-empty", dueCount === 0 && !isActive);
+      btn.innerHTML = isActive
+        ? `🧠 Sair da Fila FSRS (${dueCount})`
+        : `🧠 Fila FSRS (${dueCount})`;
+    }
+
+    function toggleQuickFsrsQueue() {
+      const diagEl = document.getElementById("fltDiagCausa");
+      const selSt = document.getElementById("fltStatus");
+      if (!diagEl) return;
+      if (diagEl.value === "FSRS_DUE") {
+        const restoreSt = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.status) || "UNSOLVED";
+        const restoreDiag = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.diag && prevStateBeforeQuickFsrs.diag !== "FSRS_DUE")
+          ? prevStateBeforeQuickFsrs.diag
+          : "ALL";
+        prevStateBeforeQuickFsrs = null;
+        lockedStatusFilter = restoreSt;
+        if (selSt) selSt.value = restoreSt;
+        diagEl.value = restoreDiag;
+        applyFilters();
+        switchTab("resolver");
+        if (typeof showNbmToast === "function") {
+          showNbmToast("↩️ Retornou ao caderno de estudo.");
+        }
+        return;
+      }
+      prevStateBeforeQuickFsrs = {
+        status: lockedStatusFilter || (selSt ? selSt.value : "UNSOLVED"),
+        diag: diagEl.value || "ALL"
+      };
+      jumpToNeuroFilter("FSRS_DUE", "ALL");
+      if (typeof showNbmToast === "function") {
+        showNbmToast(`🧠 Fila FSRS ativada (${filteredQuestions.length} itens ordenados por risco de esquecimento + Interleaving)!`);
+      }
+    }
+
+    function getTecNavPoolInfo() {
+      const total = Array.isArray(filteredQuestions) ? filteredQuestions.length : 0;
+      if (total === 0) {
+        return { mode: "EMPTY", candidates: [], remainingCount: 0, cycleReset: false };
+      }
+      const unsolvedOther = [];
+      let currentIsUnsolved = false;
+      for (let i = 0; i < total; i++) {
+        const q = filteredQuestions[i];
+        const r = progress.respostas[q.id_unico];
+        const hasAns = Boolean(r && r.escolha);
+        if (!hasAns) {
+          if (i === currentIndex) currentIsUnsolved = true;
+          else unsolvedOther.push(i);
+        }
+      }
+      const totalUnsolved = unsolvedOther.length + (currentIsUnsolved ? 1 : 0);
+      if (totalUnsolved > 0) {
+        return {
+          mode: "UNSOLVED",
+          candidates: unsolvedOther,
+          remainingCount: totalUnsolved,
+          cycleReset: false
+        };
+      }
+
+      // Modo Híbrido FSRS (100% das questões do filtro atual já possuem resposta salva)
+      const sig = getCurrentFilterSessionSig();
+      if (!sessionVisitedByFilterSig[sig]) sessionVisitedByFilterSig[sig] = {};
+      const visitedMap = sessionVisitedByFilterSig[sig];
+      const curQ = filteredQuestions[currentIndex];
+      if (curQ) visitedMap[curQ.id_unico] = true;
+
+      let unvisited = [];
+      for (let i = 0; i < total; i++) {
+        if (i === currentIndex) continue;
+        const q = filteredQuestions[i];
+        if (!visitedMap[q.id_unico]) unvisited.push(i);
+      }
+      let cycleReset = false;
+      if (unvisited.length === 0 && total > 1) {
+        sessionVisitedByFilterSig[sig] = curQ ? { [curQ.id_unico]: true } : {};
+        cycleReset = true;
+        for (let i = 0; i < total; i++) {
+          if (i !== currentIndex) unvisited.push(i);
+        }
+      }
+      return {
+        mode: "FSRS_HYBRID",
+        candidates: unvisited,
+        remainingCount: unvisited.length,
+        cycleReset
+      };
+    }
+
+    function goToNextUnsolved() {
+      if (!Array.isArray(filteredQuestions) || filteredQuestions.length === 0) return;
+      const info = getTecNavPoolInfo();
+      if (info.candidates.length === 0) {
+        if (typeof showNbmToast === "function") {
+          showNbmToast(
+            info.mode === "UNSOLVED"
+              ? "🎯 Esta já é a última questão não resolvida deste filtro!"
+              : "📋 Há apenas 1 questão listada neste filtro."
+          );
+        }
+        return;
+      }
+
+      if (info.mode === "UNSOLVED") {
+        const n = filteredQuestions.length;
+        for (let step = 1; step < n; step++) {
+          const idx = (currentIndex + step) % n;
+          const q = filteredQuestions[idx];
+          const r = progress.respostas[q.id_unico];
+          if (!r || !r.escolha) {
+            goToQuestion(idx);
+            return;
+          }
+        }
+        return;
+      }
+
+      // Modo Híbrido FSRS: prioriza a questão ainda não revisitada na sessão com maior urgência FSRS
+      if (info.cycleReset && typeof showNbmToast === "function") {
+        showNbmToast("🔄 Ciclo da sessão concluído! Reiniciando fila por prioridade FSRS...");
+      }
+      const nowMs = Date.now();
+      const curQ = filteredQuestions[currentIndex];
+      const curTopic = getQuestionTopicKey(curQ);
+      let bestIdx = info.candidates[0];
+      let bestScore = -Infinity;
+      for (const idx of info.candidates) {
+        const candQ = filteredQuestions[idx];
+        const candR = progress.respostas[candQ.id_unico];
+        const antiClumpBonus = getQuestionTopicKey(candQ) !== curTopic ? 0.18 : 0;
+        const sc = computeFsrsUrgencyScore(candQ, candR, nowMs) + antiClumpBonus;
+        if (sc > bestScore) {
+          bestScore = sc;
+          bestIdx = idx;
+        }
+      }
+      goToQuestion(bestIdx);
+    }
+
+    function goToRandomUnsolved() {
+      if (!Array.isArray(filteredQuestions) || filteredQuestions.length === 0) return;
+      const info = getTecNavPoolInfo();
+      if (info.candidates.length === 0) {
+        if (typeof showNbmToast === "function") {
+          showNbmToast(
+            info.mode === "UNSOLVED"
+              ? "🎯 Esta já é a última questão não resolvida deste filtro!"
+              : "📋 Há apenas 1 questão listada neste filtro."
+          );
+        }
+        return;
+      }
+      if (info.mode === "FSRS_HYBRID" && info.cycleReset && typeof showNbmToast === "function") {
+        showNbmToast("🔄 Ciclo da sessão concluído! Reiniciando sorteio FSRS intercalado...");
+      }
+
+      const curQ = filteredQuestions[currentIndex];
+      const curTopic = getQuestionTopicKey(curQ);
+      const curDisc = String((curQ && curQ.bloco_disciplina) || "").trim().toLowerCase();
+      const curBase = getQuestionBaseTextKey(curQ);
+      const discSelectVal = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+
+      const tier1 = []; // != disciplina && != tópico && fora dos últimos 3 tópicos && != texto_base
+      const tier2 = []; // != tópico && fora dos últimos 3 tópicos && != texto_base
+      const tier3 = []; // != tópico imediato
+      const tier4 = info.candidates;
+
+      for (const idx of info.candidates) {
+        const q = filteredQuestions[idx];
+        const tKey = getQuestionTopicKey(q);
+        const dKey = String(q.bloco_disciplina || "").trim().toLowerCase();
+        const bKey = getQuestionBaseTextKey(q);
+        const diffTopic = !curTopic || tKey !== curTopic;
+        const diffRecent = !tKey || !sessionRecentTopics.includes(tKey);
+        const diffBase = !curBase || !bKey || bKey !== curBase;
+        const diffDisc = !curDisc || dKey !== curDisc;
+
+        if (diffTopic) {
+          tier3.push(idx);
+          if (diffRecent && diffBase) {
+            tier2.push(idx);
+            if (discSelectVal === "ALL" && diffDisc) {
+              tier1.push(idx);
+            }
+          }
+        }
+      }
+
+      const chosenPool = tier1.length > 0
+        ? tier1
+        : (tier2.length > 0 ? tier2 : (tier3.length > 0 ? tier3 : tier4));
+
+      let pickedIdx = chosenPool[0];
+      if (info.mode === "FSRS_HYBRID") {
+        // Roleta ponderada pelo índice FSRS para acelerar consolidação das memórias mais frágeis
+        const nowMs = Date.now();
+        const weights = chosenPool.map(idx => {
+          const cq = filteredQuestions[idx];
+          const cr = progress.respostas[cq.id_unico];
+          return Math.max(0.15, 0.45 + computeFsrsUrgencyScore(cq, cr, nowMs));
+        });
+        const totalW = weights.reduce((acc, w) => acc + w, 0);
+        let draw = Math.random() * totalW;
+        pickedIdx = chosenPool[chosenPool.length - 1];
+        for (let i = 0; i < chosenPool.length; i++) {
+          draw -= weights[i];
+          if (draw <= 0) {
+            pickedIdx = chosenPool[i];
+            break;
+          }
+        }
+      } else {
+        pickedIdx = chosenPool[Math.floor(Math.random() * chosenPool.length)];
+      }
+      goToQuestion(pickedIdx);
+    }
+
+    async function rateFsrsManual(qid, manualGrade) {
+      const rec = progress.respostas[qid];
+      if (!rec || !rec.escolha) return;
+      const g = Number(manualGrade);
+      if (!(g >= 1 && g <= 4)) return;
+      const q = (db && Array.isArray(db.questoes)) ? db.questoes.find(item => item.id_unico === qid) : null;
+      const norm = q ? normalizeDiagRecord(rec, q) : null;
+      const isHit = Boolean(norm && norm.isHit);
+      const isBlank = Boolean(norm && norm.isBlank);
+      const fsrs = computeFsrsRetaFinal(
+        rec.fsrs,
+        isHit,
+        isBlank,
+        rec.confianca || "CERTEZA",
+        Boolean(rec.hipercorrecao),
+        rec.causa_codigo || "",
+        Boolean(rec.acerto_inseguro),
+        { manualGrade: g, isManualRecalibration: true }
+      );
+      rec.fsrs = fsrs;
+      rec.fsrs_next_review = fsrs.next_review;
+      rec.updated_at = new Date().toISOString();
+
+      updateCumulativeFilterCounts();
+      updateQuickFsrsButtonUI();
+      renderCurrentQuestion();
+      await pushSyncToServer();
+
+      if (typeof showNbmToast === "function") {
+        const labels = {
+          1: `🔴 Agendada no FSRS p/ revisão prioritária em 1 dia (${fsrs.next_review})!`,
+          2: `🟠 Agendada no FSRS p/ revisão curta (${fsrs.interval_days}d → ${fsrs.next_review})!`,
+          3: `🟢 Curva FSRS consolidada (S = ${fsrs.stability}d → ${fsrs.next_review})!`,
+          4: `🛡️ Questão blindada no FSRS até a prova (20/12/2026)!`
+        };
+        showNbmToast(labels[g] || "🧠 Curva FSRS atualizada!");
+      }
+    }
+
+    function renderFsrsMemoryBarHtml(q, r) {
+      if (!r || !r.escolha) return "";
+      if (modoOperacao === "simulado" && !blindSimuladoRevealed) return "";
+      const m = getFsrsLiveMetrics(r, q);
+      const retPct = Math.round(m.retrievability * 100);
+      const examPct = Math.round(m.examRetrievability * 100);
+      const retCls = examPct >= 88 ? "ret-high" : (examPct >= 72 ? "ret-mid" : "ret-low");
+      const activeG = m.manualGrade || m.grade;
+      const nextLabel = m.shielded
+        ? "🛡️ Blindada p/ 20/12"
+        : (m.nextReview ? `📅 Próx: ${m.nextReview}` : "📅 Hoje");
+
+      return `
+        <div class="fsrs-memory-bar" data-qid="${q.id_unico}">
+          <div class="fsrs-metrics-group">
+            <strong style="color:var(--text-main);">🧠 Motor FSRS:</strong>
+            <span class="fsrs-ret-pill ${retCls}" title="Probabilidade estimada pela curva FSRS-4.5 de recordar este item hoje e no dia da prova (20/12/2026)">
+              Hoje: ${retPct}% • Prova 20/12: ${examPct}%
+            </span>
+            <span title="Estabilidade da memória (S em dias) • Dificuldade intrínseca (D de 1 a 10) • Lapsos acumulados">
+              S=${m.stability.toFixed(1)}d • D=${m.difficulty.toFixed(1)} ${m.lapses > 0 ? `• Lapsos=${m.lapses}` : ""}
+            </span>
+            <span style="font-weight:600; color:var(--text-main);">${nextLabel}</span>
+          </div>
+          <div class="fsrs-grade-actions" role="group" aria-label="Recalibração rápida FSRS">
+            <button type="button" class="fsrs-grade-btn ${activeG === 1 && !m.shielded ? "active-g1" : ""}" onclick="rateFsrsManual('${q.id_unico}', 1)" title="Forçar retorno em 1 dia na Fila FSRS (mesmo se acertou, mas quer fixar o detalhe)">🔴 Rever 1d</button>
+            <button type="button" class="fsrs-grade-btn ${activeG === 2 && !m.shielded ? "active-g2" : ""}" onclick="rateFsrsManual('${q.id_unico}', 2)" title="Agendar revisão curta de consolidação (1 a 2 dias)">🟠 Curto</button>
+            <button type="button" class="fsrs-grade-btn ${activeG === 3 && !m.shielded ? "active-g3" : ""}" onclick="rateFsrsManual('${q.id_unico}', 3)" title="Manter progressão normal da curva FSRS">🟢 Bom</button>
+            <button type="button" class="fsrs-grade-btn ${m.shielded || activeG === 4 ? "active-g4" : ""}" onclick="rateFsrsManual('${q.id_unico}', 4)" title="Domínio total: blindar e retirar da fila FSRS até a prova de 20/12/2026">🛡️ Blindar 20/12</button>
+          </div>
+        </div>
+      `;
     }
 
     const FACTORY_GAS_URL = "";
@@ -149200,6 +149899,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         return true;
       });
 
+      if (diagFlt === "FSRS_DUE" && filteredQuestions.length > 1) {
+        filteredQuestions = orderFsrsQueueInterleaved(filteredQuestions);
+      }
+
       currentIndex = 0;
       loadQuestionStateForCurrent();
       renderAllResolver();
@@ -149215,6 +149918,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         return;
       }
       const q = filteredQuestions[currentIndex];
+      recordSessionNavigationVisit(q);
       if (openNivelCalibratorQid && openNivelCalibratorQid !== q.id_unico) {
         openNivelCalibratorQid = "";
       }
@@ -149256,6 +149960,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function renderAllResolver() {
       updateCumulativeFilterCounts();
+      updateQuickFsrsButtonUI();
       renderLiveScoreStrip();
       renderQuestionMap();
       renderCascadeAlertBanner();
@@ -150389,7 +151094,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               </div>
               <div style="display:flex; align-items:center; gap:6px;">
                 ${isNivelOverridden ? `<button type="button" class="nivel-restore-btn" onclick="restoreSystemQuestionNivel('${q.id_unico}')" title="Desfazer ajuste manual e restaurar Nível ${sysNivelNum}/10 do sistema">↺ Restaurar sistema</button>` : ""}
-                <button type="button" class="nivel-restore-btn" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Fechar barra de nível (Atalho: N)">✕</button>
+                <button type="button" class="nivel-restore-btn" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Fechar barra de nível (Atalho: V ou Shift+N)">✕</button>
               </div>
             </div>
             <div class="nivel-scale-row">
@@ -150532,7 +151237,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               </span>
             </div>
             <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap;">
-              <button type="button" class="btn-sm btn-nbm-primary" onclick="openInNotebookLM('${q.id_unico}')" title="Copia prompt telemetrizado e abre o caderno exato da disciplina no NotebookLM Plus (Atalho: L)">🧠 Abrir no NotebookLM (L)</button>
+              <button type="button" class="btn-sm btn-nbm-primary" onclick="openInNotebookLM('${q.id_unico}')" title="Copia prompt telemetrizado e abre o caderno exato da disciplina no NotebookLM Plus (Atalho: M ou Shift+L)">🧠 Abrir no NotebookLM (M)</button>
               <button type="button" class="btn-sm" onclick="copyNotebookLmPromptOnly('${q.id_unico}')" title="Apenas copiar o prompt cirúrgico desta questão">📋 Só Prompt</button>
             </div>
           </div>
@@ -150546,6 +151251,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </div>
 
             ${diagHtml}
+            ${renderFsrsMemoryBarHtml(q, r)}
             ${nbmBridgeHtml}
             ${renderNeuroVizBlock(q, "gabarito")}
             ${renderSpeedLearningAnchorsBar(q)}
@@ -150569,6 +151275,19 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         `;
       }
 
+      const tecNavInfo = getTecNavPoolInfo();
+      const isFsrsHybridNav = tecNavInfo.mode === "FSRS_HYBRID";
+      const tecNavDisabled = tecNavInfo.candidates.length === 0 ? "disabled" : "";
+      const randomBtnTitle = isFsrsHybridNav
+        ? "Questão aleatória pendente na sessão — Interleaving anti-mesmo-tópico ponderado pelo FSRS (Tecla L)"
+        : "Questão aleatória não resolvida — Interleaving anti-mesmo-tópico (Tecla L)";
+      const nextUnsolvedBtnTitle = isFsrsHybridNav
+        ? "Próxima questão mais urgente no FSRS ainda não revisitada nesta sessão (Tecla N)"
+        : "Próxima não resolvida (Tecla N)";
+      const nextUnsolvedBtnLabel = isFsrsHybridNav ? "Próx. FSRS" : "Próx. Ñ Resolv.";
+      const randomSvgIcon = `<svg class="tec-nav-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>`;
+      const nextUnsolvedSvgIcon = `<svg class="tec-nav-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" y1="12" x2="11" y2="12"></line><polyline points="8 8 12 12 8 16"></polyline><rect x="14" y="7" width="7" height="10" rx="1.5"></rect></svg>`;
+
       container.innerHTML = `
         <div class="question-card">
           <div class="q-header">
@@ -150576,7 +151295,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <span class="tag">#${String(q.numero).padStart(2, "0")} (${q.id_unico})</span>
               <span class="tag disc">${q.bloco_disciplina}</span>
               <span class="tag">${q.tema_subitem}</span>
-              <span class="tag ${nivelTagClass} nivel-clickable ${isNivelOverridden ? "nivel-davi-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Clique para recalibrar o nível desta questão (Atalho: N)">${headerNivelBadgeText}</span>
+              <span class="tag ${nivelTagClass} nivel-clickable ${isNivelOverridden ? "nivel-davi-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Clique para recalibrar o nível desta questão (Atalho: V ou Shift+N)">${headerNivelBadgeText}</span>
               <span class="tag ${probTagClass}">${probBadgeText}</span>
               <span class="tag model-badge" title="Modelo de IA que elaborou este item">🤖 ${getQuestionModelo(q)}</span>
               <span class="tag fonte-badge" title="Fonte de origem da questão">${escapeHtmlViz(getQuestionFonteBadge(q))}</span>
@@ -150584,7 +151303,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </div>
 
             <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
-              <button class="btn-sm btn-nivel-trigger ${isCalibratorOpen ? "open" : ""} ${isNivelOverridden ? "has-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Recalibrar nível de dificuldade Cebraspe (Atalho: N)">
+              <button class="btn-sm btn-nivel-trigger ${isCalibratorOpen ? "open" : ""} ${isNivelOverridden ? "has-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Recalibrar nível de dificuldade Cebraspe (Atalho: V ou Shift+N)">
                 ${isNivelOverridden ? `⚖️ Nível (${daviNivelOv}/10)` : "⚖️ Nível"}
               </button>
               <button class="btn-sm" onclick="toggleTapStrikeMode()" style="${tapStrikeMode ? "border-color:var(--danger); color:var(--danger);" : ""}" title="No celular Poco X6 Pro: ative para riscar qualquer trecho apenas tocando nele!">
@@ -150628,12 +151347,22 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
           <div class="action-row">
             <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
-              <button class="btn-sm" onclick="goToQuestion(${currentIndex - 1})" ${currentIndex === 0 ? "disabled" : ""}>← Anterior</button>
+              <button class="btn-sm" onclick="goToQuestion(${currentIndex - 1})" ${currentIndex === 0 ? "disabled" : ""} title="Questão anterior (Seta ←)">← Anterior</button>
+              <button class="btn-sm" onclick="goToQuestion(${currentIndex + 1})" ${currentIndex >= filteredQuestions.length - 1 ? "disabled" : ""} title="Próxima questão na lista (Seta →)">Próxima →</button>
+              <button type="button" id="btnRandomUnsolved" class="btn-tec-nav ${isFsrsHybridNav ? "is-fsrs-hybrid" : ""}" onclick="goToRandomUnsolved()" ${tecNavDisabled} title="${randomBtnTitle}" aria-label="${randomBtnTitle}">
+                ${randomSvgIcon}
+                <span>Aleatória</span>
+                <span class="tec-nav-key">L</span>
+              </button>
+              <button type="button" id="btnNextUnsolved" class="btn-tec-nav ${isFsrsHybridNav ? "is-fsrs-hybrid" : ""}" onclick="goToNextUnsolved()" ${tecNavDisabled} title="${nextUnsolvedBtnTitle}" aria-label="${nextUnsolvedBtnTitle}">
+                ${nextUnsolvedSvgIcon}
+                <span>${nextUnsolvedBtnLabel}</span>
+                <span class="tec-nav-key">N</span>
+              </button>
               <button class="btn-sm doubt-toggle ${draftDoubt ? "active" : ""}" onclick="toggleDraftDoubt()" title="Ative ANTES de confirmar se estiver marcando com dúvida/eliminação parcial para calibrar seu EV no Cebraspe (Atalho: D)">
                 ${draftDoubt ? "🤔 Marquei c/ Dúvida: SIM" : "🎯 Certeza (D = Dúvida)"}
               </button>
               <button class="btn-primary" onclick="confirmAnswer()">✔ Confirmar Resposta (Enter)</button>
-              <button class="btn-sm" onclick="goToQuestion(${currentIndex + 1})" ${currentIndex >= filteredQuestions.length - 1 ? "disabled" : ""}>Próxima →</button>
               ${modoOperacao === "treino" ? `<button class="btn-sm" onclick="toggleGabaritoManual()">👁️ Ver/Ocultar Comentário (G)</button>` : ""}
             </div>
 
@@ -150642,8 +151371,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <span class="kbd-hint">E = Errado</span>
               <span class="kbd-hint">B = Branco</span>
               <span class="kbd-hint">D = Dúvida</span>
-              <span class="kbd-hint"><kbd>N</kbd> Nível</span>
-              <span class="kbd-hint"><kbd>L</kbd> NotebookLM</span>
+              <span class="kbd-hint"><kbd>N</kbd> Próx. Ñ Resolv.</span>
+              <span class="kbd-hint"><kbd>L</kbd> Aleatória</span>
+              <span class="kbd-hint"><kbd>J</kbd> Fila FSRS</span>
+              <span class="kbd-hint"><kbd>V</kbd> Nível</span>
+              <span class="kbd-hint"><kbd>M</kbd> NotebookLM</span>
               <span class="kbd-hint">Enter = Confirmar</span>
               <span class="kbd-hint">←/→ = Navegar</span>
             </div>
@@ -150759,7 +151491,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const inferredSys = isMiss ? inferKahnemanSystem("", elapsedMs) : "";
       const initialHyper = isMiss ? (conf === "CERTEZA") : false;
       const initialLucky = isHit ? (conf === "DUVIDA") : false;
-      const fsrs = computeFsrsRetaFinal(prev.fsrs, isHit, isBlank, conf, initialHyper, "", initialLucky);
+      const fsrs = computeFsrsRetaFinal(prev.fsrs, isHit, isBlank, conf, initialHyper, "", initialLucky, { elapsedMs });
 
       const histEntry = {
         timestamp: now,
@@ -151819,11 +152551,40 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         else if (key === "E" && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); selectOption("ERRADO"); }
         else if (key === "B" && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); selectOption("BRANCO"); }
         else if (key === "D" && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); toggleDraftDoubt(); }
-        else if (key === "N" && !e.ctrlKey && !e.metaKey && !e.altKey && filteredQuestions[currentIndex]) {
+        else if (key === "N" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          if (e.shiftKey) {
+            if (filteredQuestions[currentIndex]) {
+              e.preventDefault();
+              toggleNivelCalibrator(filteredQuestions[currentIndex].id_unico);
+            }
+          } else {
+            e.preventDefault();
+            goToNextUnsolved();
+          }
+        }
+        else if (key === "V" && !e.ctrlKey && !e.metaKey && !e.altKey && filteredQuestions[currentIndex]) {
           e.preventDefault();
           toggleNivelCalibrator(filteredQuestions[currentIndex].id_unico);
         }
-        else if (key === "L" && !e.ctrlKey && !e.metaKey && !e.altKey && filteredQuestions[currentIndex]) {
+        else if (key === "L" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          if (e.shiftKey) {
+            if (filteredQuestions[currentIndex]) {
+              const curQ = filteredQuestions[currentIndex];
+              const qCont = document.getElementById("questionContainer");
+              const hasPanel = !!(qCont && qCont.querySelector(".gabarito-panel"));
+              const hasAns = !!(progress.respostas[curQ.id_unico] && progress.respostas[curQ.id_unico].escolha);
+              const isGabVisible = hasPanel || (showCommentary && hasAns) || (modoOperacao === "simulado" && typeof blindSimuladoRevealed !== "undefined" && blindSimuladoRevealed && hasAns);
+              if (isGabVisible) {
+                e.preventDefault();
+                openInNotebookLM(curQ.id_unico);
+              }
+            }
+          } else {
+            e.preventDefault();
+            goToRandomUnsolved();
+          }
+        }
+        else if (key === "M" && !e.ctrlKey && !e.metaKey && !e.altKey && filteredQuestions[currentIndex]) {
           const curQ = filteredQuestions[currentIndex];
           const qCont = document.getElementById("questionContainer");
           const hasPanel = !!(qCont && qCont.querySelector(".gabarito-panel"));
@@ -151833,6 +152594,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             e.preventDefault();
             openInNotebookLM(curQ.id_unico);
           }
+        }
+        else if (key === "J" && !e.ctrlKey && !e.metaKey && !e.altKey && !e.shiftKey) {
+          e.preventDefault();
+          toggleQuickFsrsQueue();
         }
         else if (e.key === "Enter") { e.preventDefault(); confirmAnswer(); }
         else if (e.key === "ArrowRight") { e.preventDefault(); goToQuestion(currentIndex + 1); }
