@@ -257,6 +257,12 @@
       font-size: 0.86rem;
     }
 
+    .form-control.filter-active {
+      border-color: #10b981;
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.35);
+      font-weight: 600;
+    }
+
     /* Quick Score & Mode Strip */
     .score-strip {
       display: flex;
@@ -2501,7 +2507,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-11T18:26:21.974865+00:00",
+  "gerado_em": "2026-12-11T18:41:58.151787+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -129762,6 +129768,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           <div class="kpi-pills" id="liveScoreStrip"></div>
           <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
             <button class="btn-sm hidden" id="btnFinishSimulado" style="background:var(--warning); color:#000; border:none;" onclick="finishBlindSimulado()">🏁 Finalizar Simulado e Ver Nota Líquida</button>
+            <button class="btn-sm hidden" id="btnClearCumulativeFilters" style="border-color:#10b981; color:#34d399;" onclick="resetCumulativeFilters()" title="Limpar todos os filtros cumulativos ativos (mantendo o Filtro de Caderno / Status)">🧹 Limpar Filtros</button>
             <button class="btn-sm" onclick="generateFilteredPdf()" title="Gerar caderno em PDF com as questões do filtro atual">📄 Gerar PDF</button>
             <button class="btn-sm" onclick="resetCurrentFilterProgress()" title="Limpar respostas das questões filtradas para refazer do zero">♻️ Refazer Filtradas</button>
           </div>
@@ -132228,6 +132235,396 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         : "Motores 1–7 (Pré-Marcador)";
     }
 
+    const NIVEL_OPTION_BASE_LABELS = {
+      "RANGE_1_4": "🟢 Faixa 1 a 4/10 — Base & Velocidade",
+      "RANGE_1_2": "Nível 1 a 2/10 — Extremamente / Muito Fácil",
+      "RANGE_3_4": "Nível 3 a 4/10 — Fácil / Quase Fácil",
+      "RANGE_5_6": "Nível 5 a 6/10 — Fácil-Médio / Médio",
+      "RANGE_7_8": "Nível 7 a 8/10 — Médio-Difícil / Difícil",
+      "RANGE_9_10": "Nível 9 a 10/10 — Muito / Extremamente Difícil",
+      "1": "Exato: 1/10 — Extremamente Fácil",
+      "2": "Exato: 2/10 — Muito Fácil",
+      "3": "Exato: 3/10 — Fácil",
+      "4": "Exato: 4/10 — Quase Fácil",
+      "5": "Exato: 5/10 — Fácil-Médio",
+      "6": "Exato: 6/10 — Médio",
+      "7": "Exato: 7/10 — Médio-Difícil",
+      "8": "Exato: 8/10 — Difícil",
+      "9": "Exato: 9/10 — Muito Difícil",
+      "10": "Exato: 10/10 — Extremamente Difícil"
+    };
+
+    function matchesNivelFilter(nNum, niv) {
+      if (!niv || niv === "ALL") return true;
+      if (niv === "RANGE_1_4") return nNum >= 1 && nNum <= 4;
+      if (niv === "RANGE_1_2") return nNum >= 1 && nNum <= 2;
+      if (niv === "RANGE_3_4") return nNum >= 3 && nNum <= 4;
+      if (niv === "RANGE_5_6") return nNum >= 5 && nNum <= 6;
+      if (niv === "RANGE_7_8") return nNum >= 7 && nNum <= 8;
+      if (niv === "RANGE_9_10") return nNum >= 9 && nNum <= 10;
+      if (/^(?:[1-9]|10)$/.test(niv)) return nNum === parseInt(niv, 10);
+      return true;
+    }
+
+    function matchesMarcadorFilter(qMarc, marcFlt) {
+      if (!marcFlt || marcFlt === "ALL") return true;
+      if (marcFlt === "ALL_LULU_MARKERS") return Boolean(qMarc);
+      return qMarc === marcFlt;
+    }
+
+    function evalQuestionStatusFlags(q) {
+      const r = progress.respostas[q.id_unico];
+      const answered = Boolean(r && r.escolha);
+      const isHit = answered && r.escolha !== "BRANCO" && r.escolha === q.gabarito;
+      const isMiss = answered && r.escolha !== "BRANCO" && r.escolha !== q.gabarito;
+      const isBlank = answered && r.escolha === "BRANCO";
+      const isFav = Boolean(r && r.favorita);
+      const isContest = Boolean(r && r.contestada);
+      const hasDaviNivel = getDaviNivelOverride(q.id_unico) !== null;
+      const histText = `${q.tema_subitem || ""} ${q.anatomia_pegadinha || ""}`;
+      const isNotionPulado = /Notion\s+Pulado/i.test(histText);
+      const isNotionRed = !isNotionPulado && /🔴\s*Notion|Notion\s+(?:Red|Card)|Card\s+[1-7]\b/i.test(histText);
+      const isVacinaHist = !(isNotionPulado && !/Erro\s+2026|Vacina/i.test(histText)) &&
+        /🔴\s*Notion|Notion\s+(?:Red|Card)|Card\s+[1-7]\b|Vacina|Erro\s+2026/i.test(histText);
+      const isGapZero = /Gap\s+Zero/i.test(histText);
+      return { r, answered, isHit, isMiss, isBlank, isFav, isContest, hasDaviNivel, isNotionRed, isVacinaHist, isGapZero };
+    }
+
+    function matchesStatusFilter(flags, st, diagFlt) {
+      if (!st || st === "ALL") return true;
+      if (st === "UNSOLVED") return !(diagFlt === "ALL" && flags.answered);
+      if (st === "ERRORS") return flags.isMiss;
+      if (st === "ERRORS_BLANK") return flags.isMiss || flags.isBlank;
+      if (st === "FAV") return flags.isFav;
+      if (st === "NIVEL_DAVI") return flags.hasDaviNivel;
+      if (st === "NOTION_RED") return flags.isNotionRed;
+      if (st === "VACINA_HIST") return flags.isVacinaHist;
+      if (st === "GAP_ZERO") return flags.isGapZero;
+      if (st === "CONTEST") return flags.isContest;
+      if (st === "HITS") return flags.isHit;
+      return true;
+    }
+
+    function matchesDiagFilter(q, flags, diagFlt, cachedNorm) {
+      if (!diagFlt || diagFlt === "ALL") return true;
+      if (!flags.answered) return false;
+      const norm = cachedNorm !== undefined ? cachedNorm : normalizeDiagRecord(flags.r, q);
+      if (!norm) return false;
+      if (diagFlt === "FSRS_DUE") return isFsrsDueToday(flags.r, q);
+      if (diagFlt === "HYPER") return Boolean(norm.isMiss && norm.hyper);
+      if (diagFlt === "SYS_S1") return Boolean(norm.isMiss && norm.sys === "S1");
+      if (diagFlt === "SYS_S2") return Boolean(norm.isMiss && norm.sys === "S2");
+      if (diagFlt === "QUAD_Q1") return norm.quad === "Q1";
+      if (diagFlt === "QUAD_Q2") return norm.quad === "Q2";
+      if (diagFlt === "QUAD_Q3") return norm.quad === "Q3";
+      if (diagFlt === "QUAD_Q4") return norm.quad === "Q4";
+      if (diagFlt === "LUCKY_HIT") return Boolean(norm.isHit && norm.luckyHit);
+      if (diagFlt === "AXIS_C") return Boolean(norm.isMiss && norm.pillar === "C");
+      if (diagFlt === "AXIS_I") return Boolean(norm.isMiss && norm.pillar === "I");
+      if (diagFlt === "AXIS_A") return Boolean(norm.isMiss && norm.pillar === "A");
+      if (diagFlt === "AXIS_T") return Boolean(norm.isMiss && norm.pillar === "T");
+      if (diagFlt === "AXIS_B") return Boolean(norm.isBlank && Boolean(norm.code));
+      if (diagFlt === "UNCLASSIFIED_ERR") return Boolean(norm.isMiss && !norm.code && !norm.sys);
+      if (diagFlt.startsWith("CODE_")) {
+        const targetCode = diagFlt.slice(5);
+        return Boolean(norm.isMiss && norm.code === targetCode);
+      }
+      return true;
+    }
+
+    function setOptionTextIfChanged(opt, nextText) {
+      if (opt && opt.textContent !== nextText) {
+        opt.textContent = nextText;
+      }
+    }
+
+    function getStaticOptionBaseLabel(opt) {
+      if (!opt._daviBaseLabel) {
+        opt._daviBaseLabel = opt.textContent.trim();
+      }
+      return opt._daviBaseLabel;
+    }
+
+    function updateCumulativeFilterCounts() {
+      if (!db || !Array.isArray(db.questoes)) return;
+
+      const selBat = document.getElementById("fltBateria");
+      const selDisc = document.getElementById("fltDisciplina");
+      const selTop = document.getElementById("fltTopicoEdital");
+      const selNiv = document.getElementById("fltNivel");
+      const selProb = document.getElementById("fltProb");
+      const selMod = document.getElementById("fltModelo");
+      const selFonte = document.getElementById("fltFonteOrigem");
+      const selMarc = document.getElementById("fltMarcadorLulu");
+      const selStatus = document.getElementById("fltStatus");
+      const selDiag = document.getElementById("fltDiagCausa");
+
+      const bat = selBat ? (selBat.value || "ALL") : "ALL";
+      const disc = selDisc ? (selDisc.value || "ALL") : "ALL";
+      const topEd = selTop ? (selTop.value || "ALL") : "ALL";
+      const niv = selNiv ? (selNiv.value || "ALL") : "ALL";
+      const prob = selProb ? (selProb.value || "ALL") : "ALL";
+      const mod = selMod ? (selMod.value || "ALL") : "ALL";
+      const fonteFlt = selFonte ? (selFonte.value || "ALL") : "ALL";
+      const marcFlt = selMarc ? (selMarc.value || "ALL") : "ALL";
+      const st = tempStatusFilterOverride || lockedStatusFilter || (selStatus ? selStatus.value : "UNSOLVED");
+      const diagFlt = selDiag ? (selDiag.value || "ALL") : "ALL";
+
+      const batCounts = {};
+      let batTotal = 0;
+      const discCounts = {};
+      let discTotal = 0;
+      const topCounts = {};
+      let topTotal = 0;
+      const nivCounts = { 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0 };
+      let nivTotal = 0;
+      const probCounts = { MUITO_PROVAVEL: 0, PROVAVEL: 0 };
+      let probTotal = 0;
+      const modCounts = {};
+      let modTotal = 0;
+      const fonteCounts = Object.fromEntries(FONTE_ORIGEM_CATALOG.map(f => [f.slug, 0]));
+      let fonteTotal = 0;
+      const marcCounts = Object.fromEntries(MARCADOR_LULU_CATALOG.map(m => [m.code, 0]));
+      let marcTotal = 0;
+      let anyMarcCount = 0;
+
+      const statusOptionValues = selStatus ? [...selStatus.options].map(o => o.value) : [];
+      const statusCounts = Object.fromEntries(statusOptionValues.map(v => [v, 0]));
+      const diagOptionValues = selDiag ? [...selDiag.options].map(o => o.value) : [];
+      const diagCounts = Object.fromEntries(diagOptionValues.map(v => [v, 0]));
+
+      for (const q of db.questoes) {
+        const mBat = (bat === "ALL" || q.bateria_id === bat);
+        const mDisc = (disc === "ALL" || q.bloco_disciplina === disc);
+        const qTops = getQuestionTopicosEdital(q).split(";").map(s => s.trim()).filter(Boolean);
+        const mTop = (topEd === "ALL" || qTops.includes(topEd));
+        const nNum = getQuestionNivelNum(q);
+        const mNiv = matchesNivelFilter(nNum, niv);
+        const qProb = q.probabilidade || "MUITO_PROVAVEL";
+        const mProb = (prob === "ALL" || qProb === prob);
+        const qMod = getQuestionModelo(q);
+        const mMod = (mod === "ALL" || qMod === mod);
+        const qFonte = getQuestionFonteOrigem(q);
+        const mFonte = (fonteFlt === "ALL" || qFonte === fonteFlt);
+        const qMarc = getQuestionMarcadorLulu(q);
+        const mMarc = matchesMarcadorFilter(qMarc, marcFlt);
+
+        const core8 = (mBat ? 1 : 0) + (mDisc ? 1 : 0) + (mTop ? 1 : 0) + (mNiv ? 1 : 0) +
+          (mProb ? 1 : 0) + (mMod ? 1 : 0) + (mFonte ? 1 : 0) + (mMarc ? 1 : 0);
+
+        // Para #fltDisciplina: ignora mDisc e seu subfiltro filho mTop (pois trocar Disciplina reseta Tópico p/ ALL)
+        const nonDiscTop6 = core8 - (mDisc ? 1 : 0) - (mTop ? 1 : 0);
+        if (core8 < 7 && nonDiscTop6 < 6) continue;
+
+        const flags = evalQuestionStatusFlags(q);
+        const norm = flags.answered ? normalizeDiagRecord(flags.r, q) : null;
+        const mSt = matchesStatusFilter(flags, st, diagFlt);
+        const mDiag = matchesDiagFilter(q, flags, diagFlt, norm);
+
+        if (nonDiscTop6 === 6 && mSt && mDiag) {
+          discTotal++;
+          discCounts[q.bloco_disciplina] = (discCounts[q.bloco_disciplina] || 0) + 1;
+        }
+
+        if (core8 < 7) continue;
+
+        const total10 = core8 + (mSt ? 1 : 0) + (mDiag ? 1 : 0);
+
+        if ((total10 - (mBat ? 1 : 0)) === 9) {
+          batTotal++;
+          batCounts[q.bateria_id] = (batCounts[q.bateria_id] || 0) + 1;
+        }
+        if ((total10 - (mTop ? 1 : 0)) === 9) {
+          topTotal++;
+          for (const t of qTops) {
+            topCounts[t] = (topCounts[t] || 0) + 1;
+          }
+        }
+        if ((total10 - (mNiv ? 1 : 0)) === 9) {
+          nivTotal++;
+          nivCounts[nNum] = (nivCounts[nNum] || 0) + 1;
+        }
+        if ((total10 - (mProb ? 1 : 0)) === 9) {
+          probTotal++;
+          probCounts[qProb] = (probCounts[qProb] || 0) + 1;
+        }
+        if ((total10 - (mMod ? 1 : 0)) === 9) {
+          modTotal++;
+          modCounts[qMod] = (modCounts[qMod] || 0) + 1;
+        }
+        if ((total10 - (mFonte ? 1 : 0)) === 9) {
+          fonteTotal++;
+          fonteCounts[qFonte] = (fonteCounts[qFonte] || 0) + 1;
+        }
+        if ((total10 - (mMarc ? 1 : 0)) === 9) {
+          marcTotal++;
+          if (qMarc) {
+            anyMarcCount++;
+            if (marcCounts[qMarc] !== undefined) marcCounts[qMarc]++;
+          }
+        }
+
+        if (core8 === 8 && mDiag) {
+          for (const stVal of statusOptionValues) {
+            if (matchesStatusFilter(flags, stVal, diagFlt)) {
+              statusCounts[stVal]++;
+            }
+          }
+        }
+
+        if (core8 === 8) {
+          if (diagCounts.ALL !== undefined && matchesStatusFilter(flags, st, "ALL")) {
+            diagCounts.ALL++;
+          }
+          if (flags.answered) {
+            for (const dVal of diagOptionValues) {
+              if (dVal === "ALL") continue;
+              if (matchesStatusFilter(flags, st, dVal) && matchesDiagFilter(q, flags, dVal, norm)) {
+                diagCounts[dVal]++;
+              }
+            }
+          }
+        }
+      }
+
+      if (selBat) {
+        for (const opt of selBat.options) {
+          const lbl = opt.value === "ALL"
+            ? `Todas as Baterias (${batTotal} itens)`
+            : `${opt.value} (${batCounts[opt.value] || 0})`;
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selDisc) {
+        for (const opt of selDisc.options) {
+          const lbl = opt.value === "ALL"
+            ? `Todas as Disciplinas (${discTotal} itens)`
+            : `${opt.value} (${discCounts[opt.value] || 0})`;
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selTop) {
+        for (const opt of selTop.options) {
+          const lbl = opt.value === "ALL"
+            ? `📌 Todos os Tópicos/Subtópicos (${topTotal} itens)`
+            : `${opt.value} (${topCounts[opt.value] || 0})`;
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selNiv) {
+        const rangeMap = {
+          "RANGE_1_4": nivCounts[1] + nivCounts[2] + nivCounts[3] + nivCounts[4],
+          "RANGE_1_2": nivCounts[1] + nivCounts[2],
+          "RANGE_3_4": nivCounts[3] + nivCounts[4],
+          "RANGE_5_6": nivCounts[5] + nivCounts[6],
+          "RANGE_7_8": nivCounts[7] + nivCounts[8],
+          "RANGE_9_10": nivCounts[9] + nivCounts[10]
+        };
+        for (const opt of selNiv.options) {
+          let lbl;
+          if (opt.value === "ALL") {
+            lbl = `Todos os níveis (${nivTotal} itens)`;
+          } else if (rangeMap[opt.value] !== undefined) {
+            lbl = `${NIVEL_OPTION_BASE_LABELS[opt.value]} (${rangeMap[opt.value]})`;
+          } else {
+            const base = NIVEL_OPTION_BASE_LABELS[opt.value] || getStaticOptionBaseLabel(opt);
+            lbl = `${base} (${nivCounts[parseInt(opt.value, 10)] || 0})`;
+          }
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selProb) {
+        for (const opt of selProb.options) {
+          const base = getStaticOptionBaseLabel(opt);
+          const cnt = opt.value === "ALL" ? probTotal : (probCounts[opt.value] || 0);
+          setOptionTextIfChanged(opt, `${base} (${cnt})`);
+        }
+      }
+
+      if (selMod) {
+        for (const opt of selMod.options) {
+          const lbl = opt.value === "ALL"
+            ? `🤖 Todos os Modelos (${modTotal})`
+            : `🤖 ${opt.value} (${modCounts[opt.value] || 0})`;
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selFonte) {
+        const fonteBadgeBySlug = Object.fromEntries(FONTE_ORIGEM_CATALOG.map(f => [f.slug, f.badge]));
+        for (const opt of selFonte.options) {
+          const lbl = opt.value === "ALL"
+            ? `📚 Todas as Fontes (${fonteTotal})`
+            : `${fonteBadgeBySlug[opt.value] || opt.value} (${fonteCounts[opt.value] || 0})`;
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selMarc) {
+        const marcBadgeByCode = Object.fromEntries(MARCADOR_LULU_CATALOG.map(m => [m.code, m.badge]));
+        for (const opt of selMarc.options) {
+          let lbl;
+          if (opt.value === "ALL") {
+            lbl = `🏷️ Todos os Marcadores Lulu (${marcTotal})`;
+          } else if (opt.value === "ALL_LULU_MARKERS") {
+            lbl = `✨ Qualquer Marcador Lulu (5 Selos) (${anyMarcCount})`;
+          } else {
+            lbl = `${marcBadgeByCode[opt.value] || opt.value} (${marcCounts[opt.value] || 0})`;
+          }
+          setOptionTextIfChanged(opt, lbl);
+        }
+      }
+
+      if (selStatus) {
+        for (const opt of selStatus.options) {
+          const base = getStaticOptionBaseLabel(opt);
+          setOptionTextIfChanged(opt, `${base} (${statusCounts[opt.value] || 0})`);
+        }
+      }
+
+      if (selDiag) {
+        for (const opt of selDiag.options) {
+          const base = getStaticOptionBaseLabel(opt);
+          setOptionTextIfChanged(opt, `${base} (${diagCounts[opt.value] || 0})`);
+        }
+      }
+
+      const contentSelects = [selBat, selDisc, selTop, selNiv, selProb, selMod, selFonte, selMarc, selDiag];
+      let activeCount = 0;
+      for (const el of contentSelects) {
+        if (!el) continue;
+        const isAct = Boolean(el.value && el.value !== "ALL");
+        el.classList.toggle("filter-active", isAct);
+        if (isAct) activeCount++;
+      }
+      if (selStatus) {
+        selStatus.classList.toggle("filter-active", Boolean(st && st !== "ALL" && st !== "UNSOLVED"));
+      }
+      const btnClear = document.getElementById("btnClearCumulativeFilters");
+      if (btnClear) {
+        if (activeCount > 0) {
+          btnClear.classList.remove("hidden");
+          btnClear.textContent = `🧹 Limpar Filtros (${activeCount})`;
+        } else {
+          btnClear.classList.add("hidden");
+        }
+      }
+    }
+
+    function resetCumulativeFilters() {
+      const ids = ["fltBateria", "fltDisciplina", "fltTopicoEdital", "fltNivel", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (el) el.value = "ALL";
+      }
+      populateTopicosDropdown("ALL");
+      applyFilters();
+    }
+
     function populateFilterDropdowns(preserveSelection) {
       const selBat = document.getElementById("fltBateria");
       const selDisc = document.getElementById("fltDisciplina");
@@ -132245,29 +132642,21 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const prevNiv = preserveSelection && selNiv ? selNiv.value : "ALL";
       const prevTop = preserveSelection && selTop ? selTop.value : "ALL";
 
-      const batCounts = {};
-      const nivCounts = { 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0 };
-      const fonteCounts = Object.fromEntries(FONTE_ORIGEM_CATALOG.map(f => [f.slug, 0]));
-      const marcCounts = Object.fromEntries(MARCADOR_LULU_CATALOG.map(m => [m.code, 0]));
-      let anyMarcCount = 0;
-
+      const batSet = new Set();
+      const discSet = new Set();
+      const modSet = new Set();
       for (const q of db.questoes) {
-        batCounts[q.bateria_id] = (batCounts[q.bateria_id] || 0) + 1;
-        const nn = getQuestionNivelNum(q);
-        nivCounts[nn] = (nivCounts[nn] || 0) + 1;
-        const fSlug = getQuestionFonteOrigem(q);
-        fonteCounts[fSlug] = (fonteCounts[fSlug] || 0) + 1;
-        const mCode = getQuestionMarcadorLulu(q);
-        if (mCode) {
-          anyMarcCount++;
-          if (marcCounts[mCode] !== undefined) marcCounts[mCode]++;
-        }
+        batSet.add(q.bateria_id);
+        discSet.add(q.bloco_disciplina);
+        modSet.add(getQuestionModelo(q));
       }
 
-      const baterias = Object.keys(batCounts);
-      selBat.innerHTML = `<option value="ALL">Todas as Baterias (${db.questoes.length} itens)</option>` +
-        baterias.map(b => `<option value="${b}">${b} (${batCounts[b]})</option>`).join("");
-      if (prevBat && [...selBat.options].some(o => o.value === prevBat)) selBat.value = prevBat;
+      const baterias = [...batSet];
+      if (selBat) {
+        selBat.innerHTML = `<option value="ALL">Todas as Baterias (${db.questoes.length} itens)</option>` +
+          baterias.map(b => `<option value="${b}">${b}</option>`).join("");
+        if (prevBat && [...selBat.options].some(o => o.value === prevBat)) selBat.value = prevBat;
+      }
 
       const CANONICAL_DISC_ORDER = [
         "Ciência de Dados",
@@ -132288,11 +132677,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         "Direito Constitucional",
         "Contabilidade Geral"
       ];
-      const discCounts = {};
-      for (const q of db.questoes) {
-        discCounts[q.bloco_disciplina] = (discCounts[q.bloco_disciplina] || 0) + 1;
-      }
-      const disciplinas = Object.keys(discCounts).sort((a, b) => {
+      const disciplinas = [...discSet].sort((a, b) => {
         const ia = CANONICAL_DISC_ORDER.indexOf(a);
         const ib = CANONICAL_DISC_ORDER.indexOf(b);
         if (ia !== -1 && ib !== -1) return ia - ib;
@@ -132300,70 +132685,47 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         if (ib !== -1) return 1;
         return a.localeCompare(b, "pt-BR");
       });
-      selDisc.innerHTML = `<option value="ALL">Todas as Disciplinas (${disciplinas.length})</option>` +
-        disciplinas.map(d => `<option value="${d}">${d} (${discCounts[d]})</option>`).join("");
-      if (prevDisc && [...selDisc.options].some(o => o.value === prevDisc)) selDisc.value = prevDisc;
+      if (selDisc) {
+        selDisc.innerHTML = `<option value="ALL">Todas as Disciplinas (${db.questoes.length} itens)</option>` +
+          disciplinas.map(d => `<option value="${d}">${d}</option>`).join("");
+        if (prevDisc && [...selDisc.options].some(o => o.value === prevDisc)) selDisc.value = prevDisc;
+      }
 
       if (selNiv) {
-        const c14 = nivCounts[1] + nivCounts[2] + nivCounts[3] + nivCounts[4];
-        const c12 = nivCounts[1] + nivCounts[2];
-        const c34 = nivCounts[3] + nivCounts[4];
-        const c56 = nivCounts[5] + nivCounts[6];
-        const c78 = nivCounts[7] + nivCounts[8];
-        const c910 = nivCounts[9] + nivCounts[10];
-        selNiv.innerHTML = `
-          <option value="ALL">Todos os níveis (${db.questoes.length} itens)</option>
-          <option value="RANGE_1_4">🟢 Faixa 1 a 4/10 — Base &amp; Velocidade (${c14})</option>
-          <option value="RANGE_1_2">Nível 1 a 2/10 — Extremamente / Muito Fácil (${c12})</option>
-          <option value="RANGE_3_4">Nível 3 a 4/10 — Fácil / Quase Fácil (${c34})</option>
-          <option value="RANGE_5_6">Nível 5 a 6/10 — Fácil-Médio / Médio (${c56})</option>
-          <option value="RANGE_7_8">Nível 7 a 8/10 — Médio-Difícil / Difícil (${c78})</option>
-          <option value="RANGE_9_10">Nível 9 a 10/10 — Muito / Extremamente Difícil (${c910})</option>
-          <option value="1">Exato: 1/10 — Extremamente Fácil (${nivCounts[1]})</option>
-          <option value="2">Exato: 2/10 — Muito Fácil (${nivCounts[2]})</option>
-          <option value="3">Exato: 3/10 — Fácil (${nivCounts[3]})</option>
-          <option value="4">Exato: 4/10 — Quase Fácil (${nivCounts[4]})</option>
-          <option value="5">Exato: 5/10 — Fácil-Médio (${nivCounts[5]})</option>
-          <option value="6">Exato: 6/10 — Médio (${nivCounts[6]})</option>
-          <option value="7">Exato: 7/10 — Médio-Difícil (${nivCounts[7]})</option>
-          <option value="8">Exato: 8/10 — Difícil (${nivCounts[8]})</option>
-          <option value="9">Exato: 9/10 — Muito Difícil (${nivCounts[9]})</option>
-          <option value="10">Exato: 10/10 — Extremamente Difícil (${nivCounts[10]})</option>
-        `;
+        const nivKeys = ["RANGE_1_4", "RANGE_1_2", "RANGE_3_4", "RANGE_5_6", "RANGE_7_8", "RANGE_9_10", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
+        selNiv.innerHTML = `<option value="ALL">Todos os níveis (${db.questoes.length} itens)</option>` +
+          nivKeys.map(k => `<option value="${k}">${NIVEL_OPTION_BASE_LABELS[k].replace(/&/g, "&amp;")}</option>`).join("");
         if (prevNiv && [...selNiv.options].some(o => o.value === prevNiv)) selNiv.value = prevNiv;
       }
 
       if (selMod) {
-        const modCounts = {};
-        for (const q of db.questoes) {
-          const m = getQuestionModelo(q);
-          modCounts[m] = (modCounts[m] || 0) + 1;
-        }
-        const modelos = Object.keys(modCounts).sort((a, b) => {
+        const modelos = [...modSet].sort((a, b) => {
           if (a.includes("Pré-Marcador")) return 1;
           if (b.includes("Pré-Marcador")) return -1;
           return a.localeCompare(b, "pt-BR");
         });
         selMod.innerHTML = `<option value="ALL">🤖 Todos os Modelos (${db.questoes.length})</option>` +
-          modelos.map(m => `<option value="${m.replace(/"/g, '&quot;')}">🤖 ${m} (${modCounts[m]})</option>`).join("");
+          modelos.map(m => `<option value="${m.replace(/"/g, '&quot;')}">🤖 ${m}</option>`).join("");
         if (prevMod && [...selMod.options].some(o => o.value === prevMod)) selMod.value = prevMod;
       }
 
       if (selFonte) {
         selFonte.innerHTML = `<option value="ALL">📚 Todas as Fontes (${db.questoes.length})</option>` +
-          FONTE_ORIGEM_CATALOG.map(f => `<option value="${f.slug}">${f.badge} (${fonteCounts[f.slug] || 0})</option>`).join("");
+          FONTE_ORIGEM_CATALOG.map(f => `<option value="${f.slug}">${f.badge}</option>`).join("");
         if (prevFonte && [...selFonte.options].some(o => o.value === prevFonte)) selFonte.value = prevFonte;
       }
 
       if (selMarc) {
         selMarc.innerHTML = `<option value="ALL">🏷️ Todos os Marcadores Lulu (${db.questoes.length})</option>` +
-          `<option value="ALL_LULU_MARKERS">✨ Qualquer Marcador Lulu (5 Selos) (${anyMarcCount})</option>` +
-          MARCADOR_LULU_CATALOG.map(m => `<option value="${m.code}">${m.badge} (${marcCounts[m.code] || 0})</option>`).join("");
+          `<option value="ALL_LULU_MARKERS">✨ Qualquer Marcador Lulu (5 Selos)</option>` +
+          MARCADOR_LULU_CATALOG.map(m => `<option value="${m.code}">${m.badge}</option>`).join("");
         if (prevMarc && [...selMarc.options].some(o => o.value === prevMarc)) selMarc.value = prevMarc;
       }
 
       populateTopicosDropdown(selDisc ? selDisc.value : "ALL");
       if (prevTop && selTop && [...selTop.options].some(o => o.value === prevTop)) selTop.value = prevTop;
+
+      updateCumulativeFilterCounts();
     }
 
     function clearOtherFiltersKeepNivel() {
@@ -132388,6 +132750,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const sortedTops = [...topSet].sort((a, b) => a.localeCompare(b, "pt-BR", { numeric: true }));
       selTop.innerHTML = `<option value="ALL">📌 Todos os Tópicos/Subtópicos (${sortedTops.length})</option>` +
         sortedTops.map(t => `<option value="${t.replace(/"/g, '&quot;')}">${t}</option>`).join("");
+      selTop.value = "ALL";
     }
 
     function onDisciplinaChange() {
@@ -132939,76 +133302,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         }
         if (mod !== "ALL" && getQuestionModelo(q) !== mod) return false;
         if (fonteFlt !== "ALL" && getQuestionFonteOrigem(q) !== fonteFlt) return false;
-        const qMarc = getQuestionMarcadorLulu(q);
-        if (marcFlt === "ALL_LULU_MARKERS" && !qMarc) return false;
-        else if (marcFlt !== "ALL" && marcFlt !== "ALL_LULU_MARKERS" && qMarc !== marcFlt) return false;
-
-        const nNum = getQuestionNivelNum(q);
-        if (niv === "RANGE_1_4" && (nNum < 1 || nNum > 4)) return false;
-        else if (niv === "RANGE_1_2" && (nNum < 1 || nNum > 2)) return false;
-        else if (niv === "RANGE_3_4" && (nNum < 3 || nNum > 4)) return false;
-        else if (niv === "RANGE_5_6" && (nNum < 5 || nNum > 6)) return false;
-        else if (niv === "RANGE_7_8" && (nNum < 7 || nNum > 8)) return false;
-        else if (niv === "RANGE_9_10" && (nNum < 9 || nNum > 10)) return false;
-        else if (/^(?:[1-9]|10)$/.test(niv) && nNum !== parseInt(niv, 10)) return false;
+        if (!matchesMarcadorFilter(getQuestionMarcadorLulu(q), marcFlt)) return false;
+        if (!matchesNivelFilter(getQuestionNivelNum(q), niv)) return false;
 
         const qProb = q.probabilidade || "MUITO_PROVAVEL";
         if (prob !== "ALL" && qProb !== prob) return false;
 
-        const r = progress.respostas[q.id_unico];
-        const answered = Boolean(r && r.escolha);
-        const isHit = answered && r.escolha !== "BRANCO" && r.escolha === q.gabarito;
-        const isMiss = answered && r.escolha !== "BRANCO" && r.escolha !== q.gabarito;
-        const isBlank = answered && r.escolha === "BRANCO";
-        const isFav = Boolean(r && r.favorita);
-        const hasDaviNivel = getDaviNivelOverride(q.id_unico) !== null;
-
-        if (st === "UNSOLVED" && diagFlt === "ALL" && answered) return false;
-        if (st === "ERRORS" && !isMiss) return false;
-        if (st === "ERRORS_BLANK" && !(isMiss || isBlank)) return false;
-        if (st === "FAV" && !isFav) return false;
-        if (st === "NIVEL_DAVI" && !hasDaviNivel) return false;
-        if (st === "NOTION_RED") {
-          const histText = `${q.tema_subitem || ""} ${q.anatomia_pegadinha || ""}`;
-          if (/Notion\s+Pulado/i.test(histText)) return false;
-          if (!/🔴\s*Notion|Notion\s+(?:Red|Card)|Card\s+[1-7]\b/i.test(histText)) return false;
-        }
-        if (st === "VACINA_HIST") {
-          const histText = `${q.tema_subitem || ""} ${q.anatomia_pegadinha || ""}`;
-          if (/Notion\s+Pulado/i.test(histText) && !/Erro\s+2026|Vacina/i.test(histText)) return false;
-          if (!/🔴\s*Notion|Notion\s+(?:Red|Card)|Card\s+[1-7]\b|Vacina|Erro\s+2026/i.test(histText)) return false;
-        }
-        if (st === "GAP_ZERO") {
-          const histText = `${q.tema_subitem || ""} ${q.anatomia_pegadinha || ""}`;
-          if (!/Gap\s+Zero/i.test(histText)) return false;
-        }
-        if (st === "CONTEST" && !(r && r.contestada)) return false;
-        if (st === "HITS" && !isHit) return false;
-
-        if (diagFlt !== "ALL") {
-          if (!answered) return false;
-          const norm = normalizeDiagRecord(r, q);
-          if (!norm) return false;
-          if (diagFlt === "FSRS_DUE") return isFsrsDueToday(r, q);
-          if (diagFlt === "HYPER") return norm.isMiss && norm.hyper;
-          if (diagFlt === "SYS_S1") return norm.isMiss && norm.sys === "S1";
-          if (diagFlt === "SYS_S2") return norm.isMiss && norm.sys === "S2";
-          if (diagFlt === "QUAD_Q1") return norm.quad === "Q1";
-          if (diagFlt === "QUAD_Q2") return norm.quad === "Q2";
-          if (diagFlt === "QUAD_Q3") return norm.quad === "Q3";
-          if (diagFlt === "QUAD_Q4") return norm.quad === "Q4";
-          if (diagFlt === "LUCKY_HIT") return norm.isHit && norm.luckyHit;
-          if (diagFlt === "AXIS_C") return norm.isMiss && norm.pillar === "C";
-          if (diagFlt === "AXIS_I") return norm.isMiss && norm.pillar === "I";
-          if (diagFlt === "AXIS_A") return norm.isMiss && norm.pillar === "A";
-          if (diagFlt === "AXIS_T") return norm.isMiss && norm.pillar === "T";
-          if (diagFlt === "AXIS_B") return norm.isBlank && Boolean(norm.code);
-          if (diagFlt === "UNCLASSIFIED_ERR") return norm.isMiss && !norm.code && !norm.sys;
-          if (diagFlt.startsWith("CODE_")) {
-            const targetCode = diagFlt.slice(5);
-            return norm.isMiss && norm.code === targetCode;
-          }
-        }
+        const flags = evalQuestionStatusFlags(q);
+        if (!matchesStatusFilter(flags, st, diagFlt)) return false;
+        if (!matchesDiagFilter(q, flags, diagFlt)) return false;
         return true;
       });
 
@@ -133067,6 +133369,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function renderAllResolver() {
+      updateCumulativeFilterCounts();
       renderLiveScoreStrip();
       renderQuestionMap();
       renderCascadeAlertBanner();
@@ -134608,6 +134911,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         cascadeAlertDismissedStreak = 0;
       }
 
+      updateCumulativeFilterCounts();
       renderCascadeAlertBanner();
       renderCurrentQuestion();
       await pushSyncToServer();
@@ -134632,6 +134936,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         eixo_cia: "B",
         causa_erro: rec.causa_erro
       });
+      updateCumulativeFilterCounts();
       renderCurrentQuestion();
       await pushSyncToServer();
     }
@@ -134656,6 +134961,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         sessionS1Streak = 0;
         cascadeAlertDismissedStreak = 0;
       }
+      updateCumulativeFilterCounts();
       renderCascadeAlertBanner();
       renderCurrentQuestion();
       await pushSyncToServer();
@@ -134688,6 +134994,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         hipercorrecao: !!rec.hipercorrecao,
         causa_erro: rec.causa_erro
       });
+      updateCumulativeFilterCounts();
       renderCurrentQuestion();
       await pushSyncToServer();
     }
@@ -134706,6 +135013,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         acerto_inseguro: nextLucky,
         confianca: rec.confianca
       });
+      updateCumulativeFilterCounts();
       renderCurrentQuestion();
       await pushSyncToServer();
     }
