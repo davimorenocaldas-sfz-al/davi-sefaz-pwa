@@ -1,7 +1,13 @@
 {
-  "version": "3.4-TEC-LULU-POCO+",
-  "total_shards": 4,
+  "version": "4.0-A++-POCO-1A1",
+  "total_shards": 10,
   "shards": [
+    "a2plus_s1_reforma_trib_v40.json",
+    "a2plus_s2_lteal_aud_v40.json",
+    "a2plus_s3_dirpub_fin_casp_v40.json",
+    "a2plus_s4_econ_matfin_v40.json",
+    "a2plus_s5_dados_estat_v40.json",
+    "a2plus_s6_ia_dev_infra_v40.json",
     "lote2_20q_lulu_tec_v32.json",
     "lote3_20q_lulu_poco_v33.json",
     "lote4_20q_lulu_poco_v34.json",

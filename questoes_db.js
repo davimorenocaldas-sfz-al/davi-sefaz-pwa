@@ -2,7 +2,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T20:02:30.575054+00:00",
+  "gerado_em": "2026-12-12T20:42:31.887146+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -687,7 +687,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Os prazos de 45 dias (desacordo do tomador) e 60 dias (CT-e substituto único e incancelável) contam ambos da data de autorização do CT-e original."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "piloto_10q_v2.json"
+      "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q03",
@@ -1068,7 +1069,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "No Split Payment Simplificado (Art. 30, § 7º, II da Res. CGIBS 6/2026), é vedada a apropriação de créditos de IBS e CBS pelo adquirente do regime regular."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "piloto_10q_v2.json"
+      "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q10",
@@ -1554,6 +1556,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_1519",
@@ -2652,6 +2655,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Só a INTERSEÇÃO (1 + 2 juntos) afasta a Omissão!",
         "takeaway": "Contrato de mútuo e DIRPF isolados não bastam: afastar a presunção exige prova cumulativa da origem lícita E da efetiva entrega dos recursos."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_1520",
@@ -2825,6 +2832,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Excesso Creditado s/ Lastro no XML ou em Uso/Consumo = Glosa!",
         "takeaway": "Qualquer valor creditado no C190 que exceda o ICMS legitimamente destacado no XML da operação anterior (ou incida sobre uso/consumo/ST) sofre glosa direta."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_1071",
@@ -4383,6 +4394,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q11",
@@ -5330,6 +5342,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 VGBL e PGBL têm NÃO INCIDÊNCIA expressa de ITCMD!",
         "takeaway": "Pela LC 227/2026 e STF Tema 1214, não incide ITCMD sobre VGBL, PGBL e seguros de vida; incide sobre trusts no exterior."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_REF_0q_q25",
@@ -6848,6 +6864,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_REF_0q_q45",
@@ -7141,7 +7158,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "No PAT/AL (Lei 6.771/06), a impugnação tempestiva instaura a fase litigiosa e suspende a exigibilidade do crédito tributário."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "piloto_10q_v2.json"
+      "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q50",
@@ -8664,6 +8682,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A saturação da sigmoide nas caudas produz derivadas próximas de zero, favorecendo o desaparecimento do gradiente em redes profundas."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q20",
@@ -8893,6 +8915,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Early Stopping interrompe o treinamento quando a perda de validação começa a subir, prevenindo overfitting (jamais amplia épocas)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0323",
@@ -9864,7 +9890,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Regime Orçamentário de Caixa (Pagamento financeiro)",
         "focus": "🪤 Custos públicos apuram consumo efetivo por COMPETÊNCIA!",
         "takeaway": "Pela NBC TSP 34, a mensuração de custos no setor público segue o regime de competência (consumo de recursos), jamais regime de caixa."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q36",
@@ -10367,6 +10397,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Curva com pico mais afilado e caudas pesadas que a Normal é leptocúrtica; platicúrtica é a curva achatada (plana)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_REF_0q_q41",
@@ -10665,6 +10699,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 In dubio pro reo fiscal (Art. 112) vale SÓ para penalidades!",
         "takeaway": "O Art. 112 do CTN (interpretação mais favorável ao acusado) aplica-se apenas a infrações e penalidades, nunca para dispensar tributo."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_1369",
@@ -11190,6 +11228,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0136",
@@ -11855,6 +11894,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No LOF, pontos em regiões bem menos densas que seus vizinhos recebem escore muito superior a 1 (LOF >> 1); ~1 indica normalidade."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q10",
@@ -13242,6 +13285,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Bloco B NÃO é IPI nacional — é o bloco de ISS do DF!",
         "takeaway": "Na EFD ICMS/IPI v3.2.2, o Bloco B destina-se à escrituração e apuração do ISS no Distrito Federal (IPI vai nos Blocos C e E)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_1061",
@@ -14751,7 +14798,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Obter nota mínima no Contribuinte Arretado apenas impede fruir incentivos dos níveis superiores, jamais gerando cassação sumária da IE."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q01",
@@ -15271,6 +15319,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Fluxo de Mensagem JAMAIS liga raias dentro da mesma Pool!",
         "takeaway": "Em BPMN 2.0, fluxos de mensagem conectam apenas Pools distintas; entre raias da mesma piscina usa-se fluxo de sequência."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0481",
@@ -15581,6 +15633,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 DNSSEC assina respostas DNS, mas NÃO criptografa consultas!",
         "takeaway": "O DNSSEC protege contra envenenamento garantindo autenticidade e integridade, mas não provê confidencialidade (criptografia)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q12",
@@ -15736,6 +15792,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q14",
@@ -16035,6 +16092,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Perceptron de camada simples NÃO resolve o problema XOR!",
         "takeaway": "Sem camada oculta não linear, o Perceptron simples é limitado a fronteiras lineares e não resolve o operador XOR (exige MLP)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q18",
@@ -16502,6 +16563,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na discriminação de 1º grau, o monopolista cobra a disposição máxima individual e captura 100% do excedente do consumidor (zera-o)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_REF_0q_q24",
@@ -16681,6 +16746,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na externalidade positiva sem intervenção, a quantidade privada fica abaixo da socialmente ótima, justificando subsídio pigouviano."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0096",
@@ -16778,6 +16847,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_REF_0q_q27",
@@ -17923,6 +17993,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Se o cadastro possuir periodicidade coincidente com o salto k, a amostragem sistemática sofre grave viés e perde representatividade."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_REF_0q_q41",
@@ -17986,6 +18060,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Isenção NÃO dispensa automaticamente obrigações acessórias!",
         "takeaway": "Conforme o Art. 175, parágrafo único do CTN, a isenção exclui o crédito principal, mas não dispensa as obrigações acessórias."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_REF_0q_q42",
@@ -19952,7 +20030,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Futuro negocia em bolsa com ajuste diário (Termo é balcão no vencimento); devedor em dólar protege-se da alta comprando CALL."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "piloto_10q_v2.json"
+      "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q22",
@@ -24120,7 +24199,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "No Gradient Boosting, adicionar árvores sem limite memoriza ruído dos resíduos e CAUSA OVERFITTING no teste — controle com early stopping e learning rate."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q46",
@@ -27021,7 +27104,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Leptocúrtica tem pico mais afilado (menor achatamento) e caudas pesadas (excesso > 0); Platicúrtica é mais achatada que a Normal (bizu: 'plati = prato')."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "piloto_10q_v2.json"
+      "viz_v2_shard": "piloto_10q_v2.json",
+      "viz_v2_ver": 3.1
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q39",
@@ -28552,7 +28636,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O RMSE eleva os erros ao quadrado antes da média, penalizando grandes desvios/outliers de forma muito mais severa que o MAE (que é linear em |y − ŷ|)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q13",
@@ -32721,7 +32806,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "Bem inferior possui elasticidade-renda negativa (ERd < 0): se a renda aumenta (ceteris paribus), sua demanda diminui."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q32",
@@ -32793,6 +32882,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -33160,7 +33250,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "Fora da armadilha da liquidez, +G desloca IS à direita, eleva juros (i) e reduz parte do investimento privado (crowding-out)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q37",
@@ -37549,6 +37643,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em projeto convencional, VPL = 0 significa exatamente que a TIR igualou a TMA (projeto viável no limite da atratividade)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_REF_0q_q44",
@@ -42474,6 +42572,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Filtro B.col = X no WHERE elimina NULLs de A\\B -> vira INNER JOIN!",
         "takeaway": "Exigir igualdade estrita de coluna da direita no WHERE descarta linhas sem par da esquerda, convertendo LEFT JOIN em INNER JOIN (use ON)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0115",
@@ -43171,6 +43273,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em bases severamente desbalanceadas (como fraude fiscal), a curva Precision-Recall avalia a classe minoritária melhor que ROC-AUC."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q11",
@@ -44438,6 +44544,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_REF_0q_q27",
@@ -47376,6 +47483,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q17",
@@ -47845,6 +47953,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Se a demanda é perfeitamente inelástica (vertical), a quantidade não cai e 100% do ônus do imposto recai sobre os CONSUMIDORES."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0024",
@@ -47946,6 +48058,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na concorrência perfeita, o preço de mercado é constante para a firma tomadora de preços, logo RMg = P = RMe."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -48383,6 +48499,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Entre 0 e 1 período unitário da taxa (0 < t < 1), a função linear dos juros simples fica acima da exponencial composta: Simples > Compostos."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0395",
@@ -51328,6 +51448,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2319",
@@ -52650,7 +52771,11 @@ window.DAVI_QUESTOES_DB = {
         "c1_label": "Curva de Laffer (ramo descendente reduz T)",
         "c2_label": "Alíquota fixa s/ isenção: T/Renda constante (Proporcional)",
         "takeaway": "No ramo descendente de Laffer, subir alíquota cai arrecadação; alíquota única de 15% na renda SEM isenção mantém T/Renda constante — é PROPORCIONAL, não progressivo!"
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q37",
@@ -52808,7 +52933,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Subvenções a Entidades Privadas (Art. 26)",
         "focus": "Exceções ao bloqueio (art. 25, §3º): apenas Educação, Saúde e Assistência Social (Segurança NÃO entra!).",
         "takeaway": "Transferência voluntária (art. 25) é só entre entes públicos (privado é art. 26); exceções à suspensão alcançam apenas Educação, Saúde e Assistência Social (não Segurança)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q39",
@@ -53372,7 +53501,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Aeronaves Agrícolas e de Operador Aéreo Certificado (Imunes)",
         "focus": "Incide sobre os demais aéreos, aquáticos e terrestres (exclui as aeronaves imunes).",
         "takeaway": "A EC 132/2023 estendeu o IPVA a veículos aquáticos e aéreos, mas imunizou expressamente aeronaves agrícolas e de operador certificado para serviços aéreos a terceiros."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q47",
@@ -53956,7 +54089,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Métrica de Distância (Minkowski: p=1 Manhattan, p=2 Euclidiana)",
         "focus": "Minkowski mede distância entre vetores, NÃO é família de distribuição de probabilidade!",
         "takeaway": "PCA projeta dados em eixos ortogonais de máxima variância; Gaussiana e Bernoulli são distribuições paramétricas, mas Minkowski é métrica de distância!"
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q05",
@@ -53996,7 +54133,11 @@ window.DAVI_QUESTOES_DB = {
         "c1_label": "Erro de Validação (alto na esquerda = Alto Viés)",
         "c2_label": "Erro de Treino (também alto no Underfitting)",
         "takeaway": "Underfitting (erro alto no treino e validação) indica alto viés: corrige-se aumentando complexidade, engenharia de features e reduzindo regularização (nunca reduzindo dados)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q06",
@@ -54651,7 +54792,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "XAI / Explicabilidade (Interpretabilidade intrínseca de decisões)",
         "focus": "Modelo pode ser aderente à IA Responsável e ainda operar como caixa-preta opaca; performance não é princípio ético!",
         "takeaway": "IA Responsável ≠ XAI: um sistema pode cumprir governança ética responsável em todo o ciclo de vida mesmo operando como caixa-preta; performance técnica não é princípio ético."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q15",
@@ -54765,7 +54910,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "Teste de Carga avalia demanda esperada sustentada por tempo prolongado; Teste de Estresse ultrapassa deliberadamente os limites operacionais para achar o ponto de falha."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q17",
@@ -56356,7 +56505,11 @@ window.DAVI_QUESTOES_DB = {
         "c1_label": "Juros Simples: M = C·(1 + i·n) -> Progressão Aritmética Linear",
         "c2_label": "Juros Compostos: M = C·(1 + i)^n -> Exponencial",
         "takeaway": "Nos juros simples com taxa constante, os juros incidem apenas sobre o capital inicial (sem juros sobre juros), gerando crescimento estritamente linear do montante."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q43",
@@ -56410,6 +56563,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "VPL = 0 à TMA de 20% significa que a TIR é exatamente 20% (recupera o capital remunerado a 20% a.a.); a 50%, VPL cai para -R$ 280 mil (destrói valor)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0570",
@@ -56680,6 +56837,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A CPP reflete a escassez e o pleno emprego dos recursos: produzir sobre a fronteira garante eficiência máxima e impõe custo de oportunidade ao realocar fatores."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0120",
@@ -57261,7 +57422,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "DANFE (Representação Gráfica Auxiliar em Papel/PDF)",
         "focus": "DANFE acompanha a carga e exibe a chave de acesso, mas NÃO substitui a NF-e para escrituração!",
         "takeaway": "A NF-e existe apenas em formato digital (XML autorizado pela SEFAZ); o DANFE é simples documento auxiliar no trânsito e não substitui a NF-e nem comprova validade sem o XML."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q05",
@@ -57441,6 +57606,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Chave Natural individualiza comercialmente o DF-e e NÃO inclui cNF nem dígito verificador!",
         "takeaway": "Chave Natural (UF, CNPJ/CPF, modelo, série, número, ambiente) não se confunde com a Chave de Acesso de 44 dígitos, que agrega AAMM, tpEmis, código numérico aleatório (cNF) e DV."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_1391",
@@ -58711,7 +58880,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Administração Tributária Cotitular (ex.: Município)",
         "focus": "Preferencialmente de ESFERAS FEDERATIVAS DIFERENTES (exceção: DF ou falta de interessados).",
         "takeaway": "Na fiscalização do IBS (LC 227/2026), titular e cotitular devem pertencer preferencialmente a esferas federativas distintas (estadual e municipal), salvo no DF ou sem interessados."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q26",
@@ -60049,7 +60222,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "BC Aquisição em Licitação Pública (Valor + Tributos, SEM IOF)",
         "focus": "Diferença cirúrgica: Importação inclui IOF na BC do ICMS; Licitação pública NÃO inclui IOF!",
         "takeaway": "PF ou PJ sem habitualidade é contribuinte do ICMS na importação; sua BC inclui II, IPI, IOF e despesas aduaneiras — diferindo da licitação pública, que não inclui IOF."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q45",
@@ -61353,7 +61530,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Tarefas Discriminativas / Extração (NER, QA)",
         "focus": "Transformers atuam com sucesso em AMBAS (encoders tipo BERT e modelos Seq2Seq/LLM)",
         "takeaway": "Embora nascido para tradução seq2seq, o Transformer é plenamente compatível com classificação de tokens, NER e resposta a perguntas (QA)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q14",
@@ -61445,7 +61626,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Bounded Context B (ex.: Dívida Ativa)",
         "focus": "Cada contexto delimita um modelo e Linguagem Ubíqua próprios — nunca um modelo global único",
         "takeaway": "No DDD, o Bounded Context estabelece fronteiras explícitas onde um modelo específico e sua linguagem ubíqua vigoram, afastando modelos globais indivisíveis."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q16",
@@ -63383,6 +63568,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A TIR (10% a.a.) é raiz intrínseca do fluxo de caixa e não varia quando a TMA cai de 25% para 15%; apenas o VPL muda (de -R$ 34.560 para -R$ 12.860)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0555",
@@ -63515,6 +63704,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na função de Leontief Q=min{2L,4K}, a isoquanta Q=20 forma um 'L' com vértice em (10,5); com K=5 fixo, aumentar L além de 10 resulta em produto marginal nulo."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0114",
@@ -63718,7 +63911,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Preterição Arbitrária e Imotivada",
         "focus": "Só gera direito subjetivo na interseção: novas vagas/edital isolados NÃO garantem nomeação",
         "takeaway": "Aprovado em cadastro de reserva não ganha direito automático com novas vagas ou novo edital; exige-se preterição arbitrária ou desistência que o alcance na validade."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q49",
@@ -64785,7 +64982,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Obrigação Acessória (Prestar informações fiscais)",
         "focus": "Imunidade, não incidência ou alíquota zero zeram o pagamento, mas NÃO afastam o dever de informar",
         "takeaway": "Na LC 214/2025, a obrigação acessória de prestar informações sobre operações subsiste mesmo sem tributo a recolher (imunidade, não incidência ou alíquota zero)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q14",
@@ -65638,7 +65839,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Taxas e Contribuições (podem ser vinculadas por lei ordinária)",
         "focus": "Não afetação atinge SÓ impostos — e ainda ressalva adm. tributária e contragarantia à União",
         "takeaway": "O art. 167, IV, da CF/88 proíbe vincular receita de IMPOSTOS (não atinge taxas) e ressalva expressamente as atividades da administração tributária e contragarantias à União."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q28",
@@ -66649,6 +66854,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Dupla inversão de sinais no fluxo gera múltiplas TIRs positivas (25% e 100%); ademais, a TIR pressupõe reinvestimento à própria TIR, enquanto o VPL pressupõe à TMA."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0571",
@@ -67260,7 +67469,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Isolamento (Concorrência sem Leitura Suja)",
         "focus": "Propriedades distintas do modelo ACID",
         "takeaway": "Atomicidade garante execução integral ou rollback total; Isolamento impede interferência entre transações concorrentes."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q04",
@@ -67316,7 +67529,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O catálogo do SGBD confere natureza autodescritiva e isola programas de alterações no nível físico."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q05",
@@ -67429,7 +67643,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "No KDD, seleção, limpeza e transformação antecedem obrigatoriamente a etapa de mineração de dados."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q07",
@@ -67489,7 +67704,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A mineração de dados revela padrões e correlações inéditas, mas a explicação causal exige análise especializada."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q08",
@@ -67528,7 +67744,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "OLTP Transacional (Volátil e Estado Atual)",
         "focus": "Propriedades temporais opostas entre DW e OLTP",
         "takeaway": "No DW, dados não sofrem atualização transacional contínua (não volátil) e acumulam séries históricas (variável no tempo)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q09",
@@ -67817,7 +68037,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O grão define o nível mínimo da fato e seu custo; o pivot gira eixos de visualização preservando as métricas."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q13",
@@ -67877,7 +68098,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Seleção sistemática usa intervalo constante (População/n); aleatória simples não exige estratificação prévia."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q14",
@@ -68131,7 +68353,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Risco Inerente e de Controle (Do Contribuinte)",
         "focus": "Somente o Risco de Detecção é controlado pelos testes",
         "takeaway": "O auditor só controla o risco de detecção (não o inerente) e jamais elimina o risco de auditoria a zero."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q18",
@@ -68187,7 +68413,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Materialidade exige julgamento profissional: circunstâncias qualitativas podem tornar relevante uma distorção abaixo do limite global."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q19",
@@ -68439,7 +68666,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Deliberações do CGIBS exigem maioria absoluta em ambas as bancadas (>50% da população nos Estados), sem unanimidade nem maioria simples."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q24",
@@ -68805,6 +69033,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Distinção estrutural entre DF-e por operação e DeRE",
         "takeaway": "NFAg (75) e NF-e ABI (77) são DF-e de operação; a DeRE abrange finanças/saúde/prognósticos sem 44 dígitos nem contingência."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2381",
@@ -69394,7 +69626,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Superávit financeiro compara Ativo e Passivo Financeiros do exercício anterior, conjugando créditos transferidos."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q39",
@@ -69553,7 +69786,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Na LOA, exige-se no mínimo C.G.M. (Categoria, GND e Modalidade); GNDs 4, 5 e 6 pertencem a despesas de capital."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q42",
@@ -69822,7 +70056,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O limite de alerta (90%) não gera sanções; aumento de participação acionária não caracteriza estatal dependente."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q47",
@@ -69956,7 +70191,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "LDO federal é enviada até 15/04, devolvida até 17/07 e impede o recesso parlamentar enquanto não aprovada."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q49",
@@ -70009,7 +70245,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O PPA é enviado no 1º ano de mandato (31/08) e vigora do 2º ano até o fim do 1º ano do mandato seguinte."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q50",
@@ -70307,7 +70544,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Fora da alínea 'b' (Etanol e Gás Natural / GNV)",
         "focus": "Etanol e GNV não são derivados de petróleo",
         "takeaway": "A imunidade interestadual abrange petróleo, seus derivados e energia elétrica, deixando de fora etanol e GNV."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q05",
@@ -70594,7 +70835,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A LC 192/2022 abrange gasolina, etanol anidro, diesel, biodiesel e GLP (inclusive de gás natural), excluindo o etanol hidratado."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q10",
@@ -70633,7 +70875,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Manutenção e transferência do crédito anterior (LC 204/2023)",
         "focus": "Exceção à regra geral de estorno de crédito",
         "takeaway": "Na transferência para outro estabelecimento do mesmo titular não incide ICMS, mantendo-se o direito de transferir o crédito."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q11",
@@ -70982,6 +71228,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2425",
@@ -71330,7 +71577,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "TF-IDF tradicional (vetores esparsos, frequência lexical)",
         "focus": "LLMs operam com embeddings densos e autoatenção",
         "takeaway": "Ao contrário do TF-IDF esparso, o Transformer usa embeddings densos e self-attention para captar relações semânticas."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q22",
@@ -71440,7 +71691,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "CNNs combinam convoluções com pesos compartilhados e camadas de Max-Pooling para extrair padrões com eficiência espacial."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q24",
@@ -71557,7 +71809,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O ciclo de vida estende-se até a retirada do software, abrangendo manutenção corretiva, adaptativa e evolutiva em produção."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q26",
@@ -71596,7 +71849,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Message Flow (exclusivo entre Pools distintos)",
         "focus": "Lanes do mesmo Pool nunca usam Message Flow",
         "takeaway": "Reengenharia é radical e top-down; na BPMN 2.0, lanes do mesmo pool conectam-se por sequence flow, não message flow."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q27",
@@ -71652,7 +71909,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "AS-IS retrata o processo atual e TO-BE o processo futuro; gateways exclusivos (XOR) governam desvios alternativos na BPMN."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q28",
@@ -71709,6 +71967,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0731",
@@ -71858,6 +72117,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0557",
@@ -71922,7 +72182,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "ITIL v3 (superada): 5 fases do ciclo e 26 processos fixos",
         "focus": "ITIL v4 é guia flexível focado em co-criação de valor",
         "takeaway": "A ITIL v4 é um guia flexível centrado no SVS, 4 Dimensões e 34 Práticas, não uma metodologia rígida de 26 processos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q32",
@@ -72215,7 +72479,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "No modelo OSI, a camada física trata de bits, a de enlace organiza quadros nó a nó e a de rede roteia pacotes."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q37",
@@ -72271,7 +72536,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A Internet usa TCP/IP via provedores ISPs, medindo-se a velocidade dos enlaces em bits por segundo (bps)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q38",
@@ -72522,7 +72788,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Todos os Incrementais subsequentes até a falha",
         "focus": "Restauração incremental exige a união de toda a cadeia",
         "takeaway": "O backup incremental economiza espaço e tempo na gravação, mas exige o último completo mais todos os incrementais na restauração."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q42",
@@ -73275,6 +73545,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_0126",
@@ -74127,7 +74398,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Tratado internacional celebrado pelo Presidente (em nome da RFB) e aprovado pelo Congresso pode isentar tributos estaduais ou municipais."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q16",
@@ -74565,7 +74837,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Obrigação Acessória Autônoma: Entrega em atraso de declaração (STJ: multa É devida)",
         "focus": "Art. 113, § 3º não estende o art. 138 às obrigações acessórias formais",
         "takeaway": "Embora a violação de obrigação acessória gere multa (obrigação principal), o STJ afasta a denúncia espontânea no cumprimento extemporâneo de deveres formais."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q22",
@@ -74912,6 +75188,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Repartição constitucional de receitas NÃO altera o titular da competência tributária",
         "takeaway": "Competência concorrente para legislar sobre Direito Tributário não se confunde com competência tributária, cuja titularidade independe da partilha da receita."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_0245",
@@ -75056,7 +75336,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O fato gerador define a natureza no CTN (nome é irrelevante), mas na CF/88 a destinação define empréstimos compulsórios e contribuições."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q30",
@@ -75262,6 +75543,10 @@ window.DAVI_QUESTOES_DB = {
         "focus_label": "Cauda à direita puxa a Média: Mo < Md < Média",
         "takeaway": "Na assimetria positiva a média supera a mediana e a moda; ademais, AIQ = Q3 − Q1 (sem dividir por 2)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0014",
@@ -75481,6 +75766,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0036",
@@ -75675,7 +75961,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Evento B: P(B) > 0",
         "focus": "A ∩ B = ∅ -> P(A∩B) = 0 ≠ P(A)·P(B) > 0 (Logo, são DEPENDENTES!)",
         "takeaway": "Eventos disjuntos com probabilidade positiva são necessariamente dependentes, pois a ocorrência de um zera a probabilidade do outro."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q37",
@@ -75837,7 +76127,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A soma algébrica dos desvios em relação à média aritmética é sempre nula, independentemente do formato ou assimetria dos dados."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q40",
@@ -75985,7 +76276,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Ao calcular P(A ∪ B), deve-se subtrair uma vez a interseção P(A ∩ B) para não computá-la em duplicidade."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q42",
@@ -76026,7 +76318,11 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Permutação Circular (n−1)! (5! = 120)",
         "focus_label": "Rotação reduz a contagem por um fator n",
         "takeaway": "A equivalência por rotações divide n! por n, resultando em (n−1)! = 120 para n=6; com repetição, CR(4,2) vale 10."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q43",
@@ -76083,7 +76379,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Usar o evento complementar 1 − (1−p)² evita o erro de somar probabilidades de eventos independentes não disjuntos."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q44",
@@ -76153,7 +76450,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A probabilidade condicional P(V|A) pondera a parcela conjunta do varejo (0,24) pelo total de alertas gerados (0,30), resultando em 80%."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q45",
@@ -76344,7 +76642,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Parcela Y: (−1)² · Var(Y) = 1 × 9 = 9",
         "focus": "Ajuste Cov: −2 · 2 · 1 · 2 = −8 -> Var(2X − Y) = 16 + 9 − 8 = 17",
         "takeaway": "A variância da diferença sempre soma a²Var(X) + b²Var(Y), mas subtrai 2ab·Cov(X, Y) quando a covariância é positiva."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q47",
@@ -76387,7 +76689,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A Poisson aproxima a Binomial para eventos raros (n grande, p pequeno) e possui esperança e variância idênticas a λ."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q48",
@@ -76765,6 +77068,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C7_0616",
@@ -77457,7 +77761,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "As 8 classes do PCASP isolam fatos patrimoniais (1-4), orçamentários (5-6) e atos de controle (7-8)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q16",
@@ -77789,7 +78094,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A ordem oficial da natureza da receita em 8 dígitos é C.O.E.D.T. (Categoria, Origem, Espécie, Desdobramentos, Tipo)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q22",
@@ -77843,7 +78149,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O resgate do principal da ARO é extraorçamentário, mas seus juros e encargos são despesas orçamentárias."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q23",
@@ -77978,6 +78285,10 @@ window.DAVI_QUESTOES_DB = {
         "focus_label": "RMg = CMg com P > CMg (Peso Morto)",
         "takeaway": "No monopólio natural o CMe cai com a escala; no equilíbrio monopolista, P > CMg gera perda de peso morto."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0068",
@@ -78061,6 +78372,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -78317,7 +78629,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "PMeL (Produto Médio do Trabalho)",
         "focus": "Interseção ocorre exatamente no MÁXIMO de PMeL",
         "takeaway": "A curva de PMg intercepta a de PMe no máximo desta; quando PMg < PMe, a PMe passa a decrescer."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q30",
@@ -78360,7 +78676,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "CTMe e CVMe têm formato em U e são cortados no mínimo pelo CMg; já o CFMe cai continuamente com q."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q31",
@@ -78413,7 +78730,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "O menor custo para produzir q ocorre na tangência entre a isoquanta convexa (TMST decrescente) e a isocusto."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q32",
@@ -78556,7 +78874,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A função min(q1, q2) descreve bens complementares perfeitos em formato L, não substitutos perfeitos."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q35",
@@ -78599,7 +78918,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Cestas abaixo da reta orçamentária são atingíveis com sobra de renda; cestas acima dela são impossíveis."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q36",
@@ -78652,7 +78972,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Na tangência ótima, a razão entre as utilidades marginais iguala exatamente a razão entre os preços (p1/p2)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q37",
@@ -78806,7 +79127,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Partindo do PIB a custo de fatores, somam-se impostos indiretos e subtraem-se subsídios para obter o PIBpm."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q40",
@@ -78847,7 +79169,11 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Curva IS (permanece fixa)",
         "focus_label": "Queda de r gera movimento ao longo da IS",
         "takeaway": "A política monetária desloca apenas a curva LM; a queda resultante nos juros move a economia ao longo da IS."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q41",
@@ -78900,7 +79226,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Quanto mais inclinada a curva IS, menos o investimento reage à queda dos juros e menor é o efeito monetário no produto."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q42",
@@ -78958,7 +79285,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Na armadilha da liquidez (LM horizontal), a política monetária falha e a política fiscal opera com efeito pleno."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q43",
@@ -79075,7 +79403,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A alíquota t drena parte da renda disponível a cada rodada, diminuindo o denominador efetivo do consumo e o multiplicador."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q45",
@@ -79118,7 +79447,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Como incide sobre o valor nominal N (> Ar), o desconto comercial simples é sempre maior: Dc = Dr·(1 + i·n)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q46",
@@ -79171,7 +79501,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "No desconto comercial simples, incidir sobre N reduz o líquido recebido e torna a taxa efetiva maior que i."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q47",
@@ -79231,7 +79562,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Para prazos inferiores a 1 período da taxa (0 < n < 1), o montante a juros simples supera o composto (Ms > Mc)."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q48",
@@ -79319,7 +79651,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "ln(e^x) = x -> i · t = ln(2)",
         "focus": "Isolando t: t = ln(2) / i (jamais ln(2) · i)",
         "takeaway": "Aplicando ln em e^(i·t) = 2, obtém-se i·t = ln(2) e, portanto, t = ln(2) / i."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q50",
@@ -79363,6 +79699,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0454",
@@ -79487,6 +79824,7 @@ window.DAVI_QUESTOES_DB = {
       },
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3,
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0472",
@@ -79552,7 +79890,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Estatais Exploradoras de Atividade Econômica (Regime Privado)",
         "focus": "Regresso contra o agente público: sempre SUBJETIVO (dolo/culpa)",
         "takeaway": "A responsabilidade objetiva do art. 37, § 6º, não alcança estatais exploradoras de atividade econômica; o regresso contra o agente exige dolo ou culpa."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q03",
@@ -79871,7 +80213,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Vedado pela SV 10: declarar inconstitucionalidade ou afastar incidência da norma sem precedente",
         "focus": "Afastar incidência sem declarar expressamente também viola o art. 97 da CF",
         "takeaway": "Pela Súmula Vinculante 10, órgão fracionário não pode afastar a incidência de lei no caso concreto sem observar a reserva de plenário."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q09",
@@ -80185,7 +80531,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Habeas Corpus: tutela liberdade de locomoção (ir e vir)",
         "focus": "Tema 855/STF: aviso prévio cumpre-se com divulgação informativa prévia",
         "takeaway": "O direito de reunião é tutelado por mandado de segurança (não HC) e seu aviso prévio dispensa notificação formal se houver divulgação idônea."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q15",
@@ -80494,7 +80844,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Entes Privados (inovação empresarial e parques tecnológicos)",
         "focus": "SNCTI (art. 219-B, CF): regime de colaboração público-privada",
         "takeaway": "Estados/DF podem vincular parcela orçamentária ao fomento de pesquisa, e o SNCTI opera em colaboração entre entes públicos e privados."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q21",
@@ -80799,7 +81153,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Reserva de Jurisdição: interceptação telefônica, busca domiciliar e prisão (salvo flagrante)",
         "focus": "Sigilo de dados telefônicos (CPI) ≠ Interceptação telefônica (Juiz)",
         "takeaway": "CPI quebra sigilo bancário, fiscal e registros telefônicos, mas não pode decretar interceptação telefônica nem prisão fora do flagrante."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q27",
@@ -81108,7 +81466,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Previsão legal expressa: lei atribui efeito positivo ou negativo ao prazo expirado",
         "focus": "Silêncio só produz efeitos jurídicos diretos se a lei dispuser",
         "takeaway": "O silêncio administrativo não constitui ato em regra; só produz efeitos de deferimento ou recusa quando expressamente previsto em lei."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q33",
@@ -81413,7 +81775,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Excluídos: função política/governo, função legislativa típica e função jurisdicional típica",
         "focus": "Administração exerce função administrativa (não política/típica legislativa-judicial)",
         "takeaway": "O Direito Administrativo rege a função administrativa, excluindo a função política de governo e as funções típicas legislativa e jurisdicional."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q39",
@@ -81579,7 +81945,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Edital e anexos vão ao PNCP em inteiro teor; prazo mínimo em dias úteis é de 8 du para bens (menor preço) e 15 du no leilão."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q42",
@@ -81756,6 +82123,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Engenharia: < 75% inexequível; < 85% exige garantia adicional",
         "takeaway": "O art. 60 da Lei 14.133/21 não prevê sorteio imediato após avaliação de desempenho, trazendo critérios de equidade e integridade."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C7_0108",
@@ -82182,7 +82553,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Vedações absolutas: calamidade pública, guerra, grave perturbação ou culpa do contratado",
         "focus": "Antes eram 90 dias; Lei 14.133 reduziu para 2 meses",
         "takeaway": "Atraso superior a 2 meses (da emissão da NF) autoriza suspensão/extinção pelo contratado, salvo em calamidade pública, guerra ou grave perturbação."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q01",
@@ -82221,7 +82596,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Regra geral de acréscimos e todas as supressões (até 25%)",
         "focus": "Somente acréscimos em reforma alcançam 50%; supressões ficam em 25%",
         "takeaway": "Base de cálculo: valor inicial atualizado do contrato; teto de 50% vale só para acréscimo em reforma."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q02",
@@ -82571,7 +82950,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Último recurso: bloqueio de contas bancárias (só na falta dos demais)",
         "focus": "Bloqueio financeiro não é prioritário; exige ausência prévia de outros bens",
         "takeaway": "Inquérito civil dura 365 dias (+365 dias justificados) e contas bancárias ficam por último na indisponibilidade."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q08",
@@ -82942,7 +83325,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Ausência de calamidade, guerra, grave perturbação ou culpa do contratado",
         "focus": "Direito do contratado à extinção ou suspensão das obrigações",
         "takeaway": "Prazo atual é superior a 2 meses da emissão da NF; calamidade pública afasta a suspensão unilateral."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q14",
@@ -83261,7 +83648,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Polícia Judiciária: indivíduos, ilícito penal, repressiva",
         "focus": "Critério distintivo: natureza do ilícito (administrativo vs. penal)",
         "takeaway": "Polícia administrativa atua sobre bens e atividades (preventiva); polícia judiciária investiga ilícitos penais."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q20",
@@ -83603,7 +83994,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Prévio aviso por inadimplemento do usuário (interesse coletivo)",
         "focus": "Nenhuma dessas hipóteses configura descontinuidade ilícita",
         "takeaway": "Inadimplemento do usuário autoriza interrupção após prévio aviso, salvo prejuízo desproporcional ao interesse coletivo."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "LULU"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q26",
@@ -83929,7 +84324,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Despesas de vendas e administrativas são deduzidas após o lucro bruto, jamais antes dele."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
+      "viz_v2_ver": 3.4
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q32",
@@ -84414,7 +84810,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "Passivo contingente jamais entra no balanço patrimonial: se possível, apenas divulga em notas explicativas."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
+      "viz_v2_ver": 3.3
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q41",
@@ -89033,7 +89430,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Excluídos (Resultado): Perdas/Ociosidade Anormais + Juros",
         "focus": "🪤 Item incluiu perdas anormais e juros da dívida no custo",
         "takeaway": "NBC TSP 34 adota competência (VPD), mas EXCLUI do custo dos serviços as perdas anormais, ociosidade anormal e despesas financeiras/juros."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q20",
@@ -90813,7 +91214,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "🪤 Boxplot de Tukey: limite moderado (inner fence) usa 1,5×IIQ; 3,0×IIQ define outlier severo."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "motor3_tic_30q_q06",
@@ -91001,7 +91406,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "🪤 Em 0,5% de positivos, TN enorme mantém FPR=FP/(FP+TN) baixa e mascara baixa Precisão; use PR-AUC."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "motor3_tic_30q_q09",
@@ -91239,7 +91648,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "🪤 Derivada máx 0,25 da Sigmoide causa vanishing gradient; Dropout desliga neurônios SÓ no treino."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "motor3_tic_30q_q12",
@@ -93291,6 +93704,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Atenção às duas fórmulas: no 4º momento, Leptocúrtica > 3; no Coeficiente Percentílico K, Leptocúrtica é K < 0,263!"
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0035",
@@ -93914,6 +94331,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Incidência econômica independe do contribuinte de direito: recai mais sobre o lado mais inelástico; menor elasticidade = menor peso morto."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0043",
@@ -94300,6 +94721,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Armadilha da Liquidez (LM horizontal), política monetária é ineficaz e política fiscal tem eficácia máxima (zero crowding-out)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0226",
@@ -96196,7 +96621,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "Random Forest (Bagging) treina árvores independentes para reduzir variância; Boosting ajusta resíduos para reduzir viés."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q09",
@@ -96351,7 +96780,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Data Warehouse (ACID + Schema + Time Travel)",
         "focus": "Lakehouse: Delta Lake / Iceberg / Hudi",
         "takeaway": "Data Lakehouse entrega transações ACID, schema enforcement e time travel direto sobre arquivos abertos no Data Lake."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q12",
@@ -102307,6 +102740,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Item inseriu Governador de Estado / parlamentares no rol de brasileiro nato",
         "takeaway": "O rol do art. 12, §3º da CF é taxativo (MP3.COM + Min. Defesa). Governador, Senador, Deputado Federal e Auditor Fiscal podem ser brasileiros naturalizados."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_0207",
@@ -103539,6 +103976,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "CPP é côncava à origem por custos de oportunidade crescentes. No longo prazo (todos os fatores variam), Q(tK,tL) > t·Q(K,L) indica retornos crescentes de escala."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0120",
@@ -106031,7 +106472,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Saldo Credor / Débitos de CBS (RFB)",
         "focus": "PROIBIDA compensação cruzada entre IBS e CBS, mesmo no mesmo período",
         "takeaway": "Embora os juros moratórios sigam Selic + 1% no mês de pagamento, é vedada a compensação cruzada de saldo credor de IBS com débitos de CBS."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q11",
@@ -106619,7 +107064,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Arrematante em licitação de bens apreendidos/abandonados (sem habitualidade)",
         "focus": "Ambos qualificam-se como contribuintes na LC 87/96 e Lei AL 5.900/96",
         "takeaway": "Contribuinte ordinário do ICMS exige habitualidade OU volume comercial; quem arremata em licitação bem apreendido/abandonado também é contribuinte mesmo sem habitualidade."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q20",
@@ -109326,6 +109775,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Regimes distintos: monofásico por equiparação (art. 176, § 2º) vs. incidência geral bancária",
         "takeaway": "Cooperativa de etanol autorizada equipara-se a produtor de biocombustíveis (monofásico), enquanto tarifas de conta à vista e poupança seguem as normas gerais de IBS/CBS."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2365",
@@ -109851,6 +110304,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Incide ITBI sobre preço à vista de mercado (valor venal); garantia fica de fora",
         "takeaway": "O ITBI incide na cessão inter vivos onerosa de direitos relativos a imóveis, excetuados direitos reais de garantia; sua base é o valor venal à vista em condições normais."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_1284",
@@ -110942,7 +111399,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Apreensão de mercadorias como meio COERCITIVO de cobrança do imposto (Súmula 323/STF)",
         "focus": "Permitida a apreensão de provas (incl. nuvem); VEDADA a apreensão coercitiva para cobrar tributo",
         "takeaway": "A Lei 5.900/96 autoriza apreender arquivos digitais em servidores remotos para provar infração, mas proíbe expressamente apreender mercadorias como meio coercitivo de cobrança."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q43",
@@ -112085,7 +112546,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Recursos no PAT do CGIBS: Recurso Voluntário + Recurso de Ofício + Uniformização",
         "focus": "Dois pilares do IBS: receita no destino e duplo grau administrativo (voluntário e ofício)",
         "takeaway": "A partilha do IBS obedece ao princípio do destino (local do consumo), e o contencioso administrativo gerido pelo CGIBS contempla recurso voluntário, de ofício e de uniformização."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q14",
@@ -112124,7 +112589,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "UNIÃO FEDERAL: NÃO integra o Conselho Superior do CGIBS!",
         "focus": "Entidade pública sob regime especial independente — gestão exclusiva dos entes subnacionais",
         "takeaway": "O CGIBS é entidade pública sob regime especial com independência técnica e financeira, e seu Conselho Superior é paritário entre Estados/DF (27) e Municípios/DF (27), sem a União."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q15",
@@ -112842,7 +113311,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Energia dos setores administrativo/comercial + entradas isentas ou alheias (SEM crédito até 2033)",
         "focus": "Somente a fração industrial dá crédito imediato; adm/comercial aguarda 2033",
         "takeaway": "Em 2026, indústria em AL só aproveita crédito de energia na fração da industrialização; energia administrativa/comercial e entradas isentas ou alheias não dão crédito."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q27",
@@ -113490,7 +113963,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Fiscalização exclusivamente punitiva sem espaço para autorregularização voluntária",
         "focus": "Programa de conformidade tributária cooperativa, e não modelo punitivo",
         "takeaway": "O Contribuinte Arretado (Lei AL 8.085/18) classifica por regularidade para estimular conformidade, simplificação e autorregularização — nunca fiscalização punitiva pura."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q39",
@@ -113898,7 +114375,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Livros em branco/pautados, agendas e catálogos c/ propaganda comercial (TRIBUTADOS!)",
         "focus": "Transferência mesmo titular em AL não gera FG (salvo opção); agendas e catálogos pagam ICMS",
         "takeaway": "Transferência entre filiais do mesmo titular não gera FG (salvo opção); a não incidência de livros exclui agendas, livros em branco e catálogos com propaganda comercial."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q46",
@@ -115079,7 +115560,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "A retenção transitória do IBS é de 80% (2029–2032), SOBE para 90% em 2033 e só cai de 2034 a 2077; 80% da cota municipal do IBS estadual rateia-se por população."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q15",
@@ -115445,7 +115930,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Recurso de Ofício Obrigatório (decisão contrária ao Fisco fora das exceções)",
         "focus": "As 4 hipóteses da esquerda afastam o reexame necessário no PAT do IBS",
         "takeaway": "NÃO cabe recurso de ofício contra decisão de 1ª instância com prova de recolhimento integral ou decisão unânime que aplique provimento vinculante previsto na LC 227/2026."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q21",
@@ -116327,6 +116816,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "O CGIBS NÃO exerce fiscalização direta — essa competência permanece nos Fiscos subnacionais",
         "takeaway": "O art. 2º da LC 227/26 confia ao CGIBS regulamento único, arrecadação/distribuição e contencioso; a fiscalização direta dos sujeitos passivos fica com Estados, DF e Municípios."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_1893",
@@ -116549,7 +117042,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Descumprimento de obrigação acessória c/ falsificação documental e vantagem a terceiros",
         "focus": "NÃO afasta a multa infracional quando há obrigação acessória agravada por fraude/falsificação",
         "takeaway": "Na Lei AL 5.900/96, a denúncia espontânea não afasta a multa infracional em obrigações acessórias que tenham beneficiado terceiros mediante falsificação de documentos fiscais."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q39",
@@ -118675,7 +119172,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Papel para Livros, Jornais e Periódicos",
         "focus": "AMBAS mantêm integralmente os créditos fiscais de ICMS na Lei AL 5.900/96 (sem estorno!)",
         "takeaway": "Na Lei AL 5.900/96, não se exige estorno de créditos de ICMS nem nas exportações ao exterior nem nas entradas destinadas a papel para livros, jornais e periódicos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q38",
@@ -119969,7 +120470,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Créditos Normais da Apuração (Substituídos pelos 4%)",
         "focus": "Opção pelos 4% substitui créditos normais, mas preserva recuperação de ST",
         "takeaway": "Na Lei AL 5.900/96 (art. 4º-A), a alíquota simplificada de 4% veda créditos normais, mas mantém a recuperação do ICMS-ST sobre insumos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q12",
@@ -120339,7 +120844,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "No k-means, aumentar k sempre reduz o SSE, mas eleva o risco de overfitting; use o método do cotovelo ou silhueta para escolher k."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q18",
@@ -122177,7 +122686,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Gerenciamento completo das chaves criptográficas",
         "focus": "Controle 8.24 exige ambos: regras de cifra + gestão de chaves",
         "takeaway": "Na ISO/IEC 27002:2022 (Controle 8.24), o uso de criptografia abrange tanto regras de algoritmos quanto o gerenciamento das chaves."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q49",
@@ -123573,7 +124086,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Receitas Intraorçamentárias (código de origem/modalidade, NÃO 3ª categoria)",
         "focus": "O art. 11 da Lei 4.320/64 prevê somente 2 categorias econômicas",
         "takeaway": "Pelo art. 11 da Lei 4.320/1964 (DL 1.939/82), existem apenas 2 categorias econômicas de receita: Correntes e de Capital (não inclui intraorçamentárias)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q23",
@@ -128062,7 +128579,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "93 Controles de Referência do Anexo A (ISO 27002:2022)",
         "focus": "Anexo A é referência antiomissão; organização pode adotar controles externos",
         "takeaway": "Os 93 controles do Anexo A (ISO 27001/27002:2022) são referenciais para evitar omissões, não formando um rol taxativo ou exaustivo."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q48",
@@ -128722,6 +129243,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "As retenções transitórias (80%->90%->-1/45 até 2077 e 5%->-1/20 até 2096) NÃO incidem sobre multas punitivas nem sobre seus respectivos juros moratórios."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_1924",
@@ -128844,7 +129369,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Parcela Municipal do DF (ISS)",
         "focus": "Fundeb incide SOMENTE na fração estadual (Art. 120, § 4º)",
         "takeaway": "Embora o DF cumule competências estaduais e municipais, a dedução do Fundeb na LC 227/26 recai apenas sobre a fração estadual da Receita-Base, preservando a parcela do ISS."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q11",
@@ -130229,7 +130758,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Aplicações Financeiras -> ITCD cabe a PE (domicílio do de cujus em Recife)",
         "focus": "Domicílio do herdeiro (Maceió/AL) NÃO atrai ativos financeiros na sucessão interna",
         "takeaway": "Na sucessão interna (EC 132 + LC 227), imóveis pagam ITCD à UF da situação (AL), mas móveis e aplicações cabem à UF do domicílio do de cujus (PE, não do herdeiro)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q33",
@@ -130661,6 +131194,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "AMBOS podem ser liquidados com créditos acumulados (Lei 8.085/18, Art. 2º, II, d)",
         "takeaway": "No Contribuinte Arretado (Lei AL 8.085/18), até 30d pós-início reduz até 100% da multa e compensa com créditos acumulados tanto Importação quanto DIFAL ativo/consumo."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2508",
@@ -131401,6 +131938,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na recomposição contínua do Caixa sem zeramento após cada estouro, a omissão mínima equivale ao maior saldo credor apurado (R$ 35 mil), e não à soma dos saldos sucessivos."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_1525",
@@ -132189,6 +132730,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Rendimentos financeiros do IBS são receita patrimonial fora dos pisos de saúde/ensino; 1ª retenção vai 80% (29-32), 90% (33), -1/45 (34-77); extra 5% (29-77), -1/20 (78-96)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_1929",
@@ -132447,7 +132992,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Devoluções Concedidas Diretamente na Cobrança",
         "focus": "Art. 119, § 1º EXCLUI devoluções no ato da cobrança do rito simplificado",
         "takeaway": "Na LC 214/25, o DF-e tem caráter declaratório e constitui confissão do IBS/CBS devido; contudo, o cashback simplificado NÃO se estende às devoluções feitas no momento da cobrança."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q15",
@@ -133363,7 +133912,11 @@ window.DAVI_QUESTOES_DB = {
         "c1_label": "Viés (cai com splits gulosos)",
         "c2_label": "Variância (EXPLODE sem poda! Sensível à amostra)",
         "takeaway": "Árvores não podadas (CART/ID3) têm ALTA variância e instabilidade: pequenas mudanças no treino alteram splits na raiz e propagam erros (bagging/RF reduz variância)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q32",
@@ -134003,7 +134556,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Componente B (sem dependência interna de A)",
         "focus": "Poucas dependências entre módulos facilitam alterações isoladas e manutenção",
         "takeaway": "Baixo acoplamento indica poucas dependências entre componentes distintos, permitindo modificar, testar e evoluir um módulo de forma isolada sem quebrar os demais."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q44",
@@ -134875,7 +135432,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Comprovação Material da Operação Comercial",
         "focus": "Autorização atesta APENAS conformidade formal; NÃO impede autuação por fraude/simulação!",
         "takeaway": "A Autorização de Uso da NF-e verifica apenas requisitos formais/sintáticos do XML, não comprovando a efetividade material da operação nem impedindo o Fisco de autuar simulação."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q09",
@@ -135699,6 +136260,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Art. 35, II do CTN EXCLUI expressamente os direitos reais de garantia do ITBI!",
         "takeaway": "No art. 35 do CTN (redação da LC 227/26), o ITBI (Municípios e DF) incide sobre transmissão onerosa inter vivos de imóveis e direitos reais, EXCETO os direitos reais de garantia."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_1284",
@@ -135824,6 +136389,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Art. 2º, § 1º, II LC 87/96 e Lei 5.900 alcançam AMBOS (transp. inter/intermun. e com. onerosa)",
         "takeaway": "O ICMS incide no transporte inter/intermunicipal (ISS é intramunicipal), comunicação onerosa (TV aberta não) e alcança serviços INICIADOS ou INTEGRALMENTE PRESTADOS no exterior."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2403",
@@ -136412,7 +136981,11 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "Na consistência eventual, réplicas podem divergir temporariamente, convergindo para o mesmo estado sem novas atualizações (sincronia imediata é consistência forte)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q33",
@@ -137692,7 +138265,8 @@ window.DAVI_QUESTOES_DB = {
         "takeaway": "A autorização de uso verifica requisitos técnicos/formais do arquivo XML e não convalida a regularidade material dos tributos."
       },
       "viz_v2_flag": 1,
-      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
+      "viz_v2_ver": 3.2
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q07",
@@ -139857,7 +140431,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Conscientização dos Usuários",
         "focus": "Proteção contra malware exige tecnologia + conscientização humana",
         "takeaway": "O controle 8.7 da ISO 27002 não é puramente técnico: exige proteção contra códigos maliciosos combinada com conscientização dos usuários."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q43",
@@ -140441,7 +141019,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Fiscalização Tributária (exercida pelas Administrações Tributárias)",
         "focus": "Fiscalização NÃO integra o rol exclusivo do CGIBS; obrigações acessórias sim",
         "takeaway": "Pela LC 227/2026 (art. 2º), o CGIBS centraliza regulamento, arrecadação, contencioso e criação de obrigações acessórias; a fiscalização fica fora."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q04",
@@ -141543,6 +142125,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Programa Contribuinte Arretado foca no ICMS, eliminando declarações via DF-e",
         "takeaway": "Embora vise reduzir tempo e substituir declarações por DF-e, o art. 4º da Lei AL 8.085/2018 aplica-se exclusivamente ao ICMS, não a IPVA e ITCD."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2508",
@@ -142213,6 +142799,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Ouro só fica fora do ICMS quando ativo financeiro ou instrumento cambial",
         "takeaway": "Remessas interestaduais de petróleo/energia para indústria/comércio não pagam ICMS; já o ouro só escapa do ICMS quando ativo financeiro/cambial (jamais joia/insumo)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2408",
@@ -142331,7 +142921,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "Refeições preparadas e serviço agregado",
         "focus": "ICMS incide integralmente sobre ambos (sem bipartição com ISS)",
         "takeaway": "A LC 87/96 e a Lei AL 5.900/96 preveem incidência integral do ICMS sobre o fornecimento de alimentação e bebidas em bares e restaurantes, sem cisão com o ISS."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q35",
@@ -143118,7 +143712,11 @@ window.DAVI_QUESTOES_DB = {
         "b": "No Processo de Aceitação Final",
         "focus": "Testes de segurança devem ocorrer em AMBAS as etapas (nunca só na aceitação)",
         "takeaway": "Pelo controle 8.29 da ISO 27002, testes de segurança não se restringem à aceitação final: integram também todo o ciclo de desenvolvimento."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
+      "viz_v2_ver": 4.0,
+      "viz_v2_src": "BIZUS_GURUJA"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q50",
