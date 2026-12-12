@@ -314,6 +314,18 @@
       gap: 8px;
     }
 
+    .kpi-metrics-row {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .kpi-metrics-row .kpi-badge {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
     .kpi-badge {
       padding: 5px 12px;
       border-radius: 6px;
@@ -1734,6 +1746,37 @@
       .filter-card {
         padding: 10px;
         margin-bottom: 10px;
+      }
+
+      .score-strip {
+        gap: 8px;
+        margin-top: 10px;
+        padding-top: 10px;
+      }
+
+      .kpi-pills {
+        width: 100%;
+        gap: 6px;
+      }
+
+      .kpi-metrics-row {
+        width: 100%;
+        gap: 4px;
+      }
+
+      .kpi-metrics-row .kpi-lbl {
+        display: none;
+      }
+
+      .kpi-metrics-row .kpi-badge {
+        flex: 1 1 auto;
+        min-width: 0;
+        padding: 4px 6px;
+        font-size: 0.76rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
       }
 
       /* Mapa de questões em fita única horizontal deslizável no Poco X6 Pro */
@@ -3338,7 +3381,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:44:12.474934+00:00",
+  "gerado_em": "2026-12-12T13:45:43.617414+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -150978,11 +151021,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       } else {
         const nlClass = nl >= 0 ? "nl-pos" : "nl-neg";
         strip.innerHTML = `
-          <span class="kpi-badge">📋 Filtradas: <b>${filteredQuestions.length}</b></span>
-          <span class="kpi-badge" style="color:var(--success)">✅ Certas: <b>${c}</b></span>
-          <span class="kpi-badge" style="color:var(--danger)">❌ Erradas: <b>${e}</b></span>
-          <span class="kpi-badge" style="color:var(--warning)">⚪ Em Branco: <b>${b}</b></span>
-          <span class="kpi-badge">📈 % Bruto: <b>${percBruto}%</b></span>
+          <div class="kpi-metrics-row">
+            <span class="kpi-badge" title="Filtradas: ${filteredQuestions.length}">📋<span class="kpi-lbl"> Filtradas:</span> <b>${filteredQuestions.length}</b></span>
+            <span class="kpi-badge" style="color:var(--success)" title="Certas: ${c}">✅<span class="kpi-lbl"> Certas:</span> <b>${c}</b></span>
+            <span class="kpi-badge" style="color:var(--danger)" title="Erradas: ${e}">❌<span class="kpi-lbl"> Erradas:</span> <b>${e}</b></span>
+            <span class="kpi-badge" style="color:var(--warning)" title="Em Branco: ${b}">⚪<span class="kpi-lbl"> Em Branco:</span> <b>${b}</b></span>
+            <span class="kpi-badge" title="% Bruto: ${percBruto}%">📈<span class="kpi-lbl"> % Bruto:</span> <b>${percBruto}%</b></span>
+          </div>
           <span class="kpi-badge ${nlClass}">⚖️ Saldo Líquido Cebraspe ($NL = C - E$): <b>${nl >= 0 ? "+" + nl : nl} pts</b></span>
         `;
       }
