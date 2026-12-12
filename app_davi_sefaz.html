@@ -2494,7 +2494,7 @@
       gap: 8px;
     }
     .neuro-viz-card[data-viz-ctx="inspector"] {
-      margin-bottom: 0;
+      margin: 14px 0 0 0;
     }
     body.light-mode .viz-inspector-bar {
       background: linear-gradient(135deg, #ecfdf5, #f0f9ff);
@@ -3979,7 +3979,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T14:39:45.583888+00:00",
+  "gerado_em": "2026-12-12T14:41:27.150124+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -147111,9 +147111,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             <select id="fltBateria" class="form-control" onchange="applyFilters()"></select>
           </div>
           <div class="form-group">
-            <label>Qualidade do Gráfico / Diagrama</label>
+            <label>Qualidade do Elemento Visual</label>
             <select id="fltVizQuality" class="form-control" onchange="onVizQualityFilterChange()">
-              <option value="ALL">🎨 Todos os Gráficos / Diagramas</option>
+              <option value="ALL">🎨 Todos os Elementos Visuais</option>
               <option value="TEC_PLUS">🏆 Grau A+ — TEC+ v3.1 (Sob Medida + Lei/Fórmulas)</option>
               <option value="V1_ESTRUTURADO">🟢 Grau B — Fluxo / Matriz / Timeline v1.0 (Legível)</option>
               <option value="V1_ESQUEMATICO">🟡 Grau C — Esquema Compacto v1.0 (Simples)</option>
@@ -151399,7 +151399,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function onVizQualityFilterChange() {
       const selVizQ = document.getElementById("fltVizQuality");
       const val = selVizQ ? selVizQ.value : "ALL";
-      if (val === "TEC_PLUS" && modoOperacao === "treino") {
+      if (val !== "ALL" && modoOperacao === "treino") {
         vizPreviewInspectorOpen = true;
       } else if (val === "ALL") {
         vizPreviewInspectorOpen = false;
@@ -151853,10 +151853,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     const VIZ_QUALITY_META = {
       TEC_PLUS: {
         code: "TEC_PLUS",
-        badge: "🏆 Gráfico TEC+ v3.1",
+        badge: "🏆 Elemento Visual TEC+ v3.1",
         shortBadge: "🏆 TEC+",
         cls: "tier-tec-plus",
-        title: "Grau A+ — Diagrama sob medida Padrão TEC+ v3.1 (0 colisões em 393px, curvas analíticas, artigos/manuais exatos e fórmulas explícitas)"
+        title: "Grau A+ — Elemento visual sob medida Padrão TEC+ v3.1 (0 colisões em 393px, curvas analíticas, artigos/manuais exatos e fórmulas explícitas)"
       },
       V1_ESTRUTURADO: {
         code: "V1_ESTRUTURADO",
@@ -152013,7 +152013,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const v2 = getQuestionVizV2(q);
       if (v2) {
         if (titleEl) {
-          titleEl.textContent = `🏆 ${v2.title || q.tema_subitem || "Diagrama TEC+ v3.1"}`;
+          titleEl.textContent = `🏆 ${v2.title || q.tema_subitem || "Elemento Visual TEC+ v3.1"}`;
         }
         bodyEl.innerHTML = renderNeuroVizV2InnerHtml(v2, false, true);
         modal.classList.remove("hidden");
@@ -152021,7 +152021,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       if (!q.viz || typeof q.viz !== "object") return;
       if (titleEl) {
-        titleEl.textContent = `🎨 ${q.viz.title || q.tema_subitem || "Mapa Visual"} (${q.viz.t || ""})`;
+        titleEl.textContent = `🎨 ${q.viz.title || q.tema_subitem || "Elemento Visual"} (${q.viz.t || ""})`;
       }
       bodyEl.innerHTML = renderNeuroVizInnerHtml(q.viz, false, true, q);
       modal.classList.remove("hidden");
@@ -152562,27 +152562,26 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const qMeta = getQuestionVizQualityMeta(q);
       const isTecPlus = Boolean(v2);
       const pillText = isTecPlus ? "GRAU A+ • TEC+ v3.1" : `${String(q.viz.t).toUpperCase()} • ${qMeta.badge}`;
-      const collapsed = context === "inspector" ? false : !!neuroVizCollapsed;
+      const collapsed = context === "inspector" ? !vizPreviewInspectorOpen : !!neuroVizCollapsed;
       const inner = collapsed
         ? ""
         : (isTecPlus ? renderNeuroVizV2InnerHtml(v2, false, false) : renderNeuroVizInnerHtml(q.viz, false, false, q));
       const themeBtnHtml = isTecPlus
         ? `<button type="button" class="neuro-viz-btn neuro-viz-theme-btn" onclick="toggleNeuroVizBoardTheme()" title="Alternar fundo do quadro entre Claro Editorial TEC e Escuro OLED">${neuroVizBoardTheme === "light" ? "☀️ Claro TEC" : "🌙 OLED"}</button>`
         : "";
-      const collapseBtnHtml = context === "inspector"
-        ? `<button type="button" class="neuro-viz-btn" onclick="toggleVizPreviewInspector()" title="Ocultar prévia do gráfico">🙈 Ocultar Prévia</button>`
-        : `<button type="button" class="neuro-viz-btn" onclick="toggleNeuroVizCollapse()" title="Recolher ou expandir diagrama visual">${collapsed ? "👁️ Expandir Visual" : "👁️ Recolher"}</button>`;
+      const collapseAction = context === "inspector" ? "toggleVizPreviewInspector()" : "toggleNeuroVizCollapse()";
+      const collapseBtnHtml = `<button type="button" class="neuro-viz-btn" onclick="${collapseAction}" title="Recolher ou expandir o elemento visual desta questão">${collapsed ? "👁️ Expandir Elemento Visual" : "👁️ Recolher"}</button>`;
 
       return `
         <div class="neuro-viz-card ${isTecPlus ? "is-tec-plus" : ""} ${collapsed ? "is-collapsed" : ""}" data-qid="${escapeHtmlViz(q.id_unico)}" data-viz-ctx="${escapeHtmlViz(context || "")}">
           <div class="neuro-viz-header">
             <div class="neuro-viz-header-title">
-              <span>${isTecPlus ? "🏆 Infográfico Interativo Padrão TEC+" : "🎨 Mapa Visual de Absorção Rápida"}</span>
+              <span>${isTecPlus ? "🏆 Elemento Visual — Padrão TEC+" : "🎨 Elemento Visual da Questão"}</span>
               <span class="neuro-viz-type-pill ${isTecPlus ? "is-tec-plus" : ""}">${escapeHtmlViz(pillText)}</span>
             </div>
             <div class="neuro-viz-actions">
               ${themeBtnHtml}
-              <button type="button" class="neuro-viz-btn" onclick="openNeuroVizZoom('${escapeHtmlViz(q.id_unico)}')" title="Ampliar diagrama em tela cheia">🔍 Ampliar</button>
+              <button type="button" class="neuro-viz-btn" onclick="openNeuroVizZoom('${escapeHtmlViz(q.id_unico)}')" title="Ampliar elemento visual em tela cheia">🔍 Ampliar</button>
               ${collapseBtnHtml}
             </div>
           </div>
@@ -152823,7 +152822,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       if (q.viz && q.viz.t) {
-        pushUnique("chip-norm", "🎨", `Gráfico ${String(q.viz.t).toUpperCase()}`);
+        pushUnique("chip-norm", "🎨", `Elemento Visual ${String(q.viz.t).toUpperCase()}`);
       }
       return chips;
     }
@@ -152897,7 +152896,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         const needCloudPull = countN14 === 0 || totalLoaded < 335;
         const diagMsg = needCloudPull
           ? `⚠️ Seu aparelho está com o banco anterior carregado (<b>${totalLoaded}</b> questões, antes da entrada do pacote calibrado com <b>335</b> questões). Conecte/sincronize com a ponte Google Drive abaixo para baixar as questões de Nível 1 a 4!`
-          : `Existem <b>${countN14}</b> questões de Nível 1 a 4 no banco (<b>${totalLoaded}</b> itens totais), mas outro filtro selecionado acima (como Qualidade do Gráfico, Disciplina, Modelo ou Status) ocultou os resultados.`;
+          : `Existem <b>${countN14}</b> questões de Nível 1 a 4 no banco (<b>${totalLoaded}</b> itens totais), mas outro filtro selecionado acima (como Qualidade do Elemento Visual, Disciplina, Modelo ou Status) ocultou os resultados.`;
         container.innerHTML = `
           <div class="question-card" style="text-align:center; padding:36px 22px;">
             <h3>🔍 Nenhuma questão encontrada nesta combinação de filtros</h3>
@@ -153174,35 +153173,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const activeVizFilterVal = (document.getElementById("fltVizQuality") || {}).value || "ALL";
       const canInspectVizNow = !(modoOperacao === "simulado" && !blindSimuladoRevealed);
       const alreadyShowingCommentaryViz = Boolean(showCommentary && r.escolha);
-      let vizInspectorBarHtml = "";
-      if (activeVizFilterVal !== "ALL" && canInspectVizNow) {
-        const totalTecInDb = (db && Array.isArray(db.questoes))
-          ? db.questoes.filter(item => classifyQuestionVizQuality(item) === "TEC_PLUS").length
-          : 0;
-        const missingSolvedTec = activeVizFilterVal === "TEC_PLUS" && filteredQuestions.length < totalTecInDb;
-        const pilotPillsHtml = activeVizFilterVal === "TEC_PLUS"
-          ? `<div class="viz-pilot-pills">${PILOT_10Q_CANONICAL.map(p => `
-              <button type="button" class="viz-pilot-pill ${q.id_unico === p.qid ? "is-active" : ""}" onclick="jumpToPilotExampleByQid('${p.qid}')">${escapeHtmlViz(p.short)}</button>
-            `).join("")}</div>`
-          : "";
-        vizInspectorBarHtml = `
-          <div class="viz-inspector-bar">
-            <div class="viz-inspector-top">
-              <div style="font-size:0.8rem; font-weight:800; color:var(--text-main); display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                <span>${escapeHtmlViz(vizQMeta.badge)}</span>
-                <span style="font-weight:600; color:var(--text-muted);">(${currentIndex + 1} de ${filteredQuestions.length})</span>
-              </div>
-              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                ${missingSolvedTec ? `<button type="button" class="btn-sm" style="border-color:#10b981; font-weight:800;" onclick="showAllTecPlusExamples()">📋 Ver todos os ${totalTecInDb} exemplos</button>` : ""}
-                ${!alreadyShowingCommentaryViz ? `<button type="button" class="btn-sm" style="border-color:var(--primary); font-weight:800;" onclick="toggleVizPreviewInspector()">${vizPreviewInspectorOpen ? "🙈 Ocultar Prévia no Card" : "🎨 Visualizar Gráfico no Card"}</button>` : ""}
-                <button type="button" class="btn-sm" onclick="openNeuroVizZoom('${escapeHtmlViz(q.id_unico)}')">🔍 Tela Cheia</button>
-              </div>
-            </div>
-            ${pilotPillsHtml}
-          </div>
-          ${(vizPreviewInspectorOpen && !alreadyShowingCommentaryViz) ? renderNeuroVizBlock(q, "inspector") : ""}
-        `;
-      }
+      const questionSpecificVizHtml = (activeVizFilterVal !== "ALL" && canInspectVizNow && !alreadyShowingCommentaryViz)
+        ? renderNeuroVizBlock(q, "inspector")
+        : "";
 
       container.innerHTML = `
         <div class="question-card">
@@ -153261,7 +153234,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </button>
           </div>
 
-          ${vizInspectorBarHtml}
+          ${questionSpecificVizHtml}
           ${commentaryHtml}
         </div>
       `;
@@ -154662,7 +154635,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const nowStr = new Date().toLocaleString("pt-BR");
       const total = filteredQuestions.length;
       const resumoFiltros = [
-        `Qualidade Gráfica: ${escapePdfHtml(getSelectedFilterLabel("fltVizQuality", "Todos"))}`,
+        `Elemento Visual: ${escapePdfHtml(getSelectedFilterLabel("fltVizQuality", "Todos"))}`,
         `Disciplina: ${escapePdfHtml(getSelectedFilterLabel("fltDisciplina", "Todas"))}`,
         `Tópico: ${escapePdfHtml(getSelectedFilterLabel("fltTopicoEdital", "Todos"))}`,
         `Nível: ${escapePdfHtml(getSelectedFilterLabel("fltNivel", "Todos"))}`,
