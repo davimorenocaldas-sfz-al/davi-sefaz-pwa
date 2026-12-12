@@ -96,7 +96,9 @@
     .brand {
       display: flex;
       align-items: center;
+      flex-wrap: nowrap;
       gap: 12px;
+      min-width: 0;
     }
 
     .brand-logo {
@@ -108,11 +110,20 @@
       padding: 6px 12px;
       border-radius: 8px;
       letter-spacing: 0.5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      min-width: 0;
     }
 
     .brand-title h1 {
       font-size: 1.15rem;
       font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .brand-title p {
@@ -1471,8 +1482,20 @@
         padding: 10px 12px;
       }
 
+      .brand {
+        width: 100%;
+        gap: 6px;
+      }
+
+      .brand-logo {
+        font-size: clamp(0.65rem, 2.95vw, 0.94rem);
+        padding: 4px 7px;
+        letter-spacing: 0;
+      }
+
       .brand-title h1 {
-        font-size: 1rem;
+        font-size: clamp(0.65rem, 3.02vw, 0.96rem);
+        letter-spacing: -0.2px;
       }
 
       .brand-title p {
@@ -3139,7 +3162,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T12:41:48.545801+00:00",
+  "gerado_em": "2026-12-12T13:01:16.918021+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
