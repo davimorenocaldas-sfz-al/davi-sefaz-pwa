@@ -622,7 +622,7 @@
     .enunciado-box {
       font-size: 1.05rem;
       line-height: 1.75;
-      margin-bottom: 24px;
+      margin-bottom: 14px;
       user-select: text;
     }
 
@@ -663,27 +663,29 @@
 
     /* Cebraspe Options */
     .cebraspe-options {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 2fr;
+      gap: 8px;
+      margin-bottom: 14px;
     }
 
     .opt-btn {
-      flex: 1;
-      min-width: 170px;
-      padding: 14px 18px;
-      border-radius: 8px;
-      border: 2px solid var(--border);
+      min-width: 0;
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 7px;
+      border: 1.5px solid var(--border);
       background: var(--bg-input);
       color: var(--text-main);
-      font-size: 0.98rem;
-      font-weight: 700;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 6px;
       transition: all 0.15s;
     }
 
@@ -1586,17 +1588,18 @@
       .enunciado-box {
         font-size: 1.01rem;
         line-height: 1.68;
-        margin-bottom: 18px;
+        margin-bottom: 12px;
       }
 
       .cebraspe-options {
-        gap: 8px;
+        gap: 6px;
+        margin-bottom: 12px;
       }
 
       .opt-btn {
-        min-width: 100%;
-        padding: 13px 14px;
-        font-size: 0.95rem;
+        min-width: 0;
+        padding: 8px 6px;
+        font-size: 0.86rem;
       }
 
       .kbd-hint {
@@ -3184,7 +3187,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:15:26.785020+00:00",
+  "gerado_em": "2026-12-12T13:21:50.690416+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -152377,14 +152380,14 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           </div>
 
           <div class="cebraspe-options">
-            <button class="opt-btn ${selC}" onclick="selectOption('CERTO')">
-              <span>[C] CERTO</span>
+            <button type="button" class="opt-btn ${selC}" onclick="selectOption('CERTO')" title="Certo (Atalho: C)" aria-label="Certo">
+              <span>[C]</span>
             </button>
-            <button class="opt-btn ${selE}" onclick="selectOption('ERRADO')">
-              <span>[E] ERRADO</span>
+            <button type="button" class="opt-btn ${selE}" onclick="selectOption('ERRADO')" title="Errado (Atalho: E)" aria-label="Errado">
+              <span>[E]</span>
             </button>
-            <button class="opt-btn ${selB}" onclick="selectOption('BRANCO')">
-              <span>[B] DEIXAR EM BRANCO</span>
+            <button type="button" class="opt-btn ${selB}" onclick="selectOption('BRANCO')" title="Deixar em Branco (Atalho: B)" aria-label="Deixar em Branco">
+              <span>[BRANCO]</span>
             </button>
           </div>
 
