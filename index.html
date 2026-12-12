@@ -2347,7 +2347,7 @@
     }
 
     .viz-inspector-bar {
-      margin: 0 0 12px 0;
+      margin: 14px 0 0 0;
       padding: 9px 12px;
       border-radius: 10px;
       border: 1.5px solid #10b981;
@@ -2355,6 +2355,9 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
+    }
+    .neuro-viz-card[data-viz-ctx="inspector"] {
+      margin-bottom: 0;
     }
     body.light-mode .viz-inspector-bar {
       background: linear-gradient(135deg, #ecfdf5, #f0f9ff);
@@ -3440,7 +3443,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:55:19.394385+00:00",
+  "gerado_em": "2026-12-12T14:11:04.865123+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -152690,7 +152693,6 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           </div>
 
           ${nivelCalibratorHtml}
-          ${vizInspectorBarHtml}
 
           <div style="background:var(--bg-input); border:1px solid var(--border); border-radius:7px; padding:8px 12px; margin-bottom:14px; font-size:0.82rem; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
             <strong style="color:var(--primary);">📌 Edital SEFAZ/AL 2026:</strong>
@@ -152715,6 +152717,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </button>
           </div>
 
+          ${vizInspectorBarHtml}
           ${commentaryHtml}
         </div>
       `;
@@ -153827,13 +153830,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
                 </div>
               </div>
               <h4 style="margin-bottom:8px;">${q.tema_subitem}</h4>
-              ${renderNeuroVizBlock(q, "flashcard")}
               <div class="flashcard-box" style="margin-bottom:10px;">
                 <strong>💊 Pílula:</strong><br>${formatCommentaryScanHtml(q.pilula_flashcard)}
               </div>
               <div style="font-size:0.84rem; color:var(--text-muted);">
                 <strong>🪤 Pegadinha:</strong> ${formatCommentaryScanHtml(q.anatomia_pegadinha)}
               </div>
+              ${renderNeuroVizBlock(q, "flashcard")}
             </div>
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; padding-top:10px; border-top:1px solid var(--border);">
               <div>${formatDiagBadgesHtml(r, q)}</div>
