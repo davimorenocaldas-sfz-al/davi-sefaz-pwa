@@ -314,6 +314,24 @@
       gap: 8px;
     }
 
+    .score-actions-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 8px;
+    }
+
+    .score-extra-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .score-extra-actions:not(:has(> :not(.hidden))) {
+      display: none;
+    }
+
     .kpi-metrics-row {
       display: flex;
       flex-wrap: nowrap;
@@ -1777,6 +1795,47 @@
         align-items: center;
         justify-content: center;
         gap: 3px;
+      }
+
+      .score-actions-row {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 4px;
+      }
+
+      .score-actions-row #liveNlBadge {
+        flex: 1 1 auto;
+        min-width: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        padding: 5px 6px;
+        font-size: clamp(0.62rem, 2.8vw, 0.74rem);
+        font-weight: 700;
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.15;
+      }
+
+      .score-actions-row .btn-sm {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        padding: 5px 6px;
+        font-size: clamp(0.62rem, 2.8vw, 0.74rem);
+        white-space: nowrap;
+        line-height: 1.15;
+      }
+
+      .score-extra-actions {
+        width: 100%;
+        gap: 6px;
       }
 
       /* Mapa de questões em fita única horizontal deslizável no Poco X6 Pro */
@@ -3381,7 +3440,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:45:43.617414+00:00",
+  "gerado_em": "2026-12-12T13:55:19.394385+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -146629,12 +146688,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
         <div class="score-strip">
           <div class="kpi-pills" id="liveScoreStrip"></div>
-          <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
-            <button class="btn-sm btn-fsrs-quick is-empty" id="btnQuickFsrsQueue" onclick="toggleQuickFsrsQueue()" title="Entrar/Sair em 1 toque da Fila FSRS Vencendo Hoje — ordenada por risco de esquecimento + intercalação de tópicos (Atalho: J)">🧠 Fila FSRS (0)</button>
+          <div class="score-actions-row">
+            <span class="kpi-badge nl-pos" id="liveNlBadge" title="Saldo Líquido Cebraspe (NL = C - E)">⚖️ NL: <b>+0</b></span>
+            <button class="btn-sm btn-fsrs-quick is-empty" id="btnQuickFsrsQueue" onclick="toggleQuickFsrsQueue()" title="Entrar/Sair em 1 toque da Fila FSRS Vencendo Hoje — ordenada por risco de esquecimento + intercalação de tópicos (Atalho: J)">🧠 FSRS (0)</button>
+            <button class="btn-sm" onclick="generateFilteredPdf()" title="Gerar caderno em PDF com as questões do filtro atual">📄 PDF</button>
+            <button class="btn-sm" onclick="resetCurrentFilterProgress()" title="Limpar respostas das questões filtradas para refazer do zero">♻️ Refazer</button>
+          </div>
+          <div class="score-extra-actions">
             <button class="btn-sm hidden" id="btnFinishSimulado" style="background:var(--warning); color:#000; border:none;" onclick="finishBlindSimulado()">🏁 Finalizar Simulado e Ver Nota Líquida</button>
             <button class="btn-sm hidden" id="btnClearCumulativeFilters" style="border-color:#10b981; color:#34d399;" onclick="resetCumulativeFilters()" title="Limpar todos os filtros cumulativos ativos (mantendo o Filtro de Caderno / Status)">🧹 Limpar Filtros</button>
-            <button class="btn-sm" onclick="generateFilteredPdf()" title="Gerar caderno em PDF com as questões do filtro atual">📄 Gerar PDF</button>
-            <button class="btn-sm" onclick="resetCurrentFilterProgress()" title="Limpar respostas das questões filtradas para refazer do zero">♻️ Refazer Filtradas</button>
           </div>
         </div>
       </div>
@@ -147532,8 +147594,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       btn.classList.toggle("is-active", isActive);
       btn.classList.toggle("is-empty", dueCount === 0 && !isActive);
       btn.innerHTML = isActive
-        ? `🧠 Sair da Fila FSRS (${dueCount})`
-        : `🧠 Fila FSRS (${dueCount})`;
+        ? `🧠 Sair (${dueCount})`
+        : `🧠 FSRS (${dueCount})`;
     }
 
     function toggleQuickFsrsQueue() {
@@ -151000,6 +151062,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function renderLiveScoreStrip() {
       const strip = document.getElementById("liveScoreStrip");
+      const nlEl = document.getElementById("liveNlBadge");
       let c = 0, e = 0, b = 0;
       for (const q of filteredQuestions) {
         const r = progress.respostas[q.id_unico];
@@ -151018,8 +151081,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           <span class="kpi-badge">✍️ Preenchidas no Cartão: <b>${res} / ${filteredQuestions.length}</b></span>
           <span class="kpi-badge" style="color:var(--warning)">🔒 Gabarito e Nota Líquida ocultos até finalizar</span>
         `;
+        if (nlEl) {
+          nlEl.className = "kpi-badge hidden";
+          nlEl.innerHTML = "";
+        }
       } else {
         const nlClass = nl >= 0 ? "nl-pos" : "nl-neg";
+        const nlStr = nl >= 0 ? "+" + nl : String(nl);
         strip.innerHTML = `
           <div class="kpi-metrics-row">
             <span class="kpi-badge" title="Filtradas: ${filteredQuestions.length}">📋<span class="kpi-lbl"> Filtradas:</span> <b>${filteredQuestions.length}</b></span>
@@ -151028,8 +151096,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             <span class="kpi-badge" style="color:var(--warning)" title="Em Branco: ${b}">⚪<span class="kpi-lbl"> Em Branco:</span> <b>${b}</b></span>
             <span class="kpi-badge" title="% Bruto: ${percBruto}%">📈<span class="kpi-lbl"> % Bruto:</span> <b>${percBruto}%</b></span>
           </div>
-          <span class="kpi-badge ${nlClass}">⚖️ Saldo Líquido Cebraspe ($NL = C - E$): <b>${nl >= 0 ? "+" + nl : nl} pts</b></span>
         `;
+        if (nlEl) {
+          nlEl.className = `kpi-badge ${nlClass}`;
+          nlEl.title = `Saldo Líquido Cebraspe (NL = C - E): ${nlStr} pts`;
+          nlEl.innerHTML = `⚖️ NL: <b>${nlStr}</b>`;
+        }
       }
     }
 
