@@ -1,6 +1,10 @@
 {
-  "version": "3.1-TEC+",
+  "version": "3.4-TEC-LULU-POCO+",
+  "total_shards": 4,
   "shards": [
+    "lote2_20q_lulu_tec_v32.json",
+    "lote3_20q_lulu_poco_v33.json",
+    "lote4_20q_lulu_poco_v34.json",
     "piloto_10q_v2.json"
   ]
 }

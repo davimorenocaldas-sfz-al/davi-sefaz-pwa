@@ -2717,9 +2717,22 @@
     .tec-story-chip.tec-border-red { border-color: var(--tec-red); background: var(--tec-red-bg); }
     .tec-story-chip.tec-border-blue { border-color: var(--tec-blue); background: var(--tec-blue-bg); }
     .tec-story-chip span { font-size: 10px; color: var(--tec-muted); }
-    .tec-econ-summary { padding: 7px 9px; border-radius: 8px; border: 1.5px solid var(--tec-border); font-size: 11px; line-height: 1.38; background: var(--tec-bg); }
+    .tec-econ-summary { padding: 7px 9px; border-radius: 8px; border: 1.5px solid var(--tec-border); font-size: 11px; line-height: 1.38; background: var(--tec-bg); color: var(--tec-ink); }
     .tec-econ-summary.tec-border-red { border-color: var(--tec-red); background: var(--tec-red-bg); }
     .tec-econ-summary.tec-border-green { border-color: var(--tec-green); background: var(--tec-green-bg); }
+    .tec-econ-summary.tec-border-blue { border-color: var(--tec-blue); background: var(--tec-blue-bg); }
+    .tec-econ-summary.tec-border-amber { border-color: var(--tec-amber); background: var(--tec-amber-bg); }
+    .tec-cm-formula { margin-top: 7px; padding: 7px 9px; border-radius: 8px; border: 1px solid var(--tec-border); font-size: 11.2px; background: var(--tec-bg); color: var(--tec-ink); }
+    .tec-f1-bars { display: flex; flex-direction: column; gap: 8px; border: 1px solid var(--tec-border); border-radius: 10px; padding: 10px; background: var(--tec-bg); }
+    .tec-bar-item { display: flex; flex-direction: column; gap: 3px; font-size: 11.2px; }
+    .tec-bar-lbl { display: flex; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+    .tec-bar-bg { height: 13px; border-radius: 999px; background: var(--tec-grid); overflow: hidden; }
+    .tec-bar-fill { height: 100%; border-radius: 999px; }
+    .tec-fill-red { background: var(--tec-red); }
+    .tec-fill-amber { background: var(--tec-amber); }
+    .tec-fill-green { background: var(--tec-green); }
+    .tec-bar-highlight { padding: 6px; border-radius: 8px; background: var(--tec-card); border: 1.5px solid var(--tec-green); }
+    .tec-f1-note { font-size: 10.8px; color: var(--tec-muted); line-height: 1.35; }
     .tec-formulas-stack { display: flex; flex-direction: column; gap: 6px; }
     .tec-fcard { border: 1.6px solid var(--tec-border); border-radius: 8px; padding: 6px 8px; background: var(--tec-card); display: flex; flex-direction: column; gap: 3px; }
     .tec-fcard.tec-border-blue { border-color: var(--tec-blue); background: var(--tec-blue-bg); }
@@ -2733,6 +2746,30 @@
     .tec-frac .den { padding: 1px 4px 0; width: 100%; text-align: center; }
     .tec-eq-res { font-size: 12.5px; font-weight: 900; }
     .tec-f1-compare { display: flex; justify-content: space-between; gap: 5px; flex-wrap: wrap; font-size: 10px; padding-top: 3px; border-top: 1px dashed var(--tec-border); }
+    .lulu-hub-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 7px 10px; border-radius: 10px; background: var(--tec-bg); border: 1.5px solid var(--tec-border); }
+    .lulu-hub-center { display: inline-flex; align-items: center; gap: 6px; font-size: 11.8px; font-weight: 900; color: var(--tec-ink); letter-spacing: -0.01em; }
+    .lulu-badges { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+    .lulu-stamp { display: inline-flex; align-items: center; gap: 3px; padding: 2px 8px; border-radius: 999px; font-size: 10.3px; font-weight: 900; letter-spacing: 0.02em; border: 1.4px solid currentColor; white-space: nowrap; }
+    .lulu-stamp-fire, .lulu-stamp-trap { background: var(--tec-red-bg); color: var(--tec-red); }
+    .lulu-stamp-decore { background: var(--tec-purple-bg); color: var(--tec-purple); }
+    .lulu-stamp-warn { background: var(--tec-amber-bg); color: var(--tec-amber); }
+    .lulu-stamp-star { background: var(--tec-green-bg); color: var(--tec-green); }
+    .lulu-ref-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 10.3px; font-weight: 800; background: var(--tec-blue-bg); color: var(--tec-blue); border: 1px solid var(--tec-blue); white-space: nowrap; }
+    .lulu-vs-banner { padding: 7px 10px; border-radius: 9px; border: 1.6px dashed var(--tec-amber); background: var(--tec-amber-bg); font-size: 11.2px; line-height: 1.4; color: var(--tec-ink); }
+    .lulu-branch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; align-items: stretch; }
+    .lulu-branch { border: 1.6px solid var(--tec-border); border-top-width: 4px; border-radius: 10px; padding: 8px 10px; background: var(--tec-card); display: flex; flex-direction: column; gap: 5px; font-size: 11.2px; line-height: 1.4; color: var(--tec-ink); }
+    .lulu-branch.tec-border-blue { border-color: var(--tec-blue); }
+    .lulu-branch.tec-border-green { border-color: var(--tec-green); }
+    .lulu-branch.tec-border-red { border-color: var(--tec-red); }
+    .lulu-branch.tec-border-amber { border-color: var(--tec-amber); }
+    .lulu-branch.tec-border-purple { border-color: var(--tec-purple); }
+    .lulu-branch-hdr { font-size: 11.8px; font-weight: 900; display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+    .lulu-list { margin: 0; padding-left: 15px; display: flex; flex-direction: column; gap: 3px; font-size: 11.2px; list-style-type: disc; }
+    .tec-key-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 6px; }
+    .tec-key-cell { border: 1.5px solid var(--tec-border); border-radius: 8px; padding: 6px 8px; background: var(--tec-card); display: flex; flex-direction: column; gap: 2px; font-size: 11px; color: var(--tec-ink); }
+    .tec-key-digits { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 900; font-size: 11.8px; letter-spacing: 0.03em; }
+    .lulu-poco-svg { width: 100%; max-width: 440px; height: auto; display: block; margin: 0 auto; }
+    .lulu-poco-svg text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; paint-order: stroke; stroke: var(--tec-card); stroke-width: 3.6px; stroke-linejoin: round; }
 
     /* ==================== NEURO-VIZ v1.0 (PÓS-RESPOSTA & FLASHCARDS) ==================== */
     .neuro-viz-card {
@@ -3920,7 +3957,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T19:56:16.999429+00:00",
+  "gerado_em": "2026-12-12T20:02:30.575054+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -10764,6 +10801,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em fluxos convencionais, TIR > TMA gera VPL > 0; quando TMA = TIR, o VPL é exatamente ZERO (ponto de indiferença)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_REF_0q_q45",
@@ -18665,7 +18704,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Sanção Política: Cassação sumária e automática de Inscrição Estadual",
         "focus": "🪤 Nota baixa NÃO acarreta cassação automática de IE!",
         "takeaway": "Obter nota mínima no Contribuinte Arretado apenas impede fruir incentivos dos níveis superiores, jamais gerando cassação sumária da IE."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q01",
@@ -32464,7 +32505,9 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "O RMSE eleva os erros ao quadrado antes da média, penalizando grandes desvios/outliers de forma muito mais severa que o MAE (que é linear em |y − ŷ|)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q13",
@@ -36703,6 +36746,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Monopolista de preço único iguala RMg = CMg, cobrando P > CMg e gerando perda de peso morto (não iguala P = CMg)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -48346,6 +48391,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Chave de 44 dígitos aplica-se a NF-e e CT-e (não confundir com DeRE)!",
         "takeaway": "A chave de acesso da NF-e e do CT-e possui exatamente 44 dígitos numéricos, já incluído o dígito verificador."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_REF_0q_q27",
@@ -51282,6 +51329,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A função ReLU retorna 0 para entradas negativas e preserva inalterados os valores positivos: ReLU(x) = max(0, x)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q17",
@@ -55232,6 +55281,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Integrar ≠ Tornar Público: mantêm-se as restrições e sigilos fiscais/cadastrais de cada base de origem.",
         "takeaway": "No Sinter, integrar bases cadastrais não equivale a torná-las públicas: o compartilhamento vincula-se à finalidade específica e preserva o sigilo original."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2319",
@@ -71218,7 +71269,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "O catálogo do SGBD confere natureza autodescritiva e isola programas de alterações no nível físico."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q05",
@@ -71329,7 +71382,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "No KDD, seleção, limpeza e transformação antecedem obrigatoriamente a etapa de mineração de dados."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q07",
@@ -71387,7 +71442,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "A mineração de dados revela padrões e correlações inéditas, mas a explicação causal exige análise especializada."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q08",
@@ -71713,7 +71770,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "O grão define o nível mínimo da fato e seu custo; o pivot gira eixos de visualização preservando as métricas."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q13",
@@ -71771,7 +71830,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 1,
         "takeaway": "Seleção sistemática usa intervalo constante (População/n); aleatória simples não exige estratificação prévia."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q14",
@@ -72079,7 +72140,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Materialidade exige julgamento profissional: circunstâncias qualitativas podem tornar relevante uma distorção abaixo do limite global."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q19",
@@ -72329,7 +72392,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Municípios/DF: >13 membros (Maioria Absoluta)",
         "focus": "Aprovação exige ambas as bancadas simultaneamente",
         "takeaway": "Deliberações do CGIBS exigem maioria absoluta em ambas as bancadas (>50% da população nos Estados), sem unanimidade nem maioria simples."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q24",
@@ -73282,7 +73347,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Superávit financeiro compara Ativo e Passivo Financeiros do exercício anterior, conjugando créditos transferidos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q39",
@@ -73439,7 +73506,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Na LOA, exige-se no mínimo C.G.M. (Categoria, GND e Modalidade); GNDs 4, 5 e 6 pertencem a despesas de capital."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q42",
@@ -73706,7 +73775,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "O limite de alerta (90%) não gera sanções; aumento de participação acionária não caracteriza estatal dependente."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q47",
@@ -73838,7 +73909,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "LDO federal é enviada até 15/04, devolvida até 17/07 e impede o recesso parlamentar enquanto não aprovada."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q49",
@@ -73889,7 +73962,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Confundir 4 anos de vigência do PPA com coincidência exata ao mandato eleitoral",
         "takeaway": "O PPA é enviado no 1º ano de mandato (31/08) e vigora do 2º ano até o fim do 1º ano do mandato seguinte."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q50",
@@ -74472,7 +74547,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "A LC 192/2022 abrange gasolina, etanol anidro, diesel, biodiesel e GLP (inclusive de gás natural), excluindo o etanol hidratado."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q10",
@@ -74858,6 +74935,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Exceção expressa no art. 11, § 1º da LC 87/96",
         "takeaway": "No mesmo Estado, a saída subsequente de armazém geral ou depósito fechado atribui-se ao depositante, salvo retorno ao remetente."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2425",
@@ -75314,7 +75393,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "CNNs combinam convoluções com pesos compartilhados e camadas de Max-Pooling para extrair padrões com eficiência espacial."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q24",
@@ -75429,7 +75510,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 1,
         "takeaway": "O ciclo de vida estende-se até a retirada do software, abrangendo manutenção corretiva, adaptativa e evolutiva em produção."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q26",
@@ -75522,7 +75605,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "AS-IS retrata o processo atual e TO-BE o processo futuro; gateways exclusivos (XOR) governam desvios alternativos na BPMN."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q28",
@@ -75577,6 +75662,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em IaaS o cliente administra o sistema operacional e as aplicações; em PaaS o provedor assume o SO e o cliente foca na aplicação."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0731",
@@ -75724,6 +75811,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 3,
         "takeaway": "No padrão FHS Linux, /etc guarda configurações, /dev representa dispositivos e /boot contém os arquivos de inicialização."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0557",
@@ -76079,7 +76168,9 @@ window.DAVI_QUESTOES_DB = {
           "3. Rede: endereçamento lógico e roteamento de pacotes"
         ],
         "takeaway": "No modelo OSI, a camada física trata de bits, a de enlace organiza quadros nó a nó e a de rede roteia pacotes."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q37",
@@ -76133,7 +76224,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "A Internet usa TCP/IP via provedores ISPs, medindo-se a velocidade dos enlaces em bits por segundo (bps)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q38",
@@ -77135,6 +77228,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "CTN art. 151, II, III, IV e V + SV 21/STF + Súm. 112/STJ",
         "takeaway": "Na via administrativa o recurso suspende por si só; na judicial o mero protocolo não suspende sem liminar ou depósito integral em dinheiro."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_0126",
@@ -77985,7 +78080,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "República Federativa do Brasil (Tratado): Pode prever isenção via acordo internacional",
         "focus": "Distinção STF (RE 229.096): Chefe de Governo vs. Chefe de Estado",
         "takeaway": "Tratado internacional celebrado pelo Presidente (em nome da RFB) e aprovado pelo Congresso pode isentar tributos estaduais ou municipais."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q16",
@@ -78912,7 +79009,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "O fato gerador define a natureza no CTN (nome é irrelevante), mas na CF/88 a destinação define empréstimos compulsórios e contribuições."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q30",
@@ -79335,6 +79434,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na Moda de Pearson o peso 3 fica na Mediana (3·Md − 2·Média); a Moda Bruta é o ponto médio da classe de maior frequência."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0036",
@@ -79689,7 +79790,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "A soma algébrica dos desvios em relação à média aritmética é sempre nula, independentemente do formato ou assimetria dos dados."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q40",
@@ -79835,7 +79938,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Crédito Indevido (B): 0,25 (só B = 0,15)",
         "focus": "Ambos (A ∩ B) = 0,10 -> União = 0,30 + 0,25 − 0,10 = 0,45",
         "takeaway": "Ao calcular P(A ∪ B), deve-se subtrair uma vez a interseção P(A ∩ B) para não computá-la em duplicidade."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q42",
@@ -79931,7 +80036,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Somar 0,20 + 0,20 = 0,40 sem descontar a interseção 0,04",
         "takeaway": "Usar o evento complementar 1 − (1−p)² evita o erro de somar probabilidades de eventos independentes não disjuntos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q44",
@@ -79999,7 +80106,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 0,
         "takeaway": "A probabilidade condicional P(V|A) pondera a parcela conjunta do varejo (0,24) pelo total de alertas gerados (0,30), resultando em 80%."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q45",
@@ -80231,7 +80340,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Aproximação Binomial (n grande, p pequeno)",
         "focus_label": "λ = n·p (E = Var = λ)",
         "takeaway": "A Poisson aproxima a Binomial para eventos raros (n grande, p pequeno) e possui esperança e variância idênticas a λ."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q48",
@@ -80607,6 +80718,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Omitir transferências financeiras ou misturar saldo anterior com resultado financeiro",
         "takeaway": "O BF segrega receitas e despesas orçamentárias em ordinárias e vinculadas e inclui transferências e extraorçamentários."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C7_0616",
@@ -81297,7 +81410,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "As 8 classes do PCASP isolam fatos patrimoniais (1-4), orçamentários (5-6) e atos de controle (7-8)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q16",
@@ -81627,7 +81742,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 0,
         "takeaway": "A ordem oficial da natureza da receita em 8 dígitos é C.O.E.D.T. (Categoria, Origem, Espécie, Desdobramentos, Tipo)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q22",
@@ -81679,7 +81796,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "O resgate do principal da ARO é extraorçamentário, mas seus juros e encargos são despesas orçamentárias."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q23",
@@ -81895,6 +82014,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Confundir lucro econômico zero com lucro contábil zero",
         "takeaway": "Lucro econômico zero no longo prazo significa que o capital é remunerado pelo seu custo de oportunidade (lucro normal)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -82192,7 +82313,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "CMg (cruza mínimo de CTMe/CVMe)",
         "focus_label": "CTMe em U com mínimo cortado pelo CMg",
         "takeaway": "CTMe e CVMe têm formato em U e são cortados no mínimo pelo CMg; já o CFMe cai continuamente com q."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q31",
@@ -82243,7 +82366,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Afirmar que TMST é crescente ou escolher interseção sem tangência em isocusto mais alta",
         "takeaway": "O menor custo para produzir q ocorre na tangência entre a isoquanta convexa (TMST decrescente) e a isocusto."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q32",
@@ -82384,7 +82509,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Complementares: U = min(q1, q2) (Formato L)",
         "focus": "min(q1, q2) exige consumo em proporção fixa (Leontief)",
         "takeaway": "A função min(q1, q2) descreve bens complementares perfeitos em formato L, não substitutos perfeitos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q35",
@@ -82425,7 +82552,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Curva de Indiferença",
         "focus_label": "Abaixo: possível com sobra | Acima: impossível",
         "takeaway": "Cestas abaixo da reta orçamentária são atingíveis com sobra de renda; cestas acima dela são impossíveis."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q36",
@@ -82476,7 +82605,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Inverter a razão de preços para p2/p1 ou escolher ponto sobre a reta com cruzamento não tangente",
         "takeaway": "Na tangência ótima, a razão entre as utilidades marginais iguala exatamente a razão entre os preços (p1/p2)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q37",
@@ -82628,7 +82759,9 @@ window.DAVI_QUESTOES_DB = {
           "PIBpm = PIBcf + Impostos Indiretos − Subsídios"
         ],
         "takeaway": "Partindo do PIB a custo de fatores, somam-se impostos indiretos e subtraem-se subsídios para obter o PIBpm."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q40",
@@ -82720,7 +82853,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Associar IS vertical à alta eficácia da política monetária",
         "takeaway": "Quanto mais inclinada a curva IS, menos o investimento reage à queda dos juros e menor é o efeito monetário no produto."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q42",
@@ -82776,7 +82911,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 1,
         "takeaway": "Na armadilha da liquidez (LM horizontal), a política monetária falha e a política fiscal opera com efeito pleno."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q43",
@@ -82891,7 +83028,9 @@ window.DAVI_QUESTOES_DB = {
           "Sem tributo: 1 / (1 − c) (maior)"
         ],
         "takeaway": "A alíquota t drena parte da renda disponível a cada rodada, diminuindo o denominador efetivo do consumo e o multiplicador."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q45",
@@ -82932,7 +83071,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Dr = N·i·n / (1 + i·n) (menor)",
         "focus_label": "Para i > 0 e n > 0, sempre Dc > Dr",
         "takeaway": "Como incide sobre o valor nominal N (> Ar), o desconto comercial simples é sempre maior: Dc = Dr·(1 + i·n)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q46",
@@ -82983,7 +83124,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Igualar i_ef a i no desconto bancário/comercial",
         "takeaway": "No desconto comercial simples, incidir sobre N reduz o líquido recebido e torna a taxa efetiva maior que i."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q47",
@@ -83041,7 +83184,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 0,
         "takeaway": "Para prazos inferiores a 1 período da taxa (0 < n < 1), o montante a juros simples supera o composto (Ms > Mc)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q48",
@@ -83171,6 +83316,8 @@ window.DAVI_QUESTOES_DB = {
         "focus_label": "Última parcela: SD_{n-1} = A -> J_n = A · i",
         "takeaway": "Como o saldo devedor antes da última parcela é igual à amortização constante A, tem-se J_n = A · i."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0454",
@@ -83293,6 +83440,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Tabela Price, P é constante: à medida que o saldo devedor cai, os juros diminuem e a amortização cresce em PG."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0472",
@@ -85383,7 +85532,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Edital e anexos vão ao PNCP em inteiro teor; prazo mínimo em dias úteis é de 8 du para bens (menor preço) e 15 du no leilão."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q42",
@@ -87731,7 +87882,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Despesas de vendas e administrativas são deduzidas após o lucro bruto, jamais antes dele."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q32",
@@ -88214,7 +88367,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Passivo contingente jamais entra no balanço patrimonial: se possível, apenas divulga em notas explicativas."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q41",
@@ -141490,7 +141645,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Homologação Material Tributária (dados/alíquotas)",
         "focus": "Autorização da SEFAZ valida só o plano formal; não homologa correção material",
         "takeaway": "A autorização de uso verifica requisitos técnicos/formais do arquivo XML e não convalida a regularidade material dos tributos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q07",
@@ -147055,7 +147212,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             <label>Qualidade do Elemento Visual</label>
             <select id="fltVizQuality" class="form-control" onchange="onVizQualityFilterChange()">
               <option value="ALL">🎨 Todos os Elementos Visuais</option>
-              <option value="TEC_PLUS">🏆 Grau A+ — TEC+ v3.1 (Sob Medida + Lei/Fórmulas)</option>
+              <option value="TEC_PLUS">🏆 Grau A+ — TEC+ &amp; Mapas da Lulu (Poco X6 Pro)</option>
               <option value="V1_ESTRUTURADO">🟢 Grau B — Fluxo / Matriz / Timeline v1.0 (Legível)</option>
               <option value="V1_ESQUEMATICO">🟡 Grau C — Esquema Compacto v1.0 (Simples)</option>
               <option value="V1_CRITICO_SVG">🔴 Grau D — SVG v1.0 Crítico (Venn/Curva p/ Reforma)</option>
@@ -151776,18 +151933,79 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     const neuroVizV2LoadedShards = {};
 
     const PILOT_10Q_CANONICAL = [
-      { num: 1, short: "#1 SQL Joins", qid: "calibracao12_hiperenfase_n1a3_parte5_50q_q02" },
-      { num: 2, short: "#2 Split Payment", qid: "aud1_sped_dfe_ouro_50q_q09" },
-      { num: 3, short: "#3 Passivo Fictício", qid: "aud1_sped_dfe_ouro_50q_q18" },
-      { num: 4, short: "#4 MOC CT-e", qid: "aud1_sped_dfe_ouro_50q_q02" },
-      { num: 5, short: "#5 Opção CALL", qid: "calibracao1_acervo_ouro_40q_q21" },
-      { num: 6, short: "#6 IS-LM Econ.", qid: "calibracao13_hiperenfase_n1a3_parte6_50q_q27" },
-      { num: 7, short: "#7 Matriz + F1", qid: "calibracao10_hiperenfase_n1a3_parte3_50q_q11" },
-      { num: 8, short: "#8 Kubernetes", qid: "calibracao13_hiperenfase_n1a3_parte6_50q_q14" },
-      { num: 9, short: "#9 PAT/AL 6.771", qid: "calibracao10_hiperenfase_n1a3_parte3_50q_q49" },
-      { num: 10, short: "#10 Curtose", qid: "calibracao3_erros2026_n1a4_parte2_50q_q38" }
+      { num: 1, short: "#01 🏆 SQL Joins", qid: "calibracao12_hiperenfase_n1a3_parte5_50q_q02" },
+      { num: 2, short: "#02 🏆 Split Payment", qid: "aud1_sped_dfe_ouro_50q_q09" },
+      { num: 3, short: "#03 🏆 Passivo Fictício", qid: "aud1_sped_dfe_ouro_50q_q18" },
+      { num: 4, short: "#04 🏆 MOC CT-e", qid: "aud1_sped_dfe_ouro_50q_q02" },
+      { num: 5, short: "#05 🏆 Opção CALL", qid: "calibracao1_acervo_ouro_40q_q21" },
+      { num: 6, short: "#06 🏆 IS-LM Econ.", qid: "calibracao13_hiperenfase_n1a3_parte6_50q_q27" },
+      { num: 7, short: "#07 🏆 Matriz + F1", qid: "calibracao10_hiperenfase_n1a3_parte3_50q_q11" },
+      { num: 8, short: "#08 🏆 Kubernetes", qid: "calibracao13_hiperenfase_n1a3_parte6_50q_q14" },
+      { num: 9, short: "#09 🏆 PAT/AL 6.771", qid: "calibracao10_hiperenfase_n1a3_parte3_50q_q49" },
+      { num: 10, short: "#10 🏆 Curtose", qid: "calibracao3_erros2026_n1a4_parte2_50q_q38" },
+      { num: 11, short: "#11 📱 Custos CP", qid: "lulu4_marcadores_ouro_parte4_50q_q30" },
+      { num: 12, short: "#12 📱 Isoquanta×Isocusto", qid: "lulu4_marcadores_ouro_parte4_50q_q31" },
+      { num: 13, short: "#13 📱 Complem.×Substit.", qid: "lulu4_marcadores_ouro_parte4_50q_q34" },
+      { num: 14, short: "#14 📱 Escolha Ótima", qid: "lulu4_marcadores_ouro_parte4_50q_q36" },
+      { num: 15, short: "#15 📱 Concorrência LP", qid: "lulu4_marcadores_ouro_parte4_50q_q26" },
+      { num: 16, short: "#16 📱 Inclinação IS", qid: "lulu4_marcadores_ouro_parte4_50q_q41" },
+      { num: 17, short: "#17 📱 Simples×Compostos", qid: "lulu4_marcadores_ouro_parte4_50q_q47" },
+      { num: 18, short: "#18 📱 Desconto Dc×Dr", qid: "lulu4_marcadores_ouro_parte4_50q_q45" },
+      { num: 19, short: "#19 📱 Tabela Price", qid: "lulu5_marcadores_ouro_parte5_50q_q01" },
+      { num: 20, short: "#20 📱 Assimetria Pearson", qid: "lulu3_marcadores_ouro_parte3_50q_q34" },
+      { num: 21, short: "#21 📱 Venn União A∪B", qid: "lulu3_marcadores_ouro_parte3_50q_q41" },
+      { num: 22, short: "#22 📱 Árvore Bayes 100", qid: "lulu3_marcadores_ouro_parte3_50q_q44" },
+      { num: 23, short: "#23 📱 ANSI/SPARC 3 Esq.", qid: "lulu1_marcadores_ouro_parte1_50q_q04" },
+      { num: 24, short: "#24 📱 Funil KDD (5)", qid: "lulu1_marcadores_ouro_parte1_50q_q06" },
+      { num: 25, short: "#25 📱 CNN Max-Pool 2×2", qid: "lulu2_marcadores_ouro_parte2_50q_q23" },
+      { num: 26, short: "#26 📱 4 Torres Nuvem", qid: "lulu2_marcadores_ouro_parte2_50q_q28" },
+      { num: 27, short: "#27 📱 Materialidade Aud.", qid: "lulu1_marcadores_ouro_parte1_50q_q18" },
+      { num: 28, short: "#28 📱 PCASP 8 Classes", qid: "lulu4_marcadores_ouro_parte4_50q_q15" },
+      { num: 29, short: "#29 📱 Superávit Fin. BP", qid: "lulu1_marcadores_ouro_parte1_50q_q38" },
+      { num: 30, short: "#30 📱 Matriz CPC 25", qid: "lulu6_marcadores_ouro_parte6_50q_q40" },
+      { num: 31, short: "#31 📱 Armadilha Liquidez", qid: "lulu4_marcadores_ouro_parte4_50q_q42" },
+      { num: 32, short: "#32 📱 Multiplic. c/ Tributo", qid: "lulu4_marcadores_ouro_parte4_50q_q44" },
+      { num: 33, short: "#33 📱 Ponte PIBcf→PIBpm", qid: "lulu4_marcadores_ouro_parte4_50q_q39" },
+      { num: 34, short: "#34 📱 Conj. Orçamentário", qid: "lulu4_marcadores_ouro_parte4_50q_q35" },
+      { num: 35, short: "#35 📱 Desc. Taxa Efetiva", qid: "lulu4_marcadores_ouro_parte4_50q_q46" },
+      { num: 36, short: "#36 📱 Gangorra da Média", qid: "lulu3_marcadores_ouro_parte3_50q_q39" },
+      { num: 37, short: "#37 📱 Blitz Independ. 0,36", qid: "lulu3_marcadores_ouro_parte3_50q_q43" },
+      { num: 38, short: "#38 📱 ML ≠ Causalidade", qid: "lulu1_marcadores_ouro_parte1_50q_q07" },
+      { num: 39, short: "#39 📱 4 Manutenções SW", qid: "lulu2_marcadores_ouro_parte2_50q_q25" },
+      { num: 40, short: "#40 📱 Árvore Linux FHS", qid: "lulu2_marcadores_ouro_parte2_50q_q30" },
+      { num: 41, short: "#41 📱 Pilha TCP/IP bps", qid: "lulu2_marcadores_ouro_parte2_50q_q37" },
+      { num: 42, short: "#42 📱 Termômetro LRF 90%", qid: "lulu1_marcadores_ouro_parte1_50q_q46" },
+      { num: 43, short: "#43 📱 Prazos LDO 15/4–17/7", qid: "lulu1_marcadores_ouro_parte1_50q_q48" },
+      { num: 44, short: "#44 📱 Despesa C.G.MM/GNDs", qid: "lulu1_marcadores_ouro_parte1_50q_q41" },
+      { num: 45, short: "#45 📱 Receita 8 Díg. COEDT", qid: "lulu4_marcadores_ouro_parte4_50q_q21" },
+      { num: 46, short: "#46 📱 Balanço Financeiro T", qid: "lulu4_marcadores_ouro_parte4_50q_q03" },
+      { num: 47, short: "#47 📱 Suspensão CTN 151", qid: "lulu3_marcadores_ouro_parte3_50q_q03" },
+      { num: 48, short: "#48 📱 Pentapartida × CTN 4º", qid: "lulu3_marcadores_ouro_parte3_50q_q29" },
+      { num: 49, short: "#49 📱 Prazos PNCP NLLC", qid: "lulu5_marcadores_ouro_parte5_50q_q41" },
+      { num: 50, short: "#50 📱 Cascata DRE Lucro Br.", qid: "lulu6_marcadores_ouro_parte6_50q_q31" },
+      { num: 51, short: "#51 🗺️ Reforma IBS/CBS", qid: "lulu1_marcadores_ouro_parte1_50q_q23" },
+      { num: 52, short: "#52 🗺️ Reforma CGIBS/CIB", qid: "destbizus1_guruja_p2_fisco_reforma_fin_50q_q17" },
+      { num: 53, short: "#53 🗺️ Aud. Evidências", qid: "lulu1_marcadores_ouro_parte1_50q_q13" },
+      { num: 54, short: "#54 🗺️ Chave NF-e 44 Díg.", qid: "calibracao8_hiperenfase_n1a3_parte1_50q_q27" },
+      { num: 55, short: "#55 🗺️ EFD Bloco G CIAP", qid: "spoilers8_guruja_fusao_p2_50q_q06" },
+      { num: 56, short: "#56 🗺️ LTE/AL Lei 5.900", qid: "lulu2_marcadores_ouro_parte2_50q_q16" },
+      { num: 57, short: "#57 🗺️ LTE/AL ITCD/IPVA", qid: "lulu2_marcadores_ouro_parte2_50q_q09" },
+      { num: 58, short: "#58 🗺️ LTE/AL FECOP/PAT", qid: "calibracao12_hiperenfase_n1a3_parte5_50q_q50" },
+      { num: 59, short: "#59 🗺️ Ciência Dados ACID", qid: "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q12" },
+      { num: 60, short: "#60 🗺️ Modelagem Star×Snow", qid: "lulu1_marcadores_ouro_parte1_50q_q12" },
+      { num: 61, short: "#61 🗺️ IA Overfitting/Reg.", qid: "calibracao9_hiperenfase_n1a3_parte2_50q_q17" },
+      { num: 62, short: "#62 🗺️ Dev Scrum/Ágil", qid: "lulu2_marcadores_ouro_parte2_50q_q27" },
+      { num: 63, short: "#63 🗺️ SegInfo Cripto/Hash", qid: "lulu2_marcadores_ouro_parte2_50q_q36" },
+      { num: 64, short: "#64 🗺️ AFO Restos a Pagar", qid: "lulu1_marcadores_ouro_parte1_50q_q49" },
+      { num: 65, short: "#65 🗺️ Fin. Derivativos", qid: "calibracao10_hiperenfase_n1a3_parte3_50q_q45" },
+      { num: 66, short: "#66 🗺️ CASP VPA × VPD", qid: "lulu4_marcadores_ouro_parte4_50q_q22" },
+      { num: 67, short: "#67 🗺️ Dir. Trib. Imunid.", qid: "lulu3_marcadores_ouro_parte3_50q_q15" },
+      { num: 68, short: "#68 🗺️ Econ. Elasticidade", qid: "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q32" },
+      { num: 69, short: "#69 🗺️ Estat. Normal Z", qid: "lulu3_marcadores_ouro_parte3_50q_q47" },
+      { num: 70, short: "#70 🗺️ MatFin SAC × Price", qid: "lulu4_marcadores_ouro_parte4_50q_q50" }
     ];
     const PILOT_10Q_ORDER_INDEX = Object.fromEntries(PILOT_10Q_CANONICAL.map((p, idx) => [p.qid, idx]));
+    const PILOT_10Q_BY_QID = Object.fromEntries(PILOT_10Q_CANONICAL.map(p => [p.qid, p]));
 
     const VIZ_QUALITY_META = {
       TEC_PLUS: {
@@ -151837,10 +152055,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       return false;
     }
 
-    function ensureVizV2ShardLoaded(q) {
-      if (!q || !q.viz_v2_shard || getQuestionVizV2(q)) return;
+    function ensureVizV2ShardLoaded(q, onDone) {
+      if (!q || !q.viz_v2_shard || getQuestionVizV2(q)) {
+        if (typeof onDone === "function") onDone();
+        return;
+      }
       const shardName = String(q.viz_v2_shard);
-      if (neuroVizV2LoadedShards[shardName]) return;
+      if (neuroVizV2LoadedShards[shardName] === "loading") return;
+      if (neuroVizV2LoadedShards[shardName] === "loaded") {
+        if (typeof onDone === "function") onDone();
+        return;
+      }
       if (typeof fetch !== "function") return;
       neuroVizV2LoadedShards[shardName] = "loading";
       fetch(`./viz_shards_v2/${shardName}`, { cache: "force-cache" })
@@ -151860,6 +152085,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           const vFc = document.getElementById("viewFlashcards");
           if (vRes && !vRes.classList.contains("hidden")) renderCurrentQuestion();
           if (vFc && !vFc.classList.contains("hidden")) renderFlashcardsView();
+          if (typeof onDone === "function") onDone();
         })
         .catch(() => {
           neuroVizV2LoadedShards[shardName] = "error";
@@ -151982,9 +152208,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const q = list.find(item => item && item.id_unico === qid);
       if (!q) return;
       const v2 = getQuestionVizV2(q);
+      if (!v2 && q.viz_v2_shard) {
+        ensureVizV2ShardLoaded(q, () => openNeuroVizZoom(qid));
+        return;
+      }
       if (v2) {
         if (titleEl) {
-          titleEl.textContent = `🏆 ${v2.title || q.tema_subitem || "Elemento Visual TEC+ v3.1"}`;
+          titleEl.textContent = `🏆 ${v2.title || q.tema_subitem || "Elemento Visual TEC+ & Lulu"}`;
         }
         bodyEl.innerHTML = renderNeuroVizV2InnerHtml(v2, false, true);
         modal.classList.remove("hidden");
@@ -152393,8 +152623,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               #${uid}[data-state="${sid}"] [data-nv-panel~="${sid}"] { display: block; }
               #${uid}[data-state="${sid}"] div.tec-verdict[data-nv-panel~="${sid}"] { display: flex; }
               #${uid}[data-state="${sid}"] div.tec-t-split[data-nv-panel~="${sid}"] { display: grid; }
+              #${uid}[data-state="${sid}"] div.tec-flow-3[data-nv-panel~="${sid}"] { display: grid; }
+              #${uid}[data-state="${sid}"] div.tec-cm-grid[data-nv-panel~="${sid}"] { display: grid; }
+              #${uid}[data-state="${sid}"] div.lulu-branch-grid[data-nv-panel~="${sid}"] { display: grid; }
+              #${uid}[data-state="${sid}"] div.tec-key-grid[data-nv-panel~="${sid}"] { display: grid; }
               #${uid}[data-state="${sid}"] div.tec-side-explain[data-nv-panel~="${sid}"] { display: flex; }
               #${uid}[data-state="${sid}"] div.tec-econ-panel[data-nv-panel~="${sid}"] { display: flex; }
+              #${uid}[data-state="${sid}"] div.tec-formulas-stack[data-nv-panel~="${sid}"] { display: flex; }
               #${uid}[data-state="${sid}"] g[data-nv-panel~="${sid}"] { display: inline; }
               #${uid}[data-state="${sid}"] tr[data-nv-panel~="${sid}"] { display: table-row; }
             `;
@@ -152522,8 +152757,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         ensureVizV2ShardLoaded(q);
       }
       const v2 = getQuestionVizV2(q);
+      const hasV2Flag = Boolean(v2 || q.viz_v2_flag);
       const hasV1 = Boolean(q.viz && typeof q.viz === "object" && q.viz.t);
-      if (!v2 && !hasV1) return "";
+      if (!hasV2Flag && !hasV1) return "";
       if (context === "gabarito") {
         if (!showCommentary) return "";
         if (modoOperacao === "simulado" && !blindSimuladoRevealed) return "";
@@ -152531,12 +152767,19 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         if (modoOperacao === "simulado" && !blindSimuladoRevealed) return "";
       }
       const qMeta = getQuestionVizQualityMeta(q);
-      const isTecPlus = Boolean(v2);
-      const pillText = isTecPlus ? "GRAU A+ • TEC+ v3.1" : `${String(q.viz.t).toUpperCase()} • ${qMeta.badge}`;
+      const isTecPlus = hasV2Flag;
+      const isPocoLulu = Boolean((v2 && Number(v2.v || 0) >= 3.3) || String(q.viz_v2_shard || "").includes("poco"));
+      const pillText = isTecPlus
+        ? (isPocoLulu ? "📱 POCO X6 PRO • LULU 1:1" : "GRAU A+ • TEC+ & LULU")
+        : `${String(q.viz.t).toUpperCase()} • ${qMeta.badge}`;
       const collapsed = isNeuroVizCollapsed(q, context);
       const inner = collapsed
         ? ""
-        : (isTecPlus ? renderNeuroVizV2InnerHtml(v2, false, false) : renderNeuroVizInnerHtml(q.viz, false, false, q));
+        : (v2
+            ? renderNeuroVizV2InnerHtml(v2, false, false)
+            : (isTecPlus && neuroVizV2LoadedShards[q.viz_v2_shard] !== "error"
+                ? `<div class="neuro-viz-body" style="font-size:0.8rem; color:var(--text-muted);">⏳ Carregando elemento visual vetorial de alta definição...</div>`
+                : renderNeuroVizInnerHtml(q.viz, false, false, q)));
       const safeQid = escapeHtmlViz(q.id_unico);
       const safeCtx = escapeHtmlViz(context || "inspector");
       const collapseAction = `toggleNeuroVizCollapse('${safeQid}', '${safeCtx}')`;
@@ -152552,7 +152795,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <div class="neuro-viz-card ${isTecPlus ? "is-tec-plus" : ""} ${collapsed ? "is-collapsed" : ""}" data-qid="${safeQid}" data-viz-ctx="${safeCtx}" data-collapsed="${collapsed ? "1" : "0"}">
           <div class="neuro-viz-header">
             <div class="neuro-viz-header-title" onclick="${collapseAction}" style="cursor:pointer;" title="${collapsed ? "Toque para expandir o elemento visual" : "Toque para recolher o elemento visual"}">
-              <span>${isTecPlus ? "🏆 Elemento Visual — Padrão TEC+" : "🎨 Elemento Visual da Questão"}</span>
+              <span>${isTecPlus ? (isPocoLulu ? "🗺️ Elemento Visual — Mapas da Lulu (1:1 Poco X6 Pro)" : "🏆 Elemento Visual — Padrão TEC+ & Lulu") : "🎨 Elemento Visual da Questão"}</span>
               <span class="neuro-viz-type-pill ${isTecPlus ? "is-tec-plus" : ""}">${escapeHtmlViz(pillText)}</span>
             </div>
             <div class="neuro-viz-actions">

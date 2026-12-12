@@ -2,7 +2,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T19:56:16.999429+00:00",
+  "gerado_em": "2026-12-12T20:02:30.575054+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -6846,6 +6846,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em fluxos convencionais, TIR > TMA gera VPL > 0; quando TMA = TIR, o VPL é exatamente ZERO (ponto de indiferença)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_REF_0q_q45",
@@ -14747,7 +14749,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Sanção Política: Cassação sumária e automática de Inscrição Estadual",
         "focus": "🪤 Nota baixa NÃO acarreta cassação automática de IE!",
         "takeaway": "Obter nota mínima no Contribuinte Arretado apenas impede fruir incentivos dos níveis superiores, jamais gerando cassação sumária da IE."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q01",
@@ -28546,7 +28550,9 @@ window.DAVI_QUESTOES_DB = {
           ]
         ],
         "takeaway": "O RMSE eleva os erros ao quadrado antes da média, penalizando grandes desvios/outliers de forma muito mais severa que o MAE (que é linear em |y − ŷ|)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q13",
@@ -32785,6 +32791,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Monopolista de preço único iguala RMg = CMg, cobrando P > CMg e gerando perda de peso morto (não iguala P = CMg)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -44428,6 +44436,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Chave de 44 dígitos aplica-se a NF-e e CT-e (não confundir com DeRE)!",
         "takeaway": "A chave de acesso da NF-e e do CT-e possui exatamente 44 dígitos numéricos, já incluído o dígito verificador."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C2_REF_0q_q27",
@@ -47364,6 +47374,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A função ReLU retorna 0 para entradas negativas e preserva inalterados os valores positivos: ReLU(x) = max(0, x)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_REF_0q_q17",
@@ -51314,6 +51326,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Integrar ≠ Tornar Público: mantêm-se as restrições e sigilos fiscais/cadastrais de cada base de origem.",
         "takeaway": "No Sinter, integrar bases cadastrais não equivale a torná-las públicas: o compartilhamento vincula-se à finalidade específica e preserva o sigilo original."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2319",
@@ -67300,7 +67314,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "O catálogo do SGBD confere natureza autodescritiva e isola programas de alterações no nível físico."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q05",
@@ -67411,7 +67427,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "No KDD, seleção, limpeza e transformação antecedem obrigatoriamente a etapa de mineração de dados."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q07",
@@ -67469,7 +67487,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "A mineração de dados revela padrões e correlações inéditas, mas a explicação causal exige análise especializada."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q08",
@@ -67795,7 +67815,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "O grão define o nível mínimo da fato e seu custo; o pivot gira eixos de visualização preservando as métricas."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q13",
@@ -67853,7 +67875,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 1,
         "takeaway": "Seleção sistemática usa intervalo constante (População/n); aleatória simples não exige estratificação prévia."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q14",
@@ -68161,7 +68185,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Materialidade exige julgamento profissional: circunstâncias qualitativas podem tornar relevante uma distorção abaixo do limite global."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q19",
@@ -68411,7 +68437,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Municípios/DF: >13 membros (Maioria Absoluta)",
         "focus": "Aprovação exige ambas as bancadas simultaneamente",
         "takeaway": "Deliberações do CGIBS exigem maioria absoluta em ambas as bancadas (>50% da população nos Estados), sem unanimidade nem maioria simples."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q24",
@@ -69364,7 +69392,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Superávit financeiro compara Ativo e Passivo Financeiros do exercício anterior, conjugando créditos transferidos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q39",
@@ -69521,7 +69551,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Na LOA, exige-se no mínimo C.G.M. (Categoria, GND e Modalidade); GNDs 4, 5 e 6 pertencem a despesas de capital."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q42",
@@ -69788,7 +69820,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "O limite de alerta (90%) não gera sanções; aumento de participação acionária não caracteriza estatal dependente."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q47",
@@ -69920,7 +69954,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "LDO federal é enviada até 15/04, devolvida até 17/07 e impede o recesso parlamentar enquanto não aprovada."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q49",
@@ -69971,7 +70007,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Confundir 4 anos de vigência do PPA com coincidência exata ao mandato eleitoral",
         "takeaway": "O PPA é enviado no 1º ano de mandato (31/08) e vigora do 2º ano até o fim do 1º ano do mandato seguinte."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q50",
@@ -70554,7 +70592,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "A LC 192/2022 abrange gasolina, etanol anidro, diesel, biodiesel e GLP (inclusive de gás natural), excluindo o etanol hidratado."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q10",
@@ -70940,6 +70980,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Exceção expressa no art. 11, § 1º da LC 87/96",
         "takeaway": "No mesmo Estado, a saída subsequente de armazém geral ou depósito fechado atribui-se ao depositante, salvo retorno ao remetente."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_2425",
@@ -71396,7 +71438,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "CNNs combinam convoluções com pesos compartilhados e camadas de Max-Pooling para extrair padrões com eficiência espacial."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q24",
@@ -71511,7 +71555,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 1,
         "takeaway": "O ciclo de vida estende-se até a retirada do software, abrangendo manutenção corretiva, adaptativa e evolutiva em produção."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q26",
@@ -71604,7 +71650,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "AS-IS retrata o processo atual e TO-BE o processo futuro; gateways exclusivos (XOR) governam desvios alternativos na BPMN."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q28",
@@ -71659,6 +71707,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em IaaS o cliente administra o sistema operacional e as aplicações; em PaaS o provedor assume o SO e o cliente foca na aplicação."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0731",
@@ -71806,6 +71856,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 3,
         "takeaway": "No padrão FHS Linux, /etc guarda configurações, /dev representa dispositivos e /boot contém os arquivos de inicialização."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C6_0557",
@@ -72161,7 +72213,9 @@ window.DAVI_QUESTOES_DB = {
           "3. Rede: endereçamento lógico e roteamento de pacotes"
         ],
         "takeaway": "No modelo OSI, a camada física trata de bits, a de enlace organiza quadros nó a nó e a de rede roteia pacotes."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q37",
@@ -72215,7 +72269,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "A Internet usa TCP/IP via provedores ISPs, medindo-se a velocidade dos enlaces em bits por segundo (bps)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q38",
@@ -73217,6 +73273,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "CTN art. 151, II, III, IV e V + SV 21/STF + Súm. 112/STJ",
         "takeaway": "Na via administrativa o recurso suspende por si só; na judicial o mero protocolo não suspende sem liminar ou depósito integral em dinheiro."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C5_0126",
@@ -74067,7 +74125,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "República Federativa do Brasil (Tratado): Pode prever isenção via acordo internacional",
         "focus": "Distinção STF (RE 229.096): Chefe de Governo vs. Chefe de Estado",
         "takeaway": "Tratado internacional celebrado pelo Presidente (em nome da RFB) e aprovado pelo Congresso pode isentar tributos estaduais ou municipais."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q16",
@@ -74994,7 +75054,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "O fato gerador define a natureza no CTN (nome é irrelevante), mas na CF/88 a destinação define empréstimos compulsórios e contribuições."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q30",
@@ -75417,6 +75479,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na Moda de Pearson o peso 3 fica na Mediana (3·Md − 2·Média); a Moda Bruta é o ponto médio da classe de maior frequência."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0036",
@@ -75771,7 +75835,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 2,
         "takeaway": "A soma algébrica dos desvios em relação à média aritmética é sempre nula, independentemente do formato ou assimetria dos dados."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q40",
@@ -75917,7 +75983,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Crédito Indevido (B): 0,25 (só B = 0,15)",
         "focus": "Ambos (A ∩ B) = 0,10 -> União = 0,30 + 0,25 − 0,10 = 0,45",
         "takeaway": "Ao calcular P(A ∪ B), deve-se subtrair uma vez a interseção P(A ∩ B) para não computá-la em duplicidade."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q42",
@@ -76013,7 +76081,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Somar 0,20 + 0,20 = 0,40 sem descontar a interseção 0,04",
         "takeaway": "Usar o evento complementar 1 − (1−p)² evita o erro de somar probabilidades de eventos independentes não disjuntos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q44",
@@ -76081,7 +76151,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 0,
         "takeaway": "A probabilidade condicional P(V|A) pondera a parcela conjunta do varejo (0,24) pelo total de alertas gerados (0,30), resultando em 80%."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q45",
@@ -76313,7 +76385,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Aproximação Binomial (n grande, p pequeno)",
         "focus_label": "λ = n·p (E = Var = λ)",
         "takeaway": "A Poisson aproxima a Binomial para eventos raros (n grande, p pequeno) e possui esperança e variância idênticas a λ."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q48",
@@ -76689,6 +76763,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Omitir transferências financeiras ou misturar saldo anterior com resultado financeiro",
         "takeaway": "O BF segrega receitas e despesas orçamentárias em ordinárias e vinculadas e inclui transferências e extraorçamentários."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C7_0616",
@@ -77379,7 +77455,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "As 8 classes do PCASP isolam fatos patrimoniais (1-4), orçamentários (5-6) e atos de controle (7-8)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q16",
@@ -77709,7 +77787,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 0,
         "takeaway": "A ordem oficial da natureza da receita em 8 dígitos é C.O.E.D.T. (Categoria, Origem, Espécie, Desdobramentos, Tipo)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q22",
@@ -77761,7 +77841,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "O resgate do principal da ARO é extraorçamentário, mas seus juros e encargos são despesas orçamentárias."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q23",
@@ -77977,6 +78059,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Confundir lucro econômico zero com lucro contábil zero",
         "takeaway": "Lucro econômico zero no longo prazo significa que o capital é remunerado pelo seu custo de oportunidade (lucro normal)."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C4_0050",
@@ -78274,7 +78358,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "CMg (cruza mínimo de CTMe/CVMe)",
         "focus_label": "CTMe em U com mínimo cortado pelo CMg",
         "takeaway": "CTMe e CVMe têm formato em U e são cortados no mínimo pelo CMg; já o CFMe cai continuamente com q."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q31",
@@ -78325,7 +78411,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Afirmar que TMST é crescente ou escolher interseção sem tangência em isocusto mais alta",
         "takeaway": "O menor custo para produzir q ocorre na tangência entre a isoquanta convexa (TMST decrescente) e a isocusto."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q32",
@@ -78466,7 +78554,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Complementares: U = min(q1, q2) (Formato L)",
         "focus": "min(q1, q2) exige consumo em proporção fixa (Leontief)",
         "takeaway": "A função min(q1, q2) descreve bens complementares perfeitos em formato L, não substitutos perfeitos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q35",
@@ -78507,7 +78597,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Curva de Indiferença",
         "focus_label": "Abaixo: possível com sobra | Acima: impossível",
         "takeaway": "Cestas abaixo da reta orçamentária são atingíveis com sobra de renda; cestas acima dela são impossíveis."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q36",
@@ -78558,7 +78650,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Inverter a razão de preços para p2/p1 ou escolher ponto sobre a reta com cruzamento não tangente",
         "takeaway": "Na tangência ótima, a razão entre as utilidades marginais iguala exatamente a razão entre os preços (p1/p2)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q37",
@@ -78710,7 +78804,9 @@ window.DAVI_QUESTOES_DB = {
           "PIBpm = PIBcf + Impostos Indiretos − Subsídios"
         ],
         "takeaway": "Partindo do PIB a custo de fatores, somam-se impostos indiretos e subtraem-se subsídios para obter o PIBpm."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q40",
@@ -78802,7 +78898,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Associar IS vertical à alta eficácia da política monetária",
         "takeaway": "Quanto mais inclinada a curva IS, menos o investimento reage à queda dos juros e menor é o efeito monetário no produto."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q42",
@@ -78858,7 +78956,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 1,
         "takeaway": "Na armadilha da liquidez (LM horizontal), a política monetária falha e a política fiscal opera com efeito pleno."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q43",
@@ -78973,7 +79073,9 @@ window.DAVI_QUESTOES_DB = {
           "Sem tributo: 1 / (1 − c) (maior)"
         ],
         "takeaway": "A alíquota t drena parte da renda disponível a cada rodada, diminuindo o denominador efetivo do consumo e o multiplicador."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q45",
@@ -79014,7 +79116,9 @@ window.DAVI_QUESTOES_DB = {
         "c2_label": "Dr = N·i·n / (1 + i·n) (menor)",
         "focus_label": "Para i > 0 e n > 0, sempre Dc > Dr",
         "takeaway": "Como incide sobre o valor nominal N (> Ar), o desconto comercial simples é sempre maior: Dc = Dr·(1 + i·n)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q46",
@@ -79065,7 +79169,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap": "Igualar i_ef a i no desconto bancário/comercial",
         "takeaway": "No desconto comercial simples, incidir sobre N reduz o líquido recebido e torna a taxa efetiva maior que i."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q47",
@@ -79123,7 +79229,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "trap_row": 0,
         "takeaway": "Para prazos inferiores a 1 período da taxa (0 < n < 1), o montante a juros simples supera o composto (Ms > Mc)."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q48",
@@ -79253,6 +79361,8 @@ window.DAVI_QUESTOES_DB = {
         "focus_label": "Última parcela: SD_{n-1} = A -> J_n = A · i",
         "takeaway": "Como o saldo devedor antes da última parcela é igual à amortização constante A, tem-se J_n = A · i."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0454",
@@ -79375,6 +79485,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Tabela Price, P é constante: à medida que o saldo devedor cai, os juros diminuem e a amortização cresce em PG."
       },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "notion_gatilhos": [
         {
           "anchor_id": "N7C3_0472",
@@ -81465,7 +81577,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Edital e anexos vão ao PNCP em inteiro teor; prazo mínimo em dias úteis é de 8 du para bens (menor preço) e 15 du no leilão."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q42",
@@ -83813,7 +83927,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Despesas de vendas e administrativas são deduzidas após o lucro bruto, jamais antes dele."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote4_20q_lulu_poco_v34.json"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q32",
@@ -84296,7 +84412,9 @@ window.DAVI_QUESTOES_DB = {
           }
         ],
         "takeaway": "Passivo contingente jamais entra no balanço patrimonial: se possível, apenas divulga em notas explicativas."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote3_20q_lulu_poco_v33.json"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q41",
@@ -137572,7 +137690,9 @@ window.DAVI_QUESTOES_DB = {
         "b": "Homologação Material Tributária (dados/alíquotas)",
         "focus": "Autorização da SEFAZ valida só o plano formal; não homologa correção material",
         "takeaway": "A autorização de uso verifica requisitos técnicos/formais do arquivo XML e não convalida a regularidade material dos tributos."
-      }
+      },
+      "viz_v2_flag": 1,
+      "viz_v2_shard": "lote2_20q_lulu_tec_v32.json"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q07",
