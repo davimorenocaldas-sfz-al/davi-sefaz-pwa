@@ -175,6 +175,28 @@
       border-top: 1px solid var(--border);
     }
 
+    .nav-bar.nav-collapsed {
+      display: none;
+    }
+
+    .sync-pill.nav-toggle-pill {
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 700;
+      color: var(--primary);
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.1);
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+
+    .sync-pill.nav-toggle-pill:hover,
+    .sync-pill.nav-toggle-pill.active {
+      background: rgba(56, 189, 248, 0.22);
+      border-color: var(--primary);
+      color: var(--text-main);
+    }
+
     .nav-tabs {
       display: flex;
       gap: 6px;
@@ -3162,7 +3184,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:01:16.918021+00:00",
+  "gerado_em": "2026-12-12T13:15:26.785020+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -146236,10 +146258,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <span class="sync-pill metric" id="pillTotalProgress" onclick="filterUnsolvedFromPill()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para filtrar questões Não Resolvidas">📊 Resolvidas: 0/0 (0,0%)</span>
         <span class="sync-pill metric-today" id="pillTodayProgress" onclick="openDailyGoalPrompt()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para ver o resumo do dia ou ajustar sua Meta Diária">🔥 Hoje: 0</span>
         <a class="sync-pill ok" id="pillRadar10d" href="./painel_reta_final_10d.html" target="_blank" rel="noopener noreferrer" style="cursor:pointer; text-decoration:none; white-space:nowrap;" title="Abrir Painel / Radar Tático da Reta Final 10 Dias (QC 2026 | TEC 2026 | PWA)">🎯 Radar 10D ↗</a>
+        <span id="timerDisplay" class="sync-pill kpi-badge hidden" style="border-color:rgba(251,191,36,0.55); color:#fbbf24; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap;">⏱️ 00:00:00</span>
+        <button type="button" class="sync-pill nav-toggle-pill" id="btnToggleNavBar" onclick="toggleHeaderNavBar()" aria-expanded="false" title="Mostrar ou ocultar abas (Questões, Estatísticas, Flashcards) e ferramentas">☰ Menu ▾</button>
       </div>
     </div>
 
-    <div class="nav-bar">
+    <div class="nav-bar nav-collapsed" id="headerNavBar">
       <div class="nav-tabs">
         <button class="tab-btn active" onclick="switchTab('resolver')" id="tabBtnResolver">📝 Questões</button>
         <button class="tab-btn" onclick="switchTab('estatisticas')" id="tabBtnStats">📊 Estatísticas</button>
@@ -146247,7 +146271,6 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       </div>
 
       <div class="toolbar-actions">
-        <span id="timerDisplay" class="kpi-badge hidden">⏱️ 00:00:00</span>
         <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:#10b981; color:#34d399; font-weight:800;" title="Instalar Novo Ícone Verde FuturoAFE_AL 2.2 na Tela Inicial">📲 Instalar FuturoAFE_AL 2.2</button>
         <button class="btn-sm" onclick="openOfflineModal()" title="Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 Interior</button>
         <button class="btn-sm" onclick="configureCloudGasUrl()" title="Conectar URL do Google Apps Script (Solução 3 — Poco X6 Pro 4G/5G)">☁️ Nuvem 4G</button>
@@ -148485,6 +148508,23 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       if (arrow) {
         arrow.textContent = card.classList.contains("mobile-collapsed") ? "▼ Expandir Filtros" : "▲ Recolher";
+      }
+    }
+
+    function toggleHeaderNavBar(forceCollapse) {
+      const nav = document.getElementById("headerNavBar");
+      const btn = document.getElementById("btnToggleNavBar");
+      if (!nav) return;
+      if (typeof forceCollapse === "boolean") {
+        nav.classList.toggle("nav-collapsed", forceCollapse);
+      } else {
+        nav.classList.toggle("nav-collapsed");
+      }
+      const isCollapsed = nav.classList.contains("nav-collapsed");
+      if (btn) {
+        btn.textContent = isCollapsed ? "☰ Menu ▾" : "☰ Menu ▴";
+        btn.setAttribute("aria-expanded", isCollapsed ? "false" : "true");
+        btn.classList.toggle("active", !isCollapsed);
       }
     }
 
