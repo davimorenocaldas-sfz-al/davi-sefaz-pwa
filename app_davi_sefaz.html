@@ -2583,7 +2583,7 @@
     .tec-board-surface { background: var(--tec-card); color: var(--tec-ink); border: 1.5px solid var(--tec-border); border-radius: 11px; padding: 10px; overflow-x: hidden; }
     .tec-board { display: flex; flex-direction: column; gap: 10px; width: 100%; min-width: 0; }
     .tec-svg { width: 100%; height: auto; display: block; }
-    .tec-svg text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; paint-order: stroke; stroke: var(--tec-card); stroke-width: 4px; stroke-linejoin: round; }
+    .tec-svg text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; stroke: none; paint-order: normal; }
     .tec-grid-sql { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 8px; align-items: center; }
     .tec-mini-card { border: 1.5px solid var(--tec-border); border-radius: 10px; overflow: hidden; background: var(--tec-card); font-size: 12px; color: var(--tec-ink); }
     .tec-border-blue { border-color: var(--tec-blue); }
@@ -2773,7 +2773,20 @@
     .tec-key-cell { border: 1.5px solid var(--tec-border); border-radius: 8px; padding: 6px 8px; background: var(--tec-card); display: flex; flex-direction: column; gap: 2px; font-size: 11px; color: var(--tec-ink); }
     .tec-key-digits { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 900; font-size: 11.8px; letter-spacing: 0.03em; }
     .lulu-poco-svg { width: 100%; max-width: 440px; height: auto; display: block; margin: 0 auto; }
-    .lulu-poco-svg text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; paint-order: stroke; stroke: var(--tec-card); stroke-width: 3.6px; stroke-linejoin: round; }
+    .lulu-poco-svg text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; stroke: none; paint-order: normal; }
+    .tec-board-surface svg text, .neuro-viz-svg-wrap svg text { stroke: none; paint-order: normal; }
+    /* Classes usadas pelos shards V2 que não tinham regra (a3plus_s1/s2, lote2, piloto_10q_v2) */
+    .lulu-stamp-red { background: var(--tec-red-bg); color: var(--tec-red); }
+    .lulu-stamp-green, .lulu-stamp-ok { background: var(--tec-green-bg); color: var(--tec-green); }
+    .tec-tag-blue { background: var(--tec-blue-bg); color: var(--tec-blue); }
+    .tec-txt-purple { color: var(--tec-purple); }
+    .tec-formula-card { border: 1.6px solid var(--tec-border); border-radius: 8px; padding: 6px 8px; background: var(--tec-card); color: var(--tec-ink); display: flex; flex-direction: column; gap: 3px; font-size: 11.2px; line-height: 1.4; }
+    .tec-arr-line { font-size: 10.8px; font-weight: 800; padding: 3px 0; white-space: nowrap; }
+    .tec-cell-vn { background: var(--tec-blue-bg); }
+    .tec-lane-track { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .tec-row-match { background: var(--tec-green-bg); }
+    .tec-tr-keep { background: var(--tec-green-bg); }
+    .tec-venn-box { border: 1px solid var(--tec-border); border-radius: 10px; padding: 6px; background: var(--tec-card); }
 
     /* ==================== NEURO-VIZ v1.0 (PÓS-RESPOSTA & FLASHCARDS) ==================== */
     .neuro-viz-card {
@@ -3914,25 +3927,45 @@
     .fsrs-ret-pill.ret-mid  { color: var(--warning); background: var(--warning-bg); border-color: transparent; }
     .fsrs-ret-pill.ret-low  { color: var(--danger);  background: var(--danger-bg);  border-color: transparent; }
 
-    .tec-canvas-dark,
+    /* Quadros TEC: paletas DISTINTAS (escuro OLED x claro editorial) — o botão "☀️ Claro TEC / 🌙 OLED"
+       precisa alternar de fato; azul ≠ verde; todos os tons ≥ 4.5:1 sobre --tec-card e sobre *-bg. */
+    .tec-canvas-dark {
+      --tec-bg: #151413;
+      --tec-card: #1d1c1a;
+      --tec-ink: #f3eee4;
+      --tec-muted: #b8b0a2;
+      --tec-axis: #d6cfc2;
+      --tec-grid: rgba(243, 238, 228, 0.12);
+      --tec-border: rgba(243, 238, 228, 0.26);
+      --tec-blue: #7dd3fc;
+      --tec-blue-bg: #17303d;
+      --tec-green: #34d399;
+      --tec-green-bg: #143229;
+      --tec-red: #fb7185;
+      --tec-red-bg: #3a1d22;
+      --tec-amber: #fde68a;
+      --tec-amber-bg: #372a12;
+      --tec-purple: #c084fc;
+      --tec-purple-bg: #2c2138;
+    }
     .tec-canvas-light {
-      --tec-bg: var(--bg-subtle);
-      --tec-card: var(--bg-card);
-      --tec-ink: var(--text-main);
-      --tec-muted: var(--text-muted);
-      --tec-axis: var(--text-secondary);
-      --tec-grid: var(--border);
-      --tec-border: var(--border-strong);
-      --tec-blue: var(--primary);
-      --tec-blue-bg: var(--primary-soft);
-      --tec-green: var(--success);
-      --tec-green-bg: var(--success-bg);
-      --tec-red: var(--danger);
-      --tec-red-bg: var(--danger-bg);
-      --tec-amber: var(--warning);
-      --tec-amber-bg: var(--warning-bg);
-      --tec-purple: var(--purple);
-      --tec-purple-bg: var(--purple-bg);
+      --tec-bg: #f7f3eb;
+      --tec-card: #fffdf8;
+      --tec-ink: #1c1917;
+      --tec-muted: #57534e;
+      --tec-axis: #44403c;
+      --tec-grid: #e7e1d6;
+      --tec-border: #cfc6b8;
+      --tec-blue: #075985;
+      --tec-blue-bg: #e6f2fb;
+      --tec-green: #065f46;
+      --tec-green-bg: #e3f4ec;
+      --tec-red: #9f1239;
+      --tec-red-bg: #fde7eb;
+      --tec-amber: #78350f;
+      --tec-amber-bg: #fcf0d8;
+      --tec-purple: #5b21b6;
+      --tec-purple-bg: #f0e9fc;
     }
 
     .neuro-viz-card,
@@ -3954,12 +3987,19 @@
       color: var(--primary-fg);
     }
 
-    body:not(.light-mode) .neuro-viz-svg-wrap svg {
-      filter: saturate(0.78) brightness(0.93);
+    /* Sem filtros de escurecimento/saturação em SVG: degradavam o contraste dos rótulos (< 4.5:1). */
+    .neuro-viz-svg-wrap svg {
+      filter: none;
     }
 
-    body.light-mode .neuro-viz-svg-wrap svg {
-      filter: saturate(0.86) contrast(0.97);
+    /* Tokens longos (ex.: "canceladas/denegadas/inutilizadas") não podem estourar a coluna em 393px */
+    .lulu-branch, .lulu-list li, .lulu-vs-banner, .tec-formula-card { overflow-wrap: anywhere; min-width: 0; }
+
+    /* Celular: devolve ~48px de padding aninhado ao quadro V2 (SVG 348u: escala 0,74 → 0,88) */
+    @media (max-width: 480px) {
+      .gabarito-panel .neuro-viz-card { margin-left: -14px; margin-right: -14px; }
+      .nv2-instance.neuro-viz-body { padding: 4px; }
+      .tec-board-surface { padding: 5px; }
     }
 
     @media (max-width: 820px) {
@@ -3984,7 +4024,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T21:27:04.043261+00:00",
+  "gerado_em": "2026-12-12T21:36:56.641915+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
@@ -153044,7 +153084,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     // MOTOR NEURO-VIZ v3.1-TEC+ & CLASSIFICADOR DE QUALIDADE GRÁFICA (4 GRAUS)
     // =========================================================================
     const NEURO_VIZ_BOARD_THEME_KEY = "DAVI_NEURO_VIZ_BOARD_THEME";
-    let neuroVizBoardTheme = "light";
+    let neuroVizBoardTheme = (document.documentElement.getAttribute("data-theme") === "kindle") ? "light" : "dark";
     let vizPreviewInspectorOpen = false;
     let uiVizPreSolveExpandedQid = "";
     const uiVizPostSolveCollapsedByQid = {};
@@ -153053,7 +153093,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const savedBt = localStorage.getItem(NEURO_VIZ_BOARD_THEME_KEY);
       if (savedBt === "dark" || savedBt === "light") neuroVizBoardTheme = savedBt;
     } catch (e) {
-      neuroVizBoardTheme = "light";
+      /* mantém o tema derivado de data-theme */
     }
     let neuroVizUidCounter = 0;
     const neuroVizV2RuntimeMap = {};
@@ -153225,7 +153265,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       if (typeof fetch !== "function") return;
       neuroVizV2LoadedShards[shardName] = "loading";
-      fetch(`./viz_shards_v2/${shardName}`, { cache: "force-cache" })
+      // cache:"no-cache" (revalida ETag) — sem querystring para manter o match exato do SW offline
+      fetch(`./viz_shards_v2/${shardName}`, { cache: "no-cache" })
         .then(res => (res && res.ok ? res.json() : null))
         .then(payload => {
           if (!payload || typeof payload !== "object") return;
@@ -153869,7 +153910,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           }
         : {
             ink: "var(--text-main)",
-            muted: "var(--text-muted)",
+            muted: "var(--text-secondary)",
             primary: "var(--primary)",
             danger: "var(--danger)",
             ok: "var(--success)",
