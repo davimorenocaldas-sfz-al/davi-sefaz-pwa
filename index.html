@@ -431,9 +431,20 @@
 
     .q-meta {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 5px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .q-meta-row {
+      display: flex;
+      flex-wrap: nowrap;
       align-items: center;
-      gap: 8px;
+      gap: 5px;
+      width: 100%;
+      min-width: 0;
+      overflow: hidden;
     }
 
     .tag {
@@ -443,6 +454,27 @@
       border-radius: 5px;
       background: var(--bg-elevated);
       color: var(--text-main);
+    }
+
+    .q-meta .tag {
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+
+    .q-meta .tag.tema-chip {
+      flex: 1 1 0;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .q-meta .tag.fonte-badge,
+    .q-meta .tag.lulu-marker-badge {
+      flex: 0 1 auto;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .tag.disc {
@@ -476,16 +508,16 @@
     }
 
     .tag.nivel-extreme {
-      background: rgba(217, 70, 239, 0.18);
-      color: #f0abfc;
-      border: 1px solid rgba(217, 70, 239, 0.55);
+      background: rgba(225, 29, 72, 0.2);
+      color: #fda4af;
+      border: 1px solid rgba(244, 63, 94, 0.6);
       font-weight: 800;
     }
 
     body.light-mode .tag.nivel-extreme {
-      background: rgba(162, 28, 175, 0.12);
-      color: #86198f;
-      border-color: rgba(162, 28, 175, 0.4);
+      background: rgba(190, 18, 60, 0.12);
+      color: #9f1239;
+      border-color: rgba(190, 18, 60, 0.42);
     }
 
     .tag.prob-hot {
@@ -495,24 +527,19 @@
     }
 
     .tag.prob-norm {
-      background: var(--purple-bg);
-      color: #d8b4fe;
-      border: 1px solid rgba(168, 85, 247, 0.4);
+      background: rgba(245, 158, 11, 0.15);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    body.light-mode .tag.prob-norm {
+      background: rgba(217, 119, 6, 0.12);
+      color: #b45309;
+      border-color: rgba(217, 119, 6, 0.35);
     }
 
     .tag.model-badge {
-      background: var(--purple-bg);
-      color: #e9d5ff;
-      border: 1px solid rgba(168, 85, 247, 0.45);
-      font-family: var(--font-mono);
-      font-size: 0.73rem;
-      letter-spacing: 0.2px;
-    }
-
-    body.light-mode .tag.model-badge {
-      background: rgba(147, 51, 234, 0.12);
-      color: #7e22ce;
-      border-color: rgba(147, 51, 234, 0.35);
+      display: none !important;
     }
 
     .tag.fonte-badge {
@@ -1612,6 +1639,23 @@
 
       .question-card {
         padding: 15px 14px;
+      }
+
+      .q-header {
+        gap: 8px;
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+      }
+
+      .q-meta,
+      .q-meta-row {
+        gap: 4px;
+      }
+
+      .q-meta .tag {
+        font-size: 0.68rem;
+        padding: 2px 6px;
+        border-radius: 4px;
       }
 
       .enunciado-box {
@@ -3216,7 +3260,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:34:38.532076+00:00",
+  "gerado_em": "2026-12-12T13:36:24.456915+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -149457,17 +149501,18 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     // FILTROS E NAVEGAÇÃO
     // =========================================================================
     const FONTE_ORIGEM_CATALOG = [
-      { slug: "mapas_lulu", badge: "🗺️ Mapas Lulu" },
-      { slug: "notion", badge: "🔴 Notion (7 Cards)" },
-      { slug: "spoilers_guruja", badge: "🎯 Spoilers Guruja" },
-      { slug: "destaques_bizus", badge: "🖍️ Destaques Bizus" },
-      { slug: "bizus_guruja", badge: "💡 Bizus Guruja" },
-      { slug: "leis_guruja", badge: "📜 Leis Bizuradas Guruja" },
-      { slug: "juris_guruja", badge: "⚖️ Jurisprudência Guruja" },
-      { slug: "provas_cebraspe", badge: "🏛️ Provas Cebraspe Fisco" },
-      { slug: "normas_sped_cgibs", badge: "📑 Normas / SPED / CGIBS" }
+      { slug: "mapas_lulu", badge: "🗺️ Mapas Lulu", shortBadge: "🗺️ Mapas Lulu" },
+      { slug: "notion", badge: "🔴 Notion (7 Cards)", shortBadge: "🔴 Notion" },
+      { slug: "spoilers_guruja", badge: "🎯 Spoilers Guruja", shortBadge: "🎯 Spoilers Guruja" },
+      { slug: "destaques_bizus", badge: "🖍️ Destaques Bizus", shortBadge: "🖍️ Destaques" },
+      { slug: "bizus_guruja", badge: "💡 Bizus Guruja", shortBadge: "💡 Bizus" },
+      { slug: "leis_guruja", badge: "📜 Leis Bizuradas Guruja", shortBadge: "📜 Leis" },
+      { slug: "juris_guruja", badge: "⚖️ Jurisprudência Guruja", shortBadge: "⚖️ Juris" },
+      { slug: "provas_cebraspe", badge: "🏛️ Provas Cebraspe Fisco", shortBadge: "🏛️ Cebraspe" },
+      { slug: "normas_sped_cgibs", badge: "📑 Normas / SPED / CGIBS", shortBadge: "📑 Normas" }
     ];
     const FONTE_ORIGEM_BADGE_MAP = Object.fromEntries(FONTE_ORIGEM_CATALOG.map(f => [f.slug, f.badge]));
+    const FONTE_ORIGEM_SHORT_BADGE_MAP = Object.fromEntries(FONTE_ORIGEM_CATALOG.map(f => [f.slug, f.shortBadge]));
 
     const MARCADOR_LULU_CATALOG = [
       { code: "CAI_MUITO", badge: "🔥 CAI MUITO!" },
@@ -149490,6 +149535,50 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         return String(q.fonte_origem_badge).trim();
       }
       return FONTE_ORIGEM_BADGE_MAP[getQuestionFonteOrigem(q)] || "💡 Bizus Guruja";
+    }
+
+    function getQuestionFonteShortBadge(q) {
+      const slug = getQuestionFonteOrigem(q);
+      if (FONTE_ORIGEM_SHORT_BADGE_MAP[slug]) {
+        return FONTE_ORIGEM_SHORT_BADGE_MAP[slug];
+      }
+      return getQuestionFonteBadge(q);
+    }
+
+    function getDisciplinaShortLabel(q) {
+      const raw = String((q && q.bloco_disciplina) || "").trim();
+      const norm = raw.toLowerCase();
+      if (!norm) return (q && q.sigla_bloco) ? String(q.sigla_bloco).trim() : "Disc";
+      if (norm.includes("auditoria")) return "Aud";
+      if (norm.includes("reforma")) return "Ref";
+      if (norm.includes("ciência de dados") || norm.includes("ciencia de dados")) return "CD";
+      if (norm.includes("finanças") || norm.includes("financas")) return "Fin";
+      if (norm.includes("legislação tributária") || norm.includes("legislacao tributaria") || norm.includes("lte")) return "LTE";
+      if (norm.includes("inteligência artificial") || norm.includes("inteligencia artificial")) return "IA";
+      if (norm.includes("desenvolvimento")) return "Dev";
+      if (norm.includes("infraestrutura") || norm.includes("seginfo") || norm.includes("tic")) return "TIC";
+      if (norm.includes("tributário") || norm.includes("tributario")) return "Trib";
+      if (norm.includes("estatística") || norm.includes("estatistica")) return "Est";
+      if (norm.includes("contabilidade pública") || norm.includes("contabilidade publica")) return "CPub";
+      if (norm.includes("contabilidade geral")) return "CGer";
+      if (norm.includes("economia")) return "Eco";
+      if (norm.includes("matemática financeira") || norm.includes("matematica financeira")) return "MFin";
+      if (norm.includes("constitucional")) return "Const";
+      if (norm.includes("administrativo")) return "Adm";
+      const sigla = String((q && q.sigla_bloco) || "").trim();
+      if (sigla) return sigla.length <= 4 ? sigla.charAt(0).toUpperCase() + sigla.slice(1).toLowerCase() : sigla.slice(0, 4);
+      return raw.slice(0, 5);
+    }
+
+    function getCleanTemaSubitem(q) {
+      let s = String((q && q.tema_subitem) || "").trim();
+      if (!s) return "";
+      let prev = "";
+      while (s !== prev) {
+        prev = s;
+        s = s.replace(/\s*`?\[[^\]]+\]`?\s*$/, "").trim();
+      }
+      return s.replace(/`/g, "").trim();
     }
 
     function getQuestionMarcadorLulu(q) {
@@ -151003,24 +151092,28 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       TEC_PLUS: {
         code: "TEC_PLUS",
         badge: "🏆 Gráfico TEC+ v3.1",
+        shortBadge: "🏆 TEC+",
         cls: "tier-tec-plus",
         title: "Grau A+ — Diagrama sob medida Padrão TEC+ v3.1 (0 colisões em 393px, curvas analíticas, artigos/manuais exatos e fórmulas explícitas)"
       },
       V1_ESTRUTURADO: {
         code: "V1_ESTRUTURADO",
         badge: "🟢 Fluxo/Matriz v1.0",
+        shortBadge: "🟢 Fluxo",
         cls: "tier-estruturado",
         title: "Grau B — Matriz, Fluxo ou Linha do Tempo estruturada em HTML/Grid (v1.0 legível sem colisão)"
       },
       V1_ESQUEMATICO: {
         code: "V1_ESQUEMATICO",
         badge: "🟡 Esquema Simples v1.0",
+        shortBadge: "🟡 Esq.",
         cls: "tier-esquematico",
         title: "Grau C — Árvore ou Mapa Mental compacto v1.0 (resumo esquemático simples)"
       },
       V1_CRITICO_SVG: {
         code: "V1_CRITICO_SVG",
         badge: "🔴 SVG v1.0 (p/ Reforma)",
+        shortBadge: "🔴 SVG",
         cls: "tier-critico-svg",
         title: "Grau D — Diagrama de Venn ou Curva poligonal v1.0 legada priorizada para reforma ao padrão TEC+ v3.1"
       }
@@ -152068,10 +152161,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const isCalibratorOpen = openNivelCalibratorQid === q.id_unico;
       const nivelTagClass = getNivelTagClass(q);
       const headerNivelBadgeText = isNivelOverridden
-        ? getQuestionNivelLabel(q)
-        : `${getQuestionNivelLabel(q)} ⚖️`;
+        ? `✍️ Nível ${daviNivelOv}/10 (Sist:${sysNivelNum})`
+        : `Nível ${sysNivelNum}/10 ⚖️`;
       const probBadgeText = q.probabilidade_badge || "🔥 MUITO PROVÁVEL";
+      const probShortBadgeText = (q.probabilidade === "PROVAVEL") ? "⚡ Prov" : "🔥 M.Prov";
       const probTagClass = (q.probabilidade === "PROVAVEL") ? "prob-norm" : "prob-hot";
+      const discShortLabel = getDisciplinaShortLabel(q);
+      const cleanTemaText = getCleanTemaSubitem(q);
 
       let nivelCalibratorHtml = "";
       if (isCalibratorOpen) {
@@ -152362,15 +152458,18 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <div class="question-card">
           <div class="q-header">
             <div class="q-meta">
-              <span class="tag">#${String(q.numero).padStart(2, "0")} (${q.id_unico})</span>
-              <span class="tag disc">${q.bloco_disciplina}</span>
-              <span class="tag">${q.tema_subitem}</span>
-              <span class="tag viz-quality-badge ${vizQMeta.cls} ${canInspectVizNow ? "is-clickable" : ""}" ${canInspectVizNow ? `onclick="openNeuroVizZoom('${escapeHtmlViz(q.id_unico)}')"` : ""} title="${escapeHtmlViz(vizQMeta.title)}">${escapeHtmlViz(vizQMeta.badge)}</span>
-              <span class="tag ${nivelTagClass} nivel-clickable ${isNivelOverridden ? "nivel-davi-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Clique para recalibrar o nível desta questão (Atalho: V ou Shift+N)">${headerNivelBadgeText}</span>
-              <span class="tag ${probTagClass}">${probBadgeText}</span>
-              <span class="tag model-badge" title="Modelo de IA que elaborou este item">🤖 ${getQuestionModelo(q)}</span>
-              <span class="tag fonte-badge" title="Fonte de origem da questão">${escapeHtmlViz(getQuestionFonteBadge(q))}</span>
-              ${getQuestionMarcadorLuluBadge(q) ? `<span class="tag lulu-marker-badge marker-${escapeHtmlViz(getQuestionMarcadorLulu(q).toLowerCase())}" title="${escapeHtmlViz(q.lulu_ref ? "Mapa Lulu: " + q.lulu_ref : "Marcador Oficial Mapas da Lulu")}">${escapeHtmlViz(getQuestionMarcadorLuluBadge(q))}</span>` : ""}
+              <span class="hidden" style="display:none;" aria-hidden="true">(${escapeHtmlViz(q.id_unico)})</span>
+              <div class="q-meta-row">
+                <span class="tag disc" title="${escapeHtmlViz(q.bloco_disciplina || "")}">${escapeHtmlViz(discShortLabel)}</span>
+                <span class="tag tema-chip" title="${escapeHtmlViz(cleanTemaText)}">${escapeHtmlViz(cleanTemaText)}</span>
+                <span class="tag ${probTagClass}" title="${escapeHtmlViz(probBadgeText)}">${probShortBadgeText}</span>
+              </div>
+              <div class="q-meta-row">
+                <span class="tag viz-quality-badge ${vizQMeta.cls} ${canInspectVizNow ? "is-clickable" : ""}" ${canInspectVizNow ? `onclick="openNeuroVizZoom('${escapeHtmlViz(q.id_unico)}')"` : ""} title="${escapeHtmlViz(vizQMeta.title)}">${escapeHtmlViz(vizQMeta.shortBadge || vizQMeta.badge)}</span>
+                <span class="tag ${nivelTagClass} nivel-clickable ${isNivelOverridden ? "nivel-davi-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="${escapeHtmlViz(getQuestionNivelLabel(q))} — Clique para recalibrar (Atalho: V ou Shift+N)">${headerNivelBadgeText}</span>
+                <span class="tag fonte-badge" title="Fonte: ${escapeHtmlViz(getQuestionFonteBadge(q))}">${escapeHtmlViz(getQuestionFonteShortBadge(q))}</span>
+                ${getQuestionMarcadorLuluBadge(q) ? `<span class="tag lulu-marker-badge marker-${escapeHtmlViz(getQuestionMarcadorLulu(q).toLowerCase())}" title="${escapeHtmlViz(q.lulu_ref ? "Mapa Lulu: " + q.lulu_ref : "Marcador Oficial Mapas da Lulu")}">${escapeHtmlViz(getQuestionMarcadorLuluBadge(q))}</span>` : ""}
+              </div>
             </div>
 
             <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
