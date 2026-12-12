@@ -599,23 +599,33 @@
       background: var(--bg-input);
       border-left: 4px solid var(--primary);
       border-radius: 6px;
-      padding: 14px 16px;
-      margin-bottom: 18px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
       font-size: 0.94rem;
       color: var(--text-muted);
+    }
+
+    .texto-base-box.collapsed {
+      padding: 8px 12px;
+      margin-bottom: 12px;
     }
 
     .texto-base-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       cursor: pointer;
       font-weight: 700;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--primary);
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
       margin-bottom: 6px;
+    }
+
+    .texto-base-box.collapsed .texto-base-header {
+      margin-bottom: 0;
     }
 
     /* Statement Content */
@@ -3187,7 +3197,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:27:28.690981+00:00",
+  "gerado_em": "2026-12-12T13:32:05.789820+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -146685,7 +146695,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     let blindSimuladoRevealed = false;
     let timerInterval = null;
     let timerSeconds = 0;
-    let textoBaseExpanded = true;
+    let textoBaseExpanded = false;
     let tapStrikeMode = false;
     let lastCapturedSelection = "";
 
@@ -150674,6 +150684,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       draftDoubt = !!(r && r.escolha && String(r.confianca || "").toUpperCase() === "DUVIDA");
       showCommentary = (modoOperacao === "treino" && !!(r && r.escolha)) || blindSimuladoRevealed;
       if (currentStopwatchQid !== q.id_unico) {
+        textoBaseExpanded = false;
         resetQuestionStopwatch(q.id_unico);
       }
     }
@@ -152112,10 +152123,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       const tbHtml = q.texto_base ? `
-        <div class="texto-base-box">
-          <div class="texto-base-header" onclick="toggleTextoBase()">
-            <span>📖 Texto-Base Associado (Clique para expandir/recolher)</span>
-            <span>${textoBaseExpanded ? "▼ Ocultar" : "▶ Expandir"}</span>
+        <div class="texto-base-box ${textoBaseExpanded ? "" : "collapsed"}">
+          <div class="texto-base-header" onclick="toggleTextoBase()" title="Clique para expandir ou ocultar o texto-base associado">
+            <span>📖 Texto-Base Associado</span>
+            <span style="white-space:nowrap;">${textoBaseExpanded ? "▼ Ocultar" : "▶ Expandir"}</span>
           </div>
           <div class="${textoBaseExpanded ? "" : "hidden"}" style="margin-top:6px;">
             ${formatRichText(q.texto_base)}
