@@ -15,22 +15,27 @@
   <script>
     (function () {
       try {
-        var pref = localStorage.getItem("davi_sefaz_theme_v1") || "auto";
-        var h = new Date().getHours();
-        var resolved = pref === "auto" ? ((h >= 6 && h < 18) ? "kindle" : "obsidian") : pref;
-        if (!/^(obsidian|kindle|sefaz|gruvbox)$/.test(resolved)) resolved = "obsidian";
+        var now = new Date();
+        var h = now.getHours();
+        var isDay = (h >= 6 && h < 18);
+        var slotDate = new Date(now.getTime() - (h < 6 ? 21600000 : 0));
+        var slotKey = slotDate.getFullYear() + "-" + (slotDate.getMonth() + 1) + "-" + slotDate.getDate() + (isDay ? "-day" : "-night");
+        var savedTheme = localStorage.getItem("davi_sefaz_theme_v2");
+        var savedSlot = localStorage.getItem("davi_sefaz_theme_slot_v2");
+        var resolved = (savedSlot === slotKey && (savedTheme === "kindle" || savedTheme === "obsidian"))
+          ? savedTheme
+          : (isDay ? "kindle" : "obsidian");
         document.documentElement.setAttribute("data-theme", resolved);
-        document.documentElement.setAttribute("data-theme-pref", pref);
-        var metaMap = { obsidian: "#1D1C1A", kindle: "#F7F3EB", sefaz: "#19211E", gruvbox: "#241F1B" };
         var mc = document.getElementById("metaThemeColor");
-        if (mc && metaMap[resolved]) mc.setAttribute("content", metaMap[resolved]);
+        if (mc) mc.setAttribute("content", resolved === "kindle" ? "#F7F3EB" : "#1D1C1A");
       } catch (_) {}
     })();
   </script>
   <style>
     /* =========================================================================
-       ENGENHARIA NEURO-ERGONÔMICA DE CORES (APCA Lc 78-86 + REGRA 90-7-3)
-       P2 • Obsidian Quente Anti-Halation (Padrão Noturno / AMOLED)
+       ENGENHARIA NEURO-ERGONÔMICA DE CORES (2 OPÇÕES CIENTÍFICAS CAMPEÃS)
+       1) ESCURO: Obsidian Quente Anti-Halation (Noite / AMOLED • APCA Lc -82)
+       2) CLARO:  Pergaminho Kindle Diurno (Dia / Proofreading Cebraspe • Lc +85)
        ========================================================================= */
     :root,
     html[data-theme="obsidian"],
@@ -67,7 +72,7 @@
       --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
     }
 
-    /* P1 • Pergaminho Kindle Diurno (Campeã Científica Dia / Proofreading Cebraspe) */
+    /* CLARO: Pergaminho Kindle Diurno (Acuidade Máxima & Detecção de Pegadinhas) */
     html[data-theme="kindle"],
     body[data-theme="kindle"],
     body.light-mode {
@@ -98,70 +103,6 @@
       --logo-fg: #f7f3eb;
       --logo-border: rgba(46, 107, 90, 0.25);
       --thumb-bar-bg: rgba(247, 243, 235, 0.95);
-    }
-
-    /* P3 • Biblioteca Fiscal SEFAZ (Verde-Musgo 530nm — Mínimo Esforço Acomodativo) */
-    html[data-theme="sefaz"],
-    body[data-theme="sefaz"] {
-      --bg-main: #121816;
-      --bg-card: #19211e;
-      --bg-elevated: #222d28;
-      --bg-subtle: #1d2723;
-      --bg-input: #1d2723;
-      --code-bg: #141c19;
-      --text-main: #dce4df;
-      --text-secondary: #aec0b5;
-      --text-muted: #7f9187;
-      --border: rgba(220, 228, 223, 0.085);
-      --border-strong: rgba(220, 228, 223, 0.165);
-      --primary: #63a385;
-      --primary-hover: #518e72;
-      --primary-soft: rgba(99, 163, 133, 0.15);
-      --primary-fg: #0e1713;
-      --success: #68ad89;
-      --success-bg: rgba(104, 173, 137, 0.13);
-      --danger: #c87466;
-      --danger-bg: rgba(200, 116, 102, 0.13);
-      --warning: #c89a52;
-      --warning-bg: rgba(200, 154, 82, 0.13);
-      --purple: #a589b8;
-      --purple-bg: rgba(165, 137, 184, 0.13);
-      --logo-bg: #21352c;
-      --logo-fg: #d9eae1;
-      --logo-border: rgba(99, 163, 133, 0.35);
-      --thumb-bar-bg: rgba(18, 24, 22, 0.94);
-    }
-
-    /* P4 • Gruvbox Café Expresso (Ultra-Quente Pré-Sono / Zero Luz Azul) */
-    html[data-theme="gruvbox"],
-    body[data-theme="gruvbox"] {
-      --bg-main: #1c1815;
-      --bg-card: #241f1b;
-      --bg-elevated: #302924;
-      --bg-subtle: #29231e;
-      --bg-input: #29231e;
-      --code-bg: #1e1916;
-      --text-main: #e4d7c1;
-      --text-secondary: #bcafa0;
-      --text-muted: #948778;
-      --border: rgba(228, 215, 193, 0.09);
-      --border-strong: rgba(228, 215, 193, 0.175);
-      --primary: #98ad75;
-      --primary-hover: #839961;
-      --primary-soft: rgba(152, 173, 117, 0.15);
-      --primary-fg: #181b12;
-      --success: #8fb079;
-      --success-bg: rgba(143, 176, 121, 0.14);
-      --danger: #cc6f5b;
-      --danger-bg: rgba(204, 111, 91, 0.14);
-      --warning: #d19a4e;
-      --warning-bg: rgba(209, 154, 78, 0.14);
-      --purple: #b8889e;
-      --purple-bg: rgba(184, 136, 158, 0.14);
-      --logo-bg: #313324;
-      --logo-fg: #e4e8d5;
-      --logo-border: rgba(152, 173, 117, 0.35);
-      --thumb-bar-bg: rgba(28, 24, 21, 0.94);
     }
 
     * {
@@ -3979,7 +3920,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T14:41:27.150124+00:00",
+  "gerado_em": "2026-12-12T14:45:44.529288+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -147049,7 +146990,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           <h1>Plataforma Cebraspe — SEFAZ/AL 2026</h1>
           <p>Motor Neuro-CIA + Kahneman S1/S2 ($NL = C - E$) &amp; Modo Interior Offline</p>
         </div>
-        <button type="button" class="quick-theme-pill" id="btnQuickTheme" onclick="toggleTheme()" title="Alternar Tema Neuro-Ergonômico (Auto-Circadiano, Obsidian Quente, Pergaminho Kindle, Biblioteca SEFAZ, Gruvbox Café)">◐ <span class="quick-theme-lbl" id="lblQuickTheme">Auto</span></button>
+        <button type="button" class="quick-theme-pill" id="btnQuickTheme" onclick="toggleTheme()" title="Alternar em 1 toque entre Modo Claro (Pergaminho Kindle) e Modo Escuro (Obsidian Quente)"><span id="icoQuickTheme">🌙</span><span class="quick-theme-lbl" id="lblQuickTheme">Escuro</span></button>
       </div>
 
       <div class="sync-bar" id="syncStatusBar">
@@ -147083,7 +147024,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <button class="btn-sm" onclick="exportProgressJson()" title="Exportar backup manual .json">⬇️ JSON</button>
         <button class="btn-sm" onclick="document.getElementById('importFileInput').click()" title="Importar backup .json">⬆️ Importar</button>
         <input type="file" id="importFileInput" accept=".json" class="hidden" onchange="importProgressJson(event)" />
-        <button class="btn-sm" id="btnMenuTheme" onclick="toggleTheme()" title="Alternar Tema Neuro-Ergonômico (Auto-Circadiano + 4 Paletas Científicas)">◐ Tema: Auto</button>
+        <button class="btn-sm" id="btnMenuTheme" onclick="toggleTheme()" title="Alternar em 1 toque entre Modo Claro (Pergaminho Kindle) e Modo Escuro (Obsidian Quente)">🌙 Escuro</button>
       </div>
     </div>
   </header>
@@ -154519,64 +154460,71 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       reader.readAsText(file);
     }
 
-    const DAVI_THEME_KEY = "davi_sefaz_theme_v1";
-    const DAVI_THEME_ORDER = ["auto", "obsidian", "kindle", "sefaz", "gruvbox"];
+    const DAVI_THEME_KEY = "davi_sefaz_theme_v2";
+    const DAVI_THEME_SLOT_KEY = "davi_sefaz_theme_slot_v2";
     const DAVI_THEME_META = {
-      auto:     { short: "Auto",   full: "Auto-Circadiano", toast: "◐ Auto-Circadiano ativo (06h–18h Pergaminho Kindle • 18h–06h Obsidian Quente)" },
-      obsidian: { short: "Obs.",   full: "P2 Obsidian Quente", toast: "🌙 Tema P2 • Obsidian Quente Anti-Halation (Lc -82 • AMOLED)" },
-      kindle:   { short: "Kindle", full: "P1 Pergaminho Kindle", toast: "☀️ Tema P1 • Pergaminho Kindle Diurno (Lc +85 • Proofreading Cebraspe)" },
-      sefaz:    { short: "SEFAZ",  full: "P3 Biblioteca SEFAZ", toast: "🌲 Tema P3 • Biblioteca Fiscal SEFAZ (Verde-Musgo 530nm • Lc -81)" },
-      gruvbox:  { short: "Café",   full: "P4 Gruvbox Café", toast: "☕ Tema P4 • Gruvbox Café Expresso (Ultra-Quente Zero Luz Azul • Lc -79)" }
-    };
-    const DAVI_THEME_COLOR_HEX = {
-      obsidian: "#1D1C1A",
-      kindle: "#F7F3EB",
-      sefaz: "#19211E",
-      gruvbox: "#241F1B"
-    };
-
-    function getStoredDaviThemePref() {
-      try {
-        const v = localStorage.getItem(DAVI_THEME_KEY);
-        if (v && DAVI_THEME_META[v]) return v;
-      } catch (_) {}
-      return "auto";
-    }
-
-    function resolveDaviTheme(pref) {
-      if (pref === "auto") {
-        const h = new Date().getHours();
-        return (h >= 6 && h < 18) ? "kindle" : "obsidian";
+      obsidian: {
+        icon: "🌙",
+        short: "Escuro",
+        hex: "#1D1C1A",
+        toast: "🌙 Modo Escuro • Obsidian Quente (Lc -82 • Anti-Halation & Proteção FSRS)"
+      },
+      kindle: {
+        icon: "☀️",
+        short: "Claro",
+        hex: "#F7F3EB",
+        toast: "☀️ Modo Claro • Pergaminho Kindle (Lc +85 • Acuidade Máxima Cebraspe)"
       }
-      return DAVI_THEME_COLOR_HEX[pref] ? pref : "obsidian";
+    };
+
+    function getCircadianSlotInfo() {
+      const now = new Date();
+      const h = now.getHours();
+      const isDay = (h >= 6 && h < 18);
+      const slotDate = new Date(now.getTime() - (h < 6 ? 21600000 : 0));
+      const slotKey = `${slotDate.getFullYear()}-${slotDate.getMonth() + 1}-${slotDate.getDate()}${isDay ? "-day" : "-night"}`;
+      return { isDay, slotKey, defaultTheme: isDay ? "kindle" : "obsidian" };
     }
 
-    function applyDaviTheme(pref, notifyToast) {
-      const cleanPref = DAVI_THEME_META[pref] ? pref : "auto";
-      const resolved = resolveDaviTheme(cleanPref);
+    function getActiveBinaryTheme() {
+      const { slotKey, defaultTheme } = getCircadianSlotInfo();
+      try {
+        const savedTheme = localStorage.getItem(DAVI_THEME_KEY);
+        const savedSlot = localStorage.getItem(DAVI_THEME_SLOT_KEY);
+        if (savedSlot === slotKey && (savedTheme === "kindle" || savedTheme === "obsidian")) {
+          return savedTheme;
+        }
+      } catch (_) {}
+      return defaultTheme;
+    }
+
+    function applyDaviTheme(theme, notifyToast) {
+      const resolved = theme === "kindle" ? "kindle" : "obsidian";
       const isLight = resolved === "kindle";
+      const meta = DAVI_THEME_META[resolved];
 
       document.documentElement.setAttribute("data-theme", resolved);
-      document.documentElement.setAttribute("data-theme-pref", cleanPref);
       if (document.body) {
         document.body.setAttribute("data-theme", resolved);
         document.body.classList.toggle("light-mode", isLight);
       }
 
       const mc = document.getElementById("metaThemeColor");
-      if (mc && DAVI_THEME_COLOR_HEX[resolved]) {
-        mc.setAttribute("content", DAVI_THEME_COLOR_HEX[resolved]);
-      }
+      if (mc) mc.setAttribute("content", meta.hex);
 
-      const meta = DAVI_THEME_META[cleanPref];
+      const qIco = document.getElementById("icoQuickTheme");
+      if (qIco) qIco.textContent = meta.icon;
       const qLbl = document.getElementById("lblQuickTheme");
       if (qLbl) qLbl.textContent = meta.short;
       const qBtn = document.getElementById("btnQuickTheme");
-      if (qBtn) qBtn.title = `Tema: ${meta.full} (toque para alternar entre Auto, Obsidian, Kindle, SEFAZ e Café)`;
+      if (qBtn) {
+        qBtn.title = isLight
+          ? "Modo Claro Pergaminho ativo (acuidade diurna) — Toque para Modo Escuro Obsidian"
+          : "Modo Escuro Obsidian ativo (conforto noturno AMOLED) — Toque para Modo Claro Pergaminho";
+      }
       const mBtn = document.getElementById("btnMenuTheme");
-      if (mBtn) mBtn.textContent = `◐ Tema: ${meta.short}`;
+      if (mBtn) mBtn.textContent = `${meta.icon} ${meta.short}`;
 
-      // Sincroniza quadros NEURO-VIZ TEC+ v3.1 abertos na tela com a polaridade ativa
       if (typeof neuroVizBoardTheme !== "undefined") {
         neuroVizBoardTheme = isLight ? "light" : "dark";
         document.querySelectorAll(".tec-board-surface").forEach(el => {
@@ -154589,24 +154537,22 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       if (notifyToast && typeof showNbmToast === "function") {
-        const subNote = cleanPref === "auto"
-          ? ` → agora: ${resolved === "kindle" ? "Pergaminho Kindle" : "Obsidian Quente"}`
-          : "";
-        showNbmToast(meta.toast + subNote);
+        showNbmToast(meta.toast);
       }
     }
 
     function toggleTheme() {
-      const curr = getStoredDaviThemePref();
-      const idx = DAVI_THEME_ORDER.indexOf(curr);
-      const next = DAVI_THEME_ORDER[(idx + 1) % DAVI_THEME_ORDER.length];
+      const curr = document.documentElement.getAttribute("data-theme") === "kindle" ? "kindle" : "obsidian";
+      const next = curr === "kindle" ? "obsidian" : "kindle";
+      const { slotKey } = getCircadianSlotInfo();
       try {
         localStorage.setItem(DAVI_THEME_KEY, next);
+        localStorage.setItem(DAVI_THEME_SLOT_KEY, slotKey);
       } catch (_) {}
       applyDaviTheme(next, true);
     }
 
-    applyDaviTheme(getStoredDaviThemePref(), false);
+    applyDaviTheme(getActiveBinaryTheme(), false);
 
     // =========================================================================
     // GERADOR SIMPLES DE CADERNO PDF A4 (QUESTÕES FILTRADAS + GABARITO NO FINAL)
