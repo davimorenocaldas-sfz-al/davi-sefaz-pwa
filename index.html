@@ -3,55 +3,165 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#059669" />
+  <meta name="theme-color" content="#1D1C1A" id="metaThemeColor" />
   <meta name="application-name" content="FuturoAFE_AL 2.2" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="FuturoAFE_AL 2.2" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306281e'/%3E%3Crect x='6' y='10' width='52' height='22' rx='6' fill='%23059669'/%3E%3Ctext x='32' y='25' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='10.5' fill='%23fff'%3EAFE_AL%3C/text%3E%3Ctext x='32' y='51' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='17' fill='%23fbbf24'%3E2.2%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2319211e'/%3E%3Crect x='6' y='10' width='52' height='22' rx='6' fill='%232e6b5a'/%3E%3Ctext x='32' y='25' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='10.5' fill='%23f7f3eb'%3EAFE_AL%3C/text%3E%3Ctext x='32' y='51' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='17' fill='%23c9964c'%3E2.2%3C/text%3E%3C/svg%3E" />
   <title>FuturoAFE_AL 2.2 — Plataforma Cebraspe (SEFAZ/AL 2026)</title>
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem("davi_sefaz_theme_v1") || "auto";
+        var h = new Date().getHours();
+        var resolved = pref === "auto" ? ((h >= 6 && h < 18) ? "kindle" : "obsidian") : pref;
+        if (!/^(obsidian|kindle|sefaz|gruvbox)$/.test(resolved)) resolved = "obsidian";
+        document.documentElement.setAttribute("data-theme", resolved);
+        document.documentElement.setAttribute("data-theme-pref", pref);
+        var metaMap = { obsidian: "#1D1C1A", kindle: "#F7F3EB", sefaz: "#19211E", gruvbox: "#241F1B" };
+        var mc = document.getElementById("metaThemeColor");
+        if (mc && metaMap[resolved]) mc.setAttribute("content", metaMap[resolved]);
+      } catch (_) {}
+    })();
+  </script>
   <style>
-    :root {
-      --bg-main: #0f172a;
-      --bg-card: #1e293b;
-      --bg-elevated: #334155;
-      --bg-input: #0b1120;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --border: #334155;
-      --primary: #38bdf8;
-      --primary-hover: #0284c7;
-      --success: #22c55e;
-      --success-bg: rgba(34, 197, 94, 0.14);
-      --danger: #ef4444;
-      --danger-bg: rgba(239, 68, 68, 0.14);
-      --warning: #f59e0b;
-      --warning-bg: rgba(245, 158, 11, 0.15);
-      --purple: #a855f7;
-      --purple-bg: rgba(168, 85, 247, 0.14);
+    /* =========================================================================
+       ENGENHARIA NEURO-ERGONÔMICA DE CORES (APCA Lc 78-86 + REGRA 90-7-3)
+       P2 • Obsidian Quente Anti-Halation (Padrão Noturno / AMOLED)
+       ========================================================================= */
+    :root,
+    html[data-theme="obsidian"],
+    body[data-theme="obsidian"] {
+      --bg-main: #151413;
+      --bg-card: #1d1c1a;
+      --bg-elevated: #272522;
+      --bg-subtle: #22201d;
+      --bg-input: #22201d;
+      --code-bg: #171614;
+      --text-main: #e3ddd1;
+      --text-secondary: #b8b0a2;
+      --text-muted: #8c8579;
+      --border: rgba(227, 221, 209, 0.085);
+      --border-strong: rgba(227, 221, 209, 0.165);
+      --primary: #6fa38e;
+      --primary-hover: #5c8e7a;
+      --primary-soft: rgba(111, 163, 142, 0.14);
+      --primary-fg: #111715;
+      --success: #6aa884;
+      --success-bg: rgba(106, 168, 132, 0.13);
+      --danger: #c97060;
+      --danger-bg: rgba(201, 112, 96, 0.13);
+      --warning: #c9964c;
+      --warning-bg: rgba(201, 150, 76, 0.13);
+      --purple: #a988b8;
+      --purple-bg: rgba(169, 136, 184, 0.13);
+      --logo-bg: #25322c;
+      --logo-fg: #dce7e1;
+      --logo-border: rgba(111, 163, 142, 0.34);
+      --thumb-bar-bg: rgba(21, 20, 19, 0.94);
       --radius: 10px;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
     }
 
+    /* P1 • Pergaminho Kindle Diurno (Campeã Científica Dia / Proofreading Cebraspe) */
+    html[data-theme="kindle"],
+    body[data-theme="kindle"],
     body.light-mode {
-      --bg-main: #f1f5f9;
-      --bg-card: #ffffff;
-      --bg-elevated: #e2e8f0;
-      --bg-input: #f8fafc;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --border: #cbd5e1;
-      --primary: #0284c7;
-      --primary-hover: #0369a1;
-      --success: #16a34a;
-      --success-bg: rgba(22, 163, 74, 0.12);
-      --danger: #dc2626;
-      --danger-bg: rgba(220, 38, 38, 0.12);
-      --warning: #d97706;
-      --warning-bg: rgba(217, 119, 6, 0.12);
+      --bg-main: #ece6da;
+      --bg-card: #f7f3eb;
+      --bg-elevated: #e4ddd0;
+      --bg-subtle: #f0ebe1;
+      --bg-input: #f0ebe1;
+      --code-bg: #ebe4d7;
+      --text-main: #24211d;
+      --text-secondary: #4a443c;
+      --text-muted: #736b60;
+      --border: rgba(36, 33, 29, 0.095);
+      --border-strong: rgba(36, 33, 29, 0.185);
+      --primary: #2e6b5a;
+      --primary-hover: #245748;
+      --primary-soft: rgba(46, 107, 90, 0.11);
+      --primary-fg: #f7f3eb;
+      --success: #2b6e4f;
+      --success-bg: rgba(43, 110, 79, 0.11);
+      --danger: #ad4536;
+      --danger-bg: rgba(173, 69, 54, 0.10);
+      --warning: #9e6218;
+      --warning-bg: rgba(158, 98, 24, 0.11);
+      --purple: #6e4a82;
+      --purple-bg: rgba(110, 74, 130, 0.10);
+      --logo-bg: #2e6b5a;
+      --logo-fg: #f7f3eb;
+      --logo-border: rgba(46, 107, 90, 0.25);
+      --thumb-bar-bg: rgba(247, 243, 235, 0.95);
+    }
+
+    /* P3 • Biblioteca Fiscal SEFAZ (Verde-Musgo 530nm — Mínimo Esforço Acomodativo) */
+    html[data-theme="sefaz"],
+    body[data-theme="sefaz"] {
+      --bg-main: #121816;
+      --bg-card: #19211e;
+      --bg-elevated: #222d28;
+      --bg-subtle: #1d2723;
+      --bg-input: #1d2723;
+      --code-bg: #141c19;
+      --text-main: #dce4df;
+      --text-secondary: #aec0b5;
+      --text-muted: #7f9187;
+      --border: rgba(220, 228, 223, 0.085);
+      --border-strong: rgba(220, 228, 223, 0.165);
+      --primary: #63a385;
+      --primary-hover: #518e72;
+      --primary-soft: rgba(99, 163, 133, 0.15);
+      --primary-fg: #0e1713;
+      --success: #68ad89;
+      --success-bg: rgba(104, 173, 137, 0.13);
+      --danger: #c87466;
+      --danger-bg: rgba(200, 116, 102, 0.13);
+      --warning: #c89a52;
+      --warning-bg: rgba(200, 154, 82, 0.13);
+      --purple: #a589b8;
+      --purple-bg: rgba(165, 137, 184, 0.13);
+      --logo-bg: #21352c;
+      --logo-fg: #d9eae1;
+      --logo-border: rgba(99, 163, 133, 0.35);
+      --thumb-bar-bg: rgba(18, 24, 22, 0.94);
+    }
+
+    /* P4 • Gruvbox Café Expresso (Ultra-Quente Pré-Sono / Zero Luz Azul) */
+    html[data-theme="gruvbox"],
+    body[data-theme="gruvbox"] {
+      --bg-main: #1c1815;
+      --bg-card: #241f1b;
+      --bg-elevated: #302924;
+      --bg-subtle: #29231e;
+      --bg-input: #29231e;
+      --code-bg: #1e1916;
+      --text-main: #e4d7c1;
+      --text-secondary: #bcafa0;
+      --text-muted: #948778;
+      --border: rgba(228, 215, 193, 0.09);
+      --border-strong: rgba(228, 215, 193, 0.175);
+      --primary: #98ad75;
+      --primary-hover: #839961;
+      --primary-soft: rgba(152, 173, 117, 0.15);
+      --primary-fg: #181b12;
+      --success: #8fb079;
+      --success-bg: rgba(143, 176, 121, 0.14);
+      --danger: #cc6f5b;
+      --danger-bg: rgba(204, 111, 91, 0.14);
+      --warning: #d19a4e;
+      --warning-bg: rgba(209, 154, 78, 0.14);
+      --purple: #b8889e;
+      --purple-bg: rgba(184, 136, 158, 0.14);
+      --logo-bg: #313324;
+      --logo-fg: #e4e8d5;
+      --logo-border: rgba(152, 173, 117, 0.35);
+      --thumb-bar-bg: rgba(28, 24, 21, 0.94);
     }
 
     * {
@@ -68,11 +178,12 @@
       font-family: var(--font-sans);
       background-color: var(--bg-main);
       color: var(--text-main);
-      line-height: 1.6;
+      line-height: 1.62;
       padding-bottom: 76px;
+      transition: background-color 0.18s ease, color 0.18s ease;
     }
 
-    /* Top Header & Sync Status */
+    /* Top Header & Sync Status (Silêncio Cromático Periférico) */
     header {
       background: var(--bg-card);
       border-bottom: 1px solid var(--border);
@@ -80,7 +191,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
     }
 
     .header-top {
@@ -90,45 +201,71 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .brand {
       display: flex;
       align-items: center;
       flex-wrap: nowrap;
-      gap: 12px;
+      gap: 10px;
       min-width: 0;
     }
 
     .brand-logo {
-      background: linear-gradient(135deg, #059669, #10b981);
-      border: 1px solid rgba(251, 191, 36, 0.55);
-      color: #fff;
-      font-weight: 800;
-      font-size: 1.05rem;
-      padding: 6px 12px;
+      background: var(--logo-bg);
+      border: 1px solid var(--logo-border);
+      color: var(--logo-fg);
+      font-weight: 700;
+      font-size: 1.02rem;
+      padding: 5px 11px;
       border-radius: 8px;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.3px;
       white-space: nowrap;
       flex-shrink: 0;
     }
 
     .brand-title {
       min-width: 0;
+      flex: 1 1 auto;
     }
 
     .brand-title h1 {
-      font-size: 1.15rem;
-      font-weight: 700;
+      font-size: 1.08rem;
+      font-weight: 650;
+      color: var(--text-secondary);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
     .brand-title p {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--text-muted);
+    }
+
+    .quick-theme-pill {
+      margin-left: auto;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.73rem;
+      font-weight: 650;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .quick-theme-pill:hover {
+      border-color: var(--primary);
+      color: var(--text-main);
     }
 
     .sync-bar {
@@ -3429,10 +3566,409 @@
       border-color: var(--primary);
       color: var(--text-main);
     }
-    .fsrs-grade-btn.active-g1 { border-color: #ef4444; color: #ef4444; background: rgba(239, 68, 68, 0.11); font-weight: 700; }
-    .fsrs-grade-btn.active-g2 { border-color: #f59e0b; color: #f59e0b; background: rgba(245, 158, 11, 0.11); font-weight: 700; }
-    .fsrs-grade-btn.active-g3 { border-color: #10b981; color: #10b981; background: rgba(16, 185, 129, 0.11); font-weight: 700; }
-    .fsrs-grade-btn.active-g4 { border-color: #38bdf8; color: #38bdf8; background: rgba(56, 189, 248, 0.13); font-weight: 700; }
+    .fsrs-grade-btn.active-g1 { border-color: var(--danger); color: var(--danger); background: var(--danger-bg); font-weight: 700; }
+    .fsrs-grade-btn.active-g2 { border-color: var(--warning); color: var(--warning); background: var(--warning-bg); font-weight: 700; }
+    .fsrs-grade-btn.active-g3 { border-color: var(--success); color: var(--success); background: var(--success-bg); font-weight: 700; }
+    .fsrs-grade-btn.active-g4 { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); font-weight: 700; }
+
+    /* =========================================================================
+       REVAMP NEURO-ERGONÔMICO 90-7-3 (SWELER + VON RESTORFF + CONFORTO SVG)
+       ========================================================================= */
+
+    /* 1. 90% Silêncio Cromático nos Chips do Topo & Barra de Métricas */
+    .sync-pill,
+    .sync-pill.ok,
+    .sync-pill.metric,
+    .sync-pill.metric-today,
+    body.light-mode .sync-pill.metric-today {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .sync-pill.nav-toggle-pill {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      font-weight: 650;
+    }
+
+    .sync-pill.nav-toggle-pill:hover,
+    .sync-pill.nav-toggle-pill.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--text-main);
+    }
+
+    .sync-pill.warn,
+    .sync-pill.queue-pending {
+      background: var(--warning-bg);
+      border-color: var(--warning);
+      color: var(--warning);
+    }
+
+    .sync-pill.syncing {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* 2. Fim do Efeito "Caixa Dentro de Caixa" em Filtros, KPIs e Edital */
+    .mobile-filter-toggle {
+      background: var(--bg-subtle);
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      font-weight: 650;
+    }
+
+    .form-control {
+      border-color: var(--border-strong);
+    }
+
+    .form-control.filter-active {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px var(--primary-soft);
+    }
+
+    .kpi-metrics-row .kpi-badge {
+      background: var(--bg-subtle);
+      border-color: transparent;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .kpi-badge.nl-pos {
+      background: var(--bg-subtle);
+      border-color: var(--border);
+      color: var(--text-secondary);
+    }
+
+    .kpi-badge.nl-neg {
+      background: var(--danger-bg);
+      border-color: var(--border);
+      color: var(--danger);
+    }
+
+    .btn-clear-filters-calm {
+      background: var(--primary-soft);
+      border-color: transparent;
+      color: var(--primary);
+      font-weight: 650;
+    }
+
+    .q-dot {
+      background: var(--bg-subtle);
+      border-color: transparent;
+      color: var(--text-muted);
+      font-weight: 650;
+    }
+
+    .q-dot.current {
+      background: var(--primary-soft);
+      border: 1.5px solid var(--primary);
+      outline: none;
+      color: var(--text-main);
+      font-weight: 750;
+    }
+
+    .q-dot.fav::after {
+      color: var(--warning);
+    }
+
+    /* 3. Metadados da Questão Discretos (Protagonismo Total do Enunciado) */
+    .q-header {
+      border-bottom-color: var(--border);
+    }
+
+    .q-meta .tag,
+    .tag.prob-norm,
+    body.light-mode .tag.prob-norm,
+    .tag.prob-hot,
+    .tag.nivel-low,
+    .tag.nivel-base,
+    .tag.nivel-mid,
+    .tag.nivel-high,
+    .tag.nivel-extreme,
+    body.light-mode .tag.nivel-extreme,
+    .tag.fonte-badge,
+    body.light-mode .tag.fonte-badge,
+    .viz-quality-badge.tier-estruturado,
+    body.light-mode .viz-quality-badge.tier-estruturado,
+    .viz-quality-badge.tier-esquematico,
+    body.light-mode .viz-quality-badge.tier-esquematico,
+    .viz-quality-badge.tier-critico-svg,
+    body.light-mode .viz-quality-badge.tier-critico-svg,
+    .tag.lulu-marker-badge,
+    body.light-mode .tag.lulu-marker-badge {
+      background: var(--bg-subtle);
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-weight: 600;
+      box-shadow: none;
+    }
+
+    .q-meta .tag.tema-chip {
+      color: var(--text-secondary);
+    }
+
+    .q-meta .tag.disc {
+      background: var(--primary-soft);
+      border-color: transparent;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .viz-quality-badge.tier-tec-plus,
+    body.light-mode .viz-quality-badge.tier-tec-plus {
+      background: var(--primary-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--primary);
+      box-shadow: none;
+    }
+
+    .q-actions-row .btn-sm {
+      background: var(--bg-subtle);
+      border-color: transparent;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .q-actions-row .btn-sm:hover {
+      border-color: var(--border-strong);
+      color: var(--text-secondary);
+    }
+
+    .q-edital-box {
+      background: var(--bg-subtle);
+      border-radius: 7px;
+      padding: 7px 11px;
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-secondary);
+    }
+
+    .q-edital-label {
+      color: var(--text-muted);
+      font-weight: 650;
+    }
+
+    .q-edital-topic {
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .texto-base-box {
+      background: var(--bg-subtle);
+      border-left: 2.5px solid var(--primary);
+      color: var(--text-secondary);
+    }
+
+    .texto-base-header {
+      color: var(--text-secondary);
+      text-transform: none;
+      letter-spacing: 0.1px;
+      font-size: 0.81rem;
+      font-weight: 650;
+    }
+
+    /* 4. Enunciado Foveal & Isolamento Von Restorff nos Botões [C] [E] [BRANCO] */
+    .enunciado-box {
+      color: var(--text-main);
+      letter-spacing: 0.004em;
+    }
+
+    .enunciado-box pre {
+      background: var(--code-bg);
+      color: var(--text-main);
+      border-color: var(--border-strong);
+    }
+
+    .opt-btn {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    /* Antes de confirmar resposta: foco monocromático sem viés vermelho/verde */
+    .cebraspe-options:not([data-revealed="1"]) .opt-btn.selected-CERTO,
+    .cebraspe-options:not([data-revealed="1"]) .opt-btn.selected-ERRADO,
+    .cebraspe-options:not([data-revealed="1"]) .opt-btn.selected-BRANCO {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--text-main);
+    }
+
+    /* Pós-resposta revelada: codificação mnemônica Von Restorff (Sálvia / Terracota / Ocre) */
+    .cebraspe-options[data-revealed="1"] .opt-btn.selected-CERTO {
+      background: var(--success-bg);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    .cebraspe-options[data-revealed="1"] .opt-btn.selected-ERRADO {
+      background: var(--danger-bg);
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    .cebraspe-options[data-revealed="1"] .opt-btn.selected-BRANCO {
+      background: var(--warning-bg);
+      border-color: var(--warning);
+      color: var(--warning);
+    }
+
+    /* 5. Botões Primários, Barra Inferior e Toast Adaptativos */
+    .tab-btn.active,
+    .btn-primary,
+    .thumb-btn.ok-btn,
+    .neuro-viz-tree-op {
+      background: var(--primary);
+      color: var(--primary-fg);
+    }
+
+    .btn-primary:hover,
+    .thumb-btn.ok-btn:hover:not(:disabled) {
+      background: var(--primary-hover);
+      color: var(--primary-fg);
+    }
+
+    .mobile-thumb-bar,
+    body.light-mode .mobile-thumb-bar {
+      background: var(--thumb-bar-bg);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.14);
+    }
+
+    .thumb-btn,
+    .thumb-btn.nav-sub {
+      background: var(--bg-subtle);
+      border-color: var(--border);
+      color: var(--text-secondary);
+    }
+
+    .thumb-btn.comm-active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .nbm-toast,
+    body.light-mode .nbm-toast {
+      background: var(--bg-elevated);
+      color: var(--text-main);
+      border-color: var(--primary);
+    }
+
+    /* 6. Conforto em Comentários, Scan Highlights & Diagramas SVG (NEURO-VIZ / TEC+) */
+    .gabarito-panel {
+      background: var(--bg-subtle);
+      border-color: var(--border);
+    }
+
+    .hl-scan-norm,
+    body.light-mode .hl-scan-norm,
+    .speed-chip.chip-norm,
+    body.light-mode .speed-chip.chip-norm {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--border-strong);
+    }
+
+    .hl-scan-num,
+    body.light-mode .hl-scan-num,
+    .speed-chip.chip-num,
+    body.light-mode .speed-chip.chip-num {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border-color: var(--border-strong);
+    }
+
+    .hl-scan-trap,
+    body.light-mode .hl-scan-trap,
+    .speed-chip.chip-trap,
+    body.light-mode .speed-chip.chip-trap {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: var(--danger);
+    }
+
+    .speed-chip.chip-sped,
+    body.light-mode .speed-chip.chip-sped {
+      background: var(--purple-bg);
+      color: var(--purple);
+      border-color: var(--border-strong);
+    }
+
+    .fsrs-ret-pill.ret-high { color: var(--success); background: var(--success-bg); border-color: transparent; }
+    .fsrs-ret-pill.ret-mid  { color: var(--warning); background: var(--warning-bg); border-color: transparent; }
+    .fsrs-ret-pill.ret-low  { color: var(--danger);  background: var(--danger-bg);  border-color: transparent; }
+
+    .tec-canvas-dark,
+    .tec-canvas-light {
+      --tec-bg: var(--bg-subtle);
+      --tec-card: var(--bg-card);
+      --tec-ink: var(--text-main);
+      --tec-muted: var(--text-muted);
+      --tec-axis: var(--text-secondary);
+      --tec-grid: var(--border);
+      --tec-border: var(--border-strong);
+      --tec-blue: var(--primary);
+      --tec-blue-bg: var(--primary-soft);
+      --tec-green: var(--success);
+      --tec-green-bg: var(--success-bg);
+      --tec-red: var(--danger);
+      --tec-red-bg: var(--danger-bg);
+      --tec-amber: var(--warning);
+      --tec-amber-bg: var(--warning-bg);
+      --tec-purple: var(--purple);
+      --tec-purple-bg: var(--purple-bg);
+    }
+
+    .neuro-viz-card,
+    body.light-mode .neuro-viz-card {
+      background: var(--bg-card);
+      border-color: var(--border-strong);
+    }
+
+    .neuro-viz-card.is-tec-plus {
+      border-color: var(--primary);
+    }
+
+    .neuro-viz-header {
+      background: var(--bg-subtle);
+    }
+
+    .neuro-viz-type-pill.is-tec-plus {
+      background: var(--primary);
+      color: var(--primary-fg);
+    }
+
+    body:not(.light-mode) .neuro-viz-svg-wrap svg {
+      filter: saturate(0.78) brightness(0.93);
+    }
+
+    body.light-mode .neuro-viz-svg-wrap svg {
+      filter: saturate(0.86) contrast(0.97);
+    }
+
+    @media (max-width: 820px) {
+      .quick-theme-pill {
+        font-size: 0.67rem;
+        padding: 3px 7px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .quick-theme-lbl {
+        display: none;
+      }
+    }
   </style>
   <!-- Carrega banco local fallback caso aberto sem servidor HTTP (workspace ou direto da pasta Google Drive/Dropbox) -->
   <script src="dados_sync/questoes_db.js"></script>
@@ -3443,7 +3979,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T14:11:04.865123+00:00",
+  "gerado_em": "2026-12-12T14:39:45.583888+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -146497,6 +147033,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 <!-- /DAVI_INLINE_BUNDLE -->
 </head>
 <body>
+  <script>
+    (function () {
+      var resolved = document.documentElement.getAttribute("data-theme") || "obsidian";
+      document.body.setAttribute("data-theme", resolved);
+      document.body.classList.toggle("light-mode", resolved === "kindle");
+    })();
+  </script>
 
   <header>
     <div class="header-top">
@@ -146506,6 +147049,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           <h1>Plataforma Cebraspe — SEFAZ/AL 2026</h1>
           <p>Motor Neuro-CIA + Kahneman S1/S2 ($NL = C - E$) &amp; Modo Interior Offline</p>
         </div>
+        <button type="button" class="quick-theme-pill" id="btnQuickTheme" onclick="toggleTheme()" title="Alternar Tema Neuro-Ergonômico (Auto-Circadiano, Obsidian Quente, Pergaminho Kindle, Biblioteca SEFAZ, Gruvbox Café)">◐ <span class="quick-theme-lbl" id="lblQuickTheme">Auto</span></button>
       </div>
 
       <div class="sync-bar" id="syncStatusBar">
@@ -146518,7 +147062,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <span class="sync-pill metric" id="pillTotalProgress" onclick="filterUnsolvedFromPill()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para filtrar questões Não Resolvidas">📊 Resolvidas: 0/0 (0,0%)</span>
         <span class="sync-pill metric-today" id="pillTodayProgress" onclick="openDailyGoalPrompt()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para ver o resumo do dia ou ajustar sua Meta Diária">🔥 Hoje: 0</span>
         <a class="sync-pill ok" id="pillRadar10d" href="./painel_reta_final_10d.html" target="_blank" rel="noopener noreferrer" style="cursor:pointer; text-decoration:none; white-space:nowrap;" title="Abrir Painel / Radar Tático da Reta Final 10 Dias (QC 2026 | TEC 2026 | PWA)">🎯 Radar 10D ↗</a>
-        <span id="timerDisplay" class="sync-pill kpi-badge hidden" style="border-color:rgba(251,191,36,0.55); color:#fbbf24; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap;">⏱️ 00:00:00</span>
+        <span id="timerDisplay" class="sync-pill kpi-badge hidden" style="border-color:var(--warning); color:var(--warning); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap;">⏱️ 00:00:00</span>
       </div>
     </div>
 
@@ -146530,7 +147074,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       </div>
 
       <div class="toolbar-actions">
-        <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:#10b981; color:#34d399; font-weight:800;" title="Instalar Novo Ícone Verde FuturoAFE_AL 2.2 na Tela Inicial">📲 Instalar FuturoAFE_AL 2.2</button>
+        <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:var(--primary); color:var(--primary); font-weight:700;" title="Instalar Novo Ícone FuturoAFE_AL 2.2 na Tela Inicial">📲 Instalar FuturoAFE_AL 2.2</button>
         <button class="btn-sm" onclick="openOfflineModal()" title="Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 Interior</button>
         <button class="btn-sm" onclick="configureCloudGasUrl()" title="Conectar URL do Google Apps Script (Solução 3 — Poco X6 Pro 4G/5G)">☁️ Nuvem 4G</button>
         <button class="btn-sm" onclick="openNbmConfigModal()" title="Configurar links privados dos 6 cadernos do NotebookLM Plus e abrir caderno atual">🧠 Cadernos NBM</button>
@@ -146539,7 +147083,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <button class="btn-sm" onclick="exportProgressJson()" title="Exportar backup manual .json">⬇️ JSON</button>
         <button class="btn-sm" onclick="document.getElementById('importFileInput').click()" title="Importar backup .json">⬆️ Importar</button>
         <input type="file" id="importFileInput" accept=".json" class="hidden" onchange="importProgressJson(event)" />
-        <button class="btn-sm" onclick="toggleTheme()" title="Alternar modo Claro/Escuro">🌓</button>
+        <button class="btn-sm" id="btnMenuTheme" onclick="toggleTheme()" title="Alternar Tema Neuro-Ergonômico (Auto-Circadiano + 4 Paletas Científicas)">◐ Tema: Auto</button>
       </div>
     </div>
   </header>
@@ -146698,8 +147242,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             <button class="btn-sm" onclick="resetCurrentFilterProgress()" title="Limpar respostas das questões filtradas para refazer do zero">♻️ Refazer</button>
           </div>
           <div class="score-extra-actions">
-            <button class="btn-sm hidden" id="btnFinishSimulado" style="background:var(--warning); color:#000; border:none;" onclick="finishBlindSimulado()">🏁 Finalizar Simulado e Ver Nota Líquida</button>
-            <button class="btn-sm hidden" id="btnClearCumulativeFilters" style="border-color:#10b981; color:#34d399;" onclick="resetCumulativeFilters()" title="Limpar todos os filtros cumulativos ativos (mantendo o Filtro de Caderno / Status)">🧹 Limpar Filtros</button>
+            <button class="btn-sm hidden" id="btnFinishSimulado" style="background:var(--warning); color:var(--primary-fg); border:none;" onclick="finishBlindSimulado()">🏁 Finalizar Simulado e Ver Nota Líquida</button>
+            <button class="btn-sm btn-clear-filters-calm hidden" id="btnClearCumulativeFilters" onclick="resetCumulativeFilters()" title="Limpar todos os filtros cumulativos ativos (mantendo o Filtro de Caderno / Status)">🧹 Limpar Filtros</button>
           </div>
         </div>
       </div>
@@ -152682,10 +153226,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <button class="btn-sm btn-nivel-trigger ${isCalibratorOpen ? "open" : ""} ${isNivelOverridden ? "has-override" : ""}" onclick="toggleNivelCalibrator('${q.id_unico}')" title="Recalibrar nível de dificuldade Cebraspe (Atalho: V ou Shift+N)">
                 ${isNivelOverridden ? `⚖️ Nível (${daviNivelOv}/10)` : "⚖️ Nível"}
               </button>
-              <button class="btn-sm" onclick="toggleFavorite('${q.id_unico}')" style="${isFav ? "border-color:#facc15; color:#facc15;" : ""}">
+              <button class="btn-sm" onclick="toggleFavorite('${q.id_unico}')" style="${isFav ? "border-color:var(--warning); color:var(--warning); background:var(--warning-bg);" : ""}">
                 ${isFav ? "★ Favorita" : "☆ Favoritar"}
               </button>
-              <button class="btn-sm" onclick="toggleContest('${q.id_unico}')" style="${r.contestada ? "border-color:#f97316; color:#f97316; background:rgba(249,115,22,0.12);" : ""}" title="Suspeita de erro no gabarito/enunciado? Marque para auditoria prioritária">
+              <button class="btn-sm" onclick="toggleContest('${q.id_unico}')" style="${r.contestada ? "border-color:var(--danger); color:var(--danger); background:var(--danger-bg);" : ""}" title="Suspeita de erro no gabarito/enunciado? Marque para auditoria prioritária">
                 ${r.contestada ? "🚨 Contestada" : "🚨 Contestar Item"}
               </button>
               ${strikedList.length > 0 ? `<button class="btn-sm" onclick="clearStrikes('${q.id_unico}')" title="Limpar trechos riscados">✕ Riscos</button>` : ""}
@@ -152694,9 +153238,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
           ${nivelCalibratorHtml}
 
-          <div style="background:var(--bg-input); border:1px solid var(--border); border-radius:7px; padding:8px 12px; margin-bottom:14px; font-size:0.82rem; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
-            <strong style="color:var(--primary);">📌 Edital SEFAZ/AL 2026:</strong>
-            ${getQuestionTopicosEdital(q).split(";").map(t => `<span class="tag" style="font-weight:600; background:var(--bg-card); border:1px solid var(--border);">${t.trim()}</span>`).join("")}
+          <div class="q-edital-box">
+            <span class="q-edital-label">📌 Edital SEFAZ/AL 2026:</span>
+            ${getQuestionTopicosEdital(q).split(";").map(t => `<span class="q-edital-topic">${t.trim()}</span>`).join(" • ")}
           </div>
 
           ${tbHtml}
@@ -152705,7 +153249,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             ${formatRichText(q.enunciado, strikedList)}
           </div>
 
-          <div class="cebraspe-options">
+          <div class="cebraspe-options"${(showCommentary && r.escolha) ? ' data-revealed="1"' : ''}>
             <button type="button" class="opt-btn ${selC}" onclick="selectOption('CERTO')" title="Certo (Atalho: C)" aria-label="Certo">
               <span>[C]</span>
             </button>
@@ -154002,9 +154546,94 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       reader.readAsText(file);
     }
 
-    function toggleTheme() {
-      document.body.classList.toggle("light-mode");
+    const DAVI_THEME_KEY = "davi_sefaz_theme_v1";
+    const DAVI_THEME_ORDER = ["auto", "obsidian", "kindle", "sefaz", "gruvbox"];
+    const DAVI_THEME_META = {
+      auto:     { short: "Auto",   full: "Auto-Circadiano", toast: "◐ Auto-Circadiano ativo (06h–18h Pergaminho Kindle • 18h–06h Obsidian Quente)" },
+      obsidian: { short: "Obs.",   full: "P2 Obsidian Quente", toast: "🌙 Tema P2 • Obsidian Quente Anti-Halation (Lc -82 • AMOLED)" },
+      kindle:   { short: "Kindle", full: "P1 Pergaminho Kindle", toast: "☀️ Tema P1 • Pergaminho Kindle Diurno (Lc +85 • Proofreading Cebraspe)" },
+      sefaz:    { short: "SEFAZ",  full: "P3 Biblioteca SEFAZ", toast: "🌲 Tema P3 • Biblioteca Fiscal SEFAZ (Verde-Musgo 530nm • Lc -81)" },
+      gruvbox:  { short: "Café",   full: "P4 Gruvbox Café", toast: "☕ Tema P4 • Gruvbox Café Expresso (Ultra-Quente Zero Luz Azul • Lc -79)" }
+    };
+    const DAVI_THEME_COLOR_HEX = {
+      obsidian: "#1D1C1A",
+      kindle: "#F7F3EB",
+      sefaz: "#19211E",
+      gruvbox: "#241F1B"
+    };
+
+    function getStoredDaviThemePref() {
+      try {
+        const v = localStorage.getItem(DAVI_THEME_KEY);
+        if (v && DAVI_THEME_META[v]) return v;
+      } catch (_) {}
+      return "auto";
     }
+
+    function resolveDaviTheme(pref) {
+      if (pref === "auto") {
+        const h = new Date().getHours();
+        return (h >= 6 && h < 18) ? "kindle" : "obsidian";
+      }
+      return DAVI_THEME_COLOR_HEX[pref] ? pref : "obsidian";
+    }
+
+    function applyDaviTheme(pref, notifyToast) {
+      const cleanPref = DAVI_THEME_META[pref] ? pref : "auto";
+      const resolved = resolveDaviTheme(cleanPref);
+      const isLight = resolved === "kindle";
+
+      document.documentElement.setAttribute("data-theme", resolved);
+      document.documentElement.setAttribute("data-theme-pref", cleanPref);
+      if (document.body) {
+        document.body.setAttribute("data-theme", resolved);
+        document.body.classList.toggle("light-mode", isLight);
+      }
+
+      const mc = document.getElementById("metaThemeColor");
+      if (mc && DAVI_THEME_COLOR_HEX[resolved]) {
+        mc.setAttribute("content", DAVI_THEME_COLOR_HEX[resolved]);
+      }
+
+      const meta = DAVI_THEME_META[cleanPref];
+      const qLbl = document.getElementById("lblQuickTheme");
+      if (qLbl) qLbl.textContent = meta.short;
+      const qBtn = document.getElementById("btnQuickTheme");
+      if (qBtn) qBtn.title = `Tema: ${meta.full} (toque para alternar entre Auto, Obsidian, Kindle, SEFAZ e Café)`;
+      const mBtn = document.getElementById("btnMenuTheme");
+      if (mBtn) mBtn.textContent = `◐ Tema: ${meta.short}`;
+
+      // Sincroniza quadros NEURO-VIZ TEC+ v3.1 abertos na tela com a polaridade ativa
+      if (typeof neuroVizBoardTheme !== "undefined") {
+        neuroVizBoardTheme = isLight ? "light" : "dark";
+        document.querySelectorAll(".tec-board-surface").forEach(el => {
+          el.classList.toggle("tec-canvas-light", isLight);
+          el.classList.toggle("tec-canvas-dark", !isLight);
+        });
+        document.querySelectorAll(".neuro-viz-theme-btn").forEach(btn => {
+          btn.textContent = isLight ? "☀️ Claro TEC" : "🌙 Conforto";
+        });
+      }
+
+      if (notifyToast && typeof showNbmToast === "function") {
+        const subNote = cleanPref === "auto"
+          ? ` → agora: ${resolved === "kindle" ? "Pergaminho Kindle" : "Obsidian Quente"}`
+          : "";
+        showNbmToast(meta.toast + subNote);
+      }
+    }
+
+    function toggleTheme() {
+      const curr = getStoredDaviThemePref();
+      const idx = DAVI_THEME_ORDER.indexOf(curr);
+      const next = DAVI_THEME_ORDER[(idx + 1) % DAVI_THEME_ORDER.length];
+      try {
+        localStorage.setItem(DAVI_THEME_KEY, next);
+      } catch (_) {}
+      applyDaviTheme(next, true);
+    }
+
+    applyDaviTheme(getStoredDaviThemePref(), false);
 
     // =========================================================================
     // GERADOR SIMPLES DE CADERNO PDF A4 (QUESTÕES FILTRADAS + GABARITO NO FINAL)
