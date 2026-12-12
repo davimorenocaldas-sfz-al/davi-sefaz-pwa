@@ -3187,7 +3187,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:21:50.690416+00:00",
+  "gerado_em": "2026-12-12T13:27:28.690981+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -146256,13 +146256,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <span class="sync-pill ok" id="pillLocal">🟢 Local: dados_sync</span>
         <span class="sync-pill" id="pillGDrive">⏳ Google Drive: verificando...</span>
         <span class="sync-pill" id="pillDropbox">⏳ Dropbox: verificando...</span>
-        <span class="sync-pill" id="pillMobileCloud" onclick="configureCloudGasUrl()" style="cursor:pointer;" title="Configurar URL do Google Apps Script para sincronia 4G/5G no Poco X6 Pro">📱 Poco X6 4G: Configurar</span>
-        <span class="sync-pill ok" id="pillOfflineInterior" onclick="openOfflineModal()" style="cursor:pointer;" title="Abrir Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 Interior: Pronto</span>
+        <span class="sync-pill" id="pillMobileCloud" onclick="configureCloudGasUrl()" style="cursor:pointer; white-space:nowrap;" title="Configurar URL do Google Apps Script para sincronia 4G/5G no Poco X6 Pro">📱 Poco X6 4G: Configurar</span>
+        <span class="sync-pill ok" id="pillOfflineInterior" onclick="openOfflineModal()" style="cursor:pointer; white-space:nowrap;" title="Abrir Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 PWA Offline</span>
+        <button type="button" class="sync-pill nav-toggle-pill" id="btnToggleNavBar" onclick="toggleHeaderNavBar()" aria-expanded="false" title="Mostrar ou ocultar abas (Questões, Estatísticas, Flashcards) e ferramentas">☰ Menu ▾</button>
         <span class="sync-pill metric" id="pillTotalProgress" onclick="filterUnsolvedFromPill()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para filtrar questões Não Resolvidas">📊 Resolvidas: 0/0 (0,0%)</span>
         <span class="sync-pill metric-today" id="pillTodayProgress" onclick="openDailyGoalPrompt()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para ver o resumo do dia ou ajustar sua Meta Diária">🔥 Hoje: 0</span>
         <a class="sync-pill ok" id="pillRadar10d" href="./painel_reta_final_10d.html" target="_blank" rel="noopener noreferrer" style="cursor:pointer; text-decoration:none; white-space:nowrap;" title="Abrir Painel / Radar Tático da Reta Final 10 Dias (QC 2026 | TEC 2026 | PWA)">🎯 Radar 10D ↗</a>
         <span id="timerDisplay" class="sync-pill kpi-badge hidden" style="border-color:rgba(251,191,36,0.55); color:#fbbf24; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap;">⏱️ 00:00:00</span>
-        <button type="button" class="sync-pill nav-toggle-pill" id="btnToggleNavBar" onclick="toggleHeaderNavBar()" aria-expanded="false" title="Mostrar ou ocultar abas (Questões, Estatísticas, Flashcards) e ferramentas">☰ Menu ▾</button>
       </div>
     </div>
 
@@ -149177,22 +149177,22 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (pillMob) {
         if (isFlushingSync && qCount > 0) {
           pillMob.className = "sync-pill syncing";
-          pillMob.textContent = `🔄 Sincronizando ${qCount} item(ns)...`;
+          pillMob.textContent = `🔄 Sync (${qCount})...`;
         } else if (!window.DAVI_GAS_HOSTED && !cloudGasUrl && !localServerOnline) {
           pillMob.className = "sync-pill warn";
-          pillMob.textContent = `📱 Poco X6 4G: Configurar URL (${qCount} locais)`;
+          pillMob.textContent = `📱 Poco X6 4G: Configurar (${qCount})`;
         } else if (!online) {
           pillMob.className = qCount > 0 ? "sync-pill queue-pending" : "sync-pill warn";
           pillMob.textContent = qCount > 0
-            ? `🟡 Sem Sinal: ${qCount} na fila (Salvo no aparelho)`
-            : "🟡 Sem Sinal: Modo Interior Offline Ativo";
+            ? `🟡 Sem Sinal (${qCount} na fila)`
+            : "🟡 Sem Sinal (Offline)";
         } else if (qCount > 0) {
           pillMob.className = "sync-pill queue-pending";
-          pillMob.textContent = `⏳ Fila Offline: ${qCount} pendente(s) p/ Drive`;
+          pillMob.textContent = `⏳ Fila: ${qCount} p/ Drive`;
         } else if (window.DAVI_GAS_HOSTED || cloudGasUrl) {
           if (lastSyncError && !window.DAVI_GAS_HOSTED) {
             pillMob.className = "sync-pill warn";
-            pillMob.textContent = "⚠️ Drive: Erro na Ponte (toque 📡 Interior)";
+            pillMob.textContent = "⚠️ Drive: Erro na Ponte";
           } else if (lastSyncClockStr || window.DAVI_GAS_HOSTED) {
             pillMob.className = "sync-pill ok";
             pillMob.textContent = `🟢 Drive Sync OK${lastSyncClockStr ? " (" + lastSyncClockStr + ")" : ""}`;
@@ -149206,17 +149206,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (pillOff) {
         if (!online) {
           pillOff.className = qCount > 0 ? "sync-pill queue-pending" : "sync-pill warn";
-          pillOff.textContent = qCount > 0
-            ? `📡 Interior Offline (${qCount} na fila)`
-            : `📡 Interior Offline (${totalQ}q prontas)`;
+          pillOff.textContent = "📡 PWA Offline";
         } else if (qCount > 0) {
           pillOff.className = "sync-pill queue-pending";
-          pillOff.textContent = `📡 Fila: ${qCount} aguardando envio`;
+          pillOff.textContent = "📡 PWA Offline";
         } else {
           pillOff.className = "sync-pill ok";
-          pillOff.textContent = isStandalonePwa || swReadyStatus
-            ? `📡 PWA Offline Blindado (${totalQ}q)`
-            : `📡 Interior Pronto (${totalQ}q)`;
+          pillOff.textContent = "📡 PWA Offline";
         }
       }
 
