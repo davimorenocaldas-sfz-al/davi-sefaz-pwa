@@ -1496,14 +1496,29 @@
       background: var(--bg-elevated);
       color: var(--text-main);
       border: 1px solid var(--border);
-      padding: 10px 14px;
+      padding: 8px 11px;
       border-radius: 8px;
-      font-size: 0.86rem;
+      font-size: clamp(0.63rem, 2.82vw, 0.84rem);
       font-weight: 700;
+      flex-wrap: nowrap;
+      gap: 8px;
+      white-space: nowrap;
       justify-content: space-between;
       align-items: center;
       cursor: pointer;
       margin-bottom: 10px;
+    }
+
+    .mobile-filter-toggle > span:first-child {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .mobile-filter-toggle > span:last-child {
+      flex-shrink: 0;
+      white-space: nowrap;
     }
 
     /* Otimizações Visuais Específicas para Smartphone / Poco X6 Pro (6.67" AMOLED) */
@@ -1566,13 +1581,17 @@
         display: flex;
       }
 
+      .filter-card.mobile-collapsed .mobile-filter-toggle {
+        margin-bottom: 0;
+      }
+
       .filter-card.mobile-collapsed .filter-grid {
         display: none;
       }
 
       .filter-card {
-        padding: 12px;
-        margin-bottom: 12px;
+        padding: 10px;
+        margin-bottom: 10px;
       }
 
       /* Mapa de questões em fita única horizontal deslizável no Poco X6 Pro */
@@ -3197,7 +3216,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T13:32:05.789820+00:00",
+  "gerado_em": "2026-12-12T13:34:38.532076+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -148520,7 +148539,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         card.classList.toggle("mobile-collapsed");
       }
       if (arrow) {
-        arrow.textContent = card.classList.contains("mobile-collapsed") ? "▼ Expandir Filtros" : "▲ Recolher";
+        arrow.textContent = card.classList.contains("mobile-collapsed") ? "▼ Expandir" : "▲ Recolher";
       }
     }
 
