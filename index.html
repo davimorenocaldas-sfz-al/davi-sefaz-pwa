@@ -3920,7 +3920,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T14:45:44.529288+00:00",
+  "gerado_em": "2026-12-12T19:56:16.999429+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2175,
   "baterias": [
@@ -151340,11 +151340,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function onVizQualityFilterChange() {
       const selVizQ = document.getElementById("fltVizQuality");
       const val = selVizQ ? selVizQ.value : "ALL";
-      if (val !== "ALL" && modoOperacao === "treino") {
-        vizPreviewInspectorOpen = true;
-      } else if (val === "ALL") {
-        vizPreviewInspectorOpen = false;
-      }
+      vizPreviewInspectorOpen = false;
+      uiVizPreSolveExpandedQid = "";
       applyFilters();
       if (val === "TEC_PLUS" && filteredQuestions.length === 0) {
         const totalTec = (db && Array.isArray(db.questoes))
@@ -151361,14 +151358,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       lockedStatusFilter = "ALL";
       tempStatusFilterOverride = "";
       if (selSt) selSt.value = "ALL";
-      if (modoOperacao === "treino") vizPreviewInspectorOpen = true;
+      vizPreviewInspectorOpen = false;
+      uiVizPreSolveExpandedQid = "";
       applyFilters();
     }
 
-    function toggleVizPreviewInspector() {
-      if (modoOperacao === "simulado" && !blindSimuladoRevealed) return;
-      vizPreviewInspectorOpen = !vizPreviewInspectorOpen;
-      renderCurrentQuestion();
+    function toggleVizPreviewInspector(qid) {
+      toggleNeuroVizCollapse(qid, "inspector");
     }
 
     function jumpToPilotExampleByQid(qid) {
@@ -151387,13 +151383,14 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         tempStatusFilterOverride = "";
       }
       pinnedDeepLinkQid = "";
+      vizPreviewInspectorOpen = false;
+      uiVizPreSolveExpandedQid = "";
       const selStatusEl = document.getElementById("fltStatus");
       if (selStatusEl && selStatusEl.value !== lockedStatusFilter) {
         selStatusEl.value = lockedStatusFilter;
       }
       const bat = document.getElementById("fltBateria").value;
       const vizQFlt = document.getElementById("fltVizQuality") ? document.getElementById("fltVizQuality").value : "ALL";
-      if (vizQFlt === "ALL") vizPreviewInspectorOpen = false;
       const disc = document.getElementById("fltDisciplina").value;
       const topEd = document.getElementById("fltTopicoEdital") ? document.getElementById("fltTopicoEdital").value : "ALL";
       const niv = document.getElementById("fltNivel").value;
@@ -151451,6 +151448,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         showCommentary = false;
         currentStopwatchQid = "";
         openNivelCalibratorQid = "";
+        uiVizPreSolveExpandedQid = "";
         return;
       }
       const q = filteredQuestions[currentIndex];
@@ -151464,6 +151462,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       showCommentary = (modoOperacao === "treino" && !!(r && r.escolha)) || blindSimuladoRevealed;
       if (currentStopwatchQid !== q.id_unico) {
         textoBaseExpanded = false;
+        uiVizPreSolveExpandedQid = "";
         resetQuestionStopwatch(q.id_unico);
       }
     }
@@ -151760,17 +151759,16 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     // =========================================================================
     // MOTOR NEURO-VIZ v3.1-TEC+ & CLASSIFICADOR DE QUALIDADE GRÁFICA (4 GRAUS)
     // =========================================================================
-    const NEURO_VIZ_COLLAPSED_KEY = "DAVI_NEURO_VIZ_COLLAPSED";
     const NEURO_VIZ_BOARD_THEME_KEY = "DAVI_NEURO_VIZ_BOARD_THEME";
-    let neuroVizCollapsed = false;
     let neuroVizBoardTheme = "light";
     let vizPreviewInspectorOpen = false;
+    let uiVizPreSolveExpandedQid = "";
+    const uiVizPostSolveCollapsedByQid = {};
+    const uiVizFlashcardExpandedByQid = {};
     try {
-      neuroVizCollapsed = localStorage.getItem(NEURO_VIZ_COLLAPSED_KEY) === "1";
       const savedBt = localStorage.getItem(NEURO_VIZ_BOARD_THEME_KEY);
       if (savedBt === "dark" || savedBt === "light") neuroVizBoardTheme = savedBt;
     } catch (e) {
-      neuroVizCollapsed = false;
       neuroVizBoardTheme = "light";
     }
     let neuroVizUidCounter = 0;
@@ -151931,11 +151929,43 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         .replace(/'/g, "&#39;");
     }
 
-    function toggleNeuroVizCollapse() {
-      neuroVizCollapsed = !neuroVizCollapsed;
-      try {
-        localStorage.setItem(NEURO_VIZ_COLLAPSED_KEY, neuroVizCollapsed ? "1" : "0");
-      } catch (e) {}
+    function isNeuroVizCollapsed(q, context) {
+      if (!q || !q.id_unico) return true;
+      const qid = q.id_unico;
+      if (context === "gabarito") {
+        return Boolean(uiVizPostSolveCollapsedByQid[qid]);
+      }
+      if (context === "flashcard") {
+        return !Boolean(uiVizFlashcardExpandedByQid[qid]);
+      }
+      return uiVizPreSolveExpandedQid !== qid;
+    }
+
+    function toggleNeuroVizCollapse(qid, context) {
+      if (modoOperacao === "simulado" && !blindSimuladoRevealed) return;
+      const curQ = filteredQuestions[currentIndex] || null;
+      const targetQid = qid || (curQ ? curQ.id_unico : "");
+      if (!targetQid) return;
+      const rec = progress && progress.respostas ? progress.respostas[targetQid] : null;
+      const resolvedCtx = context || ((showCommentary && rec && rec.escolha) ? "gabarito" : "inspector");
+
+      if (resolvedCtx === "gabarito") {
+        if (uiVizPostSolveCollapsedByQid[targetQid]) {
+          delete uiVizPostSolveCollapsedByQid[targetQid];
+        } else {
+          uiVizPostSolveCollapsedByQid[targetQid] = true;
+        }
+      } else if (resolvedCtx === "flashcard") {
+        if (uiVizFlashcardExpandedByQid[targetQid]) {
+          delete uiVizFlashcardExpandedByQid[targetQid];
+        } else {
+          uiVizFlashcardExpandedByQid[targetQid] = true;
+        }
+      } else {
+        uiVizPreSolveExpandedQid = (uiVizPreSolveExpandedQid === targetQid) ? "" : targetQid;
+        vizPreviewInspectorOpen = Boolean(uiVizPreSolveExpandedQid);
+      }
+
       const vRes = document.getElementById("viewResolver");
       const vFc = document.getElementById("viewFlashcards");
       if (vRes && !vRes.classList.contains("hidden")) renderCurrentQuestion();
@@ -152503,26 +152533,31 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const qMeta = getQuestionVizQualityMeta(q);
       const isTecPlus = Boolean(v2);
       const pillText = isTecPlus ? "GRAU A+ • TEC+ v3.1" : `${String(q.viz.t).toUpperCase()} • ${qMeta.badge}`;
-      const collapsed = context === "inspector" ? !vizPreviewInspectorOpen : !!neuroVizCollapsed;
+      const collapsed = isNeuroVizCollapsed(q, context);
       const inner = collapsed
         ? ""
         : (isTecPlus ? renderNeuroVizV2InnerHtml(v2, false, false) : renderNeuroVizInnerHtml(q.viz, false, false, q));
-      const themeBtnHtml = isTecPlus
+      const safeQid = escapeHtmlViz(q.id_unico);
+      const safeCtx = escapeHtmlViz(context || "inspector");
+      const collapseAction = `toggleNeuroVizCollapse('${safeQid}', '${safeCtx}')`;
+      const themeBtnHtml = (!collapsed && isTecPlus)
         ? `<button type="button" class="neuro-viz-btn neuro-viz-theme-btn" onclick="toggleNeuroVizBoardTheme()" title="Alternar fundo do quadro entre Claro Editorial TEC e Escuro OLED">${neuroVizBoardTheme === "light" ? "☀️ Claro TEC" : "🌙 OLED"}</button>`
         : "";
-      const collapseAction = context === "inspector" ? "toggleVizPreviewInspector()" : "toggleNeuroVizCollapse()";
-      const collapseBtnHtml = `<button type="button" class="neuro-viz-btn" onclick="${collapseAction}" title="Recolher ou expandir o elemento visual desta questão">${collapsed ? "👁️ Expandir Elemento Visual" : "👁️ Recolher"}</button>`;
+      const zoomBtnHtml = !collapsed
+        ? `<button type="button" class="neuro-viz-btn" onclick="openNeuroVizZoom('${safeQid}')" title="Ampliar elemento visual em tela cheia">🔍 Ampliar</button>`
+        : "";
+      const collapseBtnHtml = `<button type="button" class="neuro-viz-btn neuro-viz-toggle-btn" aria-expanded="${collapsed ? "false" : "true"}" onclick="${collapseAction}" title="Expandir ou recolher o elemento visual desta questão">${collapsed ? "👁️ Expandir" : "👁️ Recolher"}</button>`;
 
       return `
-        <div class="neuro-viz-card ${isTecPlus ? "is-tec-plus" : ""} ${collapsed ? "is-collapsed" : ""}" data-qid="${escapeHtmlViz(q.id_unico)}" data-viz-ctx="${escapeHtmlViz(context || "")}">
+        <div class="neuro-viz-card ${isTecPlus ? "is-tec-plus" : ""} ${collapsed ? "is-collapsed" : ""}" data-qid="${safeQid}" data-viz-ctx="${safeCtx}" data-collapsed="${collapsed ? "1" : "0"}">
           <div class="neuro-viz-header">
-            <div class="neuro-viz-header-title">
+            <div class="neuro-viz-header-title" onclick="${collapseAction}" style="cursor:pointer;" title="${collapsed ? "Toque para expandir o elemento visual" : "Toque para recolher o elemento visual"}">
               <span>${isTecPlus ? "🏆 Elemento Visual — Padrão TEC+" : "🎨 Elemento Visual da Questão"}</span>
               <span class="neuro-viz-type-pill ${isTecPlus ? "is-tec-plus" : ""}">${escapeHtmlViz(pillText)}</span>
             </div>
             <div class="neuro-viz-actions">
               ${themeBtnHtml}
-              <button type="button" class="neuro-viz-btn" onclick="openNeuroVizZoom('${escapeHtmlViz(q.id_unico)}')" title="Ampliar elemento visual em tela cheia">🔍 Ampliar</button>
+              ${zoomBtnHtml}
               ${collapseBtnHtml}
             </div>
           </div>
@@ -153111,10 +153146,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       const vizQMeta = getQuestionVizQualityMeta(q);
-      const activeVizFilterVal = (document.getElementById("fltVizQuality") || {}).value || "ALL";
       const canInspectVizNow = !(modoOperacao === "simulado" && !blindSimuladoRevealed);
       const alreadyShowingCommentaryViz = Boolean(showCommentary && r.escolha);
-      const questionSpecificVizHtml = (activeVizFilterVal !== "ALL" && canInspectVizNow && !alreadyShowingCommentaryViz)
+      const questionSpecificVizHtml = (canInspectVizNow && !alreadyShowingCommentaryViz)
         ? renderNeuroVizBlock(q, "inspector")
         : "";
 
@@ -153326,6 +153360,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       delete uiOpenPillarByQid[q.id_unico];
+      delete uiVizPostSolveCollapsedByQid[q.id_unico];
+      uiVizPreSolveExpandedQid = "";
+      vizPreviewInspectorOpen = false;
       updateSessionS1Cascade(isHit, isBlank, inferredSys, "");
 
       if (modoOperacao === "treino") {
@@ -153630,12 +153667,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       const now = new Date().toISOString();
       for (const q of filteredQuestions) {
+        delete uiVizPostSolveCollapsedByQid[q.id_unico];
         if (progress.respostas[q.id_unico]) {
           progress.respostas[q.id_unico].escolha = null;
           progress.respostas[q.id_unico].acertou = null;
           progress.respostas[q.id_unico].updated_at = now;
         }
       }
+      uiVizPreSolveExpandedQid = "";
+      vizPreviewInspectorOpen = false;
       loadQuestionStateForCurrent();
       renderAllResolver();
       await pushSyncToServer();
