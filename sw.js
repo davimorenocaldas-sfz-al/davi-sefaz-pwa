@@ -8,7 +8,7 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v15-c32b7455";
+const CACHE_NAME = "davi-sefaz-interior-v16-2752641f";
 
 const CORE_ASSETS = [
   "./",
@@ -35,7 +35,10 @@ const OPTIONAL_DATA_ASSETS = [
   "./viz_shards_v2/a2plus_s3_dirpub_fin_casp_v40.json",
   "./viz_shards_v2/a2plus_s4_econ_matfin_v40.json",
   "./viz_shards_v2/a2plus_s5_dados_estat_v40.json",
-  "./viz_shards_v2/a2plus_s6_ia_dev_infra_v40.json"
+  "./viz_shards_v2/a2plus_s6_ia_dev_infra_v40.json",
+  "./viz_shards_v2/a3plus_s1_ref_aud_v50.json",
+  "./viz_shards_v2/a3plus_s2_lte_fin_econ_dev_v50.json",
+  "./viz_shards_v2/a3plus_s3_dados_ia_infra_v50.json"
 ];
 
 self.addEventListener("install", (event) => {

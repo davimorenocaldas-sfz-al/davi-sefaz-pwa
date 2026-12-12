@@ -1,6 +1,6 @@
 {
-  "version": "4.0-A++-POCO-1A1",
-  "total_shards": 10,
+  "version": "5.0-A+++-POCO-1A1",
+  "total_shards": 13,
   "shards": [
     "a2plus_s1_reforma_trib_v40.json",
     "a2plus_s2_lteal_aud_v40.json",
@@ -8,6 +8,9 @@
     "a2plus_s4_econ_matfin_v40.json",
     "a2plus_s5_dados_estat_v40.json",
     "a2plus_s6_ia_dev_infra_v40.json",
+    "a3plus_s1_ref_aud_v50.json",
+    "a3plus_s2_lte_fin_econ_dev_v50.json",
+    "a3plus_s3_dados_ia_infra_v50.json",
     "lote2_20q_lulu_tec_v32.json",
     "lote3_20q_lulu_poco_v33.json",
     "lote4_20q_lulu_poco_v34.json",
