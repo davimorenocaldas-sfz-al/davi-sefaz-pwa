@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CEBRASPE • SEFAZ/AL 2026 — Controle de Tempo</title>
+  <title>CEBRASPE • SEFAZ/AL 2026 — Controle de Tempo (13:00 – 17:30)</title>
   <style>
     :root {
       --bg-page: #f5f7fa;
@@ -20,6 +20,8 @@
       --bg-btn-hover: #f1f5f9;
       --bg-primary: #142c5c;
       --bg-primary-hover: #1d3c7a;
+      --bg-start: #15803d;
+      --bg-start-hover: #166534;
 
       --border-subtle: #e2e8f0;
       --border-card: #cbd5e1;
@@ -74,6 +76,8 @@
       --bg-btn-hover: #253142;
       --bg-primary: #3b82f6;
       --bg-primary-hover: #2563eb;
+      --bg-start: #16a34a;
+      --bg-start-hover: #15803d;
 
       --border-subtle: #263244;
       --border-card: #334155;
@@ -265,7 +269,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 22px 28px;
+      padding: 20px 28px;
     }
 
     .board {
@@ -275,10 +279,10 @@
       border: 1px solid var(--border-subtle);
       border-radius: 18px;
       box-shadow: var(--shadow-board);
-      padding: 28px 34px 32px;
+      padding: 26px 34px 30px;
       display: flex;
       flex-direction: column;
-      gap: 22px;
+      gap: 20px;
       transition: background 0.25s, border-color 0.25s;
     }
 
@@ -317,24 +321,57 @@
       border-radius: 7px;
     }
 
+    .board-header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
     .peek-display {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
-      padding: 5px 12px;
+      padding: 6px 12px;
       border-radius: 8px;
       background: var(--bg-card-active);
       color: var(--border-active);
       border: 1px solid var(--border-active);
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(-2px);
-      transition: opacity 0.14s ease, transform 0.14s ease;
+      display: none;
     }
 
     .peek-display.visible {
-      opacity: 1;
-      transform: translateY(0);
+      display: inline-block;
+    }
+
+    .btn-hero-start {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      height: 42px;
+      padding: 0 20px;
+      border-radius: 10px;
+      border: none;
+      background: var(--bg-start);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      box-shadow: 0 6px 16px -4px rgba(21, 128, 61, 0.45);
+      transition: background 0.15s, transform 0.12s, box-shadow 0.15s;
+    }
+
+    .btn-hero-start:hover {
+      background: var(--bg-start-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-hero-start:active {
+      transform: scale(0.98);
+    }
+
+    .btn-hero-start.hidden {
+      display: none;
     }
 
     /* Section Dividers */
@@ -401,24 +438,25 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 5px;
       padding: 14px 12px;
       transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
       overflow: hidden;
     }
 
     .time-value {
-      font-size: clamp(2.1rem, 3.6vw, 2.95rem);
+      font-size: clamp(2.15rem, 3.6vw, 2.95rem);
       font-weight: 800;
       letter-spacing: -0.02em;
       line-height: 1.05;
       color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
       transition: color 0.35s ease;
       z-index: 1;
     }
 
     .time-hint {
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
       color: var(--text-secondary);
       z-index: 1;
@@ -426,7 +464,7 @@
 
     .active-tag {
       display: none;
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -445,6 +483,10 @@
     .time-card.is-amber .time-value {
       color: var(--text-amber);
     }
+    .time-card.is-amber .time-hint {
+      color: var(--text-amber);
+      opacity: 0.9;
+    }
 
     .time-card.is-red {
       background: var(--bg-card-red);
@@ -455,7 +497,7 @@
     }
     .time-card.is-red .time-hint {
       color: var(--text-red);
-      opacity: 0.88;
+      opacity: 0.9;
     }
 
     .time-card.is-fim {
@@ -510,7 +552,7 @@
       color: #ffffff;
     }
 
-    /* Crossed-Out State (Hand-drawn whiteboard marker stroke) */
+    /* Crossed-Out State */
     .time-card.is-crossed {
       background: var(--bg-card-crossed);
       border-color: var(--border-subtle);
@@ -522,7 +564,7 @@
     }
     .time-card.is-crossed .time-hint {
       color: var(--text-crossed);
-      opacity: 0.75;
+      opacity: 0.72;
     }
 
     .strike-svg {
@@ -553,7 +595,6 @@
       stroke-dashoffset: 0;
     }
 
-    /* Subtle visual flash when a new block gets crossed out */
     @keyframes board-flash {
       0% { box-shadow: var(--shadow-board), 0 0 0 0 rgba(217, 45, 52, 0.35); }
       40% { box-shadow: var(--shadow-board), 0 0 0 10px rgba(217, 45, 52, 0.14); }
@@ -615,13 +656,13 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      height: 38px;
-      padding: 0 16px;
+      height: 40px;
+      padding: 0 18px;
       border-radius: 10px;
       border: 1px solid var(--border-card);
       background: var(--bg-btn);
       color: var(--text-primary);
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       font-weight: 700;
       cursor: pointer;
       transition: background 0.15s, border-color 0.15s, transform 0.1s;
@@ -633,6 +674,17 @@
 
     .ctrl-btn:active {
       transform: scale(0.98);
+    }
+
+    .ctrl-btn.start-accent {
+      background: var(--bg-start);
+      border-color: var(--bg-start);
+      color: #ffffff;
+    }
+
+    .ctrl-btn.start-accent:hover {
+      background: var(--bg-start-hover);
+      border-color: var(--bg-start-hover);
     }
 
     .ctrl-btn.primary {
@@ -678,7 +730,7 @@
       background: #16a34a;
     }
 
-    /* Modal for Custom Duration & Reset Confirm */
+    /* Modals */
     .modal-overlay {
       position: fixed;
       inset: 0;
@@ -697,7 +749,7 @@
 
     .modal-card {
       width: 100%;
-      max-width: 440px;
+      max-width: 450px;
       background: var(--bg-board);
       border: 1px solid var(--border-subtle);
       border-radius: 16px;
@@ -705,7 +757,7 @@
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 16px;
     }
 
     .modal-title {
@@ -715,19 +767,25 @@
     }
 
     .modal-desc {
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       color: var(--text-secondary);
       line-height: 1.45;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
     }
 
     .field-group {
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 6px;
     }
 
     .field-label {
-      font-size: 0.8rem;
+      font-size: 0.79rem;
       font-weight: 700;
       color: var(--text-secondary);
     }
@@ -820,13 +878,13 @@
           <span class="brand-dot">•</span>
           <span>SEFAZ/AL 2026</span>
         </div>
-        <div class="brand-sub" id="examSubtitle">Auditor Fiscal (AFTE) — Provas Objetivas P1 + P2 (4h30 • 160 itens)</div>
+        <div class="brand-sub" id="examSubtitle">Auditor Fiscal (AFTE) — Provas Objetivas P1 + P2 (13:00 às 17:30 • 4h30)</div>
       </div>
 
       <div class="topbar-right">
         <div class="status-pill" id="statusPill" data-state="ready">
           <span class="dot"></span>
-          <span id="statusText">PRONTO PARA INICIAR</span>
+          <span id="statusText">AGUARDANDO INÍCIO</span>
         </div>
 
         <button class="icon-btn" id="btnTheme" title="Alternar tema claro/escuro (Tecla D)" aria-label="Alternar tema">
@@ -859,17 +917,26 @@
 
     <!-- Main Whiteboard Canvas -->
     <main class="main-stage">
-      <section class="board" id="boardEl" aria-label="Quadro de Controle de Tempo Restante">
+      <section class="board" id="boardEl" aria-label="Quadro de Controle de Horário da Prova">
         <div class="board-header">
           <div class="board-title-group">
-            <h1 class="board-title">CONTROLE DE TEMPO RESTANTE</h1>
+            <h1 class="board-title">CONTROLE DE TEMPO DA PROVA</h1>
             <span class="mode-badge">SEM RELÓGIO CONTÍNUO — MODO SALA REAL</span>
           </div>
-          <div class="peek-display" id="peekDisplay" aria-live="off">Restante: 04:30:00</div>
+
+          <div class="board-header-right">
+            <div class="peek-display" id="peekDisplay" aria-live="off">13:00:00 • Restam 04:30:00</div>
+            <button class="btn-hero-start" id="btnHeroStart" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="6 4 20 12 6 20 6 4"></polygon>
+              </svg>
+              <span>Iniciar Contagem</span>
+            </button>
+          </div>
         </div>
 
         <div class="section-divider" id="divider30">
-          <span class="section-label">INTERVALOS DE 30 EM 30 MINUTOS</span>
+          <span class="section-label">MARCAÇÕES DE 30 EM 30 MINUTOS</span>
         </div>
 
         <div class="grid-30" id="grid30"></div>
@@ -885,12 +952,12 @@
     <!-- Bottom Minimal Toolbar -->
     <footer class="toolbar">
       <div class="preset-group" role="tablist" aria-label="Duração da prova">
-        <button class="preset-btn active" id="btnPresetOfficial" type="button">4h30 Oficial</button>
+        <button class="preset-btn active" id="btnPresetOfficial" type="button">13:00 – 17:30 (4h30)</button>
         <button class="preset-btn" id="btnPresetCustom" type="button">Personalizado</button>
       </div>
 
       <div class="controls-center">
-        <button class="ctrl-btn primary" id="btnStartPause" type="button" title="Atalho: Barra de espaço">
+        <button class="ctrl-btn start-accent" id="btnStartPause" type="button" title="Atalho: Barra de espaço">
           <svg id="iconPlay" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
             <polygon points="6 4 20 12 6 20 6 4"></polygon>
           </svg>
@@ -898,7 +965,7 @@
             <rect x="6" y="4" width="4" height="16" rx="1"></rect>
             <rect x="14" y="4" width="4" height="16" rx="1"></rect>
           </svg>
-          <span id="labelStartPause">Iniciar Prova</span>
+          <span id="labelStartPause">Iniciar Contagem</span>
         </button>
 
         <button class="ctrl-btn" id="btnReset" type="button" title="Reiniciar contagem (Tecla R)">
@@ -909,7 +976,7 @@
           <span>Reiniciar</span>
         </button>
 
-        <button class="ctrl-btn" id="btnPeek" type="button" title="Segure o botão ou a tecla E para espiar o relógio exato">
+        <button class="ctrl-btn" id="btnPeek" type="button" title="Segure o botão ou a tecla E para espiar o horário exato">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
             <circle cx="12" cy="12" r="3"></circle>
@@ -927,12 +994,23 @@
     </footer>
   </div>
 
-  <!-- Modal Personalizar Duração -->
+  <!-- Modal Personalizar Horário e Duração -->
   <div class="modal-overlay" id="customModal" role="dialog" aria-modal="true" aria-labelledby="customModalTitle">
     <div class="modal-card">
-      <div class="modal-title" id="customModalTitle">Configurar Simulado</div>
+      <div class="modal-title" id="customModalTitle">Configurar Horário e Duração</div>
       <div class="modal-desc">
-        Escolha o tempo total do simulado. O quadro mantém automaticamente as marcações de 30 em 30 min e muda para 15 em 15 min nos últimos 30 min.
+        Defina o horário de início (ex.: 13:00) e a duração total. Os riscos ocorrem de 30 em 30 min e passam para 15 em 15 min nos últimos 30 min.
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label class="field-label" for="customStartTimeInput">Horário de início</label>
+          <input class="field-input" id="customStartTimeInput" type="time" value="13:00" />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="customMinutesInput">Duração (minutos)</label>
+          <input class="field-input" id="customMinutesInput" type="number" min="30" max="360" step="15" value="270" />
+        </div>
       </div>
 
       <div class="field-group">
@@ -950,15 +1028,10 @@
       </div>
 
       <div class="field-group">
-        <label class="field-label" for="customMinutesInput">Ou informe em minutos (múltiplos de 30 recomendados, mín. 30)</label>
-        <input class="field-input" id="customMinutesInput" type="number" min="30" max="360" step="15" value="270" />
-      </div>
-
-      <div class="field-group">
         <label class="field-label" for="examLabelSelect">Identificação no cabeçalho</label>
         <select class="field-select" id="examLabelSelect">
-          <option value="Auditor Fiscal (AFTE) — Provas Objetivas P1 + P2 (4h30 • 160 itens)">Objetivas P1 + P2 — SEFAZ/AL 2026 (160 itens)</option>
-          <option value="Auditor Fiscal (AFTE) — Prova Discursiva P3 (4h30 • 4 questões)">Discursiva P3 — SEFAZ/AL 2026 (4 questões)</option>
+          <option value="Auditor Fiscal (AFTE) — Provas Objetivas P1 + P2">Objetivas P1 + P2 — SEFAZ/AL 2026</option>
+          <option value="Auditor Fiscal (AFTE) — Prova Discursiva P3">Discursiva P3 — SEFAZ/AL 2026</option>
           <option value="Simulado Cronometrado — Padrão Cebraspe">Simulado Cronometrado — Padrão Cebraspe</option>
         </select>
       </div>
@@ -975,9 +1048,9 @@
   <!-- Modal Confirmar Reinício -->
   <div class="modal-overlay" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
     <div class="modal-card">
-      <div class="modal-title" id="resetModalTitle">Reiniciar a prova?</div>
+      <div class="modal-title" id="resetModalTitle">Reiniciar a contagem?</div>
       <div class="modal-desc">
-        O tempo decorrido será zerado e todos os blocos riscados no quadro voltarão ao estado inicial.
+        O tempo decorrido será zerado e todos os horários riscados no quadro voltarão ao estado inicial.
       </div>
       <div class="modal-actions">
         <button class="ctrl-btn" id="btnCancelReset" type="button">Continuar Prova</button>
@@ -988,13 +1061,15 @@
 
   <script>
     (function () {
-      const STORAGE_KEY = "cebraspe_sefaz_al_2026_timer_v1";
-      const OFFICIAL_MINUTES = 270; // 4h30 Edital SEFAZ/AL 2026
-      const OFFICIAL_SUBTITLE = "Auditor Fiscal (AFTE) — Provas Objetivas P1 + P2 (4h30 • 160 itens)";
+      const STORAGE_KEY = "cebraspe_sefaz_al_2026_timer_v2";
+      const OFFICIAL_START_MIN = 13 * 60; // 13:00
+      const OFFICIAL_DURATION_MIN = 270;  // 4h30 -> termina 17:30
+      const OFFICIAL_EXAM_BASE = "Auditor Fiscal (AFTE) — Provas Objetivas P1 + P2";
 
       const state = {
-        totalMinutes: OFFICIAL_MINUTES,
-        subtitle: OFFICIAL_SUBTITLE,
+        startMinuteOfDay: OFFICIAL_START_MIN,
+        totalMinutes: OFFICIAL_DURATION_MIN,
+        examBaseLabel: OFFICIAL_EXAM_BASE,
         isCustom: false,
         status: "ready", // "ready" | "running" | "paused" | "finished"
         elapsedMsBeforeRun: 0,
@@ -1018,6 +1093,7 @@
       const statusPillEl = document.getElementById("statusPill");
       const statusTextEl = document.getElementById("statusText");
       const peekDisplayEl = document.getElementById("peekDisplay");
+      const btnHeroStart = document.getElementById("btnHeroStart");
 
       const btnStartPause = document.getElementById("btnStartPause");
       const labelStartPause = document.getElementById("labelStartPause");
@@ -1036,6 +1112,7 @@
 
       // Modals
       const customModal = document.getElementById("customModal");
+      const customStartTimeInput = document.getElementById("customStartTimeInput");
       const customMinutesInput = document.getElementById("customMinutesInput");
       const examLabelSelect = document.getElementById("examLabelSelect");
       const quickDurButtons = Array.from(document.querySelectorAll(".quick-dur-btn"));
@@ -1046,79 +1123,100 @@
       const btnCancelReset = document.getElementById("btnCancelReset");
       const btnConfirmReset = document.getElementById("btnConfirmReset");
 
-      function formatBlockLabel(minutes) {
-        if (minutes <= 0) return "FIM";
+      function formatTimeOfDay(minuteOfDay) {
+        const normalized = ((minuteOfDay % 1440) + 1440) % 1440;
+        const h = Math.floor(normalized / 60);
+        const m = normalized % 60;
+        return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
+      }
+
+      function formatDurationShort(minutes) {
         const h = Math.floor(minutes / 60);
         const m = minutes % 60;
         return `${h}h${String(m).padStart(2, "0")}`;
       }
 
-      function formatClock(ms) {
-        const clamped = Math.max(0, Math.ceil(ms / 1000));
+      function formatClockHMS(totalSeconds) {
+        const clamped = Math.max(0, Math.floor(totalSeconds));
         const h = Math.floor(clamped / 3600);
         const m = Math.floor((clamped % 3600) / 60);
         const s = clamped % 60;
         return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
       }
 
+      function formatSimClock(startMinuteOfDay, elapsedMs) {
+        const totalSec = (startMinuteOfDay * 60 + Math.floor(elapsedMs / 1000)) % 86400;
+        return formatClockHMS(totalSec);
+      }
+
       /**
-       * Constrói a sequência de blocos no padrão Cebraspe:
-       * - De 30 em 30 minutos enquanto restar > 30 min (ex.: 4h30, 4h00, ..., 1h00)
-       * - Nos últimos 30 minutos, marcação a cada 15 minutos: 0h30, 0h15, FIM.
-       * Cada bloco possui `crossAtElapsedMs` (momento exato em que o fiscal risca o bloco).
+       * Constrói a sequência de horários da sala de prova Cebraspe:
+       * Exemplo oficial (13:00, 4h30 = 270 min):
+       * - Faixa 30 em 30 min: 13:00, 13:30, 14:00, 14:30, 15:00, 15:30, 16:00, 16:30
+       *   (cada bloco é riscado exatamente 30 min depois: 13:00 risca aos 30m -> 13:30 vira o horário atual, ..., 16:30 risca aos 240m -> 17:00)
+       * - Últimos 30 min (a cada 15 min):
+       *   17:00 (faltam 30 min, risca aos 255m -> 17:15)
+       *   17:15 (faltam 15 min / folha de respostas, risca aos 270m -> 17:30)
+       *   17:30 (FIM — tempo esgotado)
        */
-      function buildBlocks(totalMinutes) {
+      function buildBlocks(startMinuteOfDay, totalMinutes) {
         const list = [];
         const totalMs = totalMinutes * 60 * 1000;
 
-        // Faixa de 30 em 30 min (acima de 30 min restantes)
-        let rem = totalMinutes;
-        while (rem > 30) {
-          const nextRem = Math.max(30, rem - 30);
-          const crossAtElapsedMs = (totalMinutes - nextRem) * 60 * 1000;
+        // Horários de 30 em 30 min enquanto faltar > 30 min
+        let elapsedMin = 0;
+        while (totalMinutes - elapsedMin > 30) {
+          const remainingMin = totalMinutes - elapsedMin;
+          const nextElapsedMin = Math.min(totalMinutes - 30, elapsedMin + 30);
+          let hint = "";
+          if (elapsedMin === 0) hint = "Início";
+          else if (remainingMin === 60 && totalMinutes >= 120) hint = "Falta 1h • Caderno";
+
           list.push({
-            id: `b_${rem}`,
+            id: `t_${elapsedMin}`,
             section: "regular",
-            remainingMinutes: rem,
-            label: formatBlockLabel(rem),
-            hint: rem === 60 && totalMinutes >= 120 ? "Libera caderno" : "",
+            elapsedMinutes: elapsedMin,
+            label: formatTimeOfDay(startMinuteOfDay + elapsedMin),
+            hint,
             variant: "default",
-            crossAtElapsedMs
+            crossAtElapsedMs: nextElapsedMin * 60 * 1000
           });
-          rem = nextRem;
+          elapsedMin = nextElapsedMin;
         }
 
-        // Faixa crítica: últimos 30 min (a cada 15 min)
+        // Zona crítica: últimos 30 min (15 em 15 min)
         if (totalMinutes >= 30) {
+          const m30 = totalMinutes - 30;
           list.push({
-            id: "b_30",
+            id: "t_last30",
             section: "critical",
-            remainingMinutes: 30,
-            label: "0h30",
-            hint: "",
+            elapsedMinutes: m30,
+            label: formatTimeOfDay(startMinuteOfDay + m30),
+            hint: "Faltam 30 min",
             variant: "amber",
             crossAtElapsedMs: (totalMinutes - 15) * 60 * 1000
           });
         }
 
         if (totalMinutes >= 15) {
+          const m15 = totalMinutes - 15;
           list.push({
-            id: "b_15",
+            id: "t_last15",
             section: "critical",
-            remainingMinutes: 15,
-            label: "0h15",
-            hint: "Folha de respostas",
+            elapsedMinutes: m15,
+            label: formatTimeOfDay(startMinuteOfDay + m15),
+            hint: "Faltam 15 min • Gabarito",
             variant: "red",
             crossAtElapsedMs: totalMs
           });
         }
 
         list.push({
-          id: "b_fim",
+          id: "t_end",
           section: "critical",
-          remainingMinutes: 0,
-          label: "FIM",
-          hint: "",
+          elapsedMinutes: totalMinutes,
+          label: formatTimeOfDay(startMinuteOfDay + totalMinutes),
+          hint: "Encerramento",
           variant: "fim",
           crossAtElapsedMs: Infinity
         });
@@ -1149,7 +1247,7 @@
 
         const tag = document.createElement("div");
         tag.className = "active-tag";
-        tag.textContent = block.variant === "fim" ? "TEMPO ESGOTADO" : "BLOCO ATUAL";
+        tag.textContent = block.variant === "fim" ? "TEMPO ESGOTADO" : "FAIXA ATUAL";
         card.appendChild(tag);
 
         if (block.variant !== "fim") {
@@ -1161,7 +1259,6 @@
 
           const path = document.createElementNS(svgNS, "path");
           path.setAttribute("class", "strike-path");
-          // Traço diagonal sutilmente orgânico simulando pincel atômico em quadro branco
           path.setAttribute("d", "M 32 95 Q 118 54 208 17");
           svg.appendChild(path);
           card.appendChild(svg);
@@ -1170,8 +1267,15 @@
         return card;
       }
 
+      function buildSubtitle() {
+        const startStr = formatTimeOfDay(state.startMinuteOfDay);
+        const endStr = formatTimeOfDay(state.startMinuteOfDay + state.totalMinutes);
+        const durStr = formatDurationShort(state.totalMinutes);
+        return `${state.examBaseLabel} (${startStr} às ${endStr} • ${durStr})`;
+      }
+
       function renderBoardStructure() {
-        blocks = buildBlocks(state.totalMinutes);
+        blocks = buildBlocks(state.startMinuteOfDay, state.totalMinutes);
         grid30El.innerHTML = "";
         gridCriticalEl.innerHTML = "";
 
@@ -1184,7 +1288,6 @@
         } else {
           divider30El.style.display = "flex";
           grid30El.style.display = "grid";
-          // Ajusta colunas com equilíbrio visual quando houver menos de 4 blocos regulares
           if (regularBlocks.length < 4) {
             grid30El.style.gridTemplateColumns = `repeat(${regularBlocks.length}, minmax(0, 260px))`;
             grid30El.style.justifyContent = "center";
@@ -1197,7 +1300,7 @@
 
         criticalBlocks.forEach((b) => gridCriticalEl.appendChild(createCardElement(b)));
 
-        examSubtitleEl.textContent = state.subtitle;
+        examSubtitleEl.textContent = buildSubtitle();
         btnPresetOfficial.classList.toggle("active", !state.isCustom);
         btnPresetCustom.classList.toggle("active", state.isCustom);
       }
@@ -1222,7 +1325,6 @@
           saveState();
         }
 
-        // Determina quais blocos estão riscados e qual é o bloco ativo
         let crossedCount = 0;
         let activeBlockId = null;
 
@@ -1235,7 +1337,6 @@
           }
         }
 
-        // Se ainda não iniciou (status === "ready"), destaca o primeiro bloco como ponto de partida sem riscar nada
         const allCards = document.querySelectorAll(".time-card");
         allCards.forEach((card) => {
           const id = card.dataset.blockId;
@@ -1252,7 +1353,6 @@
           card.classList.toggle("is-active", isActive);
         });
 
-        // Flash sutil no quadro exatamente quando um novo bloco acaba de ser riscado
         if (allowFlash && crossedCount > state.lastCrossedCount) {
           boardEl.classList.remove("flash-mark");
           void boardEl.offsetWidth;
@@ -1260,37 +1360,45 @@
         }
         state.lastCrossedCount = crossedCount;
 
-        // Status pill & botão principal
+        // Status pill & botões Iniciar Contagem / Pausar
         statusPillEl.dataset.state = state.status;
         if (state.status === "ready") {
-          statusTextEl.textContent = "PRONTO PARA INICIAR";
-          labelStartPause.textContent = "Iniciar Prova";
+          statusTextEl.textContent = "AGUARDANDO INÍCIO";
+          labelStartPause.textContent = "Iniciar Contagem";
           iconPlay.style.display = "";
           iconPause.style.display = "none";
-          btnStartPause.classList.add("primary");
+          btnStartPause.classList.add("start-accent");
+          btnStartPause.classList.remove("primary");
+          btnHeroStart.classList.remove("hidden");
         } else if (state.status === "running") {
           statusTextEl.textContent = "PROVA EM ANDAMENTO";
           labelStartPause.textContent = "Pausar";
           iconPlay.style.display = "none";
           iconPause.style.display = "";
-          btnStartPause.classList.remove("primary");
+          btnStartPause.classList.remove("start-accent", "primary");
+          btnHeroStart.classList.add("hidden");
         } else if (state.status === "paused") {
-          statusTextEl.textContent = "PROVA PAUSADA";
-          labelStartPause.textContent = "Retomar";
+          statusTextEl.textContent = "CONTAGEM PAUSADA";
+          labelStartPause.textContent = "Retomar Contagem";
           iconPlay.style.display = "";
           iconPause.style.display = "none";
-          btnStartPause.classList.add("primary");
+          btnStartPause.classList.add("start-accent");
+          btnStartPause.classList.remove("primary");
+          btnHeroStart.classList.add("hidden");
         } else {
           statusTextEl.textContent = "TEMPO ESGOTADO";
-          labelStartPause.textContent = "Nova Prova";
+          labelStartPause.textContent = "Iniciar Nova Contagem";
           iconPlay.style.display = "";
           iconPause.style.display = "none";
-          btnStartPause.classList.add("primary");
+          btnStartPause.classList.add("start-accent");
+          btnStartPause.classList.remove("primary");
+          btnHeroStart.classList.add("hidden");
         }
 
         if (isPeeking) {
-          const remainingMs = Math.max(0, totalMs - elapsedMs);
-          peekDisplayEl.textContent = `Restante: ${formatClock(remainingMs)}  •  Decorrido: ${formatClock(elapsedMs)}`;
+          const remainingSec = Math.ceil(Math.max(0, totalMs - elapsedMs) / 1000);
+          const simNow = formatSimClock(state.startMinuteOfDay, elapsedMs);
+          peekDisplayEl.textContent = `Horário: ${simNow}  •  Restam ${formatClockHMS(remainingSec)}`;
         }
       }
 
@@ -1344,7 +1452,6 @@
         }, 500);
       }
 
-      // Peek clock (hold to reveal)
       function setPeek(active) {
         isPeeking = active;
         btnPeek.classList.toggle("peek-active", active);
@@ -1354,7 +1461,6 @@
         }
       }
 
-      // Theme
       function applyTheme(theme) {
         state.theme = theme === "dark" ? "dark" : "light";
         htmlEl.setAttribute("data-theme", state.theme);
@@ -1363,7 +1469,6 @@
         saveState();
       }
 
-      // Screen Wake Lock
       async function requestWakeLock() {
         if (!("wakeLock" in navigator)) {
           wakeIndicator.classList.remove("on");
@@ -1406,12 +1511,12 @@
         }
       });
 
-      // Persistence
       function saveState() {
         try {
           localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            startMinuteOfDay: state.startMinuteOfDay,
             totalMinutes: state.totalMinutes,
-            subtitle: state.subtitle,
+            examBaseLabel: state.examBaseLabel,
             isCustom: state.isCustom,
             status: state.status,
             elapsedMsBeforeRun: state.elapsedMsBeforeRun,
@@ -1426,11 +1531,14 @@
           const raw = localStorage.getItem(STORAGE_KEY);
           if (!raw) return;
           const saved = JSON.parse(raw);
+          if (typeof saved.startMinuteOfDay === "number" && saved.startMinuteOfDay >= 0 && saved.startMinuteOfDay < 1440) {
+            state.startMinuteOfDay = saved.startMinuteOfDay;
+          }
           if (typeof saved.totalMinutes === "number" && saved.totalMinutes >= 30 && saved.totalMinutes <= 360) {
             state.totalMinutes = saved.totalMinutes;
           }
-          if (typeof saved.subtitle === "string" && saved.subtitle.trim()) {
-            state.subtitle = saved.subtitle;
+          if (typeof saved.examBaseLabel === "string" && saved.examBaseLabel.trim()) {
+            state.examBaseLabel = saved.examBaseLabel;
           }
           state.isCustom = Boolean(saved.isCustom);
           if (["ready", "running", "paused", "finished"].includes(saved.status)) {
@@ -1448,6 +1556,7 @@
 
       // Modals
       function openCustomModal() {
+        customStartTimeInput.value = formatTimeOfDay(state.startMinuteOfDay);
         customMinutesInput.value = state.totalMinutes;
         syncQuickButtons(state.totalMinutes);
         customModal.classList.add("open");
@@ -1476,9 +1585,10 @@
       });
 
       btnPresetOfficial.addEventListener("click", () => {
-        if (!state.isCustom && state.totalMinutes === OFFICIAL_MINUTES) return;
-        state.totalMinutes = OFFICIAL_MINUTES;
-        state.subtitle = OFFICIAL_SUBTITLE;
+        if (!state.isCustom && state.totalMinutes === OFFICIAL_DURATION_MIN && state.startMinuteOfDay === OFFICIAL_START_MIN) return;
+        state.startMinuteOfDay = OFFICIAL_START_MIN;
+        state.totalMinutes = OFFICIAL_DURATION_MIN;
+        state.examBaseLabel = OFFICIAL_EXAM_BASE;
         state.isCustom = false;
         renderBoardStructure();
         resetTimerImmediate();
@@ -1491,25 +1601,22 @@
       });
 
       btnApplyCustom.addEventListener("click", () => {
-        const val = Math.max(30, Math.min(360, Math.round(Number(customMinutesInput.value) || OFFICIAL_MINUTES)));
-        state.totalMinutes = val;
-        state.isCustom = val !== OFFICIAL_MINUTES || examLabelSelect.selectedIndex !== 0;
+        const timeParts = (customStartTimeInput.value || "13:00").split(":");
+        const startH = Math.max(0, Math.min(23, Number(timeParts[0]) || 13));
+        const startM = Math.max(0, Math.min(59, Number(timeParts[1]) || 0));
+        const startMin = startH * 60 + startM;
+        const durMin = Math.max(30, Math.min(360, Math.round(Number(customMinutesInput.value) || OFFICIAL_DURATION_MIN)));
 
-        const baseLabel = examLabelSelect.value;
-        if (examLabelSelect.selectedIndex === 2) {
-          state.subtitle = `Simulado Cronometrado (${formatBlockLabel(val)}) — Padrão Cebraspe`;
-        } else if (val !== OFFICIAL_MINUTES) {
-          state.subtitle = baseLabel.replace("4h30", formatBlockLabel(val));
-        } else {
-          state.subtitle = baseLabel;
-        }
+        state.startMinuteOfDay = startMin;
+        state.totalMinutes = durMin;
+        state.examBaseLabel = examLabelSelect.value;
+        state.isCustom = startMin !== OFFICIAL_START_MIN || durMin !== OFFICIAL_DURATION_MIN || examLabelSelect.selectedIndex !== 0;
 
         renderBoardStructure();
         resetTimerImmediate();
         closeCustomModal();
       });
 
-      // Reset with confirmation when exam already started
       btnReset.addEventListener("click", () => {
         if (state.status === "ready" && state.elapsedMsBeforeRun === 0) return;
         resetModal.classList.add("open");
@@ -1524,7 +1631,7 @@
         resetTimerImmediate();
       });
 
-      // Main buttons
+      btnHeroStart.addEventListener("click", startTimer);
       btnStartPause.addEventListener("click", toggleStartPause);
 
       btnPeek.addEventListener("pointerdown", (e) => {
@@ -1552,7 +1659,6 @@
       }
       btnFullscreen.addEventListener("click", toggleFullscreen);
 
-      // Keyboard shortcuts
       window.addEventListener("keydown", (e) => {
         if (customModal.classList.contains("open") || resetModal.classList.contains("open")) {
           if (e.key === "Escape") {
@@ -1592,7 +1698,6 @@
       loadState();
       applyTheme(state.theme);
       renderBoardStructure();
-      // Inicializa contador de blocos já riscados ao restaurar estado sem disparar flash falso
       const initElapsed = getElapsedMs();
       state.lastCrossedCount = blocks.filter((b) => initElapsed >= b.crossAtElapsedMs).length;
       updateUI(false);
