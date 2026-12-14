@@ -827,7 +827,7 @@
     /* Cebraspe Options */
     .cebraspe-options {
       display: grid;
-      grid-template-columns: 1fr 1fr 2fr;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 8px;
       margin-bottom: 0;
     }
@@ -872,6 +872,12 @@
       border-color: var(--warning);
       background: var(--warning-bg);
       color: var(--warning);
+    }
+
+    .opt-btn.opt-copy-btn.copied {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: var(--success);
     }
 
     .action-row {
@@ -1976,8 +1982,10 @@
 
       .opt-btn {
         min-width: 0;
-        padding: 8px 6px;
-        font-size: 0.86rem;
+        padding: 8px 4px;
+        font-size: clamp(0.74rem, 3.2vw, 0.85rem);
+        letter-spacing: 0;
+        gap: 4px;
       }
 
       .kbd-hint,
@@ -3841,6 +3849,12 @@
       color: var(--warning);
     }
 
+    .opt-btn.opt-copy-btn.copied {
+      background: var(--success-bg);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
     /* 5. Botões Primários, Barra Inferior e Toast Adaptativos */
     .tab-btn.active,
     .btn-primary,
@@ -4024,7 +4038,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T22:47:02.726732+00:00",
+  "gerado_em": "2026-12-14T12:12:01.253114+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
@@ -154851,6 +154865,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             <button type="button" class="opt-btn ${selB}" onclick="selectOption('BRANCO')" title="Deixar em Branco (Atalho: B)" aria-label="Deixar em Branco">
               <span>[BRANCO]</span>
             </button>
+            <button type="button" class="opt-btn opt-copy-btn" id="btnCopyEnunciado" onclick="copyCurrentEnunciado(this)" title="Copiar enunciado da questão" aria-label="Copiar enunciado da questão">
+              <span>📋 Copiar</span>
+            </button>
           </div>
 
           ${questionSpecificVizHtml}
@@ -156788,6 +156805,34 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const prompt = buildNotebookLmSurgicalPrompt(q, r);
       await copyTextCrossPlatform(prompt);
       showNbmToast("📋 Prompt cirúrgico copiado para o Clipboard!");
+    }
+
+    function extractCleanEnunciadoText(q) {
+      if (!q || !q.enunciado) return "";
+      const richHtml = formatRichText(q.enunciado, [])
+        .replace(/<pre>/gi, "\n<pre>")
+        .replace(/<\/pre>/gi, "</pre>\n");
+      return stripHtmlForPrompt(richHtml);
+    }
+
+    let copyEnunciadoBtnTimer = null;
+    async function copyCurrentEnunciado(btnEl) {
+      const q = filteredQuestions[currentIndex];
+      if (!q) return;
+      const text = extractCleanEnunciadoText(q);
+      if (!text) return;
+      const ok = await copyTextCrossPlatform(text);
+      if (btnEl) {
+        const spanEl = btnEl.querySelector("span");
+        if (copyEnunciadoBtnTimer) clearTimeout(copyEnunciadoBtnTimer);
+        btnEl.classList.add("copied");
+        if (spanEl) spanEl.textContent = "✓ Copiado";
+        copyEnunciadoBtnTimer = setTimeout(() => {
+          btnEl.classList.remove("copied");
+          if (spanEl) spanEl.textContent = "📋 Copiar";
+        }, 1600);
+      }
+      showNbmToast(ok ? "📋 Enunciado copiado!" : "⚠️ Não foi possível copiar automaticamente.");
     }
 
     function updateNbmLiveDocBox() {

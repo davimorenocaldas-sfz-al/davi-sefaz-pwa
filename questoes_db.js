@@ -2,7 +2,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-12T22:47:02.726732+00:00",
+  "gerado_em": "2026-12-14T12:12:01.253114+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
