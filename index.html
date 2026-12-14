@@ -348,14 +348,23 @@
       align-items: end;
     }
 
+    .form-group {
+      min-width: 0;
+    }
+
     .form-group label {
       display: block;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
+      line-height: 1.25;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.35px;
       color: var(--text-muted);
       margin-bottom: 4px;
       font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
     }
 
     .form-control {
@@ -4133,7 +4142,7 @@ window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v2.1",
-  "gerado_em": "2026-12-14T15:54:56.014095+00:00",
+  "gerado_em": "2026-12-14T16:12:47.800091+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
@@ -153013,7 +153022,24 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             <select id="fltBateria" class="form-control" onchange="applyFilters()"></select>
           </div>
           <div class="form-group">
-            <label>Qualidade do Elemento Visual</label>
+            <label>Radar de Incidência</label>
+            <select id="fltProb" class="form-control" onchange="applyFilters()">
+              <option value="ALL">🎯 Todas as Incidências</option>
+              <option value="PROVA_20_12">🚨 Top 160 — Prova 20/12 (Proporção 1:1)</option>
+              <option value="TOP_ELITE">🚨+🔥 Top 160 + Carimbadas (Top 18%)</option>
+              <option value="TOP2_RETA_FINAL">🚨+🔥+⚡ Prioridade Reta Final (Alta &amp; Prov.)</option>
+              <option value="CARIMBADA">🔥 Carimbada / Altíssima</option>
+              <option value="PROVAVEL">⚡ Provável / Recorrente</option>
+              <option value="MEDIA">🎯 Média / Diferencial</option>
+              <option value="BAIXA">🧊 Baixa / Rodapé &amp; Zebra</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Disciplina / Bloco</label>
+            <select id="fltDisciplina" class="form-control" onchange="onDisciplinaChange()"></select>
+          </div>
+          <div class="form-group">
+            <label>Elemento Visual</label>
             <select id="fltVizQuality" class="form-control" onchange="onVizQualityFilterChange()">
               <option value="ALL">🎨 Todos os Elementos Visuais</option>
               <option value="TEC_A_TRIPLE_PLUS">👑 Grau A+++ — Top 50 Anti-Erro &amp; Alta Prob. 20/12 (3 Abas 1:1)</option>
@@ -153025,17 +153051,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </select>
           </div>
           <div class="form-group">
-            <label>Disciplina / Bloco</label>
-            <select id="fltDisciplina" class="form-control" onchange="onDisciplinaChange()"></select>
-          </div>
-          <div class="form-group">
-            <label>Tópico / Subtópico do Edital</label>
-            <select id="fltTopicoEdital" class="form-control" onchange="applyFilters()">
-              <option value="ALL">📌 Todos os Tópicos do Edital (100%)</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label>Nível (Escala Oficial 1 a 10)</label>
+            <label>Nível (1 a 10)</label>
             <select id="fltNivel" class="form-control" onchange="applyFilters()">
               <option value="ALL">Todos os níveis (1/10 a 10/10)</option>
               <option value="RANGE_1_4">⚡ Faixa 1 a 4/10 (Base &amp; Velocidade)</option>
@@ -153057,16 +153073,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </select>
           </div>
           <div class="form-group">
-            <label>Radar de Incidência Cebraspe</label>
-            <select id="fltProb" class="form-control" onchange="applyFilters()">
-              <option value="ALL">🎯 Todas as Incidências</option>
-              <option value="PROVA_20_12">🚨 Top 160 — Prova 20/12 (Proporção 1:1)</option>
-              <option value="TOP_ELITE">🚨+🔥 Top 160 + Carimbadas (Top 18%)</option>
-              <option value="TOP2_RETA_FINAL">🚨+🔥+⚡ Prioridade Reta Final (Alta &amp; Prov.)</option>
-              <option value="CARIMBADA">🔥 Carimbada / Altíssima</option>
-              <option value="PROVAVEL">⚡ Provável / Recorrente</option>
-              <option value="MEDIA">🎯 Média / Diferencial</option>
-              <option value="BAIXA">🧊 Baixa / Rodapé &amp; Zebra</option>
+            <label>Tópicos</label>
+            <select id="fltTopicoEdital" class="form-control" onchange="applyFilters()">
+              <option value="ALL">📌 Todos os Tópicos do Edital (100%)</option>
             </select>
           </div>
           <div class="form-group">
@@ -153076,13 +153085,13 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </select>
           </div>
           <div class="form-group">
-            <label>Fonte da Questão (Acervo)</label>
+            <label>Fontes</label>
             <select id="fltFonteOrigem" class="form-control" onchange="applyFilters()">
               <option value="ALL">📚 Todas as Fontes</option>
             </select>
           </div>
           <div class="form-group">
-            <label>Marcador Mapas da Lulu</label>
+            <label>Mapas da Lulu</label>
             <select id="fltMarcadorLulu" class="form-control" onchange="applyFilters()">
               <option value="ALL">🏷️ Todos os Marcadores Lulu</option>
               <option value="ALL_LULU_MARKERS">✨ Qualquer Marcador Lulu (5 Selos)</option>
@@ -153094,7 +153103,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </select>
           </div>
           <div class="form-group">
-            <label>Filtro de Caderno (Status)</label>
+            <label>Caderno (Status)</label>
             <select id="fltStatus" class="form-control" onchange="onStatusFilterUserChange()">
               <option value="UNSOLVED" selected>🆕 Não Resolvidas</option>
               <option value="ALL">📋 Todas as Questões</option>
@@ -153110,7 +153119,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </select>
           </div>
           <div class="form-group">
-            <label>Diagnóstico Neuro-CIA / Kahneman</label>
+            <label>Diagnóstico Neuro-CIA</label>
             <select id="fltDiagCausa" class="form-control" onchange="applyFilters()">
               <option value="ALL">🩺 Todos os Diagnósticos</option>
               <option value="FSRS_DUE">⏰ Revisão FSRS Pendente (Erros + Dúvidas)</option>
@@ -153224,7 +153233,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           <h3>💊 Pílulas Flashcard &amp; Anatomia das Pegadinhas</h3>
           <p style="font-size:0.85rem; color:var(--text-muted);">Revisão ativa direta dos itens que você errou, acertou com dúvida, deixou em branco ou favoritou.</p>
         </div>
-        <select id="fltFlashcardsMode" class="form-control" style="width:auto;" onchange="renderFlashcardsView()">
+        <select id="fltFlashcardsMode" class="form-control" style="width:auto; max-width:100%;" onchange="renderFlashcardsView()">
           <option value="ERRORS_BLANK">🔥 Meus Erros + Acertos c/ Dúvida + Brancos + Favoritas</option>
           <option value="FSRS_DUE">⏰ Revisão FSRS Vencendo Hoje (Teto 19/12/2026)</option>
           <option value="HYPER">💥 Só Hipercorreções (Errei c/ Certeza — P0)</option>
