@@ -2,8 +2,8 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "prob_index_version": "omega-incidencia-cebraspe-v1.0",
-  "gerado_em": "2026-12-14T15:31:40.590629+00:00",
+  "prob_index_version": "omega-incidencia-cebraspe-v2.0",
+  "gerado_em": "2026-12-14T15:43:42.927204+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
@@ -808,8 +808,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O MDF-e é obrigatório mesmo para carga lotação com um único CT-e ou uma única NF-e (veículo próprio/arrendado ou TAC), segregado por UF de descarga."
       },
-      "prob_score": 40,
-      "prob_evidencia": "[AUD 5.1 • Score 40/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N4"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q05",
@@ -926,8 +926,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Subcontratação transfere a totalidade do trajeto na origem; se a transportadora faz parte do trecho e repassa o restante, configura-se Redespacho."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[AUD 4.1 • Score 54/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
+      "prob_score": 55,
+      "prob_evidencia": "[AUD 4.1 • Score 55/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q07",
@@ -980,8 +980,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No ICMS vigente até 25/08/2026, bens de uso e consumo não dão direito a crédito e bens do imobilizado exigem apropriação em 48 parcelas mensais."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[AUD 8.1 • Score 73/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Caput Central N2"
+      "prob_score": 72,
+      "prob_evidencia": "[AUD 8.1 • Score 72/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Caput Central N2"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q08",
@@ -1039,8 +1039,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Desde 01/06/2026 (Ajuste SINIEF 04/26), o CT-e Simplificado veda emissão de CT-e Complementar: valor a menor corrige-se por Substituição sem desacordo."
       },
-      "prob_score": 19,
-      "prob_evidencia": "[AUD 4.1 • Score 19/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 13,
+      "prob_evidencia": "[AUD 4.1 • Score 13/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q09",
@@ -1096,8 +1096,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "piloto_10q_v2.json",
       "viz_v2_ver": 3.1,
-      "prob_score": 26,
-      "prob_evidencia": "[AUD 2.2 • Score 26/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Camada 3 Infralegal Res. CGIBS (N9)"
+      "prob_score": 25,
+      "prob_evidencia": "[AUD 2.2 • Score 25/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Camada 3 Infralegal Res. CGIBS (N9)"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q10",
@@ -1170,8 +1170,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na EFD ICMS/IPI, o Bloco D destina-se à escrituração de documentos fiscais de serviços sujeitos ao ICMS — como CT-e (57), CT-e OS (67), BP-e (63) e NFCom (62) — por prestadores e tomadores contribuintes, enquanto o Bloco 9 realiza o controle estrutural do arquivo, totalizando as ocorrências por registro no 9900 e a quantidade global de linhas no 9999.",
       "gabarito": "CERTO",
@@ -1210,8 +1210,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O Bloco D concentra prestações/aquisições de transporte transmunicipal e comunicação (ICMS), enquanto o Bloco 9 audita a integridade estrutural de linhas."
       },
-      "prob_score": 99,
-      "prob_evidencia": "[AUD 3.1 • Score 99/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #085/160 (AUD 05/15) • Sub 3.1 • Score 100/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 85
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q12",
@@ -1264,8 +1265,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Descontos condicionais (financeiros pós-faturamento) não reduzem a base do ICMS; abater tais valores na EFD gera divergência ilícita e glosa fiscal."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[AUD 3.1 • Score 82/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[AUD 3.1 • Score 81/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q13",
@@ -1371,8 +1372,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A EFD retificadora enviada durante fiscalização sobre o período auditado (ou sem autorização quando exigida após o 3º mês) não produz efeitos jurídicos."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[AUD 3.1 • Score 83/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 3.1 • Score 82/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q15",
@@ -1479,8 +1480,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Atenção máxima: no CT-e (Cl. 14ª, § 7º do Ajuste SINIEF 09/07), registrar uma CC-e bloqueia definitivamente o posterior cancelamento do documento."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[AUD 4.1 • Score 50/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
+      "prob_score": 51,
+      "prob_evidencia": "[AUD 4.1 • Score 51/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q17",
@@ -1538,8 +1539,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na NF-e, havendo mais de uma CC-e (limite de 20), a última deve consolidar todas as retificações anteriores, vedado alterar imposto, partes ou datas."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q18",
@@ -1553,8 +1554,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A manutenção, no passivo circulante da sociedade empresária, de duplicatas já quitadas junto aos fornecedores ou de obrigações cuja exigibilidade não reste comprovada configura a figura do passivo oculto, anomalia meramente formal que não autoriza presunção legal de omissão de receitas.",
       "gabarito": "ERRADO",
@@ -1626,8 +1627,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[AUD 8.1 • Score 99/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #092/160 (AUD 12/15) • Sub 8.1 • Score 100/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 92
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q19",
@@ -1735,8 +1737,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A recepção do arquivo assinado via ICP-Brasil garante autoria e integridade, mas jamais importa homologação tácita dos valores declarados."
       },
-      "prob_score": 38,
-      "prob_evidencia": "[AUD 1.1 • Score 38/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 39,
+      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q21",
@@ -1816,8 +1818,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[AUD 3.1 • Score 99/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 93,
+      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q22",
@@ -1831,8 +1833,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No MOC da NF-e versão 7.0, o registro do evento de Ciência da Emissão (210210) pelo destinatário possui caráter conclusivo de recebimento físico da mercadoria, não impedindo, contudo, que o emitente promova o cancelamento da nota fiscal dentro do prazo ordinário de 24 horas mesmo após a Confirmação da Operação (210200).",
       "gabarito": "ERRADO",
@@ -1874,8 +1876,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 89,
-      "prob_evidencia": "[AUD 2.2 • Score 89/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #083/160 (AUD 03/15) • Sub 2.2 • Score 97/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 83
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q23",
@@ -2040,8 +2043,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Um MDF-e não encerrado há mais de 30 dias (Rej. 686) trava a autorização de novos MDF-e para todo o estabelecimento emitente, em qualquer placa."
       },
-      "prob_score": 28,
-      "prob_evidencia": "[AUD 5.1 • Score 28/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Fronteira Densa N8"
+      "prob_score": 27,
+      "prob_evidencia": "[AUD 5.1 • Score 27/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Fronteira Densa N8"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q26",
@@ -2120,8 +2123,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 93,
+      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q27",
@@ -2135,8 +2138,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A falta de escrituração no registro C100 da EFD ICMS/IPI de NF-e regularmente autorizada contra o estabelecimento adquirente, sem o correspondente registro de desconhecimento da operação, configura infração meramente formal e inofensiva ao erário por representar renúncia tácita a crédito fiscal, razão pela qual não autoriza presunção de omissão de receitas.",
       "gabarito": "ERRADO",
@@ -2174,8 +2177,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Omitir NF-e de entrada na EFD sem manifestar desconhecimento não é 'mera renúncia a crédito': revela compra paga por fora para posterior venda sem nota."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[AUD 7.1 • Score 88/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #091/160 (AUD 11/15) • Sub 7.1 • Score 97/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 91
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q28",
@@ -2346,8 +2350,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No CFOP, 1, 2 e 3 indicam Entradas (3.xxx = importação), enquanto 5, 6 e 7 indicam Saídas (7.xxx = exportação), espelhados na visão do informante."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[AUD 6.1 • Score 50/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Basal N1"
+      "prob_score": 49,
+      "prob_evidencia": "[AUD 6.1 • Score 49/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Basal N1"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q31",
@@ -2538,8 +2542,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A conta Caixa jamais pode ficar credora sequer por um dia: a recomposição diária revela ingressos omitidos usados para pagar despesas no dia 10."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 8.1 • Score 81/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q34",
@@ -2592,8 +2596,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Bens importados sem similar nacional ou industrializados com Conteúdo de Importação > 40% (Origens 1, 2, 3 e 8) sofrem alíquota interestadual de 4%."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[AUD 6.1 • Score 68/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N6"
+      "prob_score": 69,
+      "prob_evidencia": "[AUD 6.1 • Score 69/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q35",
@@ -2770,8 +2774,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 43,
-      "prob_evidencia": "[AUD 8.1 • Score 43/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Camada 3 Infralegal Res. CGIBS (N8)"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 8.1 • Score 42/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Camada 3 Infralegal Res. CGIBS (N8)"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q38",
@@ -2829,8 +2833,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No CT-e v4.00 não existem mais CT-e de Anulação nem Inutilização de numeração (números pulados podem ser reutilizados, ao contrário da NF-e)."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[AUD 4.1 • Score 54/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N6"
+      "prob_score": 55,
+      "prob_evidencia": "[AUD 4.1 • Score 55/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q39",
@@ -2953,8 +2957,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 7.1 • Score 81/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 7.1 • Score 80/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N7"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q41",
@@ -3115,8 +3119,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Desde 01/08/2024, irregularidade cadastral na NF-e modelo 55 retorna Rejeição (e não mais Denegação), permitindo corrigir e reutilizar o número."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[AUD 2.2 • Score 74/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q44",
@@ -3196,8 +3200,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
-      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N3"
+      "prob_score": 38,
+      "prob_evidencia": "[AUD 1.1 • Score 38/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N3"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q45",
@@ -3251,8 +3255,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Além do emitente e do Fisco de ofício, o transportador declarado proprietário/possuidor do veículo de tração pode encerrar o MDF-e não baixado (Cl. 14ª, § 3º)."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q46",
@@ -3374,8 +3378,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "AUD-SPED-DFE-OURO v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Sistema Público de Escrituração Digital (SPED), dos Manuais de Orientação ao Contribuinte da NF-e/NFC-e (versão 7.0), do CT-e/CT-e OS (versão 4.0) e do MDF-e (versão 3.0b), do Guia Prático da EFD ICMS/IPI (versão 3.2.2), das tabelas nacionais (CFOP, CST, CSOSN e cBenef), dos cruzamentos eletrônicos e da auditoria de omissão de receitas e créditos indevidos (vigentes até 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na escrituração do Bloco C da EFD ICMS/IPI v3.2.2, as NF-e modelo 55 de saída de emissão própria devem ser informadas obrigatoriamente com detalhamento completo no registro C170 item a item, devendo as notas fiscais canceladas (COD_SIT = 02) apresentar o registro filho C190 preenchido com valores fiscais zerados.",
       "gabarito": "ERRADO",
@@ -3444,8 +3448,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[AUD 3.1 • Score 99/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #086/160 (AUD 06/15) • Sub 3.1 • Score 100/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 86
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q49",
@@ -3499,8 +3504,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Qualquer valor monetário em nota cancelada (COD_SIT 02), estorno de débito sem documento hábil no E111 ou NF-e própria omitida no C100 gera autuação imediata."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[AUD 3.1 • Score 56/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Fronteira Densa N8"
+      "prob_score": 55,
+      "prob_evidencia": "[AUD 3.1 • Score 55/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q50",
@@ -3666,8 +3671,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação às sublinguagens SQL, agrupamento de dados, filtragem de grupos agregados e expressões de tabela comuns, julgue os itens a seguir.",
       "enunciado": "Em consultas SQL padrão com cláusula GROUP BY, atributos ausentes do agrupamento podem ser projetados livremente no SELECT sem função de agregação.",
       "gabarito": "ERRADO",
@@ -3744,8 +3749,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[CD 5.1 • Score 99/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #069/160 (CD 09/20) • Sub 5.1 • Score 100/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 69
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q03",
@@ -3759,8 +3765,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação às sublinguagens SQL, agrupamento de dados, filtragem de grupos agregados e expressões de tabela comuns, julgue os itens a seguir.",
       "enunciado": "Na linguagem SQL padrão, a cláusula HAVING filtra grupos formados após o agrupamento GROUP BY, permitindo impor condições diretas sobre resultados de funções agregadas.",
       "gabarito": "CERTO",
@@ -3856,8 +3862,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[CD 5.1 • Score 99/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #070/160 (CD 10/20) • Sub 5.1 • Score 100/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 70
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q04",
@@ -3963,8 +3970,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[CD 5.1 • Score 99/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 93,
+      "prob_evidencia": "[CD 5.1 • Score 93/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q05",
@@ -3978,8 +3985,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de operações analíticas OLAP, dimensões degeneradas, modelagem entidade-relacionamento e premissas de Big Data, julgue os itens seguintes.",
       "enunciado": "Em cubos multidimensionais OLAP, a operação denominada *pivot* resume dados granulares subindo níveis na hierarquia dimensional mediante somas agregadas.",
       "gabarito": "ERRADO",
@@ -4056,8 +4063,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[CD 4.2 • Score 99/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #066/160 (CD 06/20) • Sub 4.2 • Score 100/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 66
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q06",
@@ -4121,8 +4129,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CD 4.2 • Score 90/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 4.2 • Score 88/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q07",
@@ -4201,8 +4209,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[CD 3.2 • Score 74/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 73,
+      "prob_evidencia": "[CD 3.2 • Score 73/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q08",
@@ -4487,8 +4495,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que tange ao modelo CRISP-DM, detecção de anomalias, métricas de classificação, clusterização e planilhas eletrônicas, julgue os itens subsequentes.",
       "enunciado": "Na avaliação de classificadores binários, a métrica F1-Score corresponde à média harmônica entre precisão e revocação, penalizando desequilíbrios acentuados entre ambas.",
       "gabarito": "CERTO",
@@ -4552,8 +4560,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[CD 9.2 • Score 99/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #078/160 (CD 18/20) • Sub 9.2 • Score 100/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 78
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q12",
@@ -4567,8 +4576,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que tange ao modelo CRISP-DM, detecção de anomalias, métricas de classificação, clusterização e planilhas eletrônicas, julgue os itens subsequentes.",
       "enunciado": "Diferentemente do algoritmo *K-Means*, o método de agrupamento baseado em densidade DBSCAN exige a definição prévia do número exato de grupos.",
       "gabarito": "ERRADO",
@@ -4638,8 +4647,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[CD 8.4 • Score 71/100] SEFAZ-RN 26, AC-24 + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #076/160 (CD 16/20) • Sub 8.4 • Score 95/100] SEFAZ-RN 26, AC-24 + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 76
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q13",
@@ -4715,8 +4725,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 25,
-      "prob_evidencia": "[CD 5.3 • Score 25/100] Periférico em Auditor Fiscal (apenas cobrança residual de planilhas) • Cruzeiro Clássico N4"
+      "prob_score": 26,
+      "prob_evidencia": "[CD 5.3 • Score 26/100] Periférico em Auditor Fiscal (apenas cobrança residual de planilhas) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q14",
@@ -4970,8 +4980,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 29,
-      "prob_evidencia": "[RETRI 18.1 • Score 29/100] Apuração Assistida IBS/CBS • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 30,
+      "prob_evidencia": "[RETRI 18.1 • Score 30/100] Apuração Assistida IBS/CBS • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q18",
@@ -5116,8 +5126,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 24,
-      "prob_evidencia": "[RETRI 20.1 • Score 24/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 25,
+      "prob_evidencia": "[RETRI 20.1 • Score 25/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q20",
@@ -5276,8 +5286,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação aos créditos presumidos (`cCredPres`), ao transporte público coletivo urbano e às compras governamentais no novo sistema tributário, julgue os itens seguintes.",
       "enunciado": "Nas compras governamentais da administração direta estadual, o produto integral da arrecadação do IBS e da CBS destina-se ao próprio Estado contratante.",
       "gabarito": "CERTO",
@@ -5348,8 +5358,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[RETRI 2.1 • Score 99/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #097/160 (RETRI 02/15) • Sub 2.1 • Score 100/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 97
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q23",
@@ -5677,8 +5688,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 30,
-      "prob_evidencia": "[AUD 1.1 • Score 30/100] Decreto 6.022/07: cobrança literal ocasional • Basal N1"
+      "prob_score": 31,
+      "prob_evidencia": "[AUD 1.1 • Score 31/100] Decreto 6.022/07: cobrança literal ocasional • Basal N1"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q28",
@@ -5692,8 +5703,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 1/10 — Extremamente Fácil",
       "nivel_num": 1,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Acerca do Sistema Público de Escrituração Digital (Decreto nº 6.022/2007), do Manual de Orientação da NF-e/NFC-e v7.0 e do Guia Prático da EFD ICMS/IPI v3.2.2, julgue os itens a seguir.",
       "enunciado": "A Nota Fiscal de Consumidor Eletrônica modelo 65 destina-se precipuamente a acobertar operações entre contribuintes industriais com destaque de crédito de ICMS.",
       "gabarito": "ERRADO",
@@ -5764,8 +5775,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 68,
-      "prob_evidencia": "[AUD 2.2 • Score 68/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Basal N1"
+      "prob_score": 62,
+      "prob_evidencia": "[AUD 2.2 • Score 62/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q29",
@@ -5935,8 +5946,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 93,
+      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q31",
@@ -6021,8 +6032,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[AUD 3.2 • Score 75/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Núcleo Competitivo N3"
+      "prob_score": 74,
+      "prob_evidencia": "[AUD 3.2 • Score 74/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q32",
@@ -6102,8 +6113,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[AUD 3.1 • Score 92/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 93,
+      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q33",
@@ -6245,8 +6256,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "CT-e OS (modelo 67) acoberta fretamento de passageiros, transporte de valores (com GTV-e) e excesso de bagagem."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[AUD 4.1 • Score 50/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
+      "prob_score": 51,
+      "prob_evidencia": "[AUD 4.1 • Score 51/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q35",
@@ -6304,8 +6315,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O evento de encerramento do MDF-e é obrigatório ao término da viagem; pendência bloqueia novas emissões para o mesmo veículo."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q36",
@@ -6464,8 +6475,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 7.1 • Score 81/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 7.1 • Score 80/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q38",
@@ -6551,8 +6562,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 8.1 • Score 78/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q39",
@@ -6566,8 +6577,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca da regra de ouro constitucional, da Lei nº 4.320/1964, da Lei de Responsabilidade Fiscal, do SIAFI, dos mercados derivativos e da análise de projetos, julgue os itens a seguir.",
       "enunciado": "Pela regra de ouro, vedam-se operações de crédito excedentes às despesas de capital, salvo créditos suplementares ou especiais aprovados por maioria absoluta.",
       "gabarito": "CERTO",
@@ -6632,8 +6643,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[FINP 4.2 • Score 99/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #114/160 (FINP 04/10) • Sub 4.2 • Score 100/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 114
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q40",
@@ -6727,8 +6739,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca da regra de ouro constitucional, da Lei nº 4.320/1964, da Lei de Responsabilidade Fiscal, do SIAFI, dos mercados derivativos e da análise de projetos, julgue os itens a seguir.",
       "enunciado": "Na Lei de Responsabilidade Fiscal, a assunção, o reconhecimento ou a confissão de dívidas pelo ente público equiparam-se a operação de crédito.",
       "gabarito": "CERTO",
@@ -6777,8 +6789,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[FINP 8.1 • Score 99/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #119/160 (FINP 09/10) • Sub 8.1 • Score 100/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 119
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q42",
@@ -6792,8 +6805,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca da regra de ouro constitucional, da Lei nº 4.320/1964, da Lei de Responsabilidade Fiscal, do SIAFI, dos mercados derivativos e da análise de projetos, julgue os itens a seguir.",
       "enunciado": "Pela Lei de Responsabilidade Fiscal, o teto global da despesa estadual com pessoal equivale a sessenta por cento do produto interno bruto estadual.",
       "gabarito": "ERRADO",
@@ -6861,8 +6874,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 99,
-      "prob_evidencia": "[FINP 8.1 • Score 99/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #120/160 (FINP 10/10) • Sub 8.1 • Score 100/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 120
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q43",
@@ -7011,8 +7025,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "BAIXA",
-      "probabilidade_badge": "🧊 BAIXA",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Acerca da regra de ouro constitucional, da Lei nº 4.320/1964, da Lei de Responsabilidade Fiscal, do SIAFI, dos mercados derivativos e da análise de projetos, julgue os itens a seguir.",
       "enunciado": "Na análise financeira de fluxos de caixa convencionais, quando a taxa mínima de atratividade iguala a taxa interna de retorno, o VPL torna-se estritamente negativo.",
       "gabarito": "ERRADO",
@@ -7094,8 +7108,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 45,
-      "prob_evidencia": "[FINP 9.1 • Score 45/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Cruzeiro Clássico N4"
+      "prob_score": 46,
+      "prob_evidencia": "[FINP 9.1 • Score 46/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q46",
@@ -7233,8 +7247,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na importação direta por consumidor final em Alagoas, o FG do IPVA ocorre na data do desembaraço aduaneiro (não no emplacamento)."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[LTE 2.1 • Score 68/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N5"
+      "prob_score": 69,
+      "prob_evidencia": "[LTE 2.1 • Score 69/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q48",
@@ -7311,8 +7325,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 69,
-      "prob_evidencia": "[LTE 3.1 • Score 69/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Caput Central N2"
+      "prob_score": 68,
+      "prob_evidencia": "[LTE 3.1 • Score 68/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Caput Central N2"
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q49",
@@ -7506,8 +7520,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Caput Central N2"
+      "prob_score": 74,
+      "prob_evidencia": "[LTE 1.1 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Caput Central N2"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q02",
@@ -7559,8 +7573,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Do 2º veículo em diante há incidência normal de IPVA!",
         "takeaway": "Pela Lei AL 6.555/2004, a isenção de IPVA para automóvel utilizado como táxi por autônomo limita-se a um único veículo por beneficiário."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[LTE 2.1 • Score 68/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N5"
+      "prob_score": 69,
+      "prob_evidencia": "[LTE 2.1 • Score 69/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q03",
@@ -7922,8 +7936,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 40,
-      "prob_evidencia": "[DEV 6.1 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 39,
+      "prob_evidencia": "[DEV 6.1 • Score 39/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q08",
@@ -7937,8 +7951,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a modelagem BPMN 2.0, TDD, tokens JWT, Teorema CAP, codificação segura OWASP e linguagem Java, julgue os itens seguintes.",
       "enunciado": "Em um JSON Web Token assinado no formato JWS padrão, a assinatura assegura integridade e autenticidade, mas o *payload* em Base64URL permanece legível sem criptografia nativa.",
       "gabarito": "CERTO",
@@ -7987,8 +8001,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DEV 10.3 • Score 98/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #149/160 (DEV 09/10) • Sub 10.3 • Score 100/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 149
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q09",
@@ -8002,8 +8017,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a modelagem BPMN 2.0, TDD, tokens JWT, Teorema CAP, codificação segura OWASP e linguagem Java, julgue os itens seguintes.",
       "enunciado": "Segundo o Teorema CAP, diante de uma partição de rede em sistemas distribuídos, é sempre viável assegurar simultaneamente consistência forte imediata e disponibilidade total.",
       "gabarito": "ERRADO",
@@ -8067,8 +8082,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[DEV 10.2 • Score 86/100] Teorema CAP & Transações Distribuídas: BACEN 24, TCU 26, TCE-AC 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #148/160 (DEV 08/10) • Sub 10.2 • Score 96/100] Teorema CAP & Transações Distribuídas: BACEN 24, TCU 26, TCE-AC 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 148
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q10",
@@ -8082,8 +8098,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a modelagem BPMN 2.0, TDD, tokens JWT, Teorema CAP, codificação segura OWASP e linguagem Java, julgue os itens seguintes.",
       "enunciado": "Segundo as diretrizes de codificação segura da OWASP, o uso de consultas parametrizadas com *prepared statements* constitui defesa primária eficaz contra ataques de injeção de SQL.",
       "gabarito": "CERTO",
@@ -8150,8 +8166,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DEV 9.1 • Score 98/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #145/160 (DEV 05/10) • Sub 9.1 • Score 100/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 145
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q11",
@@ -8387,8 +8404,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[INFRA 1.2 • Score 77/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Caput Central N2"
+      "prob_score": 75,
+      "prob_evidencia": "[INFRA 1.2 • Score 75/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q14",
@@ -8402,8 +8419,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a WAF, contêineres Docker, proxy reverso, prática de Service Desk na ITIL v4, assinatura digital em PKI e sanitização forense, julgue os itens subsequentes.",
       "enunciado": "Em arquiteturas de rede, o proxy reverso posiciona-se diante dos servidores de aplicação, intermediando requisições externas, balanceando carga e ocultando a topologia interna.",
       "gabarito": "CERTO",
@@ -8470,8 +8487,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[INFRA 5.1 • Score 75/100] NGFW vs WAF, Proxy Reverso & DNSSEC: SEFAZ-SE 25 + PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #156/160 (INFRA 06/10) • Sub 5.1 • Score 95/100] NGFW vs WAF, Proxy Reverso & DNSSEC: SEFAZ-SE 25 + PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 156
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q15",
@@ -8633,8 +8651,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[INFRA 6.2 • Score 78/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 76,
+      "prob_evidencia": "[INFRA 6.2 • Score 76/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q17",
@@ -8703,8 +8721,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de ponderação TF-IDF, redes convolucionais, desaparecimento do gradiente, arquitetura Transformer, modelos generativos com RAG e parada antecipada, julgue os itens a seguir.",
       "enunciado": "Na ponderação TF-IDF aplicada à mineração de texto, palavras que ocorrem em todos os documentos do corpus recebem peso inverso máximo.",
       "gabarito": "ERRADO",
@@ -8783,8 +8801,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
-      "prob_evidencia": "[IA 4.1 • Score 64/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #135/160 (IA 05/10) • Sub 4.1 • Score 94/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 135
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q19",
@@ -8798,8 +8817,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de ponderação TF-IDF, redes convolucionais, desaparecimento do gradiente, arquitetura Transformer, modelos generativos com RAG e parada antecipada, julgue os itens a seguir.",
       "enunciado": "Em redes neurais convolucionais para visão computacional, o compartilhamento de pesos nos filtros convolucionais reduz parâmetros treináveis frente a camadas totalmente conectadas.",
       "gabarito": "CERTO",
@@ -8866,8 +8885,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 62,
-      "prob_evidencia": "[IA 5.1 • Score 62/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #136/160 (IA 06/10) • Sub 5.1 • Score 94/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 136
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q20",
@@ -8881,8 +8901,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de ponderação TF-IDF, redes convolucionais, desaparecimento do gradiente, arquitetura Transformer, modelos generativos com RAG e parada antecipada, julgue os itens a seguir.",
       "enunciado": "Em redes neurais muito profundas, funções de ativação saturáveis como a sigmoide logística favorecem o desaparecimento do gradiente durante a retropropagação do erro.",
       "gabarito": "CERTO",
@@ -8965,8 +8985,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[IA 3.1 • Score 78/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #133/160 (IA 03/10) • Sub 3.1 • Score 96/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 133
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q21",
@@ -8980,8 +9001,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de ponderação TF-IDF, redes convolucionais, desaparecimento do gradiente, arquitetura Transformer, modelos generativos com RAG e parada antecipada, julgue os itens a seguir.",
       "enunciado": "Na arquitetura Transformer empregada em modelos de linguagem, o mecanismo de autoatenção não permite paralelização no treinamento, processando cada token de modo estritamente sequencial.",
       "gabarito": "ERRADO",
@@ -9054,8 +9075,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[IA 6.1 • Score 98/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 100,
+      "prob_evidencia": "[PROVA 20/12 • Item #137/160 (IA 07/10) • Sub 6.1 • Score 100/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 137
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q22",
@@ -9069,8 +9091,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de ponderação TF-IDF, redes convolucionais, desaparecimento do gradiente, arquitetura Transformer, modelos generativos com RAG e parada antecipada, julgue os itens a seguir.",
       "enunciado": "Enquanto o ajuste fino atualiza parâmetros do modelo de linguagem em dados específicos, a arquitetura RAG consulta bases externas atualizáveis em tempo de inferência.",
       "gabarito": "CERTO",
@@ -9109,8 +9131,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Fine-tuning atualiza pesos do modelo no treinamento; RAG recupera documentos externos atualizáveis em tempo de inferência."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[IA 6.2 • Score 98/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #139/160 (IA 09/10) • Sub 6.2 • Score 99/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 139
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q23",
@@ -9124,8 +9147,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de ponderação TF-IDF, redes convolucionais, desaparecimento do gradiente, arquitetura Transformer, modelos generativos com RAG e parada antecipada, julgue os itens a seguir.",
       "enunciado": "Em aprendizado profundo, a técnica de parada antecipada consiste em ampliar indefinidamente o número de épocas após a perda de validação começar a subir.",
       "gabarito": "ERRADO",
@@ -9210,8 +9233,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[IA 3.1 • Score 80/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #134/160 (IA 04/10) • Sub 3.1 • Score 96/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 134
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q24",
@@ -9225,8 +9249,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Com relação a bens de Giffen, multiplicador keynesiano, perda de bem-estar na tributação, deflator do PIB e macroeconomia aberta, julgue os itens seguintes.",
       "enunciado": "Na teoria microeconômica, um bem de Giffen constitui bem inferior cuja quantidade demandada eleva-se quando seu próprio preço aumenta.",
       "gabarito": "CERTO",
@@ -9275,8 +9299,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 2.1 • Score 80/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 67,
+      "prob_evidencia": "[ECON 2.1 • Score 67/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q25",
@@ -9358,8 +9382,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[ECON 3.2 • Score 87/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q26",
@@ -9373,8 +9397,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a bens de Giffen, multiplicador keynesiano, perda de bem-estar na tributação, deflator do PIB e macroeconomia aberta, julgue os itens seguintes.",
       "enunciado": "Na tributação sobre o consumo, quanto mais elásticas forem a oferta e a demanda do bem tributado, maior tende a ser o peso morto gerado.",
       "gabarito": "CERTO",
@@ -9453,8 +9477,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[ECON 2.1 • Score 98/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #031/160 (ECON 01/10) • Sub 2.1 • Score 99/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 31
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q27",
@@ -9623,8 +9648,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 3.2 • Score 80/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[ECON 3.2 • Score 79/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q29",
@@ -9726,8 +9751,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[MATFIN 3.1 • Score 85/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
+      "prob_score": 84,
+      "prob_evidencia": "[MATFIN 3.1 • Score 84/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q30",
@@ -9741,8 +9766,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Sistema de Amortização Constante e do valor presente de perpetuidades em matemática financeira, julgue os itens subsequentes.",
       "enunciado": "Em matemática financeira sob juros compostos positivos, o valor presente de uma perpetuidade uniforme postecipada obtém-se multiplicando o valor periódico constante pela taxa.",
       "gabarito": "ERRADO",
@@ -9812,8 +9837,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[MATFIN 3.1 • Score 89/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #044/160 (MATFIN 04/05) • Sub 3.1 • Score 98/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 44
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q31",
@@ -9827,8 +9853,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz do MCASP 11ª edição e das normas NBC TSP 23 e NBC TSP 34, julgue os itens a seguir acerca das demonstrações públicas, suprimento de fundos, ativos de infraestrutura, retificação de erros e custos no setor público.",
       "enunciado": "No Balanço Financeiro público, os restos a pagar inscritos no exercício ingressam como receita extraorçamentária para compensar a despesa empenhada.",
       "gabarito": "CERTO",
@@ -9895,8 +9921,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[CASP 5.1 • Score 98/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #028/160 (CASP 08/10) • Sub 5.1 • Score 99/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 28
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q32",
@@ -10053,8 +10080,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 51,
-      "prob_evidencia": "[CASP 2.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 52,
+      "prob_evidencia": "[CASP 2.1 • Score 52/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q34",
@@ -10068,8 +10095,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "BAIXA",
-      "probabilidade_badge": "🧊 BAIXA",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "À luz do MCASP 11ª edição e das normas NBC TSP 23 e NBC TSP 34, julgue os itens a seguir acerca das demonstrações públicas, suprimento de fundos, ativos de infraestrutura, retificação de erros e custos no setor público.",
       "enunciado": "Conforme a NBC TSP 23, erros materiais de exercícios anteriores corrigem-se por reapresentação retrospectiva diretamente em ajustes no patrimônio líquido, sem transitar pelo resultado corrente.",
       "gabarito": "CERTO",
@@ -10143,8 +10170,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 44,
-      "prob_evidencia": "[CASP 5.2 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 46,
+      "prob_evidencia": "[CASP 5.2 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q35",
@@ -10158,8 +10185,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz do MCASP 11ª edição e das normas NBC TSP 23 e NBC TSP 34, julgue os itens a seguir acerca das demonstrações públicas, suprimento de fundos, ativos de infraestrutura, retificação de erros e custos no setor público.",
       "enunciado": "Pela NBC TSP 34, a mensuração de custos no setor público subordina-se exclusivamente ao regime orçamentário de caixa, computando gastos apenas no pagamento financeiro.",
       "gabarito": "ERRADO",
@@ -10188,8 +10215,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 71,
-      "prob_evidencia": "[CASP 3.1 • Score 71/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #025/160 (CASP 05/10) • Sub 3.1 • Score 94/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 25
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q36",
@@ -10267,8 +10295,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 51,
-      "prob_evidencia": "[CASP 5.2 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 52,
+      "prob_evidencia": "[CASP 5.2 • Score 52/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q37",
@@ -10282,8 +10310,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Com relação à média amostral, propriedades da variância, curtose, probabilidade condicional e amostragem por conglomerados, julgue os itens seguintes.",
       "enunciado": "No cálculo da média aritmética amostral de um conjunto finito de n observações, divide-se a soma dos valores por n menos um.",
       "gabarito": "ERRADO",
@@ -10352,8 +10380,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[ESTAT 1.1 • Score 74/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Caput Central N2"
+      "prob_score": 66,
+      "prob_evidencia": "[ESTAT 1.1 • Score 66/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q38",
@@ -10367,8 +10395,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação à média amostral, propriedades da variância, curtose, probabilidade condicional e amostragem por conglomerados, julgue os itens seguintes.",
       "enunciado": "Em estatística descritiva, somar uma constante positiva fixa a cada observação numérica da amostra eleva a variância amostral pelo quadrado dessa constante.",
       "gabarito": "ERRADO",
@@ -10448,8 +10476,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 1.1 • Score 88/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #011/160 (ESTAT 01/10) • Sub 1.1 • Score 97/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 11
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q39",
@@ -10463,8 +10492,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação à média amostral, propriedades da variância, curtose, probabilidade condicional e amostragem por conglomerados, julgue os itens seguintes.",
       "enunciado": "Dados dois eventos A e B com probabilidade de B estritamente positiva, a probabilidade complementar de não ocorrer A dado B equivale a um menos P(A|B).",
       "gabarito": "CERTO",
@@ -10525,8 +10554,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[ESTAT 3.2 • Score 98/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #016/160 (ESTAT 06/10) • Sub 3.2 • Score 99/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 16
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q40",
@@ -10630,8 +10660,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação à média amostral, propriedades da variância, curtose, probabilidade condicional e amostragem por conglomerados, julgue os itens seguintes.",
       "enunciado": "Na análise exploratória da forma de distribuições, denomina-se platicúrtica a curva que apresenta caudas mais pesadas e pico mais afilado que a distribuição normal.",
       "gabarito": "ERRADO",
@@ -10730,8 +10760,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
-      "prob_evidencia": "[ESTAT 2.1 • Score 64/100] Box-Plot, Assimetria e Curtose: 8/12 Fiscos + Petrobras 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #014/160 (ESTAT 04/10) • Sub 2.1 • Score 94/100] Box-Plot, Assimetria e Curtose: 8/12 Fiscos + Petrobras 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 14
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q42",
@@ -10827,8 +10858,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz do Código Tributário Nacional, da Lei Complementar nº 118/2005 e da jurisprudência consolidada do STJ, julgue os itens subsequentes.",
       "enunciado": "Segundo a Lei Complementar nº 118/2005, nos tributos sujeitos a lançamento por homologação, o prazo para repetição do indébito conta-se apenas após homologação tácita quinquenal.",
       "gabarito": "ERRADO",
@@ -10890,8 +10921,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DTRIB 3.2 • Score 98/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #006/160 (DTRIB 06/10) • Sub 3.2 • Score 99/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 6
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q44",
@@ -10905,8 +10937,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz do Código Tributário Nacional, da Lei Complementar nº 118/2005 e da jurisprudência consolidada do STJ, julgue os itens subsequentes.",
       "enunciado": "Segundo a jurisprudência consolidada do STJ sobre o art. 124 do CTN, a mera participação no mesmo grupo econômico, sem interesse jurídico comum ou abuso, não gera solidariedade tributária.",
       "gabarito": "CERTO",
@@ -10971,8 +11003,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DTRIB 2.2 • Score 98/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #003/160 (DTRIB 03/10) • Sub 2.2 • Score 99/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 3
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q45",
@@ -11046,8 +11079,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 81,
+      "prob_evidencia": "[DTRIB 2.2 • Score 81/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q46",
@@ -11061,8 +11094,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que concerne à Lei nº 14.133/2021, ao Decreto nº 11.462/2023, ao processo legislativo estadual em matéria tributária e à escrituração contábil básica, julgue os itens a seguir.",
       "enunciado": "Pela Lei nº 14.133/2021, a cláusula de matriz de alocação de riscos é obrigatória nos editais de obras e serviços de grande vulto ou sob contratação integrada e semi-integrada.",
       "gabarito": "CERTO",
@@ -11123,8 +11156,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DADM 4.1 • Score 98/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #054/160 (DADM 04/05) • Sub 4.1 • Score 99/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 54
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q47",
@@ -11138,8 +11172,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No que concerne à Lei nº 14.133/2021, ao Decreto nº 11.462/2023, ao processo legislativo estadual em matéria tributária e à escrituração contábil básica, julgue os itens a seguir.",
       "enunciado": "Segundo o Decreto nº 11.462/2023, cada órgão não participante pode aderir individualmente a até cem por cento dos quantitativos registrados na ata de registro de preços.",
       "gabarito": "ERRADO",
@@ -11178,8 +11212,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Pelo Decreto 11.462/2023, o limite individual de adesão por órgão não participante é de 50% (e o global, até 200%)."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 93,
+      "prob_evidencia": "[DADM 4.1 • Score 93/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q48",
@@ -11359,8 +11393,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No que concerne à Lei nº 14.133/2021, ao Decreto nº 11.462/2023, ao processo legislativo estadual em matéria tributária e à escrituração contábil básica, julgue os itens a seguir.",
       "enunciado": "Prêmios de seguro pagos antecipadamente para cobertura nos doze meses seguintes classificam-se no passivo circulante até a efetiva fruição da vigência contratual.",
       "gabarito": "ERRADO",
@@ -11431,8 +11465,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[CTBG 3.1 • Score 81/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[CTBG 3.1 • Score 85/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q01",
@@ -11527,8 +11561,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca das sublinguagens SQL, junções externas completas, funções analíticas deslocadas e normalização relacional, julgue os itens a seguir.",
       "enunciado": "Em consultas relacionais SQL, a operação FULL OUTER JOIN descarta linhas sem correspondência da tabela à esquerda, preservando somente as da direita.",
       "gabarito": "ERRADO",
@@ -11593,8 +11627,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[CD 5.1 • Score 87/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Caput Central N2"
+      "prob_score": 80,
+      "prob_evidencia": "[CD 5.1 • Score 80/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q03",
@@ -11671,8 +11705,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 93,
+      "prob_evidencia": "[CD 5.1 • Score 93/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q04",
@@ -11686,8 +11720,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca das sublinguagens SQL, junções externas completas, funções analíticas deslocadas e normalização relacional, julgue os itens a seguir.",
       "enunciado": "Na modelagem relacional, uma relação em primeira forma normal está na segunda forma normal quando atributos não primos não dependem parcialmente de chaves candidatas.",
       "gabarito": "CERTO",
@@ -11757,8 +11791,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 70,
-      "prob_evidencia": "[CD 4.1 • Score 70/100] 8/12 Fiscos (CE-21/AL-21 C/E) + TCDF 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #065/160 (CD 05/20) • Sub 4.1 • Score 94/100] 8/12 Fiscos (CE-21/AL-21 C/E) + TCDF 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 65
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q05",
@@ -11840,8 +11875,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[CD 4.2 • Score 91/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[CD 4.2 • Score 86/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q06",
@@ -12010,8 +12045,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CD 4.2 • Score 90/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 4.2 • Score 88/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q08",
@@ -12170,8 +12205,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 46,
-      "prob_evidencia": "[CD 6.1 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 47,
+      "prob_evidencia": "[CD 6.1 • Score 47/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q10",
@@ -12353,8 +12388,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[CD 6.2 • Score 73/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 72,
+      "prob_evidencia": "[CD 6.2 • Score 72/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q12",
@@ -12424,8 +12459,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CD 9.2 • Score 90/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 9.2 • Score 88/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q13",
@@ -12503,8 +12538,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 25,
-      "prob_evidencia": "[CD 5.3 • Score 25/100] Periférico em Auditor Fiscal (apenas cobrança residual de planilhas) • Cruzeiro Clássico N4"
+      "prob_score": 26,
+      "prob_evidencia": "[CD 5.3 • Score 26/100] Periférico em Auditor Fiscal (apenas cobrança residual de planilhas) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q14",
@@ -12846,8 +12881,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 12.2 • Score 86/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 12.2 • Score 85/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q19",
@@ -12957,8 +12992,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Durante a vigência do REF (Art. 584 RIBS) para devedor contumaz ou embaraço reiterado, duplica-se o percentual da multa de ofício."
       },
-      "prob_score": 12,
-      "prob_evidencia": "[RETRI 4.1 • Score 12/100] Regulamento Infralegal Res. CGIBS nº 6 e nº 13/2026 (Camada 3) • Camada 3 Infralegal Res. CGIBS (N10)"
+      "prob_score": 13,
+      "prob_evidencia": "[RETRI 4.1 • Score 13/100] Regulamento Infralegal Res. CGIBS nº 6 e nº 13/2026 (Camada 3) • Camada 3 Infralegal Res. CGIBS (N10)"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q21",
@@ -13035,8 +13070,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[RETRI 7.2 • Score 73/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 72,
+      "prob_evidencia": "[RETRI 7.2 • Score 72/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q22",
@@ -13123,8 +13158,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 38,
-      "prob_evidencia": "[RETRI 13.1 • Score 38/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 39,
+      "prob_evidencia": "[RETRI 13.1 • Score 39/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q23",
@@ -13176,8 +13211,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Não é 60% nem permite crédito das refeições ao adquirente!",
         "takeaway": "Bares, restaurantes e hotelaria têm redução de 40% nas alíquotas de IBS/CBS e vedação expressa de crédito ao adquirente."
       },
-      "prob_score": 35,
-      "prob_evidencia": "[RETRI 12.2 • Score 35/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 37,
+      "prob_evidencia": "[RETRI 12.2 • Score 37/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q24",
@@ -13235,8 +13270,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Os serviços notariais e registrais são obrigados a integrar seus sistemas ao Sinter e adotar o Cadastro Imobiliário Brasileiro (CIB)."
       },
-      "prob_score": 25,
-      "prob_evidencia": "[RETRI 19.1 • Score 25/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 26,
+      "prob_evidencia": "[RETRI 19.1 • Score 26/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q25",
@@ -13404,8 +13439,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[RETRI 2.1 • Score 71/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Basal N1"
+      "prob_score": 70,
+      "prob_evidencia": "[RETRI 2.1 • Score 70/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q27",
@@ -13579,8 +13614,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação à inutilização de numeração, à rejeição de NF-e, ao evento de Desconhecimento da Operação e aos Blocos 0, B e H da EFD ICMS/IPI v3.2.2, julgue os itens a seguir.",
       "enunciado": "Na manifestação do destinatário da NF-e, o evento Desconhecimento da Operação protege a empresa contra uso indevido de sua inscrição estadual por terceiros fraudulentos.",
       "gabarito": "CERTO",
@@ -13643,8 +13678,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[AUD 2.2 • Score 89/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #084/160 (AUD 04/15) • Sub 2.2 • Score 97/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 84
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q30",
@@ -13727,8 +13763,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 3.1 • Score 80/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[AUD 3.1 • Score 79/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q31",
@@ -13890,8 +13926,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[AUD 3.1 • Score 77/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 3.1 • Score 75/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q33",
@@ -13970,8 +14006,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[AUD 4.1 • Score 57/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
+      "prob_score": 58,
+      "prob_evidencia": "[AUD 4.1 • Score 58/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q34",
@@ -14021,8 +14057,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ocorrendo transbordo, redespacho, subcontratação ou troca de veículo/contêiner, deve-se encerrar o anterior e emitir novo MDF-e."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q35",
@@ -14204,8 +14240,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca do CT-e v4.0, do MDF-e v3.0b, das tabelas CSOSN e CST e das presunções legais de omissão de receitas em auditoria contábil-fiscal, julgue os itens seguintes.",
       "enunciado": "A manutenção no passivo circulante de duplicatas comprovadamente já quitadas em período anterior caracteriza passivo fictício e autoriza presunção relativa de omissão de receitas.",
       "gabarito": "CERTO",
@@ -14274,8 +14310,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[AUD 8.1 • Score 90/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 8.1 • Score 82/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q38",
@@ -14521,8 +14557,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[FINP 4.2 • Score 75/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Caput Central N2"
+      "prob_score": 74,
+      "prob_evidencia": "[FINP 4.2 • Score 74/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q41",
@@ -14608,8 +14644,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 47,
-      "prob_evidencia": "[FINP 8.2 • Score 47/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 48,
+      "prob_evidencia": "[FINP 8.2 • Score 48/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q42",
@@ -14687,8 +14723,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[FINP 7.2 • Score 90/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[FINP 7.2 • Score 87/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q43",
@@ -14859,8 +14895,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 43,
-      "prob_evidencia": "[FINP 10.1 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 44,
+      "prob_evidencia": "[FINP 10.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q45",
@@ -15002,8 +15038,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Caput Central N2"
+      "prob_score": 74,
+      "prob_evidencia": "[LTE 1.1 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Caput Central N2"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q47",
@@ -15055,8 +15091,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 A Lei AL 6.555/2004 assegura sim redução proporcional em roubo ou perda total!",
         "takeaway": "Na Lei AL 6.555/2004, roubo, furto ou perda total comprovada do veículo gera redução proporcional (1/12 por mês) do IPVA do exercício."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[LTE 2.1 • Score 68/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N5"
+      "prob_score": 69,
+      "prob_evidencia": "[LTE 2.1 • Score 69/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q48",
@@ -15239,8 +15275,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 49,
-      "prob_evidencia": "[LTE 5.1 • Score 49/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Cruzeiro Clássico N4"
+      "prob_score": 51,
+      "prob_evidencia": "[LTE 5.1 • Score 51/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q01",
@@ -15318,8 +15354,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 16,
-      "prob_evidencia": "[LTE 1.1 • Score 16/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Branco Tático N10 (Zebra)"
+      "prob_score": 17,
+      "prob_evidencia": "[LTE 1.1 • Score 17/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q02",
@@ -15584,8 +15620,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a ágeis Scrum, controle de versão Git, modelagem BPMN 2.0, JavaScript moderno, transações distribuídas Saga e API Gateways, julgue os itens seguintes.",
       "enunciado": "No framework Scrum, apenas o Product Owner detém autoridade final para ordenar os itens integrantes do Product Backlog.",
       "gabarito": "CERTO",
@@ -15654,8 +15690,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 2.1 • Score 85/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #141/160 (DEV 01/10) • Sub 2.1 • Score 95/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 141
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q07",
@@ -15733,8 +15770,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 51,
-      "prob_evidencia": "[DEV 8.1 • Score 51/100] Git comandos específicos: cobrança pontual em provas de TI pura • Núcleo Competitivo N3"
+      "prob_score": 50,
+      "prob_evidencia": "[DEV 8.1 • Score 50/100] Git comandos específicos: cobrança pontual em provas de TI pura • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q08",
@@ -15804,8 +15841,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[DEV 1.1 • Score 57/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 58,
+      "prob_evidencia": "[DEV 1.1 • Score 58/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q09",
@@ -15971,8 +16008,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 4.3 • Score 85/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 4.3 • Score 84/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q11",
@@ -16055,8 +16092,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 10.3 • Score 85/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Caput Central N2"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 10.3 • Score 84/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q12",
@@ -16203,8 +16240,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 56,
-      "prob_evidencia": "[INFRA 1.1 • Score 56/100] IaaS/PaaS/SaaS & Responsabilidade Compartilhada: 8/12 Fiscos + MPO 24 e TCU 26 (C/E) • Basal N1"
+      "prob_score": 55,
+      "prob_evidencia": "[INFRA 1.1 • Score 55/100] IaaS/PaaS/SaaS & Responsabilidade Compartilhada: 8/12 Fiscos + MPO 24 e TCU 26 (C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q14",
@@ -16218,8 +16255,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a DNSSEC, computação *serverless*, serviços Kubernetes, testes dinâmicos em DevSecOps, mudanças na ITIL v4 e revogação OCSP em PKI, julgue os itens subsequentes.",
       "enunciado": "No Kubernetes, um Service padrão do tipo ClusterIP com seletor configurado fornece IP virtual e DNS estáveis expondo apenas os Pods correspondentes aos rótulos.",
       "gabarito": "CERTO",
@@ -16284,8 +16321,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[INFRA 1.2 • Score 98/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #152/160 (INFRA 02/10) • Sub 1.2 • Score 99/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 152
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q15",
@@ -16462,8 +16500,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a DNSSEC, computação *serverless*, serviços Kubernetes, testes dinâmicos em DevSecOps, mudanças na ITIL v4 e revogação OCSP em PKI, julgue os itens subsequentes.",
       "enunciado": "Na infraestrutura de chaves públicas, o protocolo OCSP exige baixar periodicamente toda a lista consolidada de certificados revogados, não permitindo consulta individualizada em tempo real.",
       "gabarito": "ERRADO",
@@ -16526,8 +16564,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.2 • Score 82/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #159/160 (INFRA 09/10) • Sub 6.2 • Score 97/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 159
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q18",
@@ -16595,8 +16634,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[IA 2.1 • Score 73/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2"
+      "prob_score": 72,
+      "prob_evidencia": "[IA 2.1 • Score 72/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q19",
@@ -16610,8 +16649,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de neurônio Perceptron, tokenização em PLN, passo *stride* em CNNs, segmentação semântica, amostragem *Top-p* em LLMs e segurança em RAG, julgue os itens a seguir.",
       "enunciado": "Em modelos de linguagem de grande escala, a tokenização por subpalavras decompõe termos raros em unidades menores pertencentes ao vocabulário.",
       "gabarito": "CERTO",
@@ -16673,8 +16712,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[IA 6.1 • Score 92/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #138/160 (IA 08/10) • Sub 6.1 • Score 99/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 138
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q20",
@@ -16750,8 +16790,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 40,
-      "prob_evidencia": "[IA 5.1 • Score 40/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Fronteira Densa N8"
+      "prob_score": 39,
+      "prob_evidencia": "[IA 5.1 • Score 39/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q21",
@@ -16843,8 +16883,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 60,
-      "prob_evidencia": "[IA 5.1 • Score 60/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 61,
+      "prob_evidencia": "[IA 5.1 • Score 61/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q22",
@@ -16920,8 +16960,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[IA 6.2 • Score 80/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[IA 6.2 • Score 79/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q23",
@@ -16979,8 +17019,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O RAG mitiga alucinações factuais, mas NÃO elimina o risco de Indirect Prompt Injection se documentos recuperados tiverem comandos."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[IA 6.2 • Score 56/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 55,
+      "prob_evidencia": "[IA 6.2 • Score 55/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q24",
@@ -17078,8 +17118,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[ECON 3.2 • Score 81/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 79,
+      "prob_evidencia": "[ECON 3.2 • Score 79/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q25",
@@ -17181,8 +17221,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A respeito de discriminação de preços, balanço de pagamentos, externalidades positivas, modelo IS-LM, elasticidade-renda da demanda e operações de desconto, julgue os itens seguintes.",
       "enunciado": "Diante de externalidade positiva no consumo sem intervenção estatal, o equilíbrio privado gera quantidade inferior à socialmente ótima, justificando subsídio corretivo pigouviano.",
       "gabarito": "CERTO",
@@ -17267,8 +17307,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 2.3 • Score 80/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #034/160 (ECON 04/10) • Sub 2.3 • Score 96/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 34
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q27",
@@ -17282,8 +17323,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A respeito de discriminação de preços, balanço de pagamentos, externalidades positivas, modelo IS-LM, elasticidade-renda da demanda e operações de desconto, julgue os itens seguintes.",
       "enunciado": "No modelo IS-LM tradicional fora da armadilha de liquidez, a expansão dos gastos públicos reduz a taxa básica de juros e estimula complementarmente o investimento privado.",
       "gabarito": "ERRADO",
@@ -17365,8 +17406,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[ECON 3.2 • Score 98/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #038/160 (ECON 08/10) • Sub 3.2 • Score 99/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 38
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q28",
@@ -17443,8 +17485,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 2.1 • Score 90/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[ECON 2.1 • Score 86/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q29",
@@ -17549,8 +17591,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A respeito de discriminação de preços, balanço de pagamentos, externalidades positivas, modelo IS-LM, elasticidade-renda da demanda e operações de desconto, julgue os itens seguintes.",
       "enunciado": "No desconto bancário comercial simples acrescido de despesa administrativa fixa descontada na liberação, a taxa efetiva da operação iguala-se exatamente à taxa nominal de desconto anunciada.",
       "gabarito": "ERRADO",
@@ -17613,8 +17655,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 63,
-      "prob_evidencia": "[MATFIN 2.1 • Score 63/100] Desconto Racional vs Comercial: 8/12 Fiscos • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #043/160 (MATFIN 03/05) • Sub 2.1 • Score 94/100] Desconto Racional vs Comercial: 8/12 Fiscos • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 43
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q31",
@@ -17697,8 +17740,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[CASP 4.1 • Score 79/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[CASP 4.1 • Score 77/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q32",
@@ -17774,8 +17817,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[CASP 5.1 • Score 80/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 78,
+      "prob_evidencia": "[CASP 5.1 • Score 78/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q33",
@@ -17932,8 +17975,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 43,
-      "prob_evidencia": "[CASP 2.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 44,
+      "prob_evidencia": "[CASP 2.2 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q35",
@@ -18072,8 +18115,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CASP 5.1 • Score 90/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[CASP 5.1 • Score 86/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q37",
@@ -18274,8 +18317,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de mediana, coeficiente de variação, amostragem sem reposição, teorema de Bayes e amostragem sistemática, julgue os itens a seguir.",
       "enunciado": "Na amostragem aleatória simples sem reposição extraída de população finita pequena, a variância da média amostral independe do fator de correção populacional.",
       "gabarito": "ERRADO",
@@ -18349,8 +18392,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[ESTAT 4.1 • Score 75/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #019/160 (ESTAT 09/10) • Sub 4.1 • Score 95/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 19
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q40",
@@ -18450,8 +18494,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de mediana, coeficiente de variação, amostragem sem reposição, teorema de Bayes e amostragem sistemática, julgue os itens a seguir.",
       "enunciado": "Na amostragem sistemática aplicada sobre cadastro previamente ordenado segundo ciclo periódico idêntico ao intervalo de salto escolhido, preserva-se garantidamente a representatividade imparcial da população.",
       "gabarito": "ERRADO",
@@ -18542,8 +18586,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[ESTAT 4.1 • Score 75/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #020/160 (ESTAT 10/10) • Sub 4.1 • Score 95/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 20
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q42",
@@ -18709,8 +18754,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz da Constituição Federal, do Código Tributário Nacional e da Lei nº 8.137/1990, julgue os itens seguintes.",
       "enunciado": "A fixação da base de cálculo do IPVA e do IPTU submete-se cumulativamente tanto à anterioridade anual quanto à espera mínima noventenal.",
       "gabarito": "ERRADO",
@@ -18793,8 +18838,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DTRIB 1.2 • Score 98/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #001/160 (DTRIB 01/10) • Sub 1.2 • Score 99/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 1
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q45",
@@ -18956,8 +19002,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DADM 4.1 • Score 98/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 93,
+      "prob_evidencia": "[DADM 4.1 • Score 93/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q47",
@@ -19044,8 +19090,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DADM 4.1 • Score 98/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 93,
+      "prob_evidencia": "[DADM 4.1 • Score 93/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q48",
@@ -19059,8 +19105,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com referência à Lei nº 14.133/2021, à fiscalização por níveis de serviço, ao controle de constitucionalidade e processo legislativo na Constituição Federal e às provisões na Contabilidade Geral, julgue os itens subsequentes.",
       "enunciado": "Nos termos constitucionais, a aprovação ou o cancelamento de súmula vinculante pelo Supremo Tribunal Federal exige voto favorável da maioria simples dos ministros.",
       "gabarito": "ERRADO",
@@ -19131,8 +19177,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DCON 4.1 • Score 98/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #049/160 (DCON 04/05) • Sub 4.1 • Score 99/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 49
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q49",
@@ -19146,8 +19193,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v7",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com referência à Lei nº 14.133/2021, à fiscalização por níveis de serviço, ao controle de constitucionalidade e processo legislativo na Constituição Federal e às provisões na Contabilidade Geral, julgue os itens subsequentes.",
       "enunciado": "No processo legislativo estadual simétrico à Constituição Federal, projetos de lei sobre regime jurídico dos servidores do Poder Executivo são de iniciativa reservada exclusivamente ao Governador.",
       "gabarito": "CERTO",
@@ -19210,8 +19257,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[DCON 3.1 • Score 76/100] Processo Legislativo, CPI e Tribunais de Contas (arts. 70–75): 9/12 Fiscos + TCU 26 e TCE-RN 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #048/160 (DCON 03/05) • Sub 3.1 • Score 95/100] Processo Legislativo, CPI e Tribunais de Contas (arts. 70–75): 9/12 Fiscos + TCU 26 e TCE-RN 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 48
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q50",
@@ -19313,8 +19361,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[CTBG 3.1 • Score 81/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 80,
+      "prob_evidencia": "[CTBG 3.1 • Score 80/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q01",
@@ -19367,8 +19415,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Cashback Desconto (luz, água, esgoto, gás) tem piso de 20% no IBS; Estados/Municípios podem majorar por lei se avisarem até 30/06."
       },
-      "prob_score": 31,
-      "prob_evidencia": "[RETRI 11.1 • Score 31/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 32,
+      "prob_evidencia": "[RETRI 11.1 • Score 32/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q02",
@@ -19420,8 +19468,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 O corte exato do nanoempreendedor é receita anual inferior a 50% do teto do MEI.",
         "takeaway": "Nanoempreendedor (Art. 25, I Res. CGIBS 6/2026): pessoa física com receita bruta anual < 50% do teto do MEI não é contribuinte."
       },
-      "prob_score": 38,
-      "prob_evidencia": "[RETRI 7.2 • Score 38/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 39,
+      "prob_evidencia": "[RETRI 7.2 • Score 39/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q03",
@@ -19475,8 +19523,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 No Fórum de Harmonização Jurídica das Procuradorias (4 PGFN + 4 E/M), decisões exigem UNANIMIDADE — não há voto de minerva federal."
       },
-      "prob_score": 35,
-      "prob_evidencia": "[RETRI 13.1 • Score 35/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 34,
+      "prob_evidencia": "[RETRI 13.1 • Score 34/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q04",
@@ -19530,8 +19578,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 Locação residencial de curta temporada (≤ 90 dias, tipo Airbnb) segue regime de hotelaria (redução de 40%), não os 70% comuns."
       },
-      "prob_score": 35,
-      "prob_evidencia": "[RETRI 12.2 • Score 35/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 37,
+      "prob_evidencia": "[RETRI 12.2 • Score 37/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q05",
@@ -19769,8 +19817,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Como algoritmos baseados em cálculo de distância geométrica — a exemplo do **k-NN** e do **K-Means** — sofrem forte distorção quando uma variável fiscal está expressa em milhões de reais e outra em contagens unitárias, recomenda-se aplicar escalonamento prévio (*Min-Max* ou padronização *Z-Score*), devendo os parâmetros de transformação (como mínimo, máximo, média e desvio-padrão) ser estimados exclusivamente sobre o conjunto de treinamento para evitar vazamento de dados (*data leakage*).",
       "gabarito": "CERTO",
@@ -19808,8 +19856,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "k-NN e K-Means exigem padronização/normalização; para evitar Data Leakage, dê fit() apenas no treino e transform() no teste."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[CD 6.2 • Score 78/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #073/160 (CD 13/20) • Sub 6.2 • Score 96/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 73
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q09",
@@ -20033,8 +20082,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Em aprendizado de máquina supervisionado aplicado à malha fiscal, um modelo excessivamente complexo que memoriza ruídos peculiares da amostra de treinamento e perde capacidade de generalização sobre novos contribuintes apresenta **alto viés (*bias*) e baixa variância**, fenômeno denominado sobreajuste (*overfitting*).",
       "gabarito": "ERRADO",
@@ -20097,8 +20146,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Overfitting (memoriza ruído do treino) combina BAIXO viés e ALTA variância; já Underfitting tem alto viés e baixa variância."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[CD 8.6 • Score 72/100] SEFAZ-RN 26 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #077/160 (CD 17/20) • Sub 8.6 • Score 95/100] SEFAZ-RN 26 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 77
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q13",
@@ -20509,8 +20559,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "CF art. 167 §2º: créditos especiais e extraordinários só podem ser reabertos no ano seguinte se autorizados nos últimos 4 meses (set–dez)."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[FINP 4.2 • Score 92/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 93,
+      "prob_evidencia": "[FINP 4.2 • Score 93/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q20",
@@ -20745,8 +20795,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 48,
-      "prob_evidencia": "[LTE 3.1 • Score 48/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Fronteira Densa N8"
+      "prob_score": 47,
+      "prob_evidencia": "[LTE 3.1 • Score 47/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Fronteira Densa N8"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q24",
@@ -20798,8 +20848,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 O mês da 1ª aquisição entra inteiro na proporção (ex: comprado em outubro = 3/12, e não 2/12).",
         "takeaway": "IPVA/AL veículo novo (Lei 6.555/04): FG na 1ª compra a consumidor final, com cálculo proporcional aos meses restantes incluindo o mês do FG."
       },
-      "prob_score": 61,
-      "prob_evidencia": "[LTE 2.1 • Score 61/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Núcleo Competitivo N3"
+      "prob_score": 60,
+      "prob_evidencia": "[LTE 2.1 • Score 60/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q25",
@@ -20852,8 +20902,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Como o Self-Attention processa tokens em paralelo (sem recorrência das RNNs), o Transformer EXIGE Positional Encoding para saber a ordem."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[IA 6.1 • Score 98/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 93,
+      "prob_evidencia": "[IA 6.1 • Score 93/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q26",
@@ -20906,8 +20956,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "RAG recupera documentos externos atualizados e os injeta no contexto antes da geração, reduzindo alucinações sem retreinar o LLM."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[IA 6.2 • Score 73/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Caput Central N2"
+      "prob_score": 72,
+      "prob_evidencia": "[IA 6.2 • Score 72/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q27",
@@ -20961,8 +21011,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "🪤 JWS (RS256) garante autenticidade e integridade, mas Base64URL é mera codificação legível — sigilo do payload exige JWE."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[DEV 10.3 • Score 98/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 93,
+      "prob_evidencia": "[DEV 10.3 • Score 93/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q28",
@@ -21016,8 +21066,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Zero Trust abole confiança implícita por estar na rede interna, impondo verificação contínua, menor privilégio e microssegmentação."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[INFRA 5.2 • Score 60/100] SD-WAN vs MPLS & Microssegmentação: ANATEL 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 59,
+      "prob_evidencia": "[INFRA 5.2 • Score 59/100] SD-WAN vs MPLS & Microssegmentação: ANATEL 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q29",
@@ -21031,8 +21081,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Segundo a jurisprudência consolidada do STF em repercussão geral (Tema 225) e a LC nº 105/2001, as autoridades e os agentes fiscais tributários dos Estados podem requisitar diretamente às instituições financeiras dados e registros bancários de contribuintes sem prévia autorização judicial, desde que haja processo administrativo instaurado ou procedimento fiscal em curso e que tais exames sejam considerados indispensáveis pela autoridade administrativa competente, preservado o sigilo fiscal sobre as informações transferidas.",
       "gabarito": "CERTO",
@@ -21103,8 +21153,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 67,
-      "prob_evidencia": "[DTRIB 3.3 • Score 67/100] Garantias/Privilégios (arts. 185/185-A CTN): 9/12 Fiscos • Cruzeiro Clássico N4"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #008/160 (DTRIB 08/10) • Sub 3.3 • Score 96/100] Garantias/Privilégios (arts. 185/185-A CTN): 9/12 Fiscos • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 8
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q30",
@@ -21333,8 +21384,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[CASP 4.1 • Score 79/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[CASP 4.1 • Score 77/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q33",
@@ -21441,8 +21492,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Não compare desvios-padrão absolutos (250 vs. 1.000) quando as médias são diferentes; use sempre o CV adimensional.",
         "takeaway": "Coeficiente de Variação (CV = DP/Média) mede dispersão relativa: Lote B (20%) é relativamente mais homogêneo que Lote A (25%)."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[ESTAT 1.1 • Score 86/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 85,
+      "prob_evidencia": "[ESTAT 1.1 • Score 85/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q35",
@@ -21522,8 +21573,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 3.2 • Score 80/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[ECON 3.2 • Score 79/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q36",
@@ -21685,8 +21736,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[MATFIN 3.1 • Score 85/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
+      "prob_score": 84,
+      "prob_evidencia": "[MATFIN 3.1 • Score 84/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q38",
@@ -21700,8 +21751,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Consoante as Normas Brasileiras de Contabilidade (`NBC TG 27` e `NBC TG 25`), a depreciação de um ativo imobilizado inicia-se quando ele está **disponível para uso** no local e nas condições operacionais pretendidas pela administração (ainda que ocioso), incidindo sobre o valor depreciável correspondente ao custo deduzido do valor residual; já uma obrigação presente cuja saída futura de recursos seja estimada apenas como **possível** (e não provável) configura **passivo contingente**, que não deve ser reconhecido contabilmente no passivo do balanço patrimonial, mas divulgado em notas explicativas.",
       "gabarito": "CERTO",
@@ -21808,8 +21859,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[CTBG 3.1 • Score 88/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[CTBG 3.1 • Score 80/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q39",
@@ -21823,8 +21874,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Nos termos da Constituição Federal de 1988, a aprovação, a revisão ou o cancelamento de **súmula vinculante** pelo Supremo Tribunal Federal exige decisão tomada pela **maioria absoluta** de seus membros, após reiteradas decisões sobre matéria constitucional.",
       "gabarito": "ERRADO",
@@ -21895,8 +21946,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[DCON 4.1 • Score 98/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #050/160 (DCON 05/05) • Sub 4.1 • Score 99/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 50
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q40",
@@ -21951,8 +22003,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 No SRP da Lei 14.133/21 e Dec. 11.462/23, órgãos federais (União) são PROIBIDOS de pegar carona em atas estaduais, distritais ou municipais."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[DADM 4.1 • Score 98/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 93,
+      "prob_evidencia": "[DADM 4.1 • Score 93/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q01",
@@ -22119,8 +22171,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na LDO (art. 4º LRF), a avaliação de passivos contingentes e providências integra o Anexo de RISCOS FISCAIS — jamais o Anexo de Metas Fiscais."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[FINP 8.1 • Score 98/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 92,
+      "prob_evidencia": "[FINP 8.1 • Score 92/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q04",
@@ -22178,8 +22230,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Art. 10 da LRF: a execução orçamentária e financeira identificará obrigatoriamente os beneficiários de sentenças judiciais p/ controle da ordem cronológica."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[FINP 8.1 • Score 98/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[FINP 8.1 • Score 92/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q05",
@@ -22237,8 +22289,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Combinar política fiscal contracionista com monetária expansionista reduz o déficit público e reduz os juros, estimulando o investimento privado."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[FINP 2.1 • Score 71/100] SEFAZ-RJ 25, AL-21 C/E + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 72,
+      "prob_evidencia": "[FINP 2.1 • Score 72/100] SEFAZ-RJ 25, AL-21 C/E + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q06",
@@ -22305,8 +22357,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Classificam-se como **restos a pagar processados** as despesas orçamentárias regularmente empenhadas e já liquidadas até o encerramento do exercício financeiro, restando pendente apenas o respectivo pagamento.",
       "gabarito": "CERTO",
@@ -22345,8 +22397,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Restos a Pagar Processados (RPP) = despesas empenhadas e JÁ liquidadas até 31/12, faltando só pagar; Não Processados = ainda pendentes de liquidação."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[FINP 7.2 • Score 88/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 81,
+      "prob_evidencia": "[FINP 7.2 • Score 81/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q08",
@@ -22601,8 +22653,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Art. 38 LRF: nos anos normais, ARO só após 10/jan com quitação até 10/dez; no ÚLTIMO ANO DE MANDATO do Chefe do Executivo é terminantemente PROIBIDA!"
       },
-      "prob_score": 98,
-      "prob_evidencia": "[FINP 8.1 • Score 98/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 92,
+      "prob_evidencia": "[FINP 8.1 • Score 92/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q12",
@@ -22660,8 +22712,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A Conta Única do Tesouro Nacional é mantida no BACEN e operacionalizada por agente financeiro oficial via SIAFI, concretizando a unidade de tesouraria."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q13",
@@ -22730,8 +22782,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "No mercado de opções, o titular (comprador) de uma opção de venda (**put**) paga um prêmio para adquirir o **direito** — e não a obrigação — de vender o ativo-objeto pelo preço de exercício, cabendo ao lançador a obrigação de comprá-lo caso a opção seja exercida.",
       "gabarito": "CERTO",
@@ -22775,8 +22827,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Em uma Put, o Titular paga prêmio e detém o DIREITO (nunca obrigação) de vender o ativo pelo strike; o Lançador assume a obrigação de comprar."
       },
-      "prob_score": 62,
-      "prob_evidencia": "[FINP 12.2 • Score 62/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 68,
+      "prob_evidencia": "[FINP 12.2 • Score 68/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q15",
@@ -22998,8 +23050,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No IBS e na CBS (LC 214/25), isenção/imunidade anulam créditos anteriores (regra geral), ao passo que alíquota zero preserva integralmente o direito ao crédito."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[RETRI 8.1 • Score 89/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[RETRI 8.1 • Score 87/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q18",
@@ -23087,8 +23139,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 12.2 • Score 86/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 12.2 • Score 85/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q19",
@@ -23260,8 +23312,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "O produtor rural, pessoa física ou jurídica, que auferir receita bruta anual inferior a R\\$ `3.600.000,00` não é considerado contribuinte obrigatório do IBS e da CBS, podendo optar por inscrever-se como contribuinte do regime regular.",
       "gabarito": "CERTO",
@@ -23364,8 +23416,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 7.2 • Score 87/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #102/160 (RETRI 07/15) • Sub 7.2 • Score 97/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 102
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q22",
@@ -23477,8 +23530,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Comitê de Harmonização das Administrações Tributárias (4 RFB + 4 CGIBS) decide por MAIORIA ABSOLUTA; apenas o Fórum Jurídico das Procuradorias exige unanimidade."
       },
-      "prob_score": 34,
-      "prob_evidencia": "[RETRI 13.1 • Score 34/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 36,
+      "prob_evidencia": "[RETRI 13.1 • Score 36/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q24",
@@ -23492,8 +23545,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Segundo a LC nº 227/2026, o contencioso administrativo relativo ao **IBS** desenvolve-se em ambiente eletrônico próprio sob gestão do **Comitê Gestor do IBS (`CGIBS`)**, de forma autônoma em relação ao CARF federal nas instâncias ordinárias.",
       "gabarito": "CERTO",
@@ -23537,8 +23590,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na LC 227/26, o PAT eletrônico do IBS é gerido pelo CGIBS de forma autônoma ao CARF nas instâncias ordinárias, convergindo apenas na Câmara de Uniformização."
       },
-      "prob_score": 62,
-      "prob_evidencia": "[RETRI 14.1 • Score 62/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N5"
+      "prob_score": 68,
+      "prob_evidencia": "[RETRI 14.1 • Score 68/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q25",
@@ -23596,8 +23649,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No split payment (Art. 32 Res. CGIBS 6/2026), o saldo excedente segregado é devolvido AUTOMATICAMENTE ao contribuinte em até 3 DIAS ÚTEIS após a apuração."
       },
-      "prob_score": 39,
-      "prob_evidencia": "[RETRI 17.1 • Score 39/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
+      "prob_score": 38,
+      "prob_evidencia": "[RETRI 17.1 • Score 38/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q26",
@@ -23868,8 +23921,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 40,
-      "prob_evidencia": "[AUD 1.1 • Score 40/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 1.1 • Score 41/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q30",
@@ -23950,8 +24003,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[AUD 2.2 • Score 74/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
+      "prob_score": 73,
+      "prob_evidencia": "[AUD 2.2 • Score 73/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q31",
@@ -24061,8 +24114,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A inutilização da NF-e aplica-se EXCLUSIVAMENTE a números não utilizados por quebra de sequência — jamais para anular NF-e já autorizada (cStat = 100)."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q33",
@@ -24147,8 +24200,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[AUD 3.1 • Score 77/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 3.1 • Score 75/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q34",
@@ -24206,8 +24259,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No MOC MDF-e v3.0b, o evento de encerramento pelo emitente ao fim da entrega é OBRIGATÓRIO (não há baixa automática em 48h; aberto > 30d trava novas emissões)."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N5"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q35",
@@ -24266,8 +24319,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "CT-e modelo 57 acoberta transporte de cargas; CT-e OS modelo 67 (MOC v4.0) documenta fretamento de pessoas, transporte de valores e excesso de bagagem."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[AUD 4.1 • Score 54/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
+      "prob_score": 55,
+      "prob_evidencia": "[AUD 4.1 • Score 55/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q36",
@@ -24325,8 +24378,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Saldo credor na conta Caixa gera presunção legal RELATIVA (juris tantum) de omissão de receitas, invertendo o ônus da prova contra o contribuinte."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[AUD 8.1 • Score 82/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 79,
+      "prob_evidencia": "[AUD 8.1 • Score 79/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q37",
@@ -24340,8 +24393,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "A manutenção, no passivo circulante do balanço patrimonial, de obrigações com fornecedores já comprovadamente pagas em períodos anteriores denomina-se tecnicamente **ativo oculto** e não autoriza presunção fiscal de omissão de receitas.",
       "gabarito": "ERRADO",
@@ -24406,8 +24459,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[AUD 8.1 • Score 98/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #093/160 (AUD 13/15) • Sub 8.1 • Score 99/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 93
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q38",
@@ -24465,8 +24519,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No MOC NF-e v7.0, a tag cBenef identifica o benefício fiscal estadual e deve ser estritamente coerente com o CST do item — senão a SEFAZ rejeita a nota."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[AUD 6.1 • Score 68/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N5"
+      "prob_score": 69,
+      "prob_evidencia": "[AUD 6.1 • Score 69/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q39",
@@ -24580,8 +24634,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ciência da Operação (210210) NÃO é conclusiva (só habilita baixar o XML). Conclusivos são apenas: Confirmação (210200), Desconhecimento (210220) e Não Realizada (210240)."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 2.2 • Score 81/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 2.2 • Score 80/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q41",
@@ -24595,8 +24649,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Em uma consulta SQL iniciada por `FROM Contribuinte C LEFT JOIN Nota N ON C.id = N.id_contrib`, todos os contribuintes sem notas permanecerão garantidamente no resultado final ainda que, na sequência imediata da cláusula `FROM`, seja encadeado `INNER JOIN Pagamento P ON N.id = P.id_nota`.",
       "gabarito": "ERRADO",
@@ -24659,8 +24713,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 98,
-      "prob_evidencia": "[CD 5.1 • Score 98/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #071/160 (CD 11/20) • Sub 5.1 • Score 99/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 71
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q42",
@@ -25060,8 +25115,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No mapeamento do MER para o modelo relacional físico, relacionamentos muitos-para-muitos (N:N) sempre geram uma 3ª tabela associativa com as FKs."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[CD 3.2 • Score 72/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 71,
+      "prob_evidencia": "[CD 3.2 • Score 71/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q48",
@@ -25075,8 +25130,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "No esquema estrela (*Star Schema*) de um *Data Warehouse*, as tabelas de dimensão devem permanecer obrigatoriamente normalizadas na Terceira Forma Normal (`3FN`), sendo vedada qualquer desnormalização por prejudicar consultas `OLAP`.",
       "gabarito": "ERRADO",
@@ -25120,8 +25175,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No Star Schema (Estrela), as dimensões são propositalmente DESNORMALIZADAS para reduzir JOINs e acelerar consultas OLAP (Snowflake é que normaliza)."
       },
-      "prob_score": 98,
-      "prob_evidencia": "[CD 4.2 • Score 98/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #067/160 (CD 07/20) • Sub 4.2 • Score 99/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 67
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q49",
@@ -25191,8 +25247,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "BAIXA",
-      "probabilidade_badge": "🧊 BAIXA",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "",
       "enunciado": "Na arquitetura de três níveis **ANSI/SPARC**, a propriedade de alterar estruturas físicas de armazenamento e índices em disco sem exigir modificação no esquema conceitual denomina-se **independência lógica de dados**.",
       "gabarito": "ERRADO",
@@ -25235,8 +25291,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "ANSI/SPARC: alterar armazenamento/índices sem afetar o esquema conceitual = Independência FÍSICA (e não lógica, que isola conceitual ↔ externo)."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[CD 3.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 46,
+      "prob_evidencia": "[CD 3.1 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q01",
@@ -25291,8 +25347,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A Constituição (art. 155, §2º, X, d) e a Lei AL 5.900/96 garantem IMUNIDADE de ICMS à radiodifusão sonora e de sons/imagens de recepção livre e gratuita."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q02",
@@ -25468,8 +25524,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 22,
-      "prob_evidencia": "[LTE 3.1 • Score 22/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 23,
+      "prob_evidencia": "[LTE 3.1 • Score 23/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q04",
@@ -25636,8 +25692,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "API REST sobre HTTP tradicional é requisição-resposta stateless iniciada pelo cliente; canal bidirecional persistente com push espontâneo é WebSocket."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 5.1 • Score 71/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 70,
+      "prob_evidencia": "[DEV 5.1 • Score 70/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q07",
@@ -25695,8 +25751,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No TDD (Red → Green → Refactor), os testes automatizados são escritos ANTES do código de produção — nunca após a estabilização do código."
       },
-      "prob_score": 37,
-      "prob_evidencia": "[DEV 6.1 • Score 37/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 36,
+      "prob_evidencia": "[DEV 6.1 • Score 36/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q08",
@@ -25755,8 +25811,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Sprint Planning (Scrum), a Sprint Goal é colaborativa, e cabe exclusivamente aos Developers decidir COMO converter itens do backlog em Incremento de valor."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[DEV 2.1 • Score 70/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 69,
+      "prob_evidencia": "[DEV 2.1 • Score 69/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q09",
@@ -25811,8 +25867,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo Teorema CAP, diante de uma partição de rede (P), o sistema distribuído precisa escolher entre Consistência imediata (CP) ou Disponibilidade (AP)."
       },
-      "prob_score": 49,
-      "prob_evidencia": "[DEV 6.1 • Score 49/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 50,
+      "prob_evidencia": "[DEV 6.1 • Score 50/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q10",
@@ -25826,8 +25882,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "",
       "enunciado": "Em uma rede neural *Perceptron Multicamadas* (**MLP**), o elemento matemático responsável por introduzir **não linearidade** à saída das camadas — permitindo modelar relações não lineares complexas — é a **função de ativação**.",
       "gabarito": "CERTO",
@@ -25882,8 +25938,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em uma MLP, pesos sinápticos fazem apenas combinação linear; o elemento que introduz NÃO LINEARIDADE permitindo modelar padrões complexos é a função de ativação."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[IA 2.1 • Score 71/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2"
+      "prob_score": 65,
+      "prob_evidencia": "[IA 2.1 • Score 65/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q11",
@@ -26010,8 +26066,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
-      "prob_evidencia": "[IA 4.1 • Score 65/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[IA 4.1 • Score 64/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q12",
@@ -26065,8 +26121,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Vacina FUNPRESP 2026: na arquitetura Transformer, a atenção processa todos os tokens de entrada EM PARALELO durante o treinamento (ao contrário das RNNs sequenciais)."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[IA 6.1 • Score 97/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 92,
+      "prob_evidencia": "[IA 6.1 • Score 92/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q13",
@@ -26180,8 +26236,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No ITIL v4, Gerenciamento de INCIDENTES restaura o serviço o mais rápido possível; Gerenciamento de PROBLEMAS investiga a causa-raiz e gerencia erros conhecidos."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[INFRA 3.1 • Score 64/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q15",
@@ -26195,8 +26251,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Na perícia forense computacional, a apuração idêntica do resumo criptográfico (*hash*) antes e após o espelhamento *bitstream* comprova a **integridade** da evidência na cadeia de custódia; já em ambientes de contêineres, o **Podman** diferencia-se da arquitetura tradicional do Docker por operar sem *daemon* central (*daemonless*) e suportar execução nativa sem privilégios de *root* (*rootless*).",
       "gabarito": "CERTO",
@@ -26240,8 +26296,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Hash idêntico antes/após espelhamento bitstream comprova INTEGRIDADE na cadeia de custódia; Podman opera compatível com Docker, mas daemonless e rootless."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[INFRA 1.2 • Score 97/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #153/160 (INFRA 03/10) • Sub 1.2 • Score 99/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 153
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q16",
@@ -26352,8 +26409,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na concorrência perfeita no curto prazo, a curva de oferta da firma é o ramo ascendente do Custo Marginal (CMg) acima do mínimo do Custo Variável Médio (CVMe)."
       },
-      "prob_score": 43,
-      "prob_evidencia": "[ECON 2.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 44,
+      "prob_evidencia": "[ECON 2.2 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q18",
@@ -26367,8 +26424,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "",
       "enunciado": "Na teoria da tributação ótima sobre o consumo, a **Regra de Ramsey** demonstra que, para minimizar o peso morto (perda de eficiência alocativa) entre bens de demandas independentes, as alíquotas tributárias devem ser **inversamente proporcionais** às respectivas elasticidades-preço da demanda.",
       "gabarito": "CERTO",
@@ -26437,8 +26494,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[ECON 2.1 • Score 83/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[ECON 2.1 • Score 86/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q19",
@@ -26561,8 +26618,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dizer que a soma das remunerações dos fatores já dá diretamente o PIB a preços de mercado.",
         "takeaway": "A soma das remunerações dos fatores (salários, juros, aluguéis, lucros) resulta no produto a CUSTO DE FATORES; somando T_ind − Subsídios obtém-se a preços de mercado."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[ECON 3.1 • Score 66/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 67,
+      "prob_evidencia": "[ECON 3.1 • Score 67/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q21",
@@ -26576,8 +26633,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Na situação macroeconômica denominada **armadilha da liquidez**, a demanda por moeda torna-se infinitamente sensível à taxa de juros e o trecho correspondente da curva **`LM`** apresenta-se **horizontal**, anulando a eficácia da política monetária convencional.",
       "gabarito": "CERTO",
@@ -26666,8 +26723,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[ECON 3.2 • Score 92/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #039/160 (ECON 09/10) • Sub 3.2 • Score 99/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 39
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q22",
@@ -26719,8 +26777,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Esquecer de fazer (1 − PMgC) no denominador ou usar k = PMgC.",
         "takeaway": "Em economia fechada sem governo, k = 1/(1 − PMgC). Para PMgC = 0,80, k = 5; logo +R$ 10 milhões no investimento autônomo elevam a renda em +R$ 50 milhões."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[ECON 3.2 • Score 83/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[ECON 3.2 • Score 82/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q23",
@@ -26778,8 +26836,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O imposto lump sum (valor fixo independente do comportamento) não altera preços relativos nem produz efeito-substituição, gerando ZERO peso morto."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[ECON 2.3 • Score 66/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 67,
+      "prob_evidencia": "[ECON 2.3 • Score 67/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q24",
@@ -26917,8 +26975,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Vacina VALEC 2026: item falou em 'diferença' entre Price e juros do SAC!",
         "takeaway": "No Sistema de Amortização Misto (SAM), cada prestação é exatamente a MÉDIA ARITMÉTICA entre a prestação do SAC e a da Tabela Price: (P_SAC + P_Price)/2."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[MATFIN 3.1 • Score 73/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
+      "prob_score": 72,
+      "prob_evidencia": "[MATFIN 3.1 • Score 72/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q26",
@@ -26976,8 +27034,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "NBC TSP 23: erro material de período anterior corrige-se por reapresentação retrospectiva nos saldos iniciais do PL, excluindo-o do resultado do período da descoberta."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[CASP 5.2 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 47,
+      "prob_evidencia": "[CASP 5.2 • Score 47/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q27",
@@ -26991,8 +27049,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "BAIXA",
-      "probabilidade_badge": "🧊 BAIXA",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "",
       "enunciado": "Na elaboração das demonstrações contábeis consolidadas dos entes federativos segundo o `MCASP`, as empresas **estatais dependentes** devem ser excluídas do perímetro de consolidação por possuírem personalidade jurídica própria.",
       "gabarito": "ERRADO",
@@ -27017,8 +27075,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Vacina TCE-RN 2026: Estatais dependentes SÃO incluídas, mesmo tendo PJ própria!",
         "takeaway": "No MCASP, as empresas estatais DEPENDENTES integram o Orçamento Fiscal/Seguridade e DEVEM ser incluídas na consolidação, apesar da personalidade jurídica própria."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[CASP 5.2 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 46,
+      "prob_evidencia": "[CASP 5.2 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q28",
@@ -27108,8 +27166,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 43,
-      "prob_evidencia": "[CASP 5.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 42,
+      "prob_evidencia": "[CASP 5.2 • Score 42/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q29",
@@ -27167,8 +27225,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Sob a competência patrimonial do MCASP, o lançamento tributário reconhece Ativo a Receber e VPA (Classe 4) antes mesmo do ingresso financeiro em caixa."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[CASP 1.1 • Score 77/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 76,
+      "prob_evidencia": "[CASP 1.1 • Score 76/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q30",
@@ -27223,8 +27281,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Equivalente de caixa (MCASP): alta liquidez, risco insignificante de variação e vencimento em até 3 MESES contados da data de aquisição/contratação."
       },
-      "prob_score": 90,
-      "prob_evidencia": "[CASP 5.1 • Score 90/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[CASP 5.1 • Score 87/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q31",
@@ -27276,8 +27334,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Usar despesa paga em vez de despesa empenhada na apuração do Balanço Orçamentário.",
         "takeaway": "O Balanço Orçamentário confronta receitas (categoria/origem) e despesas (categoria/GND), apurando o resultado como Receita Realizada menos Despesa Empenhada."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[CASP 5.1 • Score 77/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 75,
+      "prob_evidencia": "[CASP 5.1 • Score 75/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q32",
@@ -27578,8 +27636,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Para obter a **média aritmética amostral** ($\\bar{x}$) de uma amostra de tamanho $n$, deve-se dividir o somatório das observações por **$n - 1$**, aplicando-se a correção de Bessel.",
       "gabarito": "ERRADO",
@@ -27657,8 +27715,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[ESTAT 1.1 • Score 86/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 76,
+      "prob_evidencia": "[ESTAT 1.1 • Score 76/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q36",
@@ -27731,8 +27789,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Se dois eventos $A$ e $B$ (com $P(B) > 0$) forem estatisticamente **independentes**, então a probabilidade condicional $P(A \\mid B)$ será igual a $P(A)$, e a probabilidade condicional de o evento complementar $A^c$ ocorrer dado que $B$ ocorreu será igual a $1 - P(A)$.",
       "gabarito": "CERTO",
@@ -27827,8 +27885,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[ESTAT 3.2 • Score 97/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #017/160 (ESTAT 07/10) • Sub 3.2 • Score 99/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 17
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q38",
@@ -27975,8 +28034,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Nos termos do Código Tributário Nacional (`CTN`), o fato gerador da **obrigação tributária principal** é a situação definida em **decreto ou instrução normativa** da legislação tributária como necessária e suficiente à sua ocorrência.",
       "gabarito": "ERRADO",
@@ -28041,8 +28100,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[DTRIB 2.2 • Score 97/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #004/160 (DTRIB 04/10) • Sub 2.2 • Score 99/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 4
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q41",
@@ -28097,8 +28157,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Nos termos do art. 195, §6º da CF, a majoração da CSLL e das contribuições da seguridade social obedece APENAS à noventena (90 dias), sem anterioridade anual."
       },
-      "prob_score": 67,
-      "prob_evidencia": "[DTRIB 1.2 • Score 67/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 66,
+      "prob_evidencia": "[DTRIB 1.2 • Score 66/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q42",
@@ -28242,8 +28302,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Vacina SEPLAG-AL 2026: item classificou deduções da receita bruta como despesas operacionais.",
         "takeaway": "Na DRE, devoluções/vendas canceladas, abatimentos incondicionais e tributos sobre vendas são deduções redutoras da Receita Bruta — NÃO despesas operacionais stricto sensu."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[CTBG 3.2 • Score 81/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 80,
+      "prob_evidencia": "[CTBG 3.2 • Score 80/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q44",
@@ -28466,8 +28526,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "",
       "enunciado": "Conforme a Lei nº 14.133/2021, a **concorrência** é a modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia, podendo adotar, entre outros critérios de julgamento, o de **melhor técnica ou conteúdo artístico**.",
       "gabarito": "CERTO",
@@ -28511,8 +28571,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei 14.133/21, a Concorrência destina-se a bens/serviços especiais e obras/serviços comuns e especiais de engenharia, admitindo melhor técnica ou conteúdo artístico."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 92,
+      "prob_evidencia": "[DADM 4.1 • Score 92/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q48",
@@ -28687,8 +28747,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O art. 5º, XLI da CF ('a lei punirá qualquer discriminação...') depende de lei posterior para produzir plenitude de efeitos — é norma de eficácia LIMITADA (não contida)."
       },
-      "prob_score": 64,
-      "prob_evidencia": "[DCON 1.1 • Score 64/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 63,
+      "prob_evidencia": "[DCON 1.1 • Score 63/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q50",
@@ -28787,8 +28847,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na pirâmide DIKW, a INFORMAÇÃO resulta do processamento, organização e contextualização de dados brutos gerando significado útil ao usuário."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[CD 9.2 • Score 69/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Basal N1"
+      "prob_score": 68,
+      "prob_evidencia": "[CD 9.2 • Score 68/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q02",
@@ -28847,8 +28907,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Dados abertos governamentais exigem formato NÃO proprietário, legibilidade por máquina, licença aberta e acesso livre sem discriminação ou cadastro restritivo."
       },
-      "prob_score": 20,
-      "prob_evidencia": "[CD 1.2 • Score 20/100] Baixa incidência em Fiscos >300k; aparição pontual em TCs C/E • Caput Central N2"
+      "prob_score": 21,
+      "prob_evidencia": "[CD 1.2 • Score 21/100] Baixa incidência em Fiscos >300k; aparição pontual em TCs C/E • Caput Central N2"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q03",
@@ -29014,8 +29074,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[CD 5.1 • Score 97/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q05",
@@ -29069,8 +29129,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "UNION ALL concatena os resultados de duas consultas compatíveis preservando todas as linhas duplicadas, sem custo extra de deduplicação (diferente de UNION)."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[CD 5.1 • Score 89/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 85,
+      "prob_evidencia": "[CD 5.1 • Score 85/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q06",
@@ -29129,8 +29189,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Em SQL Window Functions: RANK() salta posições após empates (1,1,3); DENSE_RANK() mantém mesma posição nos empates e NÃO salta a sequência (1,1,2)."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[CD 5.1 • Score 97/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 92,
+      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q07",
@@ -29319,8 +29379,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a pré-processamento de dados, métricas de avaliação, regras de associação e mineração de dados, julgue os próximos itens.",
       "enunciado": "Em problemas de classificação binária de risco fiscal, a métrica de revocação mede a proporção de predições positivas do modelo que correspondem a casos efetivamente positivos.",
       "gabarito": "ERRADO",
@@ -29351,8 +29411,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Precision = VP/(VP+FP) mede acerto entre predições positivas; Recall (Revocação) = VP/(VP+FN) mede cobertura sobre os casos realmente positivos."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[CD 9.2 • Score 97/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #079/160 (CD 19/20) • Sub 9.2 • Score 99/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 79
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q11",
@@ -29481,8 +29542,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 80,
-      "prob_evidencia": "[CD 9.2 • Score 80/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 79,
+      "prob_evidencia": "[CD 9.2 • Score 79/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q13",
@@ -29581,8 +29642,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Condição falsa 'antes da saída física' NÃO autoriza CC-e para alíquota!",
         "takeaway": "A CC-e JAMAIS pode alterar variáveis que determinam o valor do imposto (alíquota, BC, preço, quantidade), dados cadastrais que mudem partes ou data — mesmo antes da saída!"
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q15",
@@ -29700,8 +29761,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A autorização do evento prévio EPEC no Ambiente Nacional NÃO dispensa o emitente de transmitir posteriormente o arquivo XML completo da NF-e à SEFAZ de origem."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q17",
@@ -29715,8 +29776,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação ao Guia Prático da EFD ICMS/IPI (versão 3.2.2), ao CT-e (versão 4.0), ao MDF-e (versão 3.0b), às tabelas fiscais e à identificação de omissão de receitas, julgue os itens subsequentes.",
       "enunciado": "Na estrutura da EFD ICMS/IPI, o Bloco G destina-se à escrituração do controle da produção e do estoque industrial, ao passo que o Bloco K controla os créditos de ICMS do ativo permanente.",
       "gabarito": "ERRADO",
@@ -29786,8 +29847,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[AUD 3.2 • Score 78/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #088/160 (AUD 08/15) • Sub 3.2 • Score 96/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 88
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q18",
@@ -29927,8 +29989,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No MOC CT-e v4.0, apenas o TOMADOR do serviço pode registrar o evento eletrônico 'Prestação de Serviço em Desacordo' para contestar CT-e divergente."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[AUD 4.1 • Score 54/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
+      "prob_score": 55,
+      "prob_evidencia": "[AUD 4.1 • Score 55/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q20",
@@ -30043,8 +30105,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação ao Guia Prático da EFD ICMS/IPI (versão 3.2.2), ao CT-e (versão 4.0), ao MDF-e (versão 3.0b), às tabelas fiscais e à identificação de omissão de receitas, julgue os itens subsequentes.",
       "enunciado": "Em levantamento quantitativo de estoques de mercadoria específica em empresa comercial, a constatação de estoque físico final inferior ao saldo resultante da soma do estoque inicial com as entradas documentadas, deduzidas as saídas com nota fiscal, caracteriza presunção fiscal de saídas desacobertadas.",
       "gabarito": "CERTO",
@@ -30081,8 +30143,9 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Inverter os sinais: físico menor = saída desacobertada; físico maior = entrada desacobertada.",
         "takeaway": "No levantamento quantitativo de estoques: EF físico < (EI + Entradas NF − Saídas NF) caracteriza presunção de SAÍDAS desacobertadas de nota fiscal."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[AUD 8.2 • Score 72/100] 9/12 Fiscos (Estoques/CMV/Glosa em RN-26, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #095/160 (AUD 15/15) • Sub 8.2 • Score 95/100] 9/12 Fiscos (Estoques/CMV/Glosa em RN-26, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 95
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q23",
@@ -30122,8 +30185,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 VEDADA compensação cruzada entre crédito de CBS e débito de IBS!",
         "takeaway": "Na não cumulatividade do IVA Dual brasileiro, IBS e CBS possuem apurações independentes: é terminantemente VEDADA a compensação cruzada entre créditos de um e débitos do outro."
       },
-      "prob_score": 22,
-      "prob_evidencia": "[RETRI 4.1 • Score 22/100] Regulamento Infralegal Res. CGIBS nº 6 e nº 13/2026 (Camada 3) • Camada 3 Infralegal Res. CGIBS (N2)"
+      "prob_score": 21,
+      "prob_evidencia": "[RETRI 4.1 • Score 21/100] Regulamento Infralegal Res. CGIBS nº 6 e nº 13/2026 (Camada 3) • Camada 3 Infralegal Res. CGIBS (N2)"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q24",
@@ -30228,8 +30291,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Nas compras da Adm. Direta, Autarquias e Fundações, aplica-se redutor de alíquota e 100% da arrecadação de IBS/CBS pertence ao ente contratante (não inclui EP/SEM)."
       },
-      "prob_score": 21,
-      "prob_evidencia": "[RETRI 4.1 • Score 21/100] Regulamento Infralegal Res. CGIBS nº 6 e nº 13/2026 (Camada 3) • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 22,
+      "prob_evidencia": "[RETRI 4.1 • Score 22/100] Regulamento Infralegal Res. CGIBS nº 6 e nº 13/2026 (Camada 3) • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q26",
@@ -30472,8 +30535,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Não se qualifica como plataforma digital responsável pelo IBS/CBS quem executa APENAS processamento de pagamento ou mera veiculação de anúncio sem intermediar pagamento/entrega."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[RETRI 2.1 • Score 97/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 92,
+      "prob_evidencia": "[RETRI 2.1 • Score 92/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q29",
@@ -30639,8 +30702,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[RETRI 12.1 • Score 75/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 74,
+      "prob_evidencia": "[RETRI 12.1 • Score 74/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q31",
@@ -30873,8 +30936,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Art. 167, §3º CF: a abertura de crédito extraordinário SOMENTE é admitida para despesas imprevisíveis e urgentes (como guerra, comoção interna ou calamidade pública)."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[FINP 4.1 • Score 72/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 71,
+      "prob_evidencia": "[FINP 4.1 • Score 71/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q35",
@@ -30933,8 +30996,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No SIAFI, o documento que registra descentralização de créditos (provisão/destaque) é a NC (Nota de Movimentação de Crédito); a GRU serve para arrecadação de receitas."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q36",
@@ -31046,8 +31109,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Contratos a Termo são customizados (sem padronização obrigatória); Contratos Futuros operam em bolsa com cláusulas padronizadas e ajuste diário obrigatório."
       },
-      "prob_score": 61,
-      "prob_evidencia": "[FINP 12.2 • Score 61/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 62,
+      "prob_evidencia": "[FINP 12.2 • Score 62/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q38",
@@ -31567,8 +31630,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 35,
-      "prob_evidencia": "[IA 1.1 • Score 35/100] Hierarquia introdutória IA/ML/DL: cobrança basal menos frequente • Basal N1"
+      "prob_score": 34,
+      "prob_evidencia": "[IA 1.1 • Score 34/100] Hierarquia introdutória IA/ML/DL: cobrança basal menos frequente • Basal N1"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q46",
@@ -31622,8 +31685,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Dropout desativa aleatoriamente uma fração de neurônios DURANTE O TREINAMENTO para combater overfitting; na inferência todos os neurônios permanecem ativos."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[IA 2.1 • Score 74/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 73,
+      "prob_evidencia": "[IA 2.1 • Score 73/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q47",
@@ -31677,8 +31740,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Bag-of-Words ponderado por TF-IDF mede importância estatística dos termos (frequência × raridade no corpus), mas NÃO preserva a ordem sintática das palavras na frase."
       },
-      "prob_score": 64,
-      "prob_evidencia": "[IA 4.1 • Score 64/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 63,
+      "prob_evidencia": "[IA 4.1 • Score 63/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q48",
@@ -31807,8 +31870,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Nos LLMs, T ≈ 0 torna a geração quase determinística (escolhe o token mais provável); ELEVAR a temperatura achata a distribuição e aumenta a aleatoriedade."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[IA 6.1 • Score 80/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[IA 6.1 • Score 78/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q50",
@@ -31822,8 +31885,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação aos fundamentos de inteligência artificial, redes neurais profundas, processamento de linguagem natural, visão computacional e modelos generativos, julgue os itens a seguir.",
       "enunciado": "Na arquitetura de geração aumentada por recuperação (*RAG*), cada consulta efetuada à base vetorial de normas tributárias recalcula e atualiza diretamente os pesos internos do modelo de linguagem pré-treinado.",
       "gabarito": "ERRADO",
@@ -31862,8 +31925,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Na arquitetura RAG, cada consulta recupera documentos da base vetorial em tempo de inferência e injeta no contexto do prompt SEM recalcular nem alterar os pesos do LLM."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[IA 6.2 • Score 97/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #140/160 (IA 10/10) • Sub 6.2 • Score 99/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 140
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q01",
@@ -32064,8 +32128,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Entity mantém identidade contínua mesmo mudando atributos; Value Object não tem ID e é imutável."
       },
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 4.2 • Score 85/100] DDD (Bounded Context/Aggregate/VO): TCU 26, BACEN 24, CNJ 24 e SERPRO C/E • Cruzeiro Clássico N4"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 4.2 • Score 84/100] DDD (Bounded Context/Aggregate/VO): TCU 26, BACEN 24, CNJ 24 e SERPRO C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q04",
@@ -32290,8 +32354,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[DEV 10.3 • Score 97/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 92,
+      "prob_evidencia": "[DEV 10.3 • Score 92/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q07",
@@ -32410,8 +32474,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Um Pod no Kubernetes pode abrigar múltiplos contêineres acoplados (sidecars) dividindo mesmo IP e volumes."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[INFRA 1.2 • Score 97/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[INFRA 1.2 • Score 92/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q09",
@@ -32470,8 +32534,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "SAST = código-fonte sem execução (caixa-branca); DAST = sistema rodando sob ataques simulados (caixa-preta)."
       },
-      "prob_score": 63,
-      "prob_evidencia": "[INFRA 2.1 • Score 63/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 64,
+      "prob_evidencia": "[INFRA 2.1 • Score 64/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q10",
@@ -32485,8 +32549,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca do gerenciamento de serviços segundo a ITIL v4, da computação forense e dos mecanismos de proteção de aplicações web, julgue os próximos itens.",
       "enunciado": "Segundo a prática de habilitação de mudança da ITIL v4, uma mudança padrão caracteriza-se por baixo risco, procedimento bem documentado e pré-autorização estabelecida, dispensando nova avaliação individual da autoridade de mudança a cada execução rotineira.",
       "gabarito": "CERTO",
@@ -32526,8 +32590,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "ITIL v4: Mudança Padrão é de baixo risco, documentada e pré-autorizada, dispensando avaliação individual."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[INFRA 3.1 • Score 66/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 73,
+      "prob_evidencia": "[INFRA 3.1 • Score 73/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q11",
@@ -32585,8 +32649,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ordem de volatilidade (RFC 3227): coleta-se sempre do mais volátil (RAM) antes do menos volátil (disco/SSD)."
       },
-      "prob_score": 58,
-      "prob_evidencia": "[INFRA 4.1 • Score 58/100] Forense Digital / RFC 3227 Ordem de Volatilidade: PF 25 e PC-DF 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 59,
+      "prob_evidencia": "[INFRA 4.1 • Score 59/100] Forense Digital / RFC 3227 Ordem de Volatilidade: PF 25 e PC-DF 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q12",
@@ -32750,8 +32814,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súmula Vinculante 57/STF estende a imunidade de livros a e-books e leitores digitais dedicados (e-readers)."
       },
-      "prob_score": 67,
-      "prob_evidencia": "[DTRIB 1.2 • Score 67/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 66,
+      "prob_evidencia": "[DTRIB 1.2 • Score 66/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q15",
@@ -32852,8 +32916,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súmula 430/STJ: o simples inadimplemento de tributo, sem infração à lei ou excesso de poder, não responsabiliza o sócio."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q17",
@@ -32867,8 +32931,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca da responsabilidade tributária de terceiros, do prazo prescricional na Lei Complementar nº 118/2005 e dos crimes contra a ordem tributária previstos na Lei nº 8.137/1990, julgue os itens subsequentes.",
       "enunciado": "De acordo com a Lei Complementar nº 118/2005, nos tributos sujeitos a lançamento por homologação, o prazo de cinco anos para pleitear a restituição de pagamento indevido conta-se apenas a partir da homologação expressa ou tácita da apuração, e não da data do pagamento antecipado.",
       "gabarito": "ERRADO",
@@ -32906,8 +32970,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "LC 118/2005 sepultou os '5+5': nos tributos por homologação, os 5 anos para restituição contam do pagamento antecipado."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[DTRIB 3.2 • Score 97/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #007/160 (DTRIB 07/10) • Sub 3.2 • Score 99/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 7
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q18",
@@ -33019,8 +33084,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[DTRIB 4.1 • Score 42/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 41,
+      "prob_evidencia": "[DTRIB 4.1 • Score 41/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q19",
@@ -33087,8 +33152,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Com relação à análise exploratória de dados e às propriedades das medidas de posição e de dispersão, julgue os itens a seguir.",
       "enunciado": "Se uma constante real positiva for somada indistintamente a cada uma das observações de um conjunto de notas fiscais auditadas, tanto a média aritmética quanto o desvio-padrão do conjunto ficarão acrescidos do exato valor dessa constante.",
       "gabarito": "ERRADO",
@@ -33125,8 +33190,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Somar constante desloca a média, mas NÃO altera a dispersão (DP/Var)!",
         "takeaway": "Somar constante c muda a média (+c), mas mantém Variância e Desvio-Padrão idênticos; só multiplicação ×k escala o DP."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[ESTAT 1.1 • Score 75/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 66,
+      "prob_evidencia": "[ESTAT 1.1 • Score 66/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q21",
@@ -33140,8 +33205,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com relação à análise exploratória de dados e às propriedades das medidas de posição e de dispersão, julgue os itens a seguir.",
       "enunciado": "Considere uma amostra aleatória simples composta por cinco autos de infração cuja soma dos quadrados dos desvios em relação à média amostral seja igual a 36. Nessa situação, a estimativa não viesada da variância amostral é igual a 9.",
       "gabarito": "CERTO",
@@ -33178,8 +33243,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dividir por n = 5 daria 7,2 (estimador populacional/viesado!)",
         "takeaway": "Variância amostral não viesada divide sempre por (n - 1): s² = 36 / (5 - 1) = 9."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[ESTAT 1.1 • Score 86/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 79,
+      "prob_evidencia": "[ESTAT 1.1 • Score 79/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q22",
@@ -33219,8 +33284,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 P(A∩B) = 0 ≠ P(A)·P(B) > 0 -> SEMPRE Dependentes!",
         "takeaway": "Com P(A)>0 e P(B)>0, se A e B são mutuamente exclusivos (P(A∩B)=0), a ocorrência de um zera o outro: são dependentes."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 3.2 • Score 88/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 86,
+      "prob_evidencia": "[ESTAT 3.2 • Score 86/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q23",
@@ -33485,8 +33550,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 41,
-      "prob_evidencia": "[CASP 2.2 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N3"
+      "prob_score": 40,
+      "prob_evidencia": "[CASP 2.2 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q27",
@@ -33545,8 +33610,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No PCASP, classes 7 e 8 registram controles devedores e credores (atos potenciais, dívida ativa, riscos), distintas de 5 e 6."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[CASP 4.1 • Score 76/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 74,
+      "prob_evidencia": "[CASP 4.1 • Score 74/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q28",
@@ -33560,8 +33625,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Balanço Financeiro e do Sistema de Custos no Setor Público (NBC TSP 34), julgue os itens subsequentes.",
       "enunciado": "Na elaboração do Balanço Financeiro, os restos a pagar inscritos no exercício são evidenciados entre os ingressos extraorçamentários para compensar a inclusão, nos dispêndios orçamentários, das despesas empenhadas e ainda não pagas no período.",
       "gabarito": "CERTO",
@@ -33598,8 +33663,9 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 RP inscrito compensa a despesa empenhada não paga; RP pago sai como dispêndio extra!",
         "takeaway": "No Balanço Financeiro, Restos a Pagar inscritos entram nos ingressos extraorçamentários para equilibrar a despesa empenhada."
       },
-      "prob_score": 97,
-      "prob_evidencia": "[CASP 5.1 • Score 97/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #029/160 (CASP 09/10) • Sub 5.1 • Score 99/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 29
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q29",
@@ -33673,8 +33739,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca do Balanço Financeiro e do Sistema de Custos no Setor Público (NBC TSP 34), julgue os itens subsequentes.",
       "enunciado": "Conforme a NBC TSP 34, a apuração de custos dos serviços públicos deve basear-se exclusivamente nas despesas orçamentárias efetivamente pagas pelo regime de caixa, vedado o cômputo de variações patrimoniais diminutivas como depreciação e consumo de almoxarifado.",
       "gabarito": "ERRADO",
@@ -33717,8 +33783,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "NBC TSP 34: Sistema de custos usa regime de competência (VPDs como depreciação e almoxarifado), nunca caixa exclusivo."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[CASP 3.1 • Score 72/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #024/160 (CASP 04/10) • Sub 3.1 • Score 95/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 24
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q31",
@@ -33981,8 +34048,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Recursos comuns (peixes em livre acesso) são NÃO excludentes e RIVAIS, gerando a tragédia dos comuns."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[ECON 2.3 • Score 66/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 67,
+      "prob_evidencia": "[ECON 2.3 • Score 67/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q34",
@@ -33996,8 +34063,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca das identidades das contas nacionais, das propensões marginais keynesianas e da política fiscal no modelo IS-LM, julgue os próximos itens.",
       "enunciado": "Em uma economia na qual a renda líquida enviada ao exterior seja estritamente positiva, o Produto Interno Bruto será maior que o Produto Nacional Bruto pelo exato montante dessa renda líquida remetida a fatores residentes no resto do mundo.",
       "gabarito": "CERTO",
@@ -34118,8 +34185,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[ECON 3.1 • Score 78/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #036/160 (ECON 06/10) • Sub 3.1 • Score 96/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 36
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q35",
@@ -34246,8 +34314,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 97,
-      "prob_evidencia": "[ECON 3.2 • Score 97/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 92,
+      "prob_evidencia": "[ECON 3.2 • Score 92/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q37",
@@ -34299,8 +34367,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Para i > 0 e n > 0, N > A, logo Dc é SEMPRE MAIOR que Dr!",
         "takeaway": "Com mesma taxa e prazo positivos, o desconto comercial simples ('por fora') é sempre maior que o racional ('por dentro')."
       },
-      "prob_score": 61,
-      "prob_evidencia": "[MATFIN 2.1 • Score 61/100] Desconto Racional vs Comercial: 8/12 Fiscos • Núcleo Competitivo N3"
+      "prob_score": 60,
+      "prob_evidencia": "[MATFIN 2.1 • Score 60/100] Desconto Racional vs Comercial: 8/12 Fiscos • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q38",
@@ -34314,8 +34382,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Com relação a operações de desconto simples, taxas aparente e real de juros e planos de amortização de empréstimos, julgue os itens subsequentes.",
       "enunciado": "Se uma aplicação financeira proporcionou rendimento nominal aparente de 21% em um período no qual a taxa de inflação foi de 10%, então a taxa real exata de juros auferida no período foi igual a 11%.",
       "gabarito": "ERRADO",
@@ -34352,8 +34420,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Subtrair direto (21% - 10% = 11%) é a pegadinha nº 1 do Cebraspe!",
         "takeaway": "Taxa real usa divisão de fatores (Equação de Fisher): 1,21 / 1,10 = 1,10 -> 10% real, nunca 21% - 10% = 11%."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[MATFIN 1.1 • Score 70/100] Equivalência de Taxas e Convenção Linear/Exponencial: 9/12 Fiscos • Cruzeiro Clássico N4"
+      "prob_score": 64,
+      "prob_evidencia": "[MATFIN 1.1 • Score 64/100] Equivalência de Taxas e Convenção Linear/Exponencial: 9/12 Fiscos • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q39",
@@ -34367,8 +34435,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com relação a operações de desconto simples, taxas aparente e real de juros e planos de amortização de empréstimos, julgue os itens subsequentes.",
       "enunciado": "No sistema francês de amortização, conhecido como Tabela Price, as prestações periódicas permanecem constantes ao longo do financiamento, sendo compostas por parcelas de juros decrescentes e cotas de amortização crescentes.",
       "gabarito": "CERTO",
@@ -34469,8 +34537,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[MATFIN 3.1 • Score 85/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
+      "prob_score": 74,
+      "prob_evidencia": "[MATFIN 3.1 • Score 74/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q40",
@@ -34484,8 +34552,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "Acerca do Sistema de Registro de Preços (Decreto nº 11.462/2023), da fiscalização contratual por níveis de serviço, da extinção dos atos administrativos e dos crimes contra a administração pública, julgue os itens a seguir.",
       "enunciado": "Segundo o Decreto nº 11.462/2023, as aquisições ou contratações adicionais por órgãos ou entidades não participantes da ata de registro de preços não podem exceder, individualmente por aderente, a cinquenta por cento dos quantitativos dos itens registrados para o órgão gerenciador e os órgãos participantes, respeitado na totalidade o limite do dobro de cada item.",
       "gabarito": "CERTO",
@@ -34522,8 +34590,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Não troque 50% (individual) por 200% (teto global das adesões)",
         "takeaway": "Decreto 11.462/2023 (art. 32): adesão carona limita-se a 50% por órgão não participante e 200% (dobro) no total global."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 92,
+      "prob_evidencia": "[DADM 4.1 • Score 92/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q41",
@@ -34642,8 +34710,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Revogação decorre de mérito (ato válido), gera efeitos ex nunc e cabe só à Administração; ilegalidade + ex tunc é Anulação."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[DADM 1.1 • Score 56/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Basal N1"
+      "prob_score": 55,
+      "prob_evidencia": "[DADM 1.1 • Score 55/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Basal N1"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q43",
@@ -34753,8 +34821,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Art. 125, § 2º CF: Estados instituem representação de inconstitucionalidade de lei estadual ou municipal, vedada legitimação única."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DCON 4.1 • Score 83/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 81,
+      "prob_evidencia": "[DCON 4.1 • Score 81/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q45",
@@ -34863,8 +34931,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súmula 734/STF + Art. 988, § 5º, I CPC: não cabe reclamação constitucional após o trânsito em julgado da decisão reclamada."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[DCON 4.1 • Score 82/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[DCON 4.1 • Score 81/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q47",
@@ -34998,8 +35066,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Faltam bens e direitos para liquidar todas as obrigações exigíveis",
         "takeaway": "Quando as obrigações exigíveis superam o total do ativo (PE > A), ocorre situação líquida negativa (passivo a descoberto)."
       },
-      "prob_score": 47,
-      "prob_evidencia": "[CTBG 1.1 • Score 47/100] Equação Patrimonial e Fatos Contábeis basais: cobrança introdutória • Basal N1"
+      "prob_score": 46,
+      "prob_evidencia": "[CTBG 1.1 • Score 46/100] Equação Patrimonial e Fatos Contábeis basais: cobrança introdutória • Basal N1"
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q49",
@@ -35289,8 +35357,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[CD 5.1 • Score 97/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 92,
+      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q03",
@@ -35304,8 +35372,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de lógica trivalente, funções de tratamento de valores ausentes, indexação e expressões de tabela comuns em bancos de dados relacionais e linguagem SQL, julgue os itens a seguir.",
       "enunciado": "Em sistemas gerenciadores de bancos de dados relacionais, índices estruturados em árvore B-Tree aceleram consultas por igualdade e por faixas ordenadas de valores em colunas seletivas, mas impõem custo adicional às operações de inserção e atualização.",
       "gabarito": "CERTO",
@@ -35373,8 +35441,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[CD 3.2 • Score 77/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #064/160 (CD 04/20) • Sub 3.2 • Score 96/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 64
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q04",
@@ -35459,8 +35528,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[CD 5.1 • Score 97/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 92,
+      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q05",
@@ -35537,8 +35606,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[CD 4.2 • Score 91/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[CD 4.2 • Score 86/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q06",
@@ -35636,8 +35705,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CD 4.2 • Score 90/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 4.2 • Score 88/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q07",
@@ -35726,8 +35795,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[CD 4.2 • Score 91/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[CD 4.2 • Score 86/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q08",
@@ -35901,8 +35970,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a técnicas de pré-processamento, métricas de classificação, detecção de anomalias e funções de busca em planilhas eletrônicas, julgue os próximos itens.",
       "enunciado": "Para evitar vazamento de dados na validação de modelos supervisionados, recomenda-se ajustar os parâmetros de normalização sobre a totalidade da base disponível antes de dividi-la em conjuntos de treino e de teste.",
       "gabarito": "ERRADO",
@@ -35969,8 +36038,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[CD 6.2 • Score 87/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #072/160 (CD 12/20) • Sub 6.2 • Score 97/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 72
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q11",
@@ -35984,8 +36054,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a técnicas de pré-processamento, métricas de classificação, detecção de anomalias e funções de busca em planilhas eletrônicas, julgue os próximos itens.",
       "enunciado": "Na avaliação de classificadores de fraude fiscal, a métrica F1 corresponde à média harmônica entre precisão e revocação, resultando em valor reduzido sempre que qualquer uma dessas duas componentes aproxima-se de zero.",
       "gabarito": "CERTO",
@@ -36046,8 +36116,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[CD 8.1 • Score 92/100] SEFAZ-RN 26, SE-25, AC-24 + TCU 26, TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #074/160 (CD 14/20) • Sub 8.1 • Score 99/100] SEFAZ-RN 26, SE-25, AC-24 + TCU 26, TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 74
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q12",
@@ -36219,8 +36290,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 25,
-      "prob_evidencia": "[CD 5.3 • Score 25/100] Periférico em Auditor Fiscal (apenas cobrança residual de planilhas) • Cruzeiro Clássico N5"
+      "prob_score": 26,
+      "prob_evidencia": "[CD 5.3 • Score 26/100] Periférico em Auditor Fiscal (apenas cobrança residual de planilhas) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q14",
@@ -36304,8 +36375,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 33,
-      "prob_evidencia": "[RETRI 11.1 • Score 33/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 34,
+      "prob_evidencia": "[RETRI 11.1 • Score 34/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q15",
@@ -36548,8 +36619,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[RETRI 10.1 • Score 57/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N3"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 10.1 • Score 56/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q18",
@@ -36710,8 +36781,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 46,
-      "prob_evidencia": "[RETRI 8.1 • Score 46/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N4)"
+      "prob_score": 47,
+      "prob_evidencia": "[RETRI 8.1 • Score 47/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N4)"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q20",
@@ -36877,8 +36948,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 26,
-      "prob_evidencia": "[RETRI 8.1 • Score 26/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Ajuste Davi (POUCO_COBRADO)"
+      "prob_score": 27,
+      "prob_evidencia": "[RETRI 8.1 • Score 27/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Ajuste Davi (POUCO_COBRADO)"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q22",
@@ -37044,8 +37115,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 27,
-      "prob_evidencia": "[RETRI 19.1 • Score 27/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 28,
+      "prob_evidencia": "[RETRI 19.1 • Score 28/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q24",
@@ -37124,8 +37195,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
-      "prob_evidencia": "[RETRI 12.2 • Score 39/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
+      "prob_score": 38,
+      "prob_evidencia": "[RETRI 12.2 • Score 38/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q25",
@@ -37203,8 +37274,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
-      "prob_evidencia": "[RETRI 12.2 • Score 39/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
+      "prob_score": 38,
+      "prob_evidencia": "[RETRI 12.2 • Score 38/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q26",
@@ -37451,8 +37522,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[AUD 3.1 • Score 77/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 3.1 • Score 75/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q29",
@@ -37621,8 +37692,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q31",
@@ -37696,8 +37767,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q32",
@@ -37789,8 +37860,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca da apropriação de créditos no CIAP, do CT-e (versão 4.0), do MDF-e (versão 3.0b), da tabela CST e das presunções fiscais de omissão de receitas, julgue os itens subsequentes.",
       "enunciado": "Na escrituração do Bloco G da EFD ICMS/IPI, a parcela mensal de um quarenta e oito avos do crédito do ativo permanente é ponderada pela relação entre o valor das saídas e prestações tributadas ou de exportação e o total das saídas e prestações do período.",
       "gabarito": "CERTO",
@@ -37855,8 +37926,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 3.2 • Score 80/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #087/160 (AUD 07/15) • Sub 3.2 • Score 96/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 87
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q34",
@@ -37948,8 +38020,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "BAIXA",
-      "probabilidade_badge": "🧊 BAIXA",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Acerca da apropriação de créditos no CIAP, do CT-e (versão 4.0), do MDF-e (versão 3.0b), da tabela CST e das presunções fiscais de omissão de receitas, julgue os itens subsequentes.",
       "enunciado": "Caso ocorra substituição ou acréscimo de motorista durante o percurso de carga acobertado por MDF-e autorizado e ainda não encerrado, o emitente deve registrar eletronicamente o evento de Inclusão de Condutor vinculado ao manifesto.",
       "gabarito": "CERTO",
@@ -38017,8 +38089,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 45,
-      "prob_evidencia": "[AUD 5.1 • Score 45/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N5"
+      "prob_score": 46,
+      "prob_evidencia": "[AUD 5.1 • Score 46/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q36",
@@ -38171,8 +38243,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[AUD 8.1 • Score 89/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[AUD 8.1 • Score 87/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q38",
@@ -38419,8 +38491,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[FINP 4.2 • Score 89/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 87,
+      "prob_evidencia": "[FINP 4.2 • Score 87/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q41",
@@ -38503,8 +38575,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[FINP 8.1 • Score 97/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 92,
+      "prob_evidencia": "[FINP 8.1 • Score 92/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q42",
@@ -38518,8 +38590,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca da execução da despesa pública, dos créditos adicionais, da Lei de Responsabilidade Fiscal, do SIAFI, da avaliação de projetos e do mercado de derivativos, julgue os itens a seguir.",
       "enunciado": "Podem ser pagas à conta de despesas de exercícios anteriores as obrigações de exercícios encerrados cujo orçamento próprio consignava saldo suficiente, mas que não se tenham processado na época oportuna, bem como os restos a pagar com prescrição interrompida.",
       "gabarito": "CERTO",
@@ -38599,8 +38671,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[FINP 7.2 • Score 97/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 99,
+      "prob_evidencia": "[PROVA 20/12 • Item #118/160 (FINP 08/10) • Sub 7.2 • Score 99/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 118
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q43",
@@ -38683,8 +38756,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 59,
-      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 60,
+      "prob_evidencia": "[FINP 8.3 • Score 60/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q44",
@@ -38778,8 +38851,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 46,
-      "prob_evidencia": "[FINP 9.1 • Score 46/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Cruzeiro Clássico N5"
+      "prob_score": 47,
+      "prob_evidencia": "[FINP 9.1 • Score 47/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q45",
@@ -38946,8 +39019,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Caput Central N2"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Caput Central N2"
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q47",
@@ -39262,8 +39335,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 53,
-      "prob_evidencia": "[LTE 5.1 • Score 53/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Cruzeiro Clássico N6"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 5.1 • Score 54/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q01",
@@ -39355,8 +39428,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[LTE 1.2 • Score 78/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N3"
+      "prob_score": 76,
+      "prob_evidencia": "[LTE 1.2 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q02",
@@ -39601,8 +39674,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[LTE 4.1 • Score 77/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
+      "prob_score": 76,
+      "prob_evidencia": "[LTE 4.1 • Score 76/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q05",
@@ -39773,8 +39846,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[IA 3.1 • Score 75/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Caput Central N2"
+      "prob_score": 73,
+      "prob_evidencia": "[IA 3.1 • Score 73/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q07",
@@ -39866,8 +39939,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
-      "prob_evidencia": "[IA 4.1 • Score 65/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[IA 4.1 • Score 64/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q08",
@@ -39943,8 +40016,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 62,
-      "prob_evidencia": "[IA 5.1 • Score 62/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 63,
+      "prob_evidencia": "[IA 5.1 • Score 63/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q09",
@@ -40027,8 +40100,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[IA 6.1 • Score 78/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Caput Central N2"
+      "prob_score": 77,
+      "prob_evidencia": "[IA 6.1 • Score 77/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q10",
@@ -40110,8 +40183,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[IA 6.2 • Score 97/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[IA 6.2 • Score 92/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q11",
@@ -40194,8 +40267,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 45,
-      "prob_evidencia": "[DEV 1.1 • Score 45/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 44,
+      "prob_evidencia": "[DEV 1.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q12",
@@ -40361,8 +40434,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[DEV 4.3 • Score 86/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 4.3 • Score 84/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q14",
@@ -40445,8 +40518,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
-      "prob_evidencia": "[DEV 7.1 • Score 39/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 40,
+      "prob_evidencia": "[DEV 7.1 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q15",
@@ -40528,8 +40601,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[DEV 9.1 • Score 97/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 92,
+      "prob_evidencia": "[DEV 9.1 • Score 92/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q16",
@@ -40543,8 +40616,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de modelagem de processos de negócio, métodos ágeis, arquitetura de microsserviços, linguagem Java, segurança OWASP e mensageria assíncrona, julgue os itens a seguir.",
       "enunciado": "Em plataformas de mensageria assíncrona, o padrão de fila ponto a ponto entrega obrigatoriamente uma cópia integral de cada mensagem produzida a todos os serviços consumidores distintos conectados ao sistema.",
       "gabarito": "ERRADO",
@@ -40612,8 +40685,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 10.1 • Score 71/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #147/160 (DEV 07/10) • Sub 10.1 • Score 95/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 147
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q17",
@@ -40710,8 +40784,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 56,
-      "prob_evidencia": "[INFRA 1.1 • Score 56/100] IaaS/PaaS/SaaS & Responsabilidade Compartilhada: 8/12 Fiscos + MPO 24 e TCU 26 (C/E) • Basal N1"
+      "prob_score": 55,
+      "prob_evidencia": "[INFRA 1.1 • Score 55/100] IaaS/PaaS/SaaS & Responsabilidade Compartilhada: 8/12 Fiscos + MPO 24 e TCU 26 (C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q18",
@@ -40794,8 +40868,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[INFRA 1.2 • Score 97/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[INFRA 1.2 • Score 92/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q19",
@@ -40809,8 +40883,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a modelos de computação em nuvem, Kubernetes, práticas DevSecOps, redes SD-WAN, sanitização forense de mídias e arquitetura Zero Trust, julgue os itens subsequentes.",
       "enunciado": "Na cultura DevSecOps, o princípio *shift-left* antecipa verificações automatizadas de segurança para as etapas iniciais da esteira, empregando ferramentas de análise de composição de software para identificar vulnerabilidades conhecidas em dependências externas.",
       "gabarito": "CERTO",
@@ -40878,8 +40952,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
-      "prob_evidencia": "[INFRA 2.1 • Score 64/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #154/160 (INFRA 04/10) • Sub 2.1 • Score 94/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 154
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q20",
@@ -41056,8 +41131,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação a modelos de computação em nuvem, Kubernetes, práticas DevSecOps, redes SD-WAN, sanitização forense de mídias e arquitetura Zero Trust, julgue os itens subsequentes.",
       "enunciado": "Conforme os preceitos da arquitetura Zero Trust, estações de trabalho conectadas fisicamente à rede interna da repartição fiscal gozam de confiança implícita permanente, dispensando autenticação contínua no acesso a sistemas internos.",
       "gabarito": "ERRADO",
@@ -41125,8 +41200,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[INFRA 6.1 • Score 97/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #157/160 (INFRA 07/10) • Sub 6.1 • Score 98/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 157
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q23",
@@ -41224,8 +41300,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca de variáveis macroeconômicas, elasticidades, externalidades, incidência tributária, números-índices, taxa de câmbio, equivalência de taxas e séries de pagamentos, julgue os itens a seguir.",
       "enunciado": "Em microeconomia, dois bens são classificados como complementares no consumo quando a elevação no preço de um deles reduz a quantidade demandada do outro, implicando elasticidade-preço cruzada de sinal negativo.",
       "gabarito": "CERTO",
@@ -41301,8 +41377,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 2.1 • Score 90/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[ECON 2.1 • Score 82/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q25",
@@ -41316,8 +41392,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de variáveis macroeconômicas, elasticidades, externalidades, incidência tributária, números-índices, taxa de câmbio, equivalência de taxas e séries de pagamentos, julgue os itens a seguir.",
       "enunciado": "Na presença de externalidade negativa gerada por processo produtivo poluente sem regulação estatal, o mercado competitivo livre produz quantidade superior à socialmente ótima, recomendando-se a concessão de subsídio governamental por unidade produzida para internalizar o custo externo.",
       "gabarito": "ERRADO",
@@ -41387,8 +41463,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 2.3 • Score 80/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #035/160 (ECON 05/10) • Sub 2.3 • Score 96/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 35
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q26",
@@ -41402,8 +41479,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de variáveis macroeconômicas, elasticidades, externalidades, incidência tributária, números-índices, taxa de câmbio, equivalência de taxas e séries de pagamentos, julgue os itens a seguir.",
       "enunciado": "Quando o governo institui um imposto específico sobre um bem comercializado em mercado competitivo, a maior parcela do ônus econômico do tributo recai sobre o lado do mercado que apresenta menor elasticidade-preço.",
       "gabarito": "CERTO",
@@ -41473,8 +41550,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[ECON 2.1 • Score 97/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #032/160 (ECON 02/10) • Sub 2.1 • Score 98/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 32
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q27",
@@ -41488,8 +41566,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de variáveis macroeconômicas, elasticidades, externalidades, incidência tributária, números-índices, taxa de câmbio, equivalência de taxas e séries de pagamentos, julgue os itens a seguir.",
       "enunciado": "Na construção de números-índices de inflação, o índice de preços de Laspeyres mede a evolução do custo de vida ponderando os preços correntes pelas quantidades fixas consumidas na cesta da época-base.",
       "gabarito": "CERTO",
@@ -41557,8 +41635,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[ECON 3.1 • Score 78/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #037/160 (ECON 07/10) • Sub 3.1 • Score 96/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 37
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q28",
@@ -41643,8 +41722,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 3.2 • Score 80/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[ECON 3.2 • Score 79/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q29",
@@ -41745,8 +41824,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de variáveis macroeconômicas, elasticidades, externalidades, incidência tributária, números-índices, taxa de câmbio, equivalência de taxas e séries de pagamentos, julgue os itens a seguir.",
       "enunciado": "Mantidos idênticos a taxa positiva de juros compostos, o valor nominal de cada prestação e a quantidade de parcelas, o valor presente de uma renda uniforme antecipada corresponde ao valor presente da renda postecipada multiplicado pelo fator um mais a taxa periódica.",
       "gabarito": "CERTO",
@@ -41816,8 +41895,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[MATFIN 3.1 • Score 89/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #045/160 (MATFIN 05/05) • Sub 3.1 • Score 97/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 45
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q31",
@@ -41915,8 +41995,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com base no Manual de Contabilidade Aplicada ao Setor Público (MCASP 11ª edição), no PCASP, nas DCASP e nas normas NBC TSP (incluindo a NBC TSP 34 — Custos no Setor Público), julgue os itens subsequentes.",
       "enunciado": "O superávit financeiro apto a financiar a abertura de créditos adicionais suplementares e especiais é apurado no Balanço Orçamentário pela diferença entre a receita orçamentária arrecadada e a despesa empenhada no exercício.",
       "gabarito": "ERRADO",
@@ -41984,8 +42064,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[CASP 5.1 • Score 97/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #030/160 (CASP 10/10) • Sub 5.1 • Score 98/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 30
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q33",
@@ -42068,8 +42149,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[CASP 5.1 • Score 97/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[CASP 5.1 • Score 92/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q34",
@@ -42167,8 +42248,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "Com base no Manual de Contabilidade Aplicada ao Setor Público (MCASP 11ª edição), no PCASP, nas DCASP e nas normas NBC TSP (incluindo a NBC TSP 34 — Custos no Setor Público), julgue os itens subsequentes.",
       "enunciado": "Na terminologia do Sistema de Custos no Setor Público consolidada na NBC TSP 34, denomina-se objeto de custo qualquer unidade, bem, serviço, atividade ou programa governamental para o qual se pretenda mensurar e acumular separadamente os recursos consumidos.",
       "gabarito": "CERTO",
@@ -42236,8 +42317,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 69,
-      "prob_evidencia": "[CASP 3.1 • Score 69/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 63,
+      "prob_evidencia": "[CASP 3.1 • Score 63/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q36",
@@ -42251,8 +42332,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A4 v5",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com base no Manual de Contabilidade Aplicada ao Setor Público (MCASP 11ª edição), no PCASP, nas DCASP e nas normas NBC TSP (incluindo a NBC TSP 34 — Custos no Setor Público), julgue os itens subsequentes.",
       "enunciado": "Na metodologia do PCASP, o registro contábil da liquidação de despesa corrente pode realizar partida dobrada mista mediante débito em conta patrimonial da Classe 3 e crédito direto em conta orçamentária da Classe 6.",
       "gabarito": "ERRADO",
@@ -42311,8 +42392,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[CASP 4.1 • Score 88/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #026/160 (CASP 06/10) • Sub 4.1 • Score 97/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 26
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q37",
@@ -42498,8 +42580,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[ESTAT 4.1 • Score 75/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 74,
+      "prob_evidencia": "[ESTAT 4.1 • Score 74/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q39",
@@ -42611,8 +42693,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[ESTAT 1.1 • Score 87/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[ESTAT 1.1 • Score 85/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q40",
@@ -42722,8 +42804,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[ESTAT 3.2 • Score 87/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[ESTAT 3.2 • Score 85/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q41",
@@ -43065,8 +43147,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 97,
-      "prob_evidencia": "[DTRIB 2.2 • Score 97/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 92,
+      "prob_evidencia": "[DTRIB 2.2 • Score 92/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q45",
@@ -43324,8 +43406,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[DADM 4.1 • Score 96/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 92,
+      "prob_evidencia": "[DADM 4.1 • Score 92/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q48",
@@ -43487,8 +43569,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[CTBG 3.1 • Score 77/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[CTBG 3.1 • Score 76/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q50",
@@ -43756,8 +43838,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[CD 5.1 • Score 96/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 92,
+      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q03",
@@ -43839,8 +43921,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[CD 5.1 • Score 96/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 92,
+      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q04",
@@ -43923,8 +44005,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[CD 3.2 • Score 71/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Caput Central N2"
+      "prob_score": 70,
+      "prob_evidencia": "[CD 3.2 • Score 70/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q05",
@@ -44091,8 +44173,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CD 4.2 • Score 90/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 87,
+      "prob_evidencia": "[CD 4.2 • Score 87/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q07",
@@ -44106,8 +44188,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de arquitetura de *data warehouse*, modelagem dimensional, operações analíticas OLAP e pipelines de integração de dados, julgue os itens seguintes.",
       "enunciado": "Em sistemas OLAP, a operação de *slice* seleciona um único valor para determinada dimensão do cubo, produzindo uma fatia de menor dimensionalidade.",
       "gabarito": "CERTO",
@@ -44179,8 +44261,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[CD 4.2 • Score 96/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #068/160 (CD 08/20) • Sub 4.2 • Score 98/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 68
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q08",
@@ -44262,8 +44345,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 60,
-      "prob_evidencia": "[CD 2.1 • Score 60/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, MPO 24 e BACEN 24 (C/E) • Basal N1"
+      "prob_score": 59,
+      "prob_evidencia": "[CD 2.1 • Score 59/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, MPO 24 e BACEN 24 (C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q09",
@@ -44458,8 +44541,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere ao processo CRISP-DM, pré-processamento, métricas de aprendizado de máquina, regras de associação e planilhas eletrônicas, julgue os itens subsequentes.",
       "enunciado": "Em bases de detecção de fraude fiscal com severo desbalanceamento entre classes, a curva Precision-Recall avalia o desempenho na classe minoritária melhor que a ROC-AUC.",
       "gabarito": "CERTO",
@@ -44542,8 +44625,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[CD 9.2 • Score 96/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #080/160 (CD 20/20) • Sub 9.2 • Score 98/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 80
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q12",
@@ -44812,8 +44896,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[RETRI 2.1 • Score 71/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Basal N1"
+      "prob_score": 70,
+      "prob_evidencia": "[RETRI 2.1 • Score 70/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Basal N1"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q15",
@@ -44827,8 +44911,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz da Emenda Constitucional nº 132/2023, da Lei Complementar nº 214/2025 e da Resolução CGIBS nº 6/2026, julgue os itens a seguir acerca das normas gerais do IBS e da CBS.",
       "enunciado": "No regime regular, o montante da CBS destacado na nota integra a base de cálculo do IBS na operação.",
       "gabarito": "ERRADO",
@@ -44889,8 +44973,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[RETRI 7.1 • Score 74/100] Imunidades/Não Incidência/Por Fora: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #101/160 (RETRI 06/15) • Sub 7.1 • Score 95/100] Imunidades/Não Incidência/Por Fora: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Caput Central N2",
+      "prova_20_12_slot": 101
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q16",
@@ -44994,8 +45079,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "À luz da Emenda Constitucional nº 132/2023, da Lei Complementar nº 214/2025 e da Resolução CGIBS nº 6/2026, julgue os itens a seguir acerca das normas gerais do IBS e da CBS.",
       "enunciado": "Nas operações de execução continuada, como fornecimento de água tratada e energia elétrica, ocorre um único fato gerador apenas no encerramento anual do contrato.",
       "gabarito": "ERRADO",
@@ -45065,8 +45150,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[RETRI 2.1 • Score 96/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #098/160 (RETRI 03/15) • Sub 2.1 • Score 98/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 98
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q18",
@@ -45200,8 +45286,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[RETRI 10.1 • Score 57/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N3"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 10.1 • Score 56/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q20",
@@ -45380,8 +45466,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[RETRI 17.1 • Score 42/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 43,
+      "prob_evidencia": "[RETRI 17.1 • Score 43/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q22",
@@ -45434,8 +45520,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No RIBS, créditos de cashback na modalidade devolução não movimentados em 24 meses expiram e retornam ao CGIBS."
       },
-      "prob_score": 14,
-      "prob_evidencia": "[RETRI 11.1 • Score 14/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N10)"
+      "prob_score": 15,
+      "prob_evidencia": "[RETRI 11.1 • Score 15/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N10)"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q23",
@@ -45672,8 +45758,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[RETRI 16.1 • Score 73/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 72,
+      "prob_evidencia": "[RETRI 16.1 • Score 72/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q26",
@@ -45762,8 +45848,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[RETRI 14.1 • Score 57/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 58,
+      "prob_evidencia": "[RETRI 14.1 • Score 58/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q27",
@@ -45921,8 +46007,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[AUD 3.1 • Score 77/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 3.1 • Score 75/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q29",
@@ -46005,8 +46091,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[AUD 2.2 • Score 89/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[AUD 2.2 • Score 87/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q30",
@@ -46089,8 +46175,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q31",
@@ -46174,8 +46260,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q32",
@@ -46259,8 +46345,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 92,
+      "prob_evidencia": "[AUD 3.1 • Score 92/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q33",
@@ -46456,8 +46542,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No transporte interestadual de carga própria em veículo do remetente com NF-e, o próprio contribuinte emitente deve emitir o MDF-e."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q36",
@@ -46617,8 +46703,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 8.1 • Score 78/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q38",
@@ -46694,8 +46780,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 7.1 • Score 76/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N7"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 7.1 • Score 75/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q39",
@@ -46936,8 +47022,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[FINP 8.1 • Score 96/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[FINP 8.1 • Score 91/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q42",
@@ -47014,8 +47100,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[FINP 8.1 • Score 96/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[FINP 8.1 • Score 91/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q43",
@@ -47029,8 +47115,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca dos princípios e normas de orçamento público, Lei nº 4.320/1964, Lei de Responsabilidade Fiscal, SIAFI e mercado financeiro brasileiro, julgue os itens a seguir.",
       "enunciado": "Nos termos da Lei nº 4.320/1964, o superávit financeiro apurado em balanço patrimonial do exercício anterior constitui fonte legal para abertura de créditos suplementares e especiais.",
       "gabarito": "CERTO",
@@ -47111,8 +47197,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[FINP 4.2 • Score 91/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[FINP 4.2 • Score 82/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q44",
@@ -47186,8 +47272,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca dos princípios e normas de orçamento público, Lei nº 4.320/1964, Lei de Responsabilidade Fiscal, SIAFI e mercado financeiro brasileiro, julgue os itens a seguir.",
       "enunciado": "No mercado de derivativos de opções, o titular de uma opção de compra assume perante o lançador a obrigação irretratável de adquirir o ativo-objeto no vencimento.",
       "gabarito": "ERRADO",
@@ -47231,8 +47317,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Em opções de compra (call), o titular detém o DIREITO (não obrigação) de comprar; a obrigação caso exercida recai sobre o lançador."
       },
-      "prob_score": 62,
-      "prob_evidencia": "[FINP 12.2 • Score 62/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 68,
+      "prob_evidencia": "[FINP 12.2 • Score 68/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q46",
@@ -47309,8 +47395,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[LTE 1.1 • Score 78/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q47",
@@ -47504,8 +47590,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No PAT/AL (Lei 6.771/06), o julgamento em 1ª instância é singular/monocrático; câmaras colegiadas paritárias atuam na 2ª instância (CTE)."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[LTE 4.1 • Score 70/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q50",
@@ -47570,8 +47656,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com fundamento nas Leis Estaduais de Alagoas nº 5.900/1996, nº 6.555/2004, nº 6.771/2006 e nº 8.085/2018, julgue os itens a seguir.",
       "enunciado": "Para cumprimento das obrigações acessórias do ICMS em Alagoas, considera-se autônomo cada estabelecimento do mesmo titular.",
       "gabarito": "CERTO",
@@ -47639,8 +47725,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[LTE 1.1 • Score 90/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[LTE 1.1 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q02",
@@ -48060,8 +48146,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 5.1 • Score 85/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 5.1 • Score 84/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q08",
@@ -48140,8 +48226,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de modelagem BPMN 2.0, metodologias ágeis, APIs REST, Domain-Driven Design, codificação segura OWASP e gerenciamento de identidades com OAuth 2.0, julgue os itens seguintes.",
       "enunciado": "Na classificação OWASP Top 10, a falha Server-Side Request Forgery consiste na execução local de *script* malicioso no navegador da vítima sem requisição do servidor.",
       "gabarito": "ERRADO",
@@ -48209,8 +48295,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[DEV 9.1 • Score 96/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #146/160 (DEV 06/10) • Sub 9.1 • Score 98/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 146
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q10",
@@ -48224,8 +48311,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de modelagem BPMN 2.0, metodologias ágeis, APIs REST, Domain-Driven Design, codificação segura OWASP e gerenciamento de identidades com OAuth 2.0, julgue os itens seguintes.",
       "enunciado": "O protocolo OAuth 2.0 estrutura a delegação de autorização por *tokens* de acesso a recursos protegidos, não constituindo isoladamente um protocolo nativo de autenticação.",
       "gabarito": "CERTO",
@@ -48322,8 +48409,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[DEV 10.3 • Score 96/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #150/160 (DEV 10/10) • Sub 10.3 • Score 98/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 150
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q11",
@@ -48382,8 +48470,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Podman elimina o daemon central persistente (daemonless) e executa contêineres nativamente sem privilégios de root (rootless)."
       },
-      "prob_score": 96,
-      "prob_evidencia": "[INFRA 1.2 • Score 96/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[INFRA 1.2 • Score 91/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q12",
@@ -48452,8 +48540,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[INFRA 1.2 • Score 96/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 91,
+      "prob_evidencia": "[INFRA 1.2 • Score 91/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q13",
@@ -48512,8 +48600,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Em DevSecOps, ferramentas SAST inspecionam estaticamente o código-fonte ou binários sem precisar executar a aplicação."
       },
-      "prob_score": 63,
-      "prob_evidencia": "[INFRA 2.1 • Score 63/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 64,
+      "prob_evidencia": "[INFRA 2.1 • Score 64/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q14",
@@ -48527,8 +48615,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que concerne a contêineres e orquestração, práticas DevSecOps, biblioteca ITIL v4, computação forense e autenticação multifator, julgue os itens subsequentes.",
       "enunciado": "Segundo a biblioteca ITIL v4, a prática de gerenciamento de incidentes destina-se a investigar a causa-raiz estrutural de erros conhecidos na infraestrutura.",
       "gabarito": "ERRADO",
@@ -48596,8 +48684,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[INFRA 3.1 • Score 73/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 65,
+      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q15",
@@ -48679,8 +48767,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 60,
-      "prob_evidencia": "[INFRA 4.1 • Score 60/100] Forense Digital / RFC 3227 Ordem de Volatilidade: PF 25 e PC-DF 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 61,
+      "prob_evidencia": "[INFRA 4.1 • Score 61/100] Forense Digital / RFC 3227 Ordem de Volatilidade: PF 25 e PC-DF 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q16",
@@ -48763,8 +48851,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
+      "prob_score": 76,
+      "prob_evidencia": "[INFRA 6.1 • Score 76/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q17",
@@ -48960,8 +49048,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 35,
-      "prob_evidencia": "[IA 1.1 • Score 35/100] Hierarquia introdutória IA/ML/DL: cobrança basal menos frequente • Basal N1"
+      "prob_score": 34,
+      "prob_evidencia": "[IA 1.1 • Score 34/100] Hierarquia introdutória IA/ML/DL: cobrança basal menos frequente • Basal N1"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q19",
@@ -48975,8 +49063,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de redes neurais artificiais, aprendizado não supervisionado, *deep learning*, visão computacional, processamento de linguagem natural e modelos generativos, julgue os itens a seguir.",
       "enunciado": "No treinamento de redes neurais multicamadas, o algoritmo *backpropagation* propaga o erro da saída para trás utilizando a regra da cadeia para ajustar pesos.",
       "gabarito": "CERTO",
@@ -49043,8 +49131,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[IA 2.1 • Score 73/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #132/160 (IA 02/10) • Sub 2.1 • Score 95/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2",
+      "prova_20_12_slot": 132
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q20",
@@ -49103,8 +49192,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Zero-padding adiciona bordas de zeros para PRESERVAR a dimensão espacial e informação de borda; quem comprime é Pooling/Stride."
       },
-      "prob_score": 61,
-      "prob_evidencia": "[IA 5.1 • Score 61/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 62,
+      "prob_evidencia": "[IA 5.1 • Score 62/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q21",
@@ -49187,8 +49276,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[IA 6.2 • Score 76/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Caput Central N2"
+      "prob_score": 74,
+      "prob_evidencia": "[IA 6.2 • Score 74/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q22",
@@ -49247,8 +49336,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Instruções na janela de contexto guiam a geração apenas temporariamente na inferência; alterar pesos exige fine-tuning."
       },
-      "prob_score": 91,
-      "prob_evidencia": "[IA 6.1 • Score 91/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[IA 6.1 • Score 88/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q23",
@@ -49262,8 +49351,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com relação à teoria microeconômica, estruturas de mercado, bens econômicos, contas nacionais, índices de preços e macroeconomia aberta, julgue os itens seguintes.",
       "enunciado": "Quando a demanda de mercado é perfeitamente inelástica ao preço, o ônus econômico de um imposto específico recai apenas sobre os produtores.",
       "gabarito": "ERRADO",
@@ -49354,8 +49443,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 2.1 • Score 90/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[ECON 2.1 • Score 82/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q24",
@@ -49540,8 +49629,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[ECON 3.2 • Score 87/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q26",
@@ -49721,8 +49810,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[ECON 3.2 • Score 80/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[ECON 3.2 • Score 79/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q28",
@@ -49736,8 +49825,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação à teoria microeconômica, estruturas de mercado, bens econômicos, contas nacionais, índices de preços e macroeconomia aberta, julgue os itens seguintes.",
       "enunciado": "O índice de preços de Paasche afere a evolução do nível geral de preços ponderando os preços correntes pelas quantidades consumidas na data-base inicial.",
       "gabarito": "ERRADO",
@@ -49805,8 +49894,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[ECON 3.2 • Score 92/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #040/160 (ECON 10/10) • Sub 3.2 • Score 98/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 40
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q29",
@@ -50077,8 +50167,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 43,
-      "prob_evidencia": "[CASP 5.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 41,
+      "prob_evidencia": "[CASP 5.2 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q32",
@@ -50170,8 +50260,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 72,
-      "prob_evidencia": "[CASP 1.1 • Score 72/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Caput Central N2"
+      "prob_score": 71,
+      "prob_evidencia": "[CASP 1.1 • Score 71/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q33",
@@ -50247,8 +50337,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[CASP 5.1 • Score 90/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[CASP 5.1 • Score 86/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q34",
@@ -50333,8 +50423,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[CASP 5.1 • Score 96/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[CASP 5.1 • Score 91/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q35",
@@ -50417,8 +50507,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 51,
-      "prob_evidencia": "[CASP 2.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 52,
+      "prob_evidencia": "[CASP 2.1 • Score 52/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q36",
@@ -50572,8 +50662,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
-      "prob_evidencia": "[ESTAT 3.1 • Score 39/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 38,
+      "prob_evidencia": "[ESTAT 3.1 • Score 38/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q38",
@@ -50587,8 +50677,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Acerca de estatística descritiva, propriedades de medidas de dispersão, probabilidade e técnicas de amostragem, julgue os itens seguintes.",
       "enunciado": "Multiplicando-se todas as observações de um conjunto de dados não constante por menos dois, o respectivo desvio-padrão fica igualmente multiplicado por menos dois.",
       "gabarito": "ERRADO",
@@ -50664,8 +50754,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 1.1 • Score 88/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #012/160 (ESTAT 02/10) • Sub 1.1 • Score 97/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 12
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q39",
@@ -50827,8 +50918,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[ESTAT 3.2 • Score 77/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Caput Central N2"
+      "prob_score": 76,
+      "prob_evidencia": "[ESTAT 3.2 • Score 76/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q41",
@@ -51120,8 +51211,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "À luz do Código Tributário Nacional e da Lei nº 8.137/1990, julgue os itens subsequentes.",
       "enunciado": "Independentemente de autorização legal, as convenções particulares relativas à responsabilidade pelo pagamento de tributos podem ser livremente opostas à Fazenda Pública para alterar o sujeito passivo.",
       "gabarito": "ERRADO",
@@ -51188,8 +51279,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[DTRIB 2.2 • Score 80/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 67,
+      "prob_evidencia": "[DTRIB 2.2 • Score 67/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q45",
@@ -51279,8 +51370,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[DTRIB 3.2 • Score 96/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 91,
+      "prob_evidencia": "[DTRIB 3.2 • Score 91/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q46",
@@ -51383,8 +51474,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com relação à Lei nº 14.133/2021, à súmula vinculante na Constituição Federal e ao regime contábil na contabilidade geral, julgue os itens finais.",
       "enunciado": "Nos termos da Lei nº 14.133/2021, os órgãos responsáveis pelo planejamento poderão elaborar plano de contratações anual com base nas demandas formalizadas.",
       "gabarito": "CERTO",
@@ -51451,8 +51542,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[DADM 4.1 • Score 96/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q48",
@@ -51466,8 +51557,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-N1A3 v6",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Com relação à Lei nº 14.133/2021, à súmula vinculante na Constituição Federal e ao regime contábil na contabilidade geral, julgue os itens finais.",
       "enunciado": "Na contratação integrada disciplinada pela Lei nº 14.133/2021, não se admite licitar apenas com anteprojeto, exigindo-se projeto básico prévio elaborado pela própria Administração.",
       "gabarito": "ERRADO",
@@ -51537,8 +51628,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[DADM 4.2 • Score 79/100] Fiscalização Contratual, SLAs/ANS e Esforço vs Produto: TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #055/160 (DADM 05/05) • Sub 4.2 • Score 96/100] Fiscalização Contratual, SLAs/ANS e Esforço vs Produto: TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 55
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q49",
@@ -51624,8 +51716,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[DCON 4.1 • Score 96/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[DCON 4.1 • Score 91/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q50",
@@ -51723,8 +51815,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Na sistemática atual da Nota Fiscal Eletrônica (NF-e) disciplinada pelo Ajuste SINIEF nº 43/2023, com efeitos a partir de 1º de agosto de 2024, a figura da denegação de uso foi revogada, de modo que as irregularidades cadastrais que anteriormente ensejavam o status de nota denegada passaram a resultar na rejeição do documento fiscal eletrônico.",
       "gabarito": "CERTO",
@@ -51762,8 +51854,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Desde 01/08/2024 (Ajuste SINIEF 43/2023), não existe mais denegação de uso na NF-e: irregularidades cadastrais agora geram rejeição."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[AUD 2.1 • Score 73/100] 9/12 Fiscos (Chave 44 dígitos/XML/Denegação em RN-26, SE-25, CE-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #082/160 (AUD 02/15) • Sub 2.1 • Score 95/100] 9/12 Fiscos (Chave 44 dígitos/XML/Denegação em RN-26, SE-25, CE-21 C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 82
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q02",
@@ -51880,8 +51973,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Quebrou o Schema XML (.xsd) da NF-e quanto à ordem, tipo ou tamanho de campos, ocorre rejeição imediata — nunca advertência ou autorização condicional."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[AUD 7.1 • Score 77/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N4"
+      "prob_score": 76,
+      "prob_evidencia": "[AUD 7.1 • Score 76/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q04",
@@ -51895,8 +51988,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Embora o Ajuste SINIEF nº 07/2005 tenha sido alterado pelo Ajuste SINIEF nº 43/2023 para suprimir a denegação de uso da NF-e, o Manual de Orientação do Contribuinte (MOC v7.0) ainda preserva a descrição técnica histórica desse instituto, segundo a qual a NF-e denegada tem seu arquivo gravado com o respectivo status e sua numeração definitivamente consumida, não podendo ser reutilizada.",
       "gabarito": "CERTO",
@@ -51940,8 +52033,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Embora o Ajuste SINIEF 43/2023 tenha suprimido a denegação, o MOC v7.0 ainda traz sua regra histórica: arquivo gravado, status denegado e número consumido."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[AUD 2.1 • Score 74/100] 9/12 Fiscos (Chave 44 dígitos/XML/Denegação em RN-26, SE-25, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #081/160 (AUD 01/15) • Sub 2.1 • Score 95/100] 9/12 Fiscos (Chave 44 dígitos/XML/Denegação em RN-26, SE-25, CE-21 C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 81
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q05",
@@ -51995,8 +52089,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Limitação técnica do PVA (ausência de crítica automática) não dispensa o contribuinte do dever legal de prestar a informação na EFD."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q06",
@@ -52053,8 +52147,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A transmissão eletrônica de arquivos ao SPED não exime o empresário da guarda e conservação dos documentos e livros fiscais pelos prazos legais."
       },
-      "prob_score": 39,
-      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N5"
+      "prob_score": 40,
+      "prob_evidencia": "[AUD 1.1 • Score 40/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q07",
@@ -52163,8 +52257,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[AUD 8.1 • Score 89/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[AUD 8.1 • Score 87/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q08",
@@ -52250,8 +52344,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q09",
@@ -52394,8 +52488,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 78,
-      "prob_evidencia": "[AUD 8.1 • Score 78/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[AUD 8.1 • Score 76/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q11",
@@ -52932,8 +53026,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 27,
-      "prob_evidencia": "[RETRI 19.1 • Score 27/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N5)"
+      "prob_score": 28,
+      "prob_evidencia": "[RETRI 19.1 • Score 28/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N5)"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q18",
@@ -52986,8 +53080,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Se o produtor rural não contribuinte der destinação diversa a insumo diferido, recolhe o tributo com encargos contados desde o fato gerador da operação diferida."
       },
-      "prob_score": 28,
-      "prob_evidencia": "[RETRI 10.1 • Score 28/100] Importação/Exportação de Bens e Serviços na LC 214 • Camada 3 Infralegal Res. CGIBS (N5)"
+      "prob_score": 29,
+      "prob_evidencia": "[RETRI 10.1 • Score 29/100] Importação/Exportação de Bens e Serviços na LC 214 • Camada 3 Infralegal Res. CGIBS (N5)"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q19",
@@ -53001,8 +53095,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Consoante a Lei Complementar nº 214/2025, embora a alteração dos regimes diferenciados de IBS e CBS dependa, em regra, do cumprimento das condições constitucionais para ajuste das alíquotas de referência, a lei dispensa esse procedimento para determinados ajustes expressamente previstos, desde que, avaliados conjuntamente a cada ciclo de revisão, não acarretem elevação superior a 0,02 ponto percentual nas alíquotas de referência da CBS ou do IBS.",
       "gabarito": "CERTO",
@@ -53067,8 +53161,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 12.1 • Score 87/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #106/160 (RETRI 11/15) • Sub 12.1 • Score 97/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 106
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q20",
@@ -53121,8 +53216,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No drawback suspensão (LC 214/2025), a destinação ao mercado interno após 30 dias do término do prazo de exportação torna exigíveis tributos + multa e juros."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[RETRI 10.1 • Score 60/100] Importação/Exportação de Bens e Serviços na LC 214 • Cruzeiro Clássico N6"
+      "prob_score": 61,
+      "prob_evidencia": "[RETRI 10.1 • Score 61/100] Importação/Exportação de Bens e Serviços na LC 214 • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q21",
@@ -53256,8 +53351,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No CGIBS provisório (LC 214/25): regulamento eleitoral pela CNM/FNP até 31/01/2027 (senão o CGIBS conduz) e mandatos transitórios estendem-se até 31/03/2027."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 13.1 • Score 86/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 13.1 • Score 85/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q23",
@@ -53316,8 +53411,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Ressarcimento na LC 214/2025: IBS compete ao CGIBS e CBS à RFB; contribuintes bem avaliados em conformidade cooperativa têm prazo reduzido de 30 dias."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[RETRI 9.1 • Score 69/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Cruzeiro Clássico N6"
+      "prob_score": 70,
+      "prob_evidencia": "[RETRI 9.1 • Score 70/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q24",
@@ -53769,8 +53864,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Portaria MOG 42/1999, a classificação funcional é obrigatória a todos os entes da Federação e adota matricialidade (qualquer subfunção combina com funções distintas)."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q30",
@@ -53862,8 +53957,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 59,
-      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 60,
+      "prob_evidencia": "[FINP 8.3 • Score 60/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q31",
@@ -53922,8 +54017,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Musgrave: Alocativa cuida de bens públicos e externalidades; Distributiva corrige renda; Estabilizadora usa políticas fiscal e monetária contra inflação e desemprego."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q32",
@@ -54225,8 +54320,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Para o STF (ADI 541), aumento salarial sem prévia dotação na LOA/LDO não é inconstitucional — apenas fica inexequível no exercício; EP e SEM dispensam autorização na LDO."
       },
-      "prob_score": 57,
-      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q36",
@@ -54843,8 +54938,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[LTE 4.1 • Score 73/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N3"
+      "prob_score": 72,
+      "prob_evidencia": "[LTE 4.1 • Score 72/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q44",
@@ -54925,8 +55020,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[LTE 4.1 • Score 73/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N3"
+      "prob_score": 72,
+      "prob_evidencia": "[LTE 4.1 • Score 72/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q45",
@@ -54940,8 +55035,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Consoante a Lei Complementar nº 87/1996, com as alterações promovidas pela Lei Complementar nº 204/2023, não se considera ocorrido o fato gerador do ICMS na saída de mercadoria de estabelecimento para outro de mesma titularidade, assegurando-se a manutenção do crédito relativo às operações e prestações anteriores e disciplinando-se, nas remessas interestaduais, a transferência do crédito até o limite resultante da aplicação da alíquota interestadual sobre o valor atribuído à operação.",
       "gabarito": "CERTO",
@@ -54976,8 +55071,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pós-LC 204/2023, remessa para estabelecimento do mesmo titular não gera ICMS, mantém o crédito anterior e limita a transferência interestadual a (alíq. inter × valor)."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[LTE 4.1 • Score 79/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #130/160 (LTE 10/10) • Sub 4.1 • Score 96/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 130
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q46",
@@ -54991,8 +55087,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "No regime constitucional do IPVA vigente após a Emenda Constitucional nº 132/2023 — que baliza a aplicação da Lei Estadual nº 6.555/2004 de Alagoas —, a ampliação da competência estadual para alcançar a propriedade de veículos automotores terrestres, aquáticos e aéreos convive com imunidade tributária expressa para aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros.",
       "gabarito": "CERTO",
@@ -55021,8 +55117,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 4.1 • Score 82/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #129/160 (LTE 09/10) • Sub 4.1 • Score 97/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 129
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q47",
@@ -55036,8 +55133,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Segundo o art. 14 da Lei Complementar nº 87/1996 (Lei Kandir), aplicável à legislação alagoana do ICMS (Lei Estadual nº 5.900/1996), o preço de importação expresso em moeda estrangeira deve ser convertido em moeda nacional pela taxa de câmbio da data do efetivo pagamento ao exportador estrangeiro, impondo-se o ajuste complementar da base de cálculo ou a restituição do imposto caso ocorra variação cambial entre o desembaraço e a quitação financeira.",
       "gabarito": "ERRADO",
@@ -55075,8 +55172,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na importação (art. 14 LC 87/96), o câmbio do ICMS é o mesmo utilizado no cálculo do II, sem qualquer acréscimo ou devolução por variação cambial até o pagamento."
       },
-      "prob_score": 91,
-      "prob_evidencia": "[LTE 1.2 • Score 91/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #123/160 (LTE 03/10) • Sub 1.2 • Score 98/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 123
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q48",
@@ -55163,8 +55261,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
-      "prob_evidencia": "[LTE 1.1 • Score 58/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[LTE 1.1 • Score 57/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q49",
@@ -55249,8 +55347,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
-      "prob_evidencia": "[LTE 1.1 • Score 58/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[LTE 1.1 • Score 57/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q50",
@@ -55395,8 +55493,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Em Data Mining: Previsão estima valores futuros com base histórica; Otimização aprimora a eficiência de processos e sistemas com os padrões descobertos."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[CD 4.2 • Score 77/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 75,
+      "prob_evidencia": "[CD 4.2 • Score 75/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q02",
@@ -55515,8 +55613,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[CD 5.1 • Score 96/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 91,
+      "prob_evidencia": "[CD 5.1 • Score 91/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q03",
@@ -55671,8 +55769,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 78,
-      "prob_evidencia": "[CD 4.2 • Score 78/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[CD 4.2 • Score 76/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q06",
@@ -55731,8 +55829,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "O MSE não é limitado a [0, 1] e carrega a escala do alvo ao quadrado: não compare MSE bruto entre escalas diferentes e lembre que mais dados não corrige erro funcional."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[CD 4.2 • Score 76/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[CD 4.2 • Score 74/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q07",
@@ -55860,8 +55958,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[CD 4.2 • Score 89/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[CD 4.2 • Score 85/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q08",
@@ -56263,8 +56361,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "LLMs combinam Transformers, GPUs, RLHF e predição autorregressiva (temperature); em APIs de agentes, Assistant guarda modelo/instruções/ferramentas e Thread guarda a sessão."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[IA 6.2 • Score 56/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 55,
+      "prob_evidencia": "[IA 6.2 • Score 55/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q13",
@@ -56307,8 +56405,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "GPT e Gemini pertencem ao campo do PLN: PLN define o objetivo (compreender e gerar linguagem humana), enquanto Deep Learning/Transformers é a técnica subjacente."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[IA 6.2 • Score 56/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 55,
+      "prob_evidencia": "[IA 6.2 • Score 55/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q14",
@@ -56367,8 +56465,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Na arquitetura de microsserviços, o princípio de que cada serviço deve possuir base de dados própria implica a obrigatoriedade de alocação de um servidor físico de banco de dados exclusivo para cada microsserviço, sendo tecnicamente incompatível o uso de esquemas ou bancos lógicos isolados em uma mesma infraestrutura gerenciada.",
       "gabarito": "ERRADO",
@@ -56407,8 +56505,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Database per service exige propriedade e isolamento lógico dos dados de cada microsserviço — o que pode ser feito com schemas ou bancos lógicos no mesmo servidor físico."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[DEV 4.3 • Score 86/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #143/160 (DEV 03/10) • Sub 4.3 • Score 96/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 143
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q16",
@@ -56474,8 +56573,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 57,
-      "prob_evidencia": "[DEV 1.1 • Score 57/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 58,
+      "prob_evidencia": "[DEV 1.1 • Score 58/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q17",
@@ -56531,8 +56630,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Rodar bateria automatizada após merge para verificar que funcionalidades existentes não foram quebradas configura Teste de Regressão (não necessariamente Teste de Integração)."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[DEV 1.1 • Score 55/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 56,
+      "prob_evidencia": "[DEV 1.1 • Score 56/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q18",
@@ -56596,8 +56695,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A XP prega releases pequenos, iterações curtas, integração contínua, TDD, ritmo sustentável e propriedade coletiva do código (evitando silos de conhecimento)."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[DEV 1.1 • Score 54/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 56,
+      "prob_evidencia": "[DEV 1.1 • Score 56/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q19",
@@ -56714,8 +56813,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em filas Point-to-Point, persistência + ACK manual garantem entrega at-least-once (pode duplicar se cair antes do ACK) — processamento exactly-once exige idempotência."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[DEV 10.1 • Score 69/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 68,
+      "prob_evidencia": "[DEV 10.1 • Score 68/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q21",
@@ -56848,8 +56947,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Na prática de desenvolvimento e gerenciamento de software da ITIL 4, a abordagem ágil é recomendada exclusivamente para projetos cujos requisitos sejam plenamente definidos e estáveis desde o início, ao passo que o modelo em cascata (waterfall) é o mais indicado para cenários com alta volatilidade de requisitos e necessidade de adaptação contínua.",
       "gabarito": "ERRADO",
@@ -56893,8 +56992,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na ITIL 4, Cascata aplica-se a requisitos estáveis e previamente definidos, enquanto Ágil é indicado para alta volatilidade de requisitos com feedback rápido."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[INFRA 1.2 • Score 88/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q24",
@@ -56908,8 +57007,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "No ecossistema Docker, a instrução RUN declarada em um arquivo Dockerfile é executada somente no momento de inicialização do contêiner em tempo de execução, ao passo que o comando de linha de comando docker run tem por finalidade compilar as camadas do Dockerfile para gerar uma nova imagem estática.",
       "gabarito": "ERRADO",
@@ -56947,8 +57046,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Docker, RUN (no Dockerfile) roda durante o build para montar a imagem; docker run (na CLI) roda em runtime para criar e iniciar um contêiner."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[INFRA 1.2 • Score 88/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q25",
@@ -57022,8 +57121,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Em arquiteturas multitenancy de computação em nuvem, o modelo de esquema por tenant caracteriza-se pela manutenção de tabelas ou esquemas distintos para cada cliente dentro de um mesmo banco de dados, diferenciando-se do isolamento por linhas, no qual os clientes compartilham as mesmas tabelas com segregação lógica feita por meio de chave identificadora do tenant.",
       "gabarito": "CERTO",
@@ -57062,8 +57161,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em multitenancy na nuvem: esquema por tenant separa tabelas por cliente no mesmo BD, enquanto isolamento por linhas compartilha tabelas segregando registros via chave do tenant."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[INFRA 1.2 • Score 88/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q27",
@@ -57116,8 +57215,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Kubernetes, o volume emptyDir acompanha o ciclo de vida do Pod (sobrevive ao restart de contêiner no mesmo Pod!); containerPort não expõe o serviço fora sem Service/Ingress."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[INFRA 1.2 • Score 79/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q28",
@@ -57176,8 +57275,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Assinatura digital assegura autenticidade, integridade e não repúdio; um ransomware que cifra o servidor local sem roubá-lo fisicamente viola diretamente a disponibilidade."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[INFRA 1.2 • Score 77/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 75,
+      "prob_evidencia": "[INFRA 1.2 • Score 75/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q29",
@@ -57191,8 +57290,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Embora os fluxos de concessão Implicit e Resource Owner Password Credentials (ROPC) constem na especificação histórica original do protocolo OAuth 2.0 (RFC 6749), ambos apresentam restrições severas de segurança na prática contemporânea — como risco de exposição de tokens no navegador ou compartilhamento direto da senha do usuário com a aplicação cliente —, razão pela qual são preteridos nas diretrizes atuais da IETF; inversamente, para comunicação automatizada de retaguarda entre dois microsserviços fazendários sem interação de usuário humano, o fluxo apropriado é o Client Credentials, no qual o serviço cliente autentica-se com suas próprias credenciais junto ao servidor de autorização para obter o token de acesso.",
       "gabarito": "CERTO",
@@ -57289,8 +57388,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[INFRA 1.2 • Score 91/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q30",
@@ -57422,8 +57521,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Na Contabilidade Aplicada ao Setor Público, ativos não geradores de caixa não se sujeitam ao teste de redução ao valor recuperável, razão pela qual a cessação da demanda pelos serviços por eles prestados ou a ocorrência de dano físico relevante implicam apenas ajuste de depreciação prospectiva, sem reconhecimento de perda por recuperabilidade.",
       "gabarito": "ERRADO",
@@ -57462,8 +57561,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ativos não geradores de caixa sujeitam-se sim ao teste de recuperabilidade (NBC TSP 09), sendo indícios a cessação da demanda, dano físico, obsolescência e mudança adversa."
       },
-      "prob_score": 63,
-      "prob_evidencia": "[CASP 3.1 • Score 63/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 69,
+      "prob_evidencia": "[CASP 3.1 • Score 69/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q33",
@@ -57701,8 +57800,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "II, IE e IOF acumulam mitigação à legalidade de alíquotas (Executivo) e dispensa simultânea da anterioridade anual e da noventena (diferindo de IPI e IR)."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[DTRIB 4.1 • Score 60/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 61,
+      "prob_evidencia": "[DTRIB 4.1 • Score 61/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q37",
@@ -58263,8 +58362,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 45,
-      "prob_evidencia": "[MATFIN 2.1 • Score 45/100] Desconto Racional vs Comercial: 8/12 Fiscos • Fronteira Densa N8"
+      "prob_score": 44,
+      "prob_evidencia": "[MATFIN 2.1 • Score 44/100] Desconto Racional vs Comercial: 8/12 Fiscos • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q44",
@@ -58556,8 +58655,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O rol do art. 7º da CF/88 é aberto (não exaustivo) e o art. 9º, § 1º remete à lei a definição dos serviços essenciais e do atendimento das necessidades inadiáveis na greve."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DCON 4.1 • Score 83/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 81,
+      "prob_evidencia": "[DCON 4.1 • Score 81/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q47",
@@ -58616,8 +58715,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Pelo art. 18, § 2º da CF/88, Territórios Federais integram a União (não são entes autônomos); criação ou transformação em Estado regula-se por LC, sem plebiscito."
       },
-      "prob_score": 53,
-      "prob_evidencia": "[DCON 4.2 • Score 53/100] Ordem Econômica (arts. 170–181 CF): cobrança mais esparsa • Cruzeiro Clássico N5"
+      "prob_score": 55,
+      "prob_evidencia": "[DCON 4.2 • Score 55/100] Ordem Econômica (arts. 170–181 CF): cobrança mais esparsa • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q48",
@@ -58675,8 +58774,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A coercibilidade impõe medidas sem anuência do particular; no ciclo de polícia (Ordem -> Consentimento -> Fiscalização -> Sanção), o consentimento não é obrigatório."
       },
-      "prob_score": 64,
-      "prob_evidencia": "[DADM 1.1 • Score 64/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Cruzeiro Clássico N5"
+      "prob_score": 65,
+      "prob_evidencia": "[DADM 1.1 • Score 65/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q49",
@@ -58781,8 +58880,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Sem mercado principal: escolha o mercado mais vantajoso deduzindo transação + transporte (Beta = 91k), mas mensure o Valor Justo deduzindo APENAS o transporte (98k - 5k = 93k)."
       },
-      "prob_score": 67,
-      "prob_evidencia": "[CTBG 3.2 • Score 67/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 66,
+      "prob_evidencia": "[CTBG 3.2 • Score 66/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q01",
@@ -58865,8 +58964,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[AUD 3.1 • Score 96/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q02",
@@ -58962,8 +59061,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q03",
@@ -59017,8 +59116,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na EFD Bloco 0: alteração apenas de descrição ou código interno mantém o item via registro 0205; alteração substancial que gere produto novo exige novo código no 0200."
       },
-      "prob_score": 96,
-      "prob_evidencia": "[AUD 3.1 • Score 96/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q04",
@@ -59146,8 +59245,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 7.1 • Score 81/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 7.1 • Score 80/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q06",
@@ -59337,8 +59436,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O MDF-e (mod. 58) é emitido antes do início do transporte por emitente de CT-e ou NF-e (veículo próprio/TAC), um por UF de descarregamento, exigindo novo MDF-e em transbordo/troca."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q09",
@@ -59422,8 +59521,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 43,
-      "prob_evidencia": "[AUD 1.1 • Score 43/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N7"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 1.1 • Score 42/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q10",
@@ -59477,8 +59576,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Estoque Calculado (EI+C-V = 1.900) > Estoque Final no H010 (1.500) indica falta física de 400 unidades: houve OMISSÃO DE SAÍDAS (vendas sem nota), não de entradas!"
       },
-      "prob_score": 72,
-      "prob_evidencia": "[AUD 8.2 • Score 72/100] 9/12 Fiscos (Estoques/CMV/Glosa em RN-26, RJ-25, AC-24, CE-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[AUD 8.2 • Score 71/100] 9/12 Fiscos (Estoques/CMV/Glosa em RN-26, RJ-25, AC-24, CE-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q11",
@@ -59902,8 +60001,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na falta de critérios primários de valor de mercado no IBS/CBS, os critérios subsidiários aplicam-se de forma sucessiva (vinculada), vedado escolher o de maior base tributável."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[RETRI 2.1 • Score 44/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N2)"
+      "prob_score": 43,
+      "prob_evidencia": "[RETRI 2.1 • Score 43/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N2)"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q16",
@@ -60121,8 +60220,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[RETRI 17.1 • Score 42/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N4)"
+      "prob_score": 43,
+      "prob_evidencia": "[RETRI 17.1 • Score 43/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N4)"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q19",
@@ -60171,8 +60270,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No arrendamento mercantil operacional (LC 214/2025), como a arrendadora mantém o bem e apropria a depreciação na apuração, veda-se o crédito de IBS/CBS na aquisição do bem."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[RETRI 2.1 • Score 44/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N4)"
+      "prob_score": 45,
+      "prob_evidencia": "[RETRI 2.1 • Score 45/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N4)"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q20",
@@ -60288,8 +60387,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Na LC 227/2026: cobrança administrativa do IBS cabe a servidor efetivo da administração tributária (nunca comissionado); judicial à procuradoria; delegação é permitida."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[RETRI 13.1 • Score 77/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 76,
+      "prob_evidencia": "[RETRI 13.1 • Score 76/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q22",
@@ -60374,8 +60473,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 61,
-      "prob_evidencia": "[RETRI 10.1 • Score 61/100] Importação/Exportação de Bens e Serviços na LC 214 • Cruzeiro Clássico N4"
+      "prob_score": 62,
+      "prob_evidencia": "[RETRI 10.1 • Score 62/100] Importação/Exportação de Bens e Serviços na LC 214 • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q23",
@@ -60434,8 +60533,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No art. 57 da LC 214/2025, bens e serviços recreativos, esportivos e estéticos são uso/consumo pessoal em regra, mas as 3 exceções previstas para serviços não se estendem aos bens."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[RETRI 2.1 • Score 44/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N5)"
+      "prob_score": 45,
+      "prob_evidencia": "[RETRI 2.1 • Score 45/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N5)"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q24",
@@ -60517,8 +60616,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 27,
-      "prob_evidencia": "[RETRI 19.1 • Score 27/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N5)"
+      "prob_score": 28,
+      "prob_evidencia": "[RETRI 19.1 • Score 28/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N5)"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q25",
@@ -60631,8 +60730,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Em razão do financiamento concedido pela União para a estruturação inicial do Comitê Gestor do IBS (CGIBS) previsto na Lei Complementar nº 214/2025, o comitê passa a se submeter à fiscalização ampla e permanente do Tribunal de Contas da União (TCU) sobre a integralidade dos recursos do IBS, controle esse que subsiste mesmo após o integral ressarcimento dos valores desembolsados.",
       "gabarito": "ERRADO",
@@ -60670,8 +60769,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A fiscalização do TCU sobre o CGIBS (LC 214/2025) limita-se objetivamente aos recursos do financiamento inicial da União e cessa assim que houver o integral ressarcimento."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 13.1 • Score 86/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #108/160 (RETRI 13/15) • Sub 13.1 • Score 96/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 108
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q28",
@@ -60770,8 +60870,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 12.1 • Score 87/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 12.1 • Score 85/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q29",
@@ -61056,8 +61156,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Superávit Financeiro (art. 43, § 2º, Lei 4.320/64) abate créditos reabertos (120 - 75 - 10 = 35M < 40M); criar nova ação em programa existente exige Crédito Especial por lei."
       },
-      "prob_score": 57,
-      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q33",
@@ -61901,8 +62001,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Na venda sem trânsito, o local do ICMS é o estabelecimento que transfere a propriedade (não depósito); na importação sem estabelecimento, é o domicílio do adquirente."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q44",
@@ -61946,8 +62046,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 83,
-      "prob_evidencia": "[LTE 1.2 • Score 83/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.2 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q45",
@@ -62016,8 +62116,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Sem ressalva na LC 116/03, incide ISS sobre tudo (hospital, recauchutagem p/ usuário final e funerária/caixão); com ressalva, segrega-se ICMS em peças (14.01) e bufê (17.11)."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[LTE 1.1 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q46",
@@ -62103,8 +62203,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[LTE 1.1 • Score 78/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q47",
@@ -62181,8 +62281,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[LTE 1.2 • Score 77/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 75,
+      "prob_evidencia": "[LTE 1.2 • Score 75/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q48",
@@ -62507,8 +62607,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Quando a(i) > b(i), a silhueta s(i) é negativa (erro de alocação), não próxima de zero; a convergência local do SSE no K-Means não elimina silhuetas negativas."
       },
-      "prob_score": 47,
-      "prob_evidencia": "[CD 8.4 • Score 47/100] SEFAZ-RN 26, AC-24 + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Fronteira Densa N8"
+      "prob_score": 46,
+      "prob_evidencia": "[CD 8.4 • Score 46/100] SEFAZ-RN 26, AC-24 + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q03",
@@ -62624,8 +62724,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
-      "prob_evidencia": "[CD 4.2 • Score 58/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[CD 4.2 • Score 57/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q04",
@@ -62854,8 +62954,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "As 3 normas da OKF são Disponibilidade/Acesso, Reutilização/Redistribuição e Participação Universal (vedada restrição discriminatória contra uso comercial)."
       },
-      "prob_score": 28,
-      "prob_evidencia": "[CD 4.2 • Score 28/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 27,
+      "prob_evidencia": "[CD 4.2 • Score 27/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q08",
@@ -63132,8 +63232,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 17,
-      "prob_evidencia": "[CD 5.1 • Score 17/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Branco Tático N10 (Zebra)"
+      "prob_score": 18,
+      "prob_evidencia": "[CD 5.1 • Score 18/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q11",
@@ -63197,8 +63297,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 3,
         "takeaway": "Transformers processam tokens em paralelo via autoatenção, mas continuam dependendo de tokenização e têm complexidade quadrática O(n²) pelo tamanho da sequência."
       },
-      "prob_score": 96,
-      "prob_evidencia": "[IA 6.2 • Score 96/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[IA 6.2 • Score 91/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q12",
@@ -63212,8 +63312,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Na engenharia de conhecimento aplicada à inteligência artificial, a representação formal de uma ontologia por meio de linguagens como RDF e OWL destina-se primordialmente ao processamento automatizado por máquinas, enquanto sua representação gráfica tem por finalidade facilitar a visualização e a compreensão humana das relações conceituais.",
       "gabarito": "CERTO",
@@ -63251,8 +63351,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na engenharia de ontologias, linguagens formais (RDF/OWL) visam o processamento por máquinas, enquanto a representação gráfica visa a cognição humana."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[IA 6.2 • Score 87/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 81,
+      "prob_evidencia": "[IA 6.2 • Score 81/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q13",
@@ -63296,8 +63396,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 96,
-      "prob_evidencia": "[IA 6.2 • Score 96/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[IA 6.2 • Score 91/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q14",
@@ -63311,8 +63411,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Um modelo de aprendizado de máquina que maximiza consistentemente a função de utilidade definida em seu projeto, mas reproduz vieses discriminatórios contra contribuintes de regiões com menor IDH presentes nos dados históricos de treinamento, deve ser classificado como agente irracional e constitui evidência de limitação exclusiva da IA simbólica.",
       "gabarito": "ERRADO",
@@ -63351,8 +63451,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Maximizar a métrica definida com dados enviesados torna o agente racionalmente tendencioso (e não irracional), decorrendo de ML estatístico, não da IA simbólica."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[IA 6.2 • Score 87/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 81,
+      "prob_evidencia": "[IA 6.2 • Score 81/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q15",
@@ -63366,8 +63466,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "No Domain-Driven Design (DDD), o conceito de Bounded Context (Contexto Delimitado) tem como propósito consolidar todas as entidades, regras de negócio e termos da linguagem ubíqua da organização em um único modelo de domínio global e indivisível, eliminando fronteiras semânticas entre diferentes subdomínios.",
       "gabarito": "ERRADO",
@@ -63396,8 +63496,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 4.2 • Score 85/100] DDD (Bounded Context/Aggregate/VO): TCU 26, BACEN 24, CNJ 24 e SERPRO C/E • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #142/160 (DEV 02/10) • Sub 4.2 • Score 96/100] DDD (Bounded Context/Aggregate/VO): TCU 26, BACEN 24, CNJ 24 e SERPRO C/E • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 142
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q16",
@@ -63509,8 +63610,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na BPMN, eventos intermediários têm borda dupla: ícone vazado (branco) indica recebimento/espera (catch) e ícone preenchido (escuro) indica envio/lançamento (throw)."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[DEV 1.1 • Score 54/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 56,
+      "prob_evidencia": "[DEV 1.1 • Score 56/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q18",
@@ -63567,8 +63668,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Em JS, typeof null retorna \"object\" por legado da especificação, mas Null permanece sendo um tipo primitivo e não se confunde com undefined."
       },
-      "prob_score": 35,
-      "prob_evidencia": "[DEV 7.2 • Score 35/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 37,
+      "prob_evidencia": "[DEV 7.2 • Score 37/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q19",
@@ -63626,8 +63727,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O 2PC coordena uma única transação em duas fases e é bloqueante: se o coordenador cair após o voto positivo, os nós ficam bloqueados aguardando sua recuperação."
       },
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 10.2 • Score 85/100] Teorema CAP & Transações Distribuídas: BACEN 24, TCU 26, TCE-AC 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 10.2 • Score 84/100] Teorema CAP & Transações Distribuídas: BACEN 24, TCU 26, TCE-AC 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q20",
@@ -63685,8 +63786,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na EDA, sistemas distribuídos operam de forma assíncrona e fracamente acoplada: o produtor publica eventos no canal sem conhecer a identidade nem a lógica dos consumidores."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[DEV 10.1 • Score 69/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 68,
+      "prob_evidencia": "[DEV 10.1 • Score 68/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q21",
@@ -63739,8 +63840,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na metodologia BPM, o levantamento atual que evidencia gargalos chama-se modelagem AS-IS, enquanto a arquitetura futura otimizada é a modelagem TO-BE."
       },
-      "prob_score": 51,
-      "prob_evidencia": "[DEV 1.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 50,
+      "prob_evidencia": "[DEV 1.1 • Score 50/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q22",
@@ -63853,8 +63954,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ISO 27002:2022 divide controles em 4 temas (não só tecnológicos), aplica-os conforme análise de risco e distingue evento de segurança de incidente formal."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 1.2 • Score 81/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q24",
@@ -63908,8 +64009,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Kubernetes, 'm' mede milicores de CPU e 'Mi' mede memória binária; requests e limits pertencem a cada contêiner no template do Pod, nunca ao spec raiz."
       },
-      "prob_score": 96,
-      "prob_evidencia": "[INFRA 1.2 • Score 96/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[INFRA 1.2 • Score 91/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q25",
@@ -63968,8 +64069,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Escalabilidade refere-se à capacidade de crescer com a carga; elasticidade é o ajuste dinâmico bidirecional (para cima e para baixo) conforme a demanda."
       },
-      "prob_score": 96,
-      "prob_evidencia": "[INFRA 1.2 • Score 96/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[INFRA 1.2 • Score 91/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q26",
@@ -64023,8 +64124,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO 27005, o nível de risco combina probabilidade e consequência; logo, cenários de igual consequência terão níveis diferentes se suas probabilidades diferirem."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 1.2 • Score 83/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q27",
@@ -64083,8 +64184,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na ITIL v4, MTBF e MTRS são métricas centrais da prática de Gerenciamento de Disponibilidade, e não de Capacidade e Desempenho."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[INFRA 6.1 • Score 89/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[INFRA 6.1 • Score 87/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q28",
@@ -64098,8 +64199,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Na arquitetura Zero Trust (NIST SP 800-207), o Ponto de Decisão de Políticas (PDP) no plano de controle engloba o Motor de Políticas (Policy Engine) e o Administrador de Políticas (Policy Administrator), cabendo ao Ponto de Aplicação de Políticas (PEP), no plano de dados, habilitar, monitorar ou encerrar efetivamente a conexão entre sujeito e recurso.",
       "gabarito": "CERTO",
@@ -64142,8 +64243,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Zero Trust (NIST 800-207), o PDP (PE + PA) decide no plano de controle, cabendo ao PEP, no plano de dados, habilitar, monitorar ou encerrar a conexão."
       },
-      "prob_score": 96,
-      "prob_evidencia": "[INFRA 6.1 • Score 96/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #158/160 (INFRA 08/10) • Sub 6.1 • Score 98/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 158
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q29",
@@ -64201,8 +64303,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 81,
-      "prob_evidencia": "[INFRA 1.2 • Score 81/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 1.2 • Score 78/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q30",
@@ -64585,8 +64687,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "Segundo entendimento do Superior Tribunal de Justiça (STJ), o delito contra as relações de consumo consistente em expor à venda mercadoria em condições impróprias ao consumo (Lei nº 8.137/1990) classifica-se como crime formal, exigindo a realização de prova pericial para comprovação da impropriedade do produto.",
       "gabarito": "CERTO",
@@ -64651,8 +64753,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
-      "prob_evidencia": "[DTRIB 4.1 • Score 64/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #010/160 (DTRIB 10/10) • Sub 4.1 • Score 94/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 10
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q37",
@@ -64888,8 +64991,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[DTRIB 4.1 • Score 42/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 41,
+      "prob_evidencia": "[DTRIB 4.1 • Score 41/100] Lei 8.137/90 & SV 24/STF: 7/12 Fiscos + PC-DF 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q39",
@@ -64982,8 +65085,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[ESTAT 1.1 • Score 87/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[ESTAT 1.1 • Score 85/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q40",
@@ -65153,8 +65256,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[ESTAT 1.1 • Score 77/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 75,
+      "prob_evidencia": "[ESTAT 1.1 • Score 75/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q42",
@@ -65478,8 +65581,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 45,
-      "prob_evidencia": "[MATFIN 2.1 • Score 45/100] Desconto Racional vs Comercial: 8/12 Fiscos • Fronteira Densa N8"
+      "prob_score": 44,
+      "prob_evidencia": "[MATFIN 2.1 • Score 44/100] Desconto Racional vs Comercial: 8/12 Fiscos • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q45",
@@ -65651,8 +65754,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A transferência especial aplica-se apenas a emendas individuais (não às de bancada) e nunca integra a receita do ente recebedor para limites de pessoal ou dívida."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[DCON 4.1 • Score 65/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 64,
+      "prob_evidencia": "[DCON 4.1 • Score 64/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q47",
@@ -65706,8 +65809,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súm. 429/430 e Tema 1127 estão corretos, mas o afastamento de norma pré-constitucional (1985) configura juízo de não recepção, dispensando a reserva de plenário (SV 10)."
       },
-      "prob_score": 14,
-      "prob_evidencia": "[DCON 1.1 • Score 14/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Branco Tático N10 (Zebra)"
+      "prob_score": 15,
+      "prob_evidencia": "[DCON 1.1 • Score 15/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q48",
@@ -65721,8 +65824,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "De acordo com a jurisprudência dos tribunais superiores, o candidato aprovado exclusivamente em cadastro de reserva adquire automaticamente direito subjetivo à nomeação pelo simples surgimento de novas vagas ou pela abertura de novo edital de concurso público durante o prazo de validade do certame anterior.",
       "gabarito": "ERRADO",
@@ -65751,8 +65854,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 96,
-      "prob_evidencia": "[DADM 4.1 • Score 96/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q49",
@@ -65976,8 +66079,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Tanto em MQO quanto em Ridge, a regressão linear é modelo supervisionado para variável contínua; a supervisão decorre do rótulo y, nunca de hiperparâmetros."
       },
-      "prob_score": 15,
-      "prob_evidencia": "[CD 8.3 • Score 15/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 16,
+      "prob_evidencia": "[CD 8.3 • Score 16/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q03",
@@ -66291,8 +66394,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[AUD 2.2 • Score 82/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[AUD 2.2 • Score 81/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q06",
@@ -66401,8 +66504,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Desde jan/2017, o registro E310 trata da apuração de DIFAL e FCP e é obrigatório sempre que houver registro E300, inclusive nos períodos sem movimento."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q08",
@@ -66456,8 +66559,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A recepção da EFD valida apenas o formato pelo PVA: não atesta veracidade, legitimidade nem configura homologação, mantendo o contribuinte sujeito à auditoria."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 2.2 • Score 76/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 2.2 • Score 75/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q09",
@@ -66536,8 +66639,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[AUD 4.1 • Score 57/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N6"
+      "prob_score": 58,
+      "prob_evidencia": "[AUD 4.1 • Score 58/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q10",
@@ -66617,8 +66720,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
-      "prob_evidencia": "[AUD 3.1 • Score 96/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q11",
@@ -66703,8 +66806,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[AUD 1.1 • Score 42/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N6"
+      "prob_score": 43,
+      "prob_evidencia": "[AUD 1.1 • Score 43/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q12",
@@ -66718,8 +66821,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Durante procedimento de fiscalização eletrônica na SEFAZ/AL sobre contribuinte sujeito ao regime normal de apuração, verificou-se que a empresa transmitiu tempestivamente o arquivo da EFD ICMS/IPI validado pelo PVA e assinado com certificado digital ICP-Brasil, escriturando fidedignamente nos registros C100 e C190 todas as NF-e autorizadas no período e apurando nos registros E110 e E116 o saldo devedor de ICMS a recolher, sem efetuar, contudo, o pagamento do imposto no vencimento. Nessa hipótese, enquanto a eventual inobservância dos deveres relativos ao SPED faria surgir obrigação principal quanto à penalidade pecuniária, a entrega regular e íntegra da EFD satisfaz a obrigação tributária acessória de escrituração digital do período, mas não substitui, novaciona nem extingue a obrigação tributária principal atinente ao recolhimento do ICMS confessado.",
       "gabarito": "CERTO",
@@ -66807,8 +66910,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 3.1 • Score 82/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q13",
@@ -66998,8 +67101,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "De acordo com a Lei Complementar nº 227/2026, o aproveitamento dos saldos credores de ICMS existentes em 31 de dezembro de 2032 distingue o saldo credor comum, cuja compensação com o IBS ocorre em 240 parcelas mensais, do regime específico de aproveitamento de créditos sobre mercadorias em estoque na mesma data, compensável em 12 parcelas e inaplicável aos optantes pelo Simples Nacional.",
       "gabarito": "CERTO",
@@ -67042,8 +67145,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 16.1 • Score 87/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #109/160 (RETRI 14/15) • Sub 16.1 • Score 97/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 109
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q17",
@@ -67269,8 +67373,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 60,
-      "prob_evidencia": "[RETRI 14.1 • Score 60/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
+      "prob_score": 61,
+      "prob_evidencia": "[RETRI 14.1 • Score 61/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q20",
@@ -67324,8 +67428,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "É vedado reter ou vincular recursos compensatórios da RT, ressalvadas apenas as destinações para atividades da administração tributária e garantias a operações de crédito."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[RETRI 2.1 • Score 95/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[RETRI 2.1 • Score 91/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q21",
@@ -67379,8 +67483,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na apuração do crédito presumido da CBS (Lei 9.440/97), excluem-se da base os tributos incidentes, os descontos incondicionais e as vendas com alíquota zero/isentas/imunes."
       },
-      "prob_score": 49,
-      "prob_evidencia": "[RETRI 20.1 • Score 49/100] cCredPres (Produtor Rural/TAC/Reciclador) • Cruzeiro Clássico N5"
+      "prob_score": 50,
+      "prob_evidencia": "[RETRI 20.1 • Score 50/100] cCredPres (Produtor Rural/TAC/Reciclador) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q22",
@@ -67511,8 +67615,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Tiebout trata da competição entre governos locais via mobilidade residencial ('votar com os pés'); Musgrave analisa consumidores de bens sociais como tomadores de quantidade."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q24",
@@ -67563,8 +67667,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Pelo art. 50, II, da LRF, a despesa e a assunção de compromisso seguem o regime de competência, ficando o regime de caixa para o resultado complementar dos fluxos financeiros."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q25",
@@ -67650,8 +67754,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 59,
-      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 60,
+      "prob_evidencia": "[FINP 8.3 • Score 60/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q26",
@@ -67700,8 +67804,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Não existe vínculo rígido absoluto: elementos de despesa típicos de despesas correntes podem ser associados a Grupo de Natureza de Despesa de capital (ex.: custo de obra)."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q27",
@@ -68017,8 +68121,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
       "enunciado": "À luz da Lei Estadual nº 5.900/1996 (ICMS de Alagoas) e das normas gerais da Lei Kandir, o imposto estadual incide sobre a entrada, no território alagoano, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, e de energia elétrica, quando não destinados à comercialização ou à industrialização, decorrentes de operações interestaduais, não constituindo fato gerador, contudo, o mero deslocamento de mercadorias entre estabelecimentos do mesmo titular.",
       "gabarito": "CERTO",
@@ -68080,8 +68184,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[LTE 1.1 • Score 95/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #121/160 (LTE 01/10) • Sub 1.1 • Score 98/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 121
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q32",
@@ -68135,8 +68240,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na operação interestadual a consumidor final não contribuinte em AL, a base de cálculo única do DIFAL incorpora a alíquota interna do destino (AL), não a interestadual da origem."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[LTE 1.2 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N5"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.2 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q33",
@@ -68194,8 +68299,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Diferente do REST/JSON externo, o gRPC interno utiliza Protocol Buffers (.proto e serialização binária) sobre HTTP/2, provendo multiplexação e streaming bidirecional."
       },
-      "prob_score": 51,
-      "prob_evidencia": "[DEV 1.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 50,
+      "prob_evidencia": "[DEV 1.1 • Score 50/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q34",
@@ -68248,8 +68353,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No BPM CBOK não são sinônimos: Medida é dado bruto (240/dia), Métrica é razão derivada (15/hora) e Indicador compara o desempenho frente a uma meta de referência (95%)."
       },
-      "prob_score": 51,
-      "prob_evidencia": "[DEV 1.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 50,
+      "prob_evidencia": "[DEV 1.1 • Score 50/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q35",
@@ -68339,8 +68444,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 40,
-      "prob_evidencia": "[DEV 7.2 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 39,
+      "prob_evidencia": "[DEV 7.2 • Score 39/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q36",
@@ -68394,8 +68499,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ISO/IEC 27005 fornece diretrizes de gestão de riscos de segurança, sem impor método único obrigatório — a organização escolhe a abordagem adequada ao seu SGSI."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 1.2 • Score 83/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q37",
@@ -68449,8 +68554,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na ICP-Brasil, a série A atende assinatura/identificação: o A1 reside em arquivo de software copiável, enquanto o A3 reside em token ou cartão inteligente protegido por senha."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 1.2 • Score 83/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q38",
@@ -68503,8 +68608,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pela ISO/IEC 27002, rótulos explícitos de sigilo facilitam que ameaças identifiquem ativos valiosos; por isso, rotulagem não deve ficar desacoplada dos controles de proteção."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 6.1 • Score 83/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q39",
@@ -68518,8 +68623,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 8/10 — Difícil",
       "nivel_num": 8,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "",
       "enunciado": "A Lei Orçamentária Anual (LOA) aprovada de determinado Estado apresenta a seguinte estrutura equilibrada em R$ milhões: Receitas Correntes previstas de 900 e Receitas de Capital previstas de 260 (compostas por 210 de Operações de Crédito e 50 de Alienação de Bens); Despesas Correntes fixadas em 940 (incluindo 45 de Juros e Encargos da Dívida) e Despesas de Capital fixadas em 220 (sendo 110 de Investimentos, 30 de Inversões Financeiras e 80 de Amortização da Dívida). Na análise técnica do orçamento aprovado segundo o MCASP (11ª edição) e a NBC TSP 13, constata-se simultaneamente o cumprimento da regra de ouro constitucional — com margem de R$ 10 milhões — e a ocorrência de capitalização orçamentária líquida de R$ 5 milhões, visto que os juros e encargos da dívida somam-se às despesas de capital no confronto com as receitas de capital.",
       "gabarito": "ERRADO",
@@ -68558,8 +68663,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A Regra de Ouro foi cumprida (210 <= 220, margem de 10M), mas não há capitalização: juros são GND 2 (despesa corrente) e as receitas de capital (260M) superam as despesas (220M)."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[CASP 3.1 • Score 46/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 45,
+      "prob_evidencia": "[CASP 3.1 • Score 45/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q40",
@@ -68573,8 +68678,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 8/10 — Difícil",
       "nivel_num": 8,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "",
       "enunciado": "O Estado de Alagoas detém o controle acionário de duas sociedades de economia mista: a Companhia Alfa, que custeia integralmente seu pessoal e sua operação com receitas próprias de mercado, tendo recebido do Tesouro Estadual em 2026 recursos financeiros destinados unicamente a aumento de participação acionária para expansão de capital; e a Companhia Beta, que recebe subvenções mensais do ente controlador para pagamento de despesas de custeio operacional e folha salarial. De acordo com a Estrutura Conceitual da NBC TSP e o MCASP (11ª edição), ambas as companhias integram o Orçamento Fiscal e da Seguridade Social e submetem-se à aplicação obrigatória da Contabilidade Aplicada ao Setor Público (CASP), enquanto as entidades dos serviços sociais autônomos (Sistema S) permanecem sujeitas, por imposição da referida Estrutura Conceitual do CFC, à aplicação parcial obrigatória das normas da CASP.",
       "gabarito": "ERRADO",
@@ -68618,8 +68723,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Aporte para aumento de capital mantém a estatal independente (fora do OFSS e da CASP obrigatória); entidades do Sistema S também ficam fora da CASP obrigatória."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[CASP 3.1 • Score 46/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 45,
+      "prob_evidencia": "[CASP 3.1 • Score 45/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q41",
@@ -68633,8 +68738,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 8/10 — Difícil",
       "nivel_num": 8,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "",
       "enunciado": "Determinado ente público estadual adotou o modelo do valor justo como política contábil para mensuração subsequente de suas propriedades para investimento (NBC TSP 06), mantendo em carteira edifícios comerciais alugados a terceiros em mercado ativo — um dos quais tivera proposta comercial influenciada por financiamento atípico e cláusula de retroarrendamento (leaseback) — e adquirindo, no exercício, um imóvel isolado para valorização de capital em localidade sem mercado comparável nem projeções confiáveis de fluxos de caixa que viabilizem mensurar seu valor justo com confiabilidade em base contínua. Nessa situação, o ente deve mensurar todas as suas propriedades para investimento pelo valor justo — expurgando da estimativa preços inflacionados ou deflacionados por financiamento atípico, acordos de leaseback ou concessões especiais e reconhecendo as variações diretamente no resultado patrimonial do período sem depreciação —, exceto quanto ao imóvel específico sem mensurabilidade confiável em base contínua, que deve ser avaliado pelo modelo do custo até sua baixa.",
       "gabarito": "CERTO",
@@ -68673,8 +68778,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No valor justo (NBC TSP 06), toda a carteira é avaliada a valor justo no resultado sem depreciação, salvo imóvel sem mensuração confiável contínua (usa custo até a baixa)."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[CASP 3.1 • Score 46/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 45,
+      "prob_evidencia": "[CASP 3.1 • Score 45/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q42",
@@ -69102,8 +69207,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo Tema 445/STF, o Tribunal de Contas tem prazo decadencial de 5 anos da chegada do processo para julgar o registro inicial; findo o prazo, opera-se o registro tácito."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q48",
@@ -69287,8 +69392,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Ciência de Dados e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No Modelo Entidade-Relacionamento estendido, quando há necessidade de relacionar uma terceira entidade a um relacionamento N:N existente entre duas entidades independentes — como vincular medicamentos à prescrição emitida em uma consulta entre médico e paciente —, converte-se o relacionamento original em uma entidade associativa, a qual não se confunde com a entidade fraca cuja existência depende de uma entidade forte identificadora.",
       "gabarito": "CERTO",
@@ -69326,8 +69431,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Entidade associativa permite ligar relacionamento N:N a outra entidade; entidade fraca depende existencialmente de entidade forte."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[CD 3.2 • Score 78/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #063/160 (CD 03/20) • Sub 3.2 • Score 96/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 63
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q02",
@@ -69401,8 +69507,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "BAIXA",
-      "probabilidade_badge": "🧊 BAIXA",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Ciência de Dados e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No controle transacional de um SGBD relacional segundo as propriedades ACID, a atomicidade assegura que a execução concorrente de múltiplas transações produza o mesmo efeito que sua execução em série, garantindo que alterações parciais de uma transação ainda não confirmada permaneçam visíveis às demais sessões para evitar bloqueios operacionais pelo administrador de banco de dados.",
       "gabarito": "ERRADO",
@@ -69431,8 +69537,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 44,
-      "prob_evidencia": "[CD 3.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 46,
+      "prob_evidencia": "[CD 3.1 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q04",
@@ -69490,8 +69596,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 34,
-      "prob_evidencia": "[CD 5.2 • Score 34/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 12,
+      "prob_evidencia": "[CD 5.2 • Score 12/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q05",
@@ -69505,8 +69611,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Ciência de Dados e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em ecossistemas de Big Data apoiados em Data Lakes, a característica da veracidade refere-se ao retorno econômico direto obtido pela organização a partir das análises preditivas, motivo pelo qual o Data Lake exige modelagem relacional rígida em esquema schema-on-write no momento da ingestão para bloquear dados brutos semiestruturados ou não estruturados.",
       "gabarito": "ERRADO",
@@ -69546,8 +69652,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Veracidade mede confiabilidade dos dados (não retorno econômico) e Data Lakes operam em schema-on-read."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[CD 2.1 • Score 74/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, MPO 24 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #062/160 (CD 02/20) • Sub 2.1 • Score 95/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, MPO 24 e BACEN 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 62
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q06",
@@ -69716,8 +69823,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 58,
-      "prob_evidencia": "[CD 4.2 • Score 58/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[CD 4.2 • Score 57/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q09",
@@ -69777,8 +69884,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Roll-up sumariza (sobe), Drill-down detalha (desce), Slice fatia o cubo e Drill-through alcança os dados de origem."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[CD 4.2 • Score 95/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[CD 4.2 • Score 91/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q10",
@@ -69897,8 +70004,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[CD 4.2 • Score 95/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[CD 4.2 • Score 91/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q11",
@@ -69951,8 +70058,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Star Schema prioriza velocidade com dimensões desnormalizadas; Snowflake normaliza dimensões em hierarquias."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[CD 4.2 • Score 89/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 87,
+      "prob_evidencia": "[CD 4.2 • Score 87/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q12",
@@ -70014,8 +70121,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 95,
-      "prob_evidencia": "[CD 4.2 • Score 95/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[CD 4.2 • Score 91/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q13",
@@ -70077,8 +70184,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 8.1 • Score 78/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q14",
@@ -70092,8 +70199,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Auditoria Fiscal e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em auditoria fiscal sobre arquivos da EFD ICMS/IPI, a apuração de omissão de saídas mediante levantamento quantitativo de estoques — confrontando o inventário do Bloco H com os registros C100 e C170 — cumulada com a manutenção de passivo fictício por obrigações já quitadas configura mero erro não intencional, o qual possui maior risco inerente de não detecção pelo auditor do que os atos decorrentes de fraude.",
       "gabarito": "ERRADO",
@@ -70159,8 +70266,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[AUD 8.1 • Score 88/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 8.1 • Score 82/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q15",
@@ -70213,8 +70320,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "CC-e não corrige variáveis do imposto nem quantidade; MDF-e v3.0b exige encerramento formal ao término do transporte."
       },
-      "prob_score": 40,
-      "prob_evidencia": "[AUD 5.1 • Score 40/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Núcleo Competitivo N7"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q16",
@@ -70343,8 +70450,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 7.1 • Score 81/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 7.1 • Score 80/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q18",
@@ -70402,8 +70509,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 7.1 • Score 80/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N4"
+      "prob_score": 79,
+      "prob_evidencia": "[AUD 7.1 • Score 79/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q19",
@@ -70457,8 +70564,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "A relevância da evidência depende do nexo lógico com a afirmação examinada e da direção correta do teste."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 7.1 • Score 81/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[AUD 7.1 • Score 80/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q20",
@@ -70621,8 +70728,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Utilidades contínuas usam cashback desconto (50% CBS/20% IBS); saldo de cashback devolução expira em 24 meses."
       },
-      "prob_score": 33,
-      "prob_evidencia": "[RETRI 11.1 • Score 33/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 34,
+      "prob_evidencia": "[RETRI 11.1 • Score 34/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q23",
@@ -70665,8 +70772,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 38,
-      "prob_evidencia": "[RETRI 13.1 • Score 38/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N5)"
+      "prob_score": 39,
+      "prob_evidencia": "[RETRI 13.1 • Score 39/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N5)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q24",
@@ -70781,8 +70888,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No IBS/CBS, o crédito depende da extinção do débito anterior e é vedada compensação cruzada entre ambos."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[RETRI 8.1 • Score 46/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 47,
+      "prob_evidencia": "[RETRI 8.1 • Score 47/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q26",
@@ -71001,8 +71108,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 27,
-      "prob_evidencia": "[RETRI 19.1 • Score 27/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 28,
+      "prob_evidencia": "[RETRI 19.1 • Score 28/100] Sinter e CIB ('CPF dos Imóveis') • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q29",
@@ -71096,8 +71203,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 21,
-      "prob_evidencia": "[RETRI 21.1 • Score 21/100] DF-e Específicos Infralegais (DeRE, NF-ABI, NFAg — Camada 3) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 22,
+      "prob_evidencia": "[RETRI 21.1 • Score 22/100] DF-e Específicos Infralegais (DeRE, NF-ABI, NFAg — Camada 3) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q30",
@@ -71156,8 +71263,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "LULU",
-      "prob_score": 41,
-      "prob_evidencia": "[RETRI 7.2 • Score 41/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 42,
+      "prob_evidencia": "[RETRI 7.2 • Score 42/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q31",
@@ -71211,8 +71318,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Com a EC 132/23 e a LC 227/26, o ITCMD tem progressividade obrigatória e disciplina plena para o exterior."
       },
-      "prob_score": 40,
-      "prob_evidencia": "[RETRI 3.1 • Score 40/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
+      "prob_score": 41,
+      "prob_evidencia": "[RETRI 3.1 • Score 41/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N6)"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q32",
@@ -71321,8 +71428,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A vinculação legal acompanha o recurso em exercícios posteriores, proibindo uso em finalidade diversa."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[FINP 8.1 • Score 92/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 91,
+      "prob_evidencia": "[FINP 8.1 • Score 91/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q34",
@@ -71405,8 +71512,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 52,
-      "prob_evidencia": "[FINP 3.1 • Score 52/100] 9/12 Fiscos (AL-21/Camaçari-24 C/E) + MPO 24 e TCU 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 51,
+      "prob_evidencia": "[FINP 3.1 • Score 51/100] 9/12 Fiscos (AL-21/Camaçari-24 C/E) + MPO 24 e TCU 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q35",
@@ -71503,8 +71610,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Finanças Públicas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Durante a tramitação legislativa do projeto de lei orçamentária anual (PLOA), as emendas parlamentares que aumentem despesa podem ser aprovadas ainda que incompatíveis com a Lei de Diretrizes Orçamentárias, admitindo-se como fonte compensatória a anulação de dotações destinadas a pessoal e encargos sociais e ao serviço da dívida pública.",
       "gabarito": "ERRADO",
@@ -71542,8 +71649,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Emenda ao PLOA exige compatibilidade com PPA/LDO e nunca pode anular dotações de pessoal, serviço da dívida ou repasses constitucionais."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[FINP 4.1 • Score 83/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #113/160 (FINP 03/10) • Sub 4.1 • Score 97/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 113
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q37",
@@ -71617,8 +71725,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Finanças Públicas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos da Lei nº 4.320/1964, constitui fonte apta à abertura de créditos adicionais suplementares e especiais o superávit financeiro apurado no balanço patrimonial do exercício anterior, definido como a diferença positiva entre o ativo permanente e o passivo permanente, sem necessidade de conjugar os saldos dos créditos adicionais transferidos e das operações de crédito a eles vinculadas.",
       "gabarito": "ERRADO",
@@ -71659,8 +71767,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 95,
-      "prob_evidencia": "[FINP 4.2 • Score 95/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #115/160 (FINP 05/10) • Sub 4.2 • Score 98/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 115
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q39",
@@ -71712,8 +71821,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Afirmar que a LOA não pode autorizar suplementares ou que o Legislativo abre via decreto",
         "takeaway": "A LOA pode autorizar créditos suplementares e sua abertura se efetiva por decreto do Poder Executivo."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[FINP 4.2 • Score 75/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Caput Central N2"
+      "prob_score": 74,
+      "prob_evidencia": "[FINP 4.2 • Score 74/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q40",
@@ -71825,8 +71934,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 79,
-      "prob_evidencia": "[FINP 4.1 • Score 79/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[FINP 4.1 • Score 77/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q42",
@@ -71885,8 +71994,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na ARO, entrada e resgate do principal são extraorçamentários, mas os encargos financeiros são despesa orçamentária."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[FINP 8.2 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 42,
+      "prob_evidencia": "[FINP 8.2 • Score 42/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q43",
@@ -71939,8 +72048,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Musgrave divide o orçamento em três funções: Alocativa (bens públicos), Distributiva (renda) e Estabilizadora (macroeconomia)."
       },
-      "prob_score": 43,
-      "prob_evidencia": "[FINP 1.1 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 44,
+      "prob_evidencia": "[FINP 1.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q44",
@@ -71992,8 +72101,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Afirmar prazo de 2 quadrimestres no último ano ou proibir refinanciamento mobiliário",
         "takeaway": "No 1º quadrimestre do último ano de mandato a sanção é imediata, mas operações p/ dívida mobiliária e redução de pessoal são ressalvadas."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[FINP 8.1 • Score 95/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 91,
+      "prob_evidencia": "[FINP 8.1 • Score 91/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q45",
@@ -72048,8 +72157,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A limitação de empenho em 30 dias não atinge obrigações constitucionais/legais, serviço da dívida nem ressalvas da LDO."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[FINP 8.1 • Score 95/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[FINP 8.1 • Score 91/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q46",
@@ -72105,8 +72214,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 95,
-      "prob_evidencia": "[FINP 8.1 • Score 95/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 91,
+      "prob_evidencia": "[FINP 8.1 • Score 91/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q47",
@@ -72187,8 +72296,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[FINP 4.1 • Score 83/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[FINP 4.1 • Score 82/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q48",
@@ -72244,8 +72353,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 82,
-      "prob_evidencia": "[FINP 4.1 • Score 82/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[FINP 4.1 • Score 81/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q49",
@@ -72300,8 +72409,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 79,
-      "prob_evidencia": "[FINP 4.1 • Score 79/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[FINP 4.1 • Score 77/100] 10/12 Fiscos + TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q50",
@@ -72392,8 +72501,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[FINP 8.2 • Score 42/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 43,
+      "prob_evidencia": "[FINP 8.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q01",
@@ -72451,8 +72560,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "STN gere o SIAFI para todo o OFSS; entidades privadas podem acessá-lo via convênio ou termo de cooperação técnica."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 60,
+      "prob_evidencia": "[FINP 8.3 • Score 60/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q02",
@@ -72508,8 +72617,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Trocar SIAFI (execução) por SIOP (planejamento/orçamento)",
         "takeaway": "Cada sistema estruturador cobre um domínio: SIAFI executa e contabiliza; SIOP planeja o orçamento; SIASG gere serviços."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 60,
+      "prob_evidencia": "[FINP 8.3 • Score 60/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q03",
@@ -72668,8 +72777,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O art. 155, § 3º da CF afasta apenas outros impostos além de ICMS, II e IE, sem impedir contribuições sociais ou CIDE."
       },
-      "prob_score": 57,
-      "prob_evidencia": "[LTE 1.2 • Score 57/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
+      "prob_score": 56,
+      "prob_evidencia": "[LTE 1.2 • Score 56/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q06",
@@ -72804,8 +72913,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Conforme a Lei Complementar nº 192/2022, os convênios celebrados pelos Estados e pelo Distrito Federal para definir as alíquotas do ICMS monofásico sobre combustíveis devem observar o intervalo mínimo de seis meses entre a primeira fixação da alíquota e o seu primeiro reajuste, e de doze meses para os reajustes subsequentes.",
       "gabarito": "ERRADO",
@@ -72848,8 +72957,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A LC 192/2022 exige 12 meses até o primeiro reajuste das alíquotas monofásicas e 6 meses nos reajustes seguintes."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[LTE 2.1 • Score 69/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #127/160 (LTE 07/10) • Sub 2.1 • Score 94/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 127
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q09",
@@ -72955,8 +73065,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 58,
-      "prob_evidencia": "[LTE 1.1 • Score 58/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[LTE 1.1 • Score 57/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q11",
@@ -73154,8 +73264,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.3 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.3 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q14",
@@ -73169,8 +73279,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na apropriação de créditos decorrentes da entrada de mercadorias destinadas ao ativo permanente à razão de 1/48 por mês, prevista na Lei Kandir e na Lei Estadual AL nº 5.900/1996, a primeira fração deve ser escriturada no mês de emissão da nota fiscal de aquisição, devendo as saídas para o exterior ser somadas às saídas isentas para fins de redução proporcional do crédito.",
       "gabarito": "ERRADO",
@@ -73213,8 +73323,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A 1ª fração de 1/48 inicia-se na entrada do bem no estabelecimento, e exportações equiparam-se a saídas tributadas."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[LTE 1.3 • Score 95/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #125/160 (LTE 05/10) • Sub 1.3 • Score 98/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 125
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q15",
@@ -73349,8 +73460,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[LTE 1.1 • Score 78/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q17",
@@ -73405,8 +73516,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Com ressalva expressa na LC 116/03, o ICMS recai apenas sobre a mercadoria fornecida, nunca sobre o valor total da operação."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[LTE 1.3 • Score 60/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Fronteira Densa N8"
+      "prob_score": 59,
+      "prob_evidencia": "[LTE 1.3 • Score 59/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Fronteira Densa N8"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q18",
@@ -73574,8 +73685,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 49,
-      "prob_evidencia": "[LTE 5.1 • Score 49/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Núcleo Competitivo N7"
+      "prob_score": 50,
+      "prob_evidencia": "[LTE 5.1 • Score 50/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q20",
@@ -73679,8 +73790,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 90,
-      "prob_evidencia": "[IA 6.2 • Score 90/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 87,
+      "prob_evidencia": "[IA 6.2 • Score 87/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q22",
@@ -73739,8 +73850,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "LULU",
-      "prob_score": 95,
-      "prob_evidencia": "[IA 6.2 • Score 95/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 90,
+      "prob_evidencia": "[IA 6.2 • Score 90/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q23",
@@ -73798,8 +73909,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 95,
-      "prob_evidencia": "[IA 6.2 • Score 95/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[IA 6.2 • Score 90/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q24",
@@ -73920,8 +74031,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 57,
-      "prob_evidencia": "[DEV 1.1 • Score 57/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 58,
+      "prob_evidencia": "[DEV 1.1 • Score 58/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q26",
@@ -73965,8 +74076,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 57,
-      "prob_evidencia": "[DEV 1.1 • Score 57/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 58,
+      "prob_evidencia": "[DEV 1.1 • Score 58/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q27",
@@ -74024,8 +74135,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 57,
-      "prob_evidencia": "[DEV 1.1 • Score 57/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 58,
+      "prob_evidencia": "[DEV 1.1 • Score 58/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q28",
@@ -74125,8 +74236,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "De acordo com o modelo de computação em nuvem do NIST, a elasticidade rápida depende de solicitação e aprovação manual prévia do provedor para liberar novos recursos computacionais, e a nuvem pública caracteriza-se pela infraestrutura dedicada ao uso exclusivo de uma única organização sem compartilhamento físico com outros locatários.",
       "gabarito": "ERRADO",
@@ -74169,8 +74280,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Elasticidade rápida prescinde de aprovação manual a cada pico, e nuvem pública é compartilhada, distinta da nuvem privada."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[INFRA 1.1 • Score 66/100] IaaS/PaaS/SaaS & Responsabilidade Compartilhada: 8/12 Fiscos + MPO 24 e TCU 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #151/160 (INFRA 01/10) • Sub 1.1 • Score 95/100] IaaS/PaaS/SaaS & Responsabilidade Compartilhada: 8/12 Fiscos + MPO 24 e TCU 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 151
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q30",
@@ -74263,8 +74375,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[INFRA 1.2 • Score 95/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 90,
+      "prob_evidencia": "[INFRA 1.2 • Score 90/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q31",
@@ -74278,8 +74390,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A ITIL v4 estabelece uma metodologia prescritiva de execução obrigatória e sequencial que substituiu o conceito de co-criação de valor por uma estrutura rígida composta por vinte e seis processos distribuídos em cinco estágios fixos do ciclo de vida do serviço.",
       "gabarito": "ERRADO",
@@ -74308,8 +74420,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 76,
-      "prob_evidencia": "[INFRA 3.1 • Score 76/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #155/160 (INFRA 05/10) • Sub 3.1 • Score 96/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 155
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q32",
@@ -74323,8 +74436,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na terminologia vigente da ITIL v4, uma solução de contorno (workaround) elimina definitivamente a causa raiz de um incidente recorrente, dispensando a atuação da prática de gerenciamento de problemas e enquadrando-se entre as três práticas de gerenciamento técnico do framework.",
       "gabarito": "ERRADO",
@@ -74364,8 +74477,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ITIL v4, workaround é medida temporária e o gerenciamento de incidentes/problemas compõe as 17 práticas de serviço."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[INFRA 3.1 • Score 73/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 65,
+      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q33",
@@ -74506,8 +74619,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[INFRA 5.1 • Score 75/100] NGFW vs WAF, Proxy Reverso & DNSSEC: SEFAZ-SE 25 + PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 74,
+      "prob_evidencia": "[INFRA 5.1 • Score 74/100] NGFW vs WAF, Proxy Reverso & DNSSEC: SEFAZ-SE 25 + PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q35",
@@ -74671,8 +74784,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 74,
-      "prob_evidencia": "[INFRA 5.1 • Score 74/100] NGFW vs WAF, Proxy Reverso & DNSSEC: SEFAZ-SE 25 + PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 73,
+      "prob_evidencia": "[INFRA 5.1 • Score 73/100] NGFW vs WAF, Proxy Reverso & DNSSEC: SEFAZ-SE 25 + PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q38",
@@ -74742,8 +74855,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Diferentemente dos vírus tradicionais, os worms necessitam de um arquivo hospedeiro e da execução direta pelo usuário para iniciar sua propagação pela rede, enquanto o termo retrovírus designa o código malicioso que sequestra dados mediante criptografia para exigir pagamento de resgate.",
       "gabarito": "ERRADO",
@@ -74824,8 +74937,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.2 • Score 82/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #160/160 (INFRA 10/10) • Sub 6.2 • Score 97/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 160
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q40",
@@ -74889,8 +75003,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Sniffer intercepta tráfego de rede (não teclas locais), adware exibe anúncios e backdoor preserva acesso oculto."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.2 • Score 82/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.2 • Score 81/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q41",
@@ -74949,8 +75063,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na segurança da informação, o princípio da integridade garante exclusivamente que o conteúdo dos dados não seja revelado a pessoas não autorizadas, enquanto a irretratabilidade assegura que o sistema permaneça continuamente acessível sempre que requisitado pelos usuários.",
       "gabarito": "ERRADO",
@@ -74990,8 +75104,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Confidencialidade protege o sigilo, integridade preserva a exatidão, disponibilidade garante acesso e irretratabilidade impede o repúdio."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[INFRA 6.2 • Score 73/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Caput Central N2"
+      "prob_score": 65,
+      "prob_evidencia": "[INFRA 6.2 • Score 65/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q43",
@@ -75155,8 +75269,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A competência tributária é indelegável, distinta da competência legislativa concorrente e inalterada pela repartição de receitas."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[DTRIB 1.1 • Score 55/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 56,
+      "prob_evidencia": "[DTRIB 1.1 • Score 56/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q45",
@@ -75311,8 +75425,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Taxas exigem serviço uti singuli (efetivo funcionamento se potencial) e admitem elemento da BC de imposto sem identidade total."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[DTRIB 1.1 • Score 59/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 60,
+      "prob_evidencia": "[DTRIB 1.1 • Score 60/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q48",
@@ -75376,8 +75490,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Iluminação pública, segurança e limpeza de ruas não admitem taxa; coleta de lixo predial e poder de polícia com órgão ativo admitem."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[DTRIB 1.1 • Score 59/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 60,
+      "prob_evidencia": "[DTRIB 1.1 • Score 60/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q49",
@@ -75432,8 +75546,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O art. 3º do CTN exige prestação pecuniária compulsória, legal, não sancionatória e vinculada, aplicável a IBS, CBS e IS."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[DTRIB 1.1 • Score 59/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 60,
+      "prob_evidencia": "[DTRIB 1.1 • Score 60/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q50",
@@ -75608,8 +75722,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 55,
-      "prob_evidencia": "[DTRIB 1.1 • Score 55/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 56,
+      "prob_evidencia": "[DTRIB 1.1 • Score 56/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q02",
@@ -75667,8 +75781,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Com pagamento antecipado e sem dolo/fraude/simulação, o prazo para o fisco homologar ou cobrar diferença é de 5 anos contados do fato gerador."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 3.2 • Score 95/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 3.2 • Score 90/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q03",
@@ -75738,8 +75852,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 3.2 • Score 95/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 3.2 • Score 90/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q04",
@@ -75794,8 +75908,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Após a notificação, o lançamento só se altera pelo art. 145 do CTN; novo critério jurídico só alcança fatos geradores futuros (art. 146)."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 3.2 • Score 95/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 3.2 • Score 90/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q05",
@@ -75885,8 +75999,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[DTRIB 3.2 • Score 81/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 79,
+      "prob_evidencia": "[DTRIB 3.2 • Score 79/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q06",
@@ -75941,8 +76055,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O arbitramento integra o lançamento de ofício como técnica de apuração da base de cálculo, e a retificação redutiva exige prova do erro antes da notificação."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 3.2 • Score 83/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 3.2 • Score 82/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q07",
@@ -76128,8 +76242,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Decretos compõem a legislação tributária (art. 96), mas ficam fora do rol de normas complementares das leis, tratados e decretos (art. 100)."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[DTRIB 2.2 • Score 81/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q10",
@@ -76218,8 +76332,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 3.2 • Score 95/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 3.2 • Score 90/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q11",
@@ -76312,8 +76426,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 47,
-      "prob_evidencia": "[DTRIB 2.1 • Score 47/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 48,
+      "prob_evidencia": "[DTRIB 2.1 • Score 48/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q12",
@@ -76368,8 +76482,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A uniformidade geográfica da União não impede a concessão de incentivos fiscais regionais para reduzir desigualdades socioeconômicas."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 1.2 • Score 95/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 1.2 • Score 90/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q13",
@@ -76383,8 +76497,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Embora a fixação de alíquotas e a definição do fato gerador exijam lei em sentido estrito, o Poder Executivo federal pode alterar, atendidas as condições e os limites estabelecidos em lei, as alíquotas dos impostos de importação, exportação, sobre produtos industrializados e sobre operações financeiras, não se sujeitando igualmente à reserva legal a simples atualização do valor monetário da base de cálculo nem a fixação do prazo de recolhimento do tributo.",
       "gabarito": "CERTO",
@@ -76459,8 +76573,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 1.2 • Score 95/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #002/160 (DTRIB 02/10) • Sub 1.2 • Score 98/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 2
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q14",
@@ -76474,8 +76589,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A proibição constitucional de utilizar tributo com efeito de confisco restringe-se aos impostos de natureza estritamente fiscal, não alcançando as multas tributárias nem podendo ser invocada em sede de controle abstrato de constitucionalidade devido à necessidade de exame casuístico da capacidade econômica de cada contribuinte.",
       "gabarito": "ERRADO",
@@ -76545,8 +76660,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 1.2 • Score 84/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 1.2 • Score 90/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q15",
@@ -76589,8 +76704,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote2_20q_lulu_tec_v32.json",
       "viz_v2_ver": 3.2,
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 1.2 • Score 83/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 80,
+      "prob_evidencia": "[DTRIB 1.2 • Score 80/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q16",
@@ -76768,8 +76883,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No Direito Tributário, o acessório não segue o principal: imunes e isentos cumprem obrigações acessórias, cuja violação gera multa (obrigação principal)."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[DTRIB 2.2 • Score 81/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q18",
@@ -76824,8 +76939,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A solidariedade tributária não admite benefício de ordem (CTN art. 124, p.ú.), diferenciando-se da responsabilidade subsidiária de terceiros."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 2.2 • Score 95/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 2.2 • Score 90/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q19",
@@ -76939,8 +77054,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 81,
+      "prob_evidencia": "[DTRIB 2.2 • Score 81/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q20",
@@ -76998,8 +77113,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ST regressiva difere o imposto para etapa futura, e o art. 134 do CTN exige impossibilidade de cobrar do contribuinte antes de acionar o terceiro."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 2.2 • Score 95/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 2.2 • Score 90/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q21",
@@ -77043,8 +77158,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 26,
-      "prob_evidencia": "[DTRIB 3.1 • Score 26/100] Lançamento, Suspensão (art. 151) e Exclusão (Isenção/Anistia): 10/12 Fiscos • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 25,
+      "prob_evidencia": "[DTRIB 3.1 • Score 25/100] Lançamento, Suspensão (art. 151) e Exclusão (Isenção/Anistia): 10/12 Fiscos • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q22",
@@ -77191,8 +77306,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 2.2 • Score 95/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 2.2 • Score 90/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q24",
@@ -77206,8 +77321,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "O Imposto sobre a Propriedade Territorial Rural (ITR) possui alíquotas progressivas fixadas de forma a desestimular a manutenção de propriedades improdutivas, não incide sobre pequenas glebas rurais definidas em lei quando as explore o proprietário que não possua outro imóvel e pode ser fiscalizado e cobrado pelos municípios que assim optarem, na forma da lei, hipótese em que lhes caberá a integralidade do produto da arrecadação.",
       "gabarito": "CERTO",
@@ -77247,8 +77362,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O Município optante que fiscaliza e cobra o ITR fica com 100% da arrecadação (50% se não optar), sem poder conceder renúncia fiscal."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 1.2 • Score 84/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 1.2 • Score 90/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q25",
@@ -77431,8 +77546,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[DTRIB 1.2 • Score 82/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[DTRIB 1.2 • Score 80/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q28",
@@ -77487,8 +77602,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O tributo não é sanção, mas alcança fatos econômicos ilícitos (pecunia non olet); a EC 132/2023 ampliou a COSIP para sistemas de monitoramento."
       },
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 1.2 • Score 95/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 90,
+      "prob_evidencia": "[DTRIB 1.2 • Score 90/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q29",
@@ -77502,8 +77617,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Para o Código Tributário Nacional, a natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes a denominação e as demais características formais adotadas pela lei, embora a jurisprudência do Supremo Tribunal Federal reconheça cinco espécies tributárias na Constituição de 1988, conferindo relevância à destinação do produto arrecadado no tocante às contribuições especiais e aos empréstimos compulsórios.",
       "gabarito": "CERTO",
@@ -77555,8 +77670,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 78,
-      "prob_evidencia": "[DTRIB 1.2 • Score 78/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 67,
+      "prob_evidencia": "[DTRIB 1.2 • Score 67/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q30",
@@ -77570,8 +77685,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A competência para instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas pertence privativamente à União, razão pela qual é vedado aos Estados, ao Distrito Federal e aos Municípios instituir qualquer contribuição previdenciária compulsória cobrada de seus próprios servidores.",
       "gabarito": "ERRADO",
@@ -77637,8 +77752,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[DTRIB 1.2 • Score 95/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 83,
+      "prob_evidencia": "[DTRIB 1.2 • Score 83/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q31",
@@ -77723,8 +77838,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[DTRIB 1.2 • Score 82/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[DTRIB 1.2 • Score 80/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q32",
@@ -77738,8 +77853,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Estatística e Probabilidade e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em uma distribuição unimodal moderadamente assimétrica à direita (assimetria positiva) dos valores de notas fiscais auditadas, a amplitude interquartílica corresponde à metade da distância entre o terceiro e o primeiro quartis, e a média aritmética tende a ser inferior à mediana e à moda.",
       "gabarito": "ERRADO",
@@ -77868,8 +77983,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
-      "prob_evidencia": "[ESTAT 2.1 • Score 64/100] Box-Plot, Assimetria e Curtose: 8/12 Fiscos + Petrobras 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #015/160 (ESTAT 05/10) • Sub 2.1 • Score 94/100] Box-Plot, Assimetria e Curtose: 8/12 Fiscos + Petrobras 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 15
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q33",
@@ -77926,8 +78042,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Inverter a ordem para MH > MG > MA ou esquecer que a igualdade exige termos idênticos",
         "takeaway": "Para valores positivos não todos iguais, vale sempre MA > MG > MH; a média geométrica preserva o produto dos elementos."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[ESTAT 1.1 • Score 77/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[ESTAT 1.1 • Score 76/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q34",
@@ -77941,8 +78057,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Estatística e Probabilidade e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em distribuições unimodais moderadamente assimétricas, a relação empírica de Pearson permite estimar a moda por meio da diferença entre o triplo da mediana e o dobro da média aritmética; já em dados agrupados em intervalos de classe, a moda bruta corresponde ao ponto médio da classe modal, definida como aquela que apresenta a maior frequência.",
       "gabarito": "CERTO",
@@ -78063,8 +78179,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 1.1 • Score 88/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #013/160 (ESTAT 03/10) • Sub 1.1 • Score 97/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 13
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q35",
@@ -78152,8 +78269,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[ESTAT 1.1 • Score 77/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[ESTAT 1.1 • Score 76/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q36",
@@ -78197,8 +78314,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 48,
-      "prob_evidencia": "[ESTAT 3.1 • Score 48/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 49,
+      "prob_evidencia": "[ESTAT 3.1 • Score 49/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q37",
@@ -78212,8 +78329,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Estatística e Probabilidade e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na inferência probabilística aplicada à seleção de contribuintes para malha fiscal, o Teorema de Bayes permite atualizar a probabilidade a priori de um evento partindo-se de uma partição do espaço amostral e utilizando-se as probabilidades condicionais da evidência observada para obter a probabilidade a posteriori.",
       "gabarito": "CERTO",
@@ -78240,8 +78357,9 @@ window.DAVI_QUESTOES_DB = {
         "focus_label": "P(Ai|B) = P(Ai∩B) / P(B)",
         "takeaway": "O Teorema de Bayes combina a probabilidade a priori da partição com a verossimilhança P(B|Ai) e o denominador da probabilidade total."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[ESTAT 3.2 • Score 77/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Caput Central N2"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #018/160 (ESTAT 08/10) • Sub 3.2 • Score 98/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 18
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q38",
@@ -78366,8 +78484,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 1.1 • Score 88/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 86,
+      "prob_evidencia": "[ESTAT 1.1 • Score 86/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q40",
@@ -78475,8 +78593,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
-      "prob_evidencia": "[ESTAT 3.2 • Score 95/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 90,
+      "prob_evidencia": "[ESTAT 3.2 • Score 90/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q41",
@@ -78519,8 +78637,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 91,
-      "prob_evidencia": "[ESTAT 3.2 • Score 91/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 90,
+      "prob_evidencia": "[ESTAT 3.2 • Score 90/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q42",
@@ -78566,8 +78684,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 94,
-      "prob_evidencia": "[ESTAT 3.2 • Score 94/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 90,
+      "prob_evidencia": "[ESTAT 3.2 • Score 90/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q43",
@@ -78626,8 +78744,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 94,
-      "prob_evidencia": "[ESTAT 3.2 • Score 94/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[ESTAT 3.2 • Score 90/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q44",
@@ -78699,8 +78817,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 94,
-      "prob_evidencia": "[ESTAT 3.2 • Score 94/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[ESTAT 3.2 • Score 90/100] Probabilidade Condicional e Teorema de Bayes: 10/12 Fiscos + BACEN 24, TCU 26 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q45",
@@ -78853,8 +78971,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 1.1 • Score 88/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 86,
+      "prob_evidencia": "[ESTAT 1.1 • Score 86/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q46",
@@ -79097,8 +79215,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[CASP 5.1 • Score 94/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 90,
+      "prob_evidencia": "[CASP 5.1 • Score 90/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q50",
@@ -79155,8 +79273,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Trocar 'insubsistência do ativo' (reduz PL -> passiva/VPD) por 'insubsistência ativa'",
         "takeaway": "Na DVP, o adjetivo 'ativa/passiva' segue o impacto no PL: sinistro de ativo é insubsistência passiva (VPD), e prescrição de passivo é insubsistência ativa (VPA)."
       },
-      "prob_score": 15,
-      "prob_evidencia": "[CASP 1.1 • Score 15/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Branco Tático N10 (Zebra)"
+      "prob_score": 16,
+      "prob_evidencia": "[CASP 1.1 • Score 16/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q01",
@@ -79274,8 +79392,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Quadro Principal do BP, o Ativo segue grau decrescente de conversibilidade, do Caixa ao Ativo Não Circulante."
       },
-      "prob_score": 90,
-      "prob_evidencia": "[CASP 5.1 • Score 90/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[CASP 5.1 • Score 86/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q03",
@@ -79381,8 +79499,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[CASP 5.1 • Score 94/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 90,
+      "prob_evidencia": "[CASP 5.1 • Score 90/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q04",
@@ -79437,8 +79555,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Bens de uso comum que absorvem recursos públicos ou vêm de doação são reconhecidos no ativo público."
       },
-      "prob_score": 48,
-      "prob_evidencia": "[CASP 2.1 • Score 48/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 49,
+      "prob_evidencia": "[CASP 2.1 • Score 49/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q05",
@@ -79662,8 +79780,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Reavaliar apenas um imóvel ou veículo isolado dentro da classe",
         "takeaway": "A reavaliação no setor público exige abrangência de toda a classe do imobilizado para evitar seletividade."
       },
-      "prob_score": 51,
-      "prob_evidencia": "[CASP 2.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 52,
+      "prob_evidencia": "[CASP 2.1 • Score 52/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q09",
@@ -79832,8 +79950,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Gastos da fase de pesquisa são sempre VPD; apenas a fase de desenvolvimento admite ativação cumpridos os requisitos."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[CASP 2.1 • Score 50/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 51,
+      "prob_evidencia": "[CASP 2.1 • Score 51/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q12",
@@ -79954,8 +80072,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Pública e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na sistemática de lançamentos típicos do PCASP prevista no MCASP (11ª edição), o registro da dotação inicial da despesa na aprovação da lei orçamentária realiza-se exclusivamente com contas de natureza orçamentária, mediante débito na classe 5 (Dotação Inicial) e crédito na classe 6 (Crédito Disponível).",
       "gabarito": "CERTO",
@@ -79995,8 +80113,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A fixação da despesa movimenta apenas as classes 5 e 6 (D Dotação Inicial / C Crédito Disponível)."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[CASP 4.1 • Score 88/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #027/160 (CASP 07/10) • Sub 4.1 • Score 97/100] PCASP 8 Classes e 3 Naturezas: 9/12 Fiscos + TCU 26, TCE-RN 26, TCDF 24 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 27
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q15",
@@ -80010,8 +80129,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Pública e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No PCASP, as contas contábeis são segregadas em oito classes distribuídas por três naturezas de informação: patrimonial (classes 1 a 4, compreendendo ativo, passivo, VPD e VPA), orçamentária (classes 5 e 6, relativas à aprovação e à execução do planejamento e orçamento) e de controle (classes 7 e 8, controles devedores e credores).",
       "gabarito": "CERTO",
@@ -80052,8 +80171,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 91,
-      "prob_evidencia": "[CASP 1.1 • Score 91/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #021/160 (CASP 01/10) • Sub 1.1 • Score 98/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 21
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q16",
@@ -80107,8 +80227,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No setor público, o ativo não exige retorno financeiro: basta potencial de serviços sob controle presente."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[CASP 1.1 • Score 80/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 79,
+      "prob_evidencia": "[CASP 1.1 • Score 79/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q17",
@@ -80214,8 +80334,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Exigir cumulatividade ou prazo superior a 12 meses",
         "takeaway": "Basta disponibilidade imediata OU realização esperada em até 12 meses da data das demonstrações."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[CASP 1.1 • Score 76/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 74,
+      "prob_evidencia": "[CASP 1.1 • Score 74/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q19",
@@ -80324,8 +80444,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Receitas derivadas vêm da coerção estatal; ingressos extraorçamentários entram no caixa sem elevar o PL."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[CASP 5.1 • Score 88/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[CASP 5.1 • Score 86/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q21",
@@ -80906,8 +81026,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em q = 2·K²·L¹, a soma dos expoentes é 3 (> 1), configurando rendimentos crescentes de escala."
       },
-      "prob_score": 43,
-      "prob_evidencia": "[ECON 2.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 44,
+      "prob_evidencia": "[ECON 2.2 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q29",
@@ -80997,8 +81117,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 44,
-      "prob_evidencia": "[ECON 2.2 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N3"
+      "prob_score": 43,
+      "prob_evidencia": "[ECON 2.2 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q31",
@@ -81178,8 +81298,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Microeconomia e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Quando as preferências do consumidor são representadas pela função de utilidade U(q1, q2) = min(q1, q2), os bens são classificados como substitutos perfeitos e suas curvas de indiferença assumem formato linear com taxa marginal de substituição constante.",
       "gabarito": "ERRADO",
@@ -81207,8 +81327,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 89,
-      "prob_evidencia": "[ECON 2.1 • Score 89/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #033/160 (ECON 03/10) • Sub 2.1 • Score 97/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 33
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q35",
@@ -81253,8 +81374,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 82,
-      "prob_evidencia": "[ECON 2.1 • Score 82/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[ECON 2.1 • Score 81/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q36",
@@ -81309,8 +81430,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 89,
-      "prob_evidencia": "[ECON 2.1 • Score 89/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 87,
+      "prob_evidencia": "[ECON 2.1 • Score 87/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q37",
@@ -81440,8 +81561,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Macroeconomia e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nas Contas Nacionais, o Produto Interno Bruto a preços de mercado (PIBpm) mensura o valor dos bens e serviços finais produzidos dentro das fronteiras econômicas do país em determinado período e equivale ao PIB a custo de fatores acrescido dos impostos indiretos líquidos de subsídios.",
       "gabarito": "CERTO",
@@ -81470,8 +81591,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 67,
-      "prob_evidencia": "[ECON 3.1 • Score 67/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 78,
+      "prob_evidencia": "[ECON 3.1 • Score 78/100] Contas Nacionais (PIB/PNB/Óticas/Deflator): 8/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q40",
@@ -81517,8 +81638,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s4_econ_matfin_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 94,
-      "prob_evidencia": "[ECON 3.2 • Score 94/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 90,
+      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q41",
@@ -81573,8 +81694,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 94,
-      "prob_evidencia": "[ECON 3.2 • Score 94/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 90,
+      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q42",
@@ -81634,8 +81755,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 94,
-      "prob_evidencia": "[ECON 3.2 • Score 94/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 90,
+      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q43",
@@ -81711,8 +81832,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[ECON 3.2 • Score 87/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q44",
@@ -81756,8 +81877,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 92,
-      "prob_evidencia": "[ECON 3.2 • Score 92/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[ECON 3.2 • Score 90/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q45",
@@ -81873,8 +81994,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Matemática Financeira e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Aplicando-se um mesmo capital inicial à mesma taxa positiva i em dois planos distintos — juros simples e juros compostos —, o montante acumulado no regime composto será estritamente superior ao do regime simples para qualquer prazo positivo n, inclusive quando 0 < n < 1.",
       "gabarito": "ERRADO",
@@ -81921,8 +82042,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 72,
-      "prob_evidencia": "[MATFIN 1.1 • Score 72/100] Equivalência de Taxas e Convenção Linear/Exponencial: 9/12 Fiscos • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #041/160 (MATFIN 01/05) • Sub 1.1 • Score 95/100] Equivalência de Taxas e Convenção Linear/Exponencial: 9/12 Fiscos • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 41
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q48",
@@ -82131,8 +82253,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[MATFIN 3.1 • Score 91/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[MATFIN 3.1 • Score 86/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q01",
@@ -82217,8 +82339,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[MATFIN 3.1 • Score 91/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 86,
+      "prob_evidencia": "[MATFIN 3.1 • Score 86/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q02",
@@ -82262,8 +82384,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 92,
-      "prob_evidencia": "[DCON 4.1 • Score 92/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 90,
+      "prob_evidencia": "[DCON 4.1 • Score 90/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q03",
@@ -82437,8 +82559,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súmula vinculante obriga o Judiciário e a Administração Pública, mas não vincula o Legislativo ao legislar nem o próprio STF."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[DCON 4.1 • Score 94/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[DCON 4.1 • Score 89/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q06",
@@ -82493,8 +82615,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A súmula vinculante vale a partir da publicação oficial, podendo o STF modular seus efeitos por maioria de dois terços."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[DCON 4.1 • Score 94/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 89,
+      "prob_evidencia": "[DCON 4.1 • Score 89/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q07",
@@ -82552,8 +82674,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súmula vinculante exige matéria constitucional, reiteradas decisões, controvérsia atual e aprovação por 2/3 do STF."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[DCON 4.1 • Score 94/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[DCON 4.1 • Score 89/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q08",
@@ -82567,8 +82689,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Direito Constitucional e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em respeito à cláusula de reserva de plenário, os órgãos fracionários dos tribunais não podem declarar a inconstitucionalidade de lei ou ato normativo do poder público, sendo-lhes, contudo, lícito afastar a incidência da norma no caso concreto sem declará-la expressamente inconstitucional, ainda que inexistente pronunciamento prévio do órgão especial, do plenário do tribunal ou do STF.",
       "gabarito": "ERRADO",
@@ -82597,8 +82719,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 94,
-      "prob_evidencia": "[DCON 4.1 • Score 94/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DCON 4.1 • Score 83/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q09",
@@ -82672,8 +82794,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Constitucional e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Os direitos fundamentais de primeira dimensão traduzem liberdades negativas ligadas aos direitos civis e políticos, enquanto os de segunda dimensão exigem prestações positivas do Estado no âmbito social, econômico e cultural; ademais, segundo o STF, a publicação de biografias prescinde de autorização prévia do biografado, sem excluir eventual responsabilização civil posterior por abuso.",
       "gabarito": "CERTO",
@@ -82713,8 +82835,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "1ª dimensão = abstenção estatal; 2ª dimensão = prestações positivas; biografias prescindem de autorização prévia."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[DCON 1.1 • Score 77/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #046/160 (DCON 01/05) • Sub 1.1 • Score 96/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 46
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q11",
@@ -82838,8 +82961,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Direito Constitucional e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Conforme a Lei Complementar nº 105/2001 e a jurisprudência vinculante do STF, a administração tributária dos entes federados pode requisitar e examinar informações financeiras junto a instituições bancárias sem prévia autorização judicial, desde que haja processo administrativo instaurado ou procedimento fiscal em curso e que tais exames sejam considerados indispensáveis pela autoridade administrativa competente.",
       "gabarito": "CERTO",
@@ -82882,8 +83005,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O Fisco acessa dados bancários sem decisão judicial se houver procedimento fiscal instaurado, indispensabilidade e preservação do sigilo."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[DCON 1.1 • Score 73/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 65,
+      "prob_evidencia": "[DCON 1.1 • Score 65/100] Direitos Fundamentais (art. 5º — inviolabilidade fiscal/sigilo): 9/12 Fiscos + PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q14",
@@ -82987,8 +83110,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "PPA é regionalizado (DOM de despesas de capital e continuadas); orientar a LOA e tratar de alterações tributárias cabe à LDO."
       },
-      "prob_score": 52,
-      "prob_evidencia": "[DCON 4.2 • Score 52/100] Ordem Econômica (arts. 170–181 CF): cobrança mais esparsa • Núcleo Competitivo N7"
+      "prob_score": 54,
+      "prob_evidencia": "[DCON 4.2 • Score 54/100] Ordem Econômica (arts. 170–181 CF): cobrança mais esparsa • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q16",
@@ -83043,8 +83166,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "LDO federal: enviada até 15/abr, devolvida até 17/jul e impede a interrupção da sessão legislativa se não aprovada."
       },
-      "prob_score": 57,
-      "prob_evidencia": "[DCON 4.2 • Score 57/100] Ordem Econômica (arts. 170–181 CF): cobrança mais esparsa • Cruzeiro Clássico N5"
+      "prob_score": 58,
+      "prob_evidencia": "[DCON 4.2 • Score 58/100] Ordem Econômica (arts. 170–181 CF): cobrança mais esparsa • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q17",
@@ -83267,8 +83390,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Constitucional e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Sob a ótica da teoria do Estado, a federação caracteriza-se pela reunião de Estados soberanos vinculados por tratado internacional e dotados de direito de secessão, tendo o federalismo brasileiro se formado por movimento centrípeto de agregação, semelhante ao modelo norte-americano.",
       "gabarito": "ERRADO",
@@ -83312,8 +83435,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A federação funda-se em Constituição sem direito de secessão; no Brasil, formou-se por movimento centrífugo (segregação)."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[DCON 2.1 • Score 65/100] Repartição de Competências e art. 37–41 CF: 9/12 Fiscos + TCs 24–26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #047/160 (DCON 02/05) • Sub 2.1 • Score 95/100] Repartição de Competências e art. 37–41 CF: 9/12 Fiscos + TCs 24–26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 47
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q22",
@@ -83368,8 +83492,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Deputados estaduais = 3x federais (acima de 36, soma excedente a 12); 2º turno municipal exige > 200 mil eleitores."
       },
-      "prob_score": 64,
-      "prob_evidencia": "[DCON 2.1 • Score 64/100] Repartição de Competências e art. 37–41 CF: 9/12 Fiscos + TCs 24–26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 65,
+      "prob_evidencia": "[DCON 2.1 • Score 65/100] Repartição de Competências e art. 37–41 CF: 9/12 Fiscos + TCs 24–26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q23",
@@ -83573,8 +83697,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 76,
-      "prob_evidencia": "[DCON 3.1 • Score 76/100] Processo Legislativo, CPI e Tribunais de Contas (arts. 70–75): 9/12 Fiscos + TCU 26 e TCE-RN 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 75,
+      "prob_evidencia": "[DCON 3.1 • Score 75/100] Processo Legislativo, CPI e Tribunais de Contas (arts. 70–75): 9/12 Fiscos + TCU 26 e TCE-RN 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q27",
@@ -83758,8 +83882,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Administrativo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos do regime constitucional dos agentes públicos e da jurisprudência do STF, nas hipóteses lícitas de acumulação remunerada de cargos públicos previstas na Constituição Federal, o teto remuneratório constitucional incide sobre o somatório global das remunerações percebidas pelo servidor, configurando excesso de poder o ato praticado por autoridade competente que busque finalidade diversa daquela prevista em lei.",
       "gabarito": "ERRADO",
@@ -83799,8 +83923,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na acumulação lícita o teto incide isoladamente por vínculo; vício de finalidade configura desvio de poder, não excesso."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[DADM 1.1 • Score 77/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #051/160 (DADM 01/05) • Sub 1.1 • Score 96/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 51
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q31",
@@ -84068,8 +84193,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Cabe exclusivamente ao Congresso Nacional sustar atos do Executivo que exorbitem da delegação/regulamento e fiscalizar a Adm. Indireta."
       },
-      "prob_score": 64,
-      "prob_evidencia": "[DADM 4.2 • Score 64/100] Fiscalização Contratual, SLAs/ANS e Esforço vs Produto: TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 63,
+      "prob_evidencia": "[DADM 4.2 • Score 63/100] Fiscalização Contratual, SLAs/ANS e Esforço vs Produto: TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q36",
@@ -84174,8 +84299,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O Brasil adota o sistema inglês de jurisdição única: decisões administrativas não fazem coisa julgada material perante o Judiciário."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[DADM 1.1 • Score 65/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Cruzeiro Clássico N5"
+      "prob_score": 66,
+      "prob_evidencia": "[DADM 1.1 • Score 66/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q38",
@@ -84294,8 +84419,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Direito Administrativo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na Lei nº 14.133/2021, a exigência dos documentos de habilitação ocorre, em regra, apenas em relação ao licitante vencedor, salvo quando houver inversão para que a habilitação anteceda a fase de julgamento; mesmo nessa hipótese excepcional, os documentos relativos à regularidade fiscal somente serão exigidos em momento posterior ao julgamento das propostas e apenas do licitante mais bem classificado.",
       "gabarito": "CERTO",
@@ -84335,8 +84460,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Mesmo com inversão de fases, a regularidade fiscal na Lei 14.133/21 só é exigida após o julgamento e apenas do mais bem classificado."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[DADM 4.1 • Score 94/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q41",
@@ -84350,8 +84475,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Direito Administrativo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos da Lei nº 14.133/2021, a publicidade do edital de licitação realiza-se mediante divulgação e manutenção do inteiro teor do ato convocatório e de seus anexos no Portal Nacional de Contratações Públicas, sendo o prazo mínimo de apresentação de propostas e lances, contado da data de divulgação do edital, de oito dias úteis para aquisição de bens pelo critério de menor preço ou maior desconto e de quinze dias úteis no leilão.",
       "gabarito": "CERTO",
@@ -84392,8 +84517,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 94,
-      "prob_evidencia": "[DADM 4.1 • Score 94/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q42",
@@ -84407,8 +84532,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Direito Administrativo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Conforme a Lei nº 14.133/2021, o orçamento estimado da contratação pode ter caráter sigiloso, desde que justificado, hipótese em que o sigilo não prevalecerá para os órgãos de controle interno e externo; ademais, poderá ser estabelecida margem de preferência de até vinte por cento para bens manufaturados e serviços nacionais resultantes de desenvolvimento e inovação tecnológica no País.",
       "gabarito": "CERTO",
@@ -84474,8 +84599,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[DADM 4.1 • Score 94/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q43",
@@ -84533,8 +84658,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei 14.133/21, o julgamento antecede a habilitação no rito comum, e o formato preferencial é o eletrônico."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[DADM 4.1 • Score 80/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Caput Central N2"
+      "prob_score": 78,
+      "prob_evidencia": "[DADM 4.1 • Score 78/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q44",
@@ -84604,8 +84729,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q45",
@@ -84664,8 +84789,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Remanescente por rescisão e contratos de serviço com OS deixaram de constar como licitação dispensável no art. 75 da Lei 14.133/21."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q46",
@@ -84758,8 +84883,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q47",
@@ -84812,8 +84937,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No art. 73 da Lei 14.133/21, dolo, fraude ou erro grosseiro geram responsabilidade solidária do agente público e do contratado."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q48",
@@ -84976,8 +85101,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q50",
@@ -85066,8 +85191,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q02",
@@ -85131,8 +85256,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 3,
         "takeaway": "Pregão aceita apenas menor preço ou maior desconto; serviço comum de engenharia admite pregão ou concorrência."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q03",
@@ -85187,8 +85312,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pregão exige padrões usuais de mercado; obras, engenharia especial e serviços intelectuais ficam excluídos."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q04",
@@ -85246,8 +85371,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Regime transitório das Leis 8.666/93 e 10.520/02 já se encerrou; estatais seguem a Lei 13.303/16, salvo crimes penais."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q05",
@@ -85302,8 +85427,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Leis especiais regulam concessões, PPPs e publicidade; a Lei 14.133/2021 preenche apenas lacunas subsidiariamente."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q06",
@@ -85317,8 +85442,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Administrativo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na ação de improbidade administrativa, cuja legitimidade ativa concorrente e disjuntiva abrange o Ministério Público e a pessoa jurídica interessada conforme entendimento do Supremo Tribunal Federal, não incide a presunção de veracidade dos fatos alegados pelo autor em caso de revelia, tampouco há reexame necessário da sentença de improcedência.",
       "gabarito": "CERTO",
@@ -85387,8 +85512,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 3.1 • Score 83/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #053/160 (DADM 03/05) • Sub 3.1 • Score 98/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 53
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q07",
@@ -85432,8 +85558,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 81,
-      "prob_evidencia": "[DADM 3.1 • Score 81/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 79,
+      "prob_evidencia": "[DADM 3.1 • Score 79/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q08",
@@ -85524,8 +85650,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[DADM 3.1 • Score 75/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[DADM 3.1 • Score 74/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q09",
@@ -85606,8 +85732,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 83,
+      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q10",
@@ -85660,8 +85786,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Não confunda ilegalidade originária (anulação) com descumprimento superveniente de condição pelo particular (cassação)."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q11",
@@ -85774,8 +85900,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Culpa leve não basta; havendo dolo, fraude ou erro grosseiro, agente e contratado respondem solidariamente."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q13",
@@ -86169,8 +86295,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Direito Administrativo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em decorrência do princípio constitucional da eficiência, a aquisição da estabilidade pelo servidor público efetivo prescinde de avaliação especial de desempenho quando não houver faltas disciplinares no estágio probatório, sendo cabível a cassação definitiva dos direitos políticos em caso de improbidade administrativa com prejuízo ao erário.",
       "gabarito": "ERRADO",
@@ -86247,8 +86373,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[DADM 3.1 • Score 75/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 66,
+      "prob_evidencia": "[DADM 3.1 • Score 66/100] LIA pós-Lei 14.230/21 (dolo específico/prescrição): Fortaleza-23/Camaçari-24 C/E + TCU 26 e CNJ 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q21",
@@ -86527,8 +86653,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "O pagamento à vista de apólice de seguro patrimonial com vigência de doze meses configura fato contábil modificativo diminutivo na data do desembolso, devendo o montante total do prêmio ser reconhecido integralmente como despesa operacional no resultado desse mesmo dia.",
       "gabarito": "ERRADO",
@@ -86566,8 +86692,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Despesa paga antecipadamente é direito no Ativo Circulante até sua apropriação mensal por competência."
       },
-      "prob_score": 67,
-      "prob_evidencia": "[CTBG 3.1 • Score 67/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[CTBG 3.1 • Score 76/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q27",
@@ -86626,8 +86752,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Agregação exige indicação de natureza, respeito ao teto de 10% do grupo e proibição de títulos genéricos."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[CTBG 3.1 • Score 88/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 86,
+      "prob_evidencia": "[CTBG 3.1 • Score 86/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q28",
@@ -86641,8 +86767,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No balanço patrimonial, o ativo representa as aplicações de recursos em bens e direitos, dispostos em ordem decrescente do grau de liquidez, enquanto o passivo exigível e o patrimônio líquido evidenciam, respectivamente, as origens de recursos de terceiros e próprias.",
       "gabarito": "CERTO",
@@ -86680,8 +86806,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Origens (Passivo + PL) financiam as Aplicações (Ativo), ordenadas da maior para a menor liquidez."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[CTBG 3.1 • Score 78/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 67,
+      "prob_evidencia": "[CTBG 3.1 • Score 67/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q29",
@@ -86748,8 +86874,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na apuração do resultado do exercício, as devoluções de vendas relativas ao próprio período são registradas como despesas operacionais administrativas, enquanto os abatimentos concedidos ao comprador após a entrega por defeito da mercadoria reduzem diretamente o custo das mercadorias vendidas.",
       "gabarito": "ERRADO",
@@ -86794,8 +86920,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Devoluções do exercício e abatimentos sobre vendas compõem as deduções da receita bruta na DRE."
       },
-      "prob_score": 91,
-      "prob_evidencia": "[CTBG 3.2 • Score 91/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #059/160 (CTBG 04/05) • Sub 3.2 • Score 98/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 59
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q31",
@@ -86809,8 +86936,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na estrutura da Demonstração do Resultado do Exercício, o lucro bruto é apurado imediatamente após a dedução das despesas de vendas e das despesas gerais e administrativas a partir da receita líquida.",
       "gabarito": "ERRADO",
@@ -86851,8 +86978,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 89,
-      "prob_evidencia": "[CTBG 3.2 • Score 89/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #060/160 (CTBG 05/05) • Sub 3.2 • Score 97/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 60
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q32",
@@ -86911,8 +87039,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Comissão e frete sobre vendas não deduzem receita bruta: são despesas operacionais de vendas."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[CTBG 3.2 • Score 80/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[CTBG 3.2 • Score 79/100] DRE, Receita Líquida/Lucro Bruto e CPC 26: 10/12 Fiscos + TCDF 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q33",
@@ -86965,8 +87093,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O CPC 00 (R2) divide as bases em Custo Histórico e Valor Atual, sem categorias autônomas de valor presente ou realizável."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[CTBG 3.1 • Score 88/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 86,
+      "prob_evidencia": "[CTBG 3.1 • Score 86/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q34",
@@ -86980,8 +87108,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "De acordo com a Estrutura Conceitual (CPC 00 R2), o desreconhecimento de um ativo ocorre obrigatoriamente assim que a entidade transfere sua propriedade jurídica formal a terceiro, ainda que retenha integralmente o controle sobre o recurso econômico.",
       "gabarito": "ERRADO",
@@ -87018,8 +87146,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Transferência jurídica sem perda do controle não impõe desreconhecimento integral do ativo",
         "takeaway": "O eixo do ativo e do desreconhecimento no CPC 00 (R2) é o controle do recurso econômico."
       },
-      "prob_score": 67,
-      "prob_evidencia": "[CTBG 3.1 • Score 67/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[CTBG 3.1 • Score 76/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q35",
@@ -87074,8 +87202,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Comparabilidade é característica de melhoria e não se confunde com uniformidade artificial."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[CTBG 3.1 • Score 88/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 86,
+      "prob_evidencia": "[CTBG 3.1 • Score 86/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q36",
@@ -87089,8 +87217,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A capacidade de verificação, característica qualitativa de melhoria da informação contábil-financeira no CPC 00 (R2), ajuda a assegurar aos usuários que a informação representa fielmente os fenômenos econômicos que se propõe a representar, indicando que diferentes observadores bem informados e independentes podem chegar a um consenso, ainda que não a um completo acordo.",
       "gabarito": "CERTO",
@@ -87128,8 +87256,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Capacidade de verificação é característica de melhoria e requer consenso possível, não acordo absoluto."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[CTBG 3.1 • Score 78/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 67,
+      "prob_evidencia": "[CTBG 3.1 • Score 67/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q37",
@@ -87143,8 +87271,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Os relatórios contábil-financeiros para fins gerais têm como usuários primários investidores, credores por empréstimo e outros credores, existentes e em potencial, mas não fornecem nem podem fornecer todas as informações de que esses usuários necessitam para tomar decisões sobre a oferta de recursos à entidade.",
       "gabarito": "CERTO",
@@ -87188,8 +87316,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Relatórios para fins gerais servem a investidores e credores, mas precisam ser complementados por outras fontes."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[CTBG 3.1 • Score 88/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #058/160 (CTBG 03/05) • Sub 3.1 • Score 97/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 58
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q38",
@@ -87203,8 +87332,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na aquisição a prazo de mercadorias para revenda sujeitas à incidência não cumulativa de ICMS, o tributo destacado que for recuperável deve ser registrado em conta do ativo como ICMS a recuperar, excluindo-se do custo do estoque adquirido, ao passo que os descontos obtidos posteriormente por antecipação do pagamento configuram receitas financeiras.",
       "gabarito": "CERTO",
@@ -87242,8 +87371,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Tributo recuperável vai para o Ativo fora do estoque; desconto obtido na quitação é receita financeira."
       },
-      "prob_score": 64,
-      "prob_evidencia": "[CTBG 2.1 • Score 64/100] Competência vs Caixa, Despesas Antecipadas e Escrituração: 8/12 Fiscos • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #056/160 (CTBG 01/05) • Sub 2.1 • Score 94/100] Competência vs Caixa, Despesas Antecipadas e Escrituração: 8/12 Fiscos • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 56
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q39",
@@ -87355,8 +87485,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote3_20q_lulu_poco_v33.json",
       "viz_v2_ver": 3.3,
-      "prob_score": 87,
-      "prob_evidencia": "[CTBG 3.1 • Score 87/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 86,
+      "prob_evidencia": "[CTBG 3.1 • Score 86/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q41",
@@ -87409,8 +87539,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Apenas gastos necessários para colocar o estoque em condição e local de venda compõem seu custo."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CTBG 3.1 • Score 87/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 86,
+      "prob_evidencia": "[CTBG 3.1 • Score 86/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q42",
@@ -87424,8 +87554,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Bens corpóreos utilizados na manutenção das atividades operacionais da companhia por força de contrato que lhe transfira os benefícios, os riscos e o controle não podem ser classificados no ativo imobilizado enquanto não se efetivar a transferência formal da propriedade jurídica.",
       "gabarito": "ERRADO",
@@ -87469,8 +87599,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Havendo transferência de benefícios, riscos e controle, o bem operacional integra o Imobilizado."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[CTBG 2.2 • Score 79/100] Mercadorias/ICMS, Depreciação, PCLD e Provisões: 10/12 Fiscos + TCDF 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #057/160 (CTBG 02/05) • Sub 2.2 • Score 96/100] Mercadorias/ICMS, Depreciação, PCLD e Provisões: 10/12 Fiscos + TCDF 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 57
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q43",
@@ -87632,8 +87763,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ativo e Despesa crescem a débito; Passivo, PL e Receita crescem a crédito."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CTBG 3.1 • Score 87/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 86,
+      "prob_evidencia": "[CTBG 3.1 • Score 86/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q46",
@@ -87761,8 +87892,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "LULU-OMEGA v1.0",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Contabilidade Geral e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "As contas retificadoras do ativo, a exemplo da depreciação acumulada, apresentam saldo de natureza devedora e devem ser somadas ao saldo bruto dos bens para determinar o valor contábil líquido do respectivo grupo.",
       "gabarito": "ERRADO",
@@ -87800,8 +87931,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Contas retificadoras do ativo têm saldo credor e reduzem o saldo bruto do grupo."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[CTBG 3.1 • Score 78/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 67,
+      "prob_evidencia": "[CTBG 3.1 • Score 67/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q49",
@@ -88152,8 +88283,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[RETRI 16.1 • Score 73/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 72,
+      "prob_evidencia": "[RETRI 16.1 • Score 72/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q04",
@@ -88207,8 +88338,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "🪤 100% CBS / 20% IBS em gás, luz, água e telecom são pisos mínimos: Estados, DF e Municípios PODEM fixar % maiores."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[RETRI 11.1 • Score 73/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 72,
+      "prob_evidencia": "[RETRI 11.1 • Score 72/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q05",
@@ -88566,8 +88697,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A fiscalização da SEFAZ/AL acompanha a implantação do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), regidos pela EC nº 132/2023, pela Lei Complementar nº 214/2025, pela Lei Complementar nº 227/2026 e pelas Resoluções CGIBS nº 6/2026 e nº 13/2026, abrangendo o modelo operacional de apuração assistida, o *split payment*, a não cumulatividade plena, o *cashback*, o Cadastro Imobiliário Brasileiro (CIB/Sinter) e o Processo Administrativo Tributário do IBS.",
       "enunciado": "O **Imposto Seletivo (IS)**, de competência federal (EC nº 132/2023 e LC nº 214/2025), possui natureza extrafiscal sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente (como veículos poluentes, embarcações e aeronaves, produtos fumígenos, bebidas alcoólicas, bebidas açucaradas e bens minerais extraídos). O IS incide **uma única vez (monofásico)** sobre o bem ou serviço, **não incide sobre as exportações** (exceto na extração de bens minerais, que incide independentemente da destinação ao exterior, até o teto constitucional de **$1\\%$** do valor de mercado do mineral) e **integra a base de cálculo do IBS, da CBS e do ICMS/ISS** durante a transição.",
       "gabarito": "CERTO",
@@ -88671,8 +88802,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 12.2 • Score 86/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 76,
+      "prob_evidencia": "[RETRI 12.2 • Score 76/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q11",
@@ -88825,8 +88956,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A Procuradoria e a Fiscalização da SEFAZ/AL atuam de forma integrada no contencioso administrativo do IBS regulado pela LC nº 227/2026, bem como na fiscalização de regimes diferenciados, compras governamentais, devolução de créditos acumulados, monofasia de combustíveis e importações sob a égide da LC nº 214/2025.",
       "enunciado": "Nos pedidos de **ressarcimento de saldos credores acumulados** de IBS e CBS formulados por contribuinte no regime regular (LC nº 214/2025), quando os créditos decorrerem da aquisição de bens incorporados ao **Ativo Imobilizado**, o prazo máximo para apreciação e pagamento pelo CGIBS e pela RFB é de **30 dias** contados da solicitação, independentemente de enquadramento do contribuinte em programas de conformidade fiscal, ao passo que os demais créditos acumulados (insumos gerais e exportação) somente podem ser ressarcidos após **48 parcelas mensais** à razão de $1/48$ avos, tal como no CIAP do ICMS.",
       "gabarito": "ERRADO",
@@ -88920,8 +89051,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 70,
-      "prob_evidencia": "[RETRI 9.1 • Score 70/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Cruzeiro Clássico N4"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #104/160 (RETRI 09/15) • Sub 9.1 • Score 94/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 104
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q14",
@@ -88935,8 +89067,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A Procuradoria e a Fiscalização da SEFAZ/AL atuam de forma integrada no contencioso administrativo do IBS regulado pela LC nº 227/2026, bem como na fiscalização de regimes diferenciados, compras governamentais, devolução de créditos acumulados, monofasia de combustíveis e importações sob a égide da LC nº 214/2025.",
       "enunciado": "No regime específico dos **combustíveis** (gasolina, etanol anidro e hidratado, óleo diesel, biodiesel e GLP), o IBS e a CBS incidem uma única vez na cadeia (**tributação monofásica**) com alíquotas ***ad rem*** (específicas por unidade de medida — litro ou quilograma), uniformes em todo o território nacional e fixadas com reajuste anual. Nessa sistemática, é **assegurada** ao contribuinte do regime regular que adquirir combustíveis utilizados como **insumo** em sua atividade econômica (como uma transportadora de cargas ou indústria alagoana) a apropriação de créditos de IBS e CBS correspondentes ao tributo monofásico pago na etapa anterior, salvo quando destinado a distribuição, comercialização ou revenda do próprio combustível.",
       "gabarito": "CERTO",
@@ -89003,8 +89135,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 12.2 • Score 86/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 76,
+      "prob_evidencia": "[RETRI 12.2 • Score 76/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q15",
@@ -89256,8 +89388,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 56,
-      "prob_evidencia": "[RETRI 10.1 • Score 56/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
+      "prob_score": 55,
+      "prob_evidencia": "[RETRI 10.1 • Score 55/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q18",
@@ -89365,8 +89497,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[RETRI 12.1 • Score 74/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 72,
+      "prob_evidencia": "[RETRI 12.1 • Score 72/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q19",
@@ -89501,8 +89633,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No IBS há competência compartilhada plena: vedada reserva por porte/atividade; lançamento soma IBS estadual + municipal."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 2.1 • Score 87/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 2.1 • Score 85/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q21",
@@ -89565,8 +89697,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 36,
-      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
+      "prob_score": 35,
+      "prob_evidencia": "[AUD 1.1 • Score 35/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q22",
@@ -89675,8 +89807,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 77,
+      "prob_evidencia": "[AUD 2.2 • Score 77/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q23",
@@ -89734,8 +89866,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Ciência da Emissão (210210) só libera o XML e obriga manifestação conclusiva posterior (210200, 210220 ou 210240)."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[AUD 2.2 • Score 81/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 79,
+      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q24",
@@ -89819,8 +89951,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[AUD 3.1 • Score 94/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
+      "prob_score": 89,
+      "prob_evidencia": "[AUD 3.1 • Score 89/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q25",
@@ -89935,8 +90067,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Recebimentos eletrônicos (DIMP) maiores que vendas em DF-e/1601 geram presunção relativa de omissão, invertendo ônus da prova."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[AUD 7.1 • Score 78/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N5"
+      "prob_score": 76,
+      "prob_evidencia": "[AUD 7.1 • Score 76/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q27",
@@ -90016,8 +90148,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[AUD 8.1 • Score 94/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[AUD 8.1 • Score 89/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q28",
@@ -90031,8 +90163,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Em ação fiscal programada pela Chefia de Fiscalização da SEFAZ/AL sobre uma rede atacadista e industrial localizada em Arapiraca e Maceió, os Auditores Fiscais cruzaram os arquivos XML da NF-e/NFC-e (MOC v7.0 — leiaute 4.0), CT-e v4.0 e MDF-e v3.0b com os registros da EFD ICMS/IPI (Guia Prático v3.2.2, instituída no âmbito do SPED — Decreto nº 6.022/2007) e os relatórios de meios de pagamento (DIMP / Registro `1601`).",
       "enunciado": "Em um **Levantamento Quantitativo de Estoques por Espécie de Mercadoria** (cruzando o **Bloco H — Inventário Físico**, os XMLs de entrada/saída e o **Bloco K — Controle da Produção e do Estoque** da EFD v3.2.2), aplica-se a equação fundamental $EI + E - S = EF$ (em que $EI$ é o estoque inicial, $E$ as entradas, $S$ as saídas e $EF$ o estoque final inventariado). Nesse procedimento:\n(a) se $EI + E > S + EF$ (isto é, o estoque final escritural calculado supera o estoque físico real encontrado no inventário final $EF$), resta configurada **omissão de saídas (vendas sem nota fiscal)** na diferença física faltante;\n(b) se $EI + E < S + EF$ (isto é, saíram ou sobraram no estoque final mais mercadorias do que a soma do estoque inicial com as compras registradas), resta configurada **omissão de entradas (compras desacobertadas de nota fiscal)**, o que autoriza a presunção de que tais mercadorias foram adquiridas com recursos provenientes de receitas anteriormente omitidas.",
       "gabarito": "CERTO",
@@ -90096,8 +90228,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.2 • Score 80/100] 9/12 Fiscos (Estoques/CMV/Glosa em RN-26, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #094/160 (AUD 14/15) • Sub 8.2 • Score 96/100] 9/12 Fiscos (Estoques/CMV/Glosa em RN-26, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 94
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q29",
@@ -90151,8 +90284,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 Súmula 457/STJ exclui desconto incondicional no ICMS Próprio, mas no ICMS-ST (MVA) ele INTEGRA a base presumida!"
       },
-      "prob_score": 42,
-      "prob_evidencia": "[AUD 6.1 • Score 42/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Fronteira Densa N8"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 6.1 • Score 41/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q30",
@@ -90210,8 +90343,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Prestação em Desacordo no CT-e cabe ao TOMADOR (45d), nunca ao transportador; após isso sai CT-e Substituto (60d)."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 40,
+      "prob_evidencia": "[AUD 5.1 • Score 40/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q31",
@@ -90470,8 +90603,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 2.2 • Score 79/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q35",
@@ -90485,8 +90618,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Ainda no âmbito da malha fiscal eletrônica da SEFAZ/AL, os Auditores Fiscais analisaram códigos fiscais de operações e prestações (`CFOP`), códigos de situação tributária (`CST` e `CSOSN`), o código de benefício fiscal (`cBenef`), os registros de apuração (`Bloco E`), o controle industrial (`Bloco K`) e as contingências de emissão da NF-e e NFC-e.",
       "enunciado": "Quando um estabelecimento comercial alagoano adquire mercadorias acobertadas por notas fiscais **declaradas inidôneas** pelo Fisco (por simulação de existência do emitente — \"empresa noteira\"), a jurisprudência pacificada do STJ (Súmula 509/STJ) estabelece que **é lícito ao comerciante de boa-fé aproveitar os créditos de ICMS** decorrentes de nota fiscal posteriormente declarada inidônea, **desde que demonstre a veracidade da compra e venda** (mediante prova da efetiva entrada física da mercadoria e, essencialmente, de comprovantes bancários de pagamento líquido e certo em favor da própria empresa emitente da nota fiscal).",
       "gabarito": "CERTO",
@@ -90526,8 +90659,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Súmula 509/STJ: comprador de boa-fé mantém crédito de nota inidônea se provar entrada da mercadoria e pagamento bancário."
       },
-      "prob_score": 90,
-      "prob_evidencia": "[AUD 8.1 • Score 90/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 8.1 • Score 82/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q36",
@@ -90632,8 +90765,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "DIFAL EC 87/15: consumidor contribuinte recolhe por dentro; consumidor não contribuinte obriga remetente (E300/E310 ou GNRE)."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[AUD 3.1 • Score 94/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[AUD 3.1 • Score 89/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q38",
@@ -90686,8 +90819,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Enfoque do declarante: na entrada na EFD, converte-se CFOP 5/6/7 do XML para 1/2/3 conforme uso (6.101 → 2.556)."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 7.1 • Score 79/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[AUD 7.1 • Score 77/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q39",
@@ -90737,8 +90870,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Bloco H vai além do balanço anual (01): mudança de tributação/ST (MOT_INV=02) obriga entregar H005 + H020 com ICMS do estoque."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[AUD 3.2 • Score 72/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[AUD 3.2 • Score 71/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q40",
@@ -90916,8 +91049,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Crédito especial promulgado em 15/agosto NÃO reabre: a janela dos últimos 4 meses vai de 01/setembro a 31/dezembro (e suplementar nunca reabre)."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[FINP 4.2 • Score 81/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 79,
+      "prob_evidencia": "[FINP 4.2 • Score 79/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q03",
@@ -91037,8 +91170,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 60,
-      "prob_evidencia": "[FINP 8.3 • Score 60/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 59,
+      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q04",
@@ -91052,8 +91185,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A Secretaria de Estado da Fazenda de Alagoas (SEFAZ/AL) conduz a execução orçamentária e financeira estadual sob as normas da CF/1988, da Lei nº 4.320/1964, da Lei de Responsabilidade Fiscal (LC nº 101/2000 — LRF) e das rotinas contábeis do SIAFI/SIAFE, gerindo disponibilidades de caixa, restos a pagar, despesas de exercícios anteriores e suprimento de fundos.",
       "enunciado": "O regime de **Suprimento de Fundos** (adiantamento — arts. 68 e 69 da Lei nº 4.320/1964) consiste na entrega de numerário a servidor, sempre precedida de empenho na dotação própria, para realização de despesas excepcionais que não possam subordinar-se ao processo normal de aplicação. Conforme a legislação financeira, **não se fará adiantamento** a servidor em alcance nem a responsável por **dois adiantamentos**; além disso, na execução do suprimento de fundos, o estágio do **empenho** e o estágio do **pagamento** (entrega do numerário ao suprido) ocorrem antes mesmo da efetiva prestação do serviço ou fornecimento do material pelo terceiro, processando-se a **liquidação** formal quando da prestação de contas pelo servidor suprido.",
       "gabarito": "CERTO",
@@ -91134,8 +91267,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[FINP 7.1 • Score 78/100] 9/12 Fiscos + TCU 26, MPO 24 e TCDF 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #117/160 (FINP 07/10) • Sub 7.1 • Score 96/100] 9/12 Fiscos + TCU 26, MPO 24 e TCDF 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 117
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q05",
@@ -91194,8 +91328,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na LRF, operações de crédito < 12 meses cujas receitas constaram do orçamento e precatórios vencidos não pagos integram a Dívida Consolidada."
       },
-      "prob_score": 16,
-      "prob_evidencia": "[FINP 7.2 • Score 16/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Branco Tático N10 (Zebra)"
+      "prob_score": 17,
+      "prob_evidencia": "[FINP 7.2 • Score 17/100] 10/12 Fiscos (CE-21/AL-21/Fortaleza-23 C/E) + TCU 26, TCDF 24 e MPO 24 (C/E) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q06",
@@ -91254,8 +91388,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Teto estadual = 60% RCL (49% Exec + 6% Jud + 3% Leg/TCE + 2% MP); alerta em 90% e prudencial em 95%, deduzindo demissão, PDV e inativos vinculados."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[FINP 8.1 • Score 94/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 89,
+      "prob_evidencia": "[FINP 8.1 • Score 89/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q07",
@@ -91374,8 +91508,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Art. 14 LRF exige impacto trienal + LDO + (previsão na LOA ou compensação), exceto alterações de alíquota de II/IE/IPI/IOF e cancelamento < custo."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[FINP 8.1 • Score 94/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[FINP 8.1 • Score 89/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q09",
@@ -91427,8 +91561,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Escolher projeto de maior TIR ignorando conflito de escala/reinvestimento.",
         "takeaway": "Em projetos mutuamente excludentes, havendo conflito entre VPL e TIR, escolha o MAIOR VPL, pois assume reinvestimento realista à TMA."
       },
-      "prob_score": 26,
-      "prob_evidencia": "[FINP 9.1 • Score 26/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Fronteira Densa N8"
+      "prob_score": 25,
+      "prob_evidencia": "[FINP 9.1 • Score 25/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q10",
@@ -91606,8 +91740,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Opção AMERICANA permite exercício em qualquer dia até o vencimento; EUROPEIA só na data de vencimento (a questão inverteu os dois estilos)."
       },
-      "prob_score": 62,
-      "prob_evidencia": "[FINP 12.2 • Score 62/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 61,
+      "prob_evidencia": "[FINP 12.2 • Score 61/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q13",
@@ -91621,8 +91755,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "O Tesouro Estadual da SEFAZ/AL avalia a viabilidade econômico-financeira de projetos de investimento público-privado por meio do Valor Presente Líquido (VPL) e da Taxa Interna de Retorno (TIR) e acompanha operações no Sistema Financeiro Nacional (SFN) e no Mercado Financeiro Brasileiro (mercados primário e secundário e mercados à vista, a termo, futuro e de opções).",
       "enunciado": "Na apuração do resultado fiscal pelo Banco Central do Brasil, o **Resultado Nominal** sob a ótica **\"acima da linha\"** é calculado pela diferença entre as receitas totais e as despesas totais (incluindo os juros nominais apropriados sobre a dívida líquida), enquanto sob a ótica **\"abaixo da linha\"** corresponde à variação da Dívida Líquida do Setor Público (DLSP) ajustada por fatores patrimoniais e cambiais. Para calcular o **Resultado Primário**, excluem-se das receitas e despesas totais as receitas e despesas financeiras de **juros nominais**, medindo o esforço fiscal corrente do governo independentemente do serviço de juros da dívida passada.",
       "gabarito": "CERTO",
@@ -91712,8 +91846,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[FINP 2.1 • Score 73/100] SEFAZ-RJ 25, AL-21 C/E + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #111/160 (FINP 01/10) • Sub 2.1 • Score 95/100] SEFAZ-RJ 25, AL-21 C/E + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 111
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q14",
@@ -91798,8 +91933,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 32,
-      "prob_evidencia": "[FINP 11.1 • Score 32/100] Balanço de Pagamentos: tópico secundário em Fiscos • Núcleo Competitivo N7"
+      "prob_score": 33,
+      "prob_evidencia": "[FINP 11.1 • Score 33/100] Balanço de Pagamentos: tópico secundário em Fiscos • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q15",
@@ -91858,8 +91993,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "CMN (Fazenda + Planejamento + Pres. BACEN) é puramente normativo; BACEN é autarquia especial autônoma responsável pela supervisão executiva."
       },
-      "prob_score": 33,
-      "prob_evidencia": "[FINP 10.2 • Score 33/100] Estrutura SFN: baixa frequência em SEFAZ, pontual em BACEN 24 C/E • Núcleo Competitivo N3"
+      "prob_score": 32,
+      "prob_evidencia": "[FINP 10.2 • Score 32/100] Estrutura SFN: baixa frequência em SEFAZ, pontual em BACEN 24 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q16",
@@ -91968,8 +92103,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[CASP 1.1 • Score 81/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 79,
+      "prob_evidencia": "[CASP 1.1 • Score 79/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q17",
@@ -92128,8 +92263,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 48,
-      "prob_evidencia": "[CASP 3.1 • Score 48/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 47,
+      "prob_evidencia": "[CASP 3.1 • Score 47/100] NBC TSP 34 Custos no Setor Público: TCU 26, MPO 24 e SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q20",
@@ -92181,8 +92316,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dizer que se apura no Balanço Financeiro ou excluir Restos a Pagar do Passivo [F].",
         "takeaway": "Superávit Financeiro = Ativo Financeiro [F] − Passivo Financeiro [F], apurado no Balanço Patrimonial (não no Financeiro!), servindo de fonte a créditos."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[CASP 5.1 • Score 94/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 89,
+      "prob_evidencia": "[CASP 5.1 • Score 89/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q21",
@@ -92277,8 +92412,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[CASP 5.1 • Score 94/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[CASP 5.1 • Score 89/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q22",
@@ -92330,8 +92465,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Pensar que usar superávit financeiro anterior é receita orçamentária do ano corrente.",
         "takeaway": "Superávit financeiro do ano anterior não é receita orçamentária do ano atual; ao gerar despesa empenhada, contribui para déficit no Balanço Orçamentário."
       },
-      "prob_score": 91,
-      "prob_evidencia": "[CASP 5.1 • Score 91/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[CASP 5.1 • Score 86/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q23",
@@ -92449,8 +92584,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na DFC do MCASP 11ª ed., amortização do principal de empréstimos é FINANCIAMENTO (não Investimento), enquanto juros pagos ficam nas Operacionais."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[CASP 5.1 • Score 92/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[CASP 5.1 • Score 87/100] DCASP (BO, BF, BP, DVP — MCASP 11ª): 10/12 Fiscos + TCU 26, TCDF 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q25",
@@ -92564,8 +92699,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Se o crédito já estava no Ativo, sua inscrição em Dívida Ativa é fato PERMUTATIVO pelo principal; apenas novos encargos/atualizações geram VPA."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[CASP 1.1 • Score 76/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[CASP 1.1 • Score 74/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q27",
@@ -92685,8 +92820,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A Superintendência de Contabilidade Geral do Estado de Alagoas elabora as Demonstrações Contábeis Aplicadas ao Setor Público (DCASP) e apura os custos dos serviços fazendários em estrita observância ao **MCASP (11ª edição)**, ao **PCASP**, às normas brasileiras de contabilidade aplicadas ao setor público (**NBC TSP**, incluindo a **NBC TSP 34 — Custos no Setor Público**) e à Lei nº 4.320/1964.",
       "enunciado": "No encerramento do exercício financeiro no PCASP (MCASP 11ª ed.), os saldos das contas de resultado patrimonial (**Classes 3 — VPD e 4 — VPA**) e das contas de natureza orçamentária (**Classes 5 e 6**, exceto os controles de Restos a Pagar que são transferidos para contas específicas de exercícios seguintes) são encerrados, enquanto os saldos das contas patrimoniais (**Classes 1 — Ativo e 2 — Passivo/PL**) são transportados como saldo inicial para o exercício financeiro subsequente.",
       "gabarito": "CERTO",
@@ -92763,8 +92898,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[CASP 1.1 • Score 91/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #022/160 (CASP 02/10) • Sub 1.1 • Score 98/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 22
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q30",
@@ -92906,8 +93042,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.2 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.2 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q32",
@@ -92965,8 +93101,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 5.900/96, o direito de aproveitar crédito de ICMS extingue-se em 5 anos contados da DATA DE EMISSÃO do documento fiscal (não da entrada)."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q33",
@@ -92980,8 +93116,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "A atuação do Auditor Fiscal da Receita Estadual de Alagoas rege-se estritamente pelas cinco leis estaduais constantes no item `14.2.4` do Edital SEFAZ/AL 2026: **Lei nº 5.900/1996 (ICMS/AL)**, **Lei nº 6.555/2004 (IPVA/AL)**, **Lei nº 5.077/1989 (ITCD/AL)**, **Lei nº 6.771/2006 (PAT/AL)** e **Lei nº 8.085/2018 (Programa Contribuinte Arretado)**.",
       "enunciado": "Conforme a **Lei Estadual nº 6.555/2004 (IPVA/AL)**, o fato gerador do Imposto sobre a Propriedade de Veículos Automotores ocorre:\n(i) em **$1^\\circ$ de janeiro de cada exercício**, tratando-se de veículo automotor usado já registrado ou matriculado;\n(ii) na **data da primeira aquisição por consumidor final** (ou da incorporação ao ativo permanente pelo fabricante ou revendedor), tratando-se de veículo automotor novo nacional; e\n(iii) na **data do desembaraço aduaneiro**, tratando-se de veículo automotor novo ou usado importado diretamente do exterior por consumidor final.\nNas hipóteses de veículo novo ou importado no curso do ano, a base de cálculo ou o imposto devido é calculado de forma **proporcional ao número de meses restantes do exercício**, incluído o mês da ocorrência do fato gerador (à razão de $1/12$ por mês ou fração).",
       "gabarito": "CERTO",
@@ -93025,8 +93161,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Lei AL 6.555/04: FG do IPVA ocorre em 01/jan (usado), na 1ª aquisição por consumidor final (novo) ou desembaraço (importado), com pro rata 1/12."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[LTE 2.1 • Score 68/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N4"
+      "prob_score": 62,
+      "prob_evidencia": "[LTE 2.1 • Score 62/100] Espelho IPVA 7/8 SEFAZ (Lei 6.555/04 + EC 132 aeronaves/embarcações) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q34",
@@ -93335,8 +93471,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[LTE 4.1 • Score 77/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
+      "prob_score": 75,
+      "prob_evidencia": "[LTE 4.1 • Score 75/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q38",
@@ -93421,8 +93557,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[LTE 4.1 • Score 77/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
+      "prob_score": 75,
+      "prob_evidencia": "[LTE 4.1 • Score 75/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q39",
@@ -93481,8 +93617,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Lei AL 8.085/18 (Contribuinte Arretado): classifica contribuintes por conformidade e oferece contrapartidas como autorregularização prévia e prioridade."
       },
-      "prob_score": 47,
-      "prob_evidencia": "[LTE 5.1 • Score 47/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Caput Central N2"
+      "prob_score": 46,
+      "prob_evidencia": "[LTE 5.1 • Score 46/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Caput Central N2"
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q40",
@@ -93611,8 +93747,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A equipe de Ciência de Dados da SEFAZ/AL estruturou um projeto analítico baseado na metodologia CRISP-DM para detectar omissão de receitas e *pass-through* fraudulento de créditos de ICMS/IBS a partir de arquivos da EFD ICMS/IPI, NF-e v4.0 e meios de pagamento eletrônicos (DIMP/PIX). Os dados brutos são ingeridos em um *Data Lakehouse* e posteriormente modelados em um *Data Warehouse* (DW) dimensional para consumo via ferramentas OLAP e *dashboards* de malha fiscal.",
       "enunciado": "Ao migrar de uma arquitetura tradicional de ETL (*Extract, Transform, Load*) para ELT (*Extract, Load, Transform*) sobre um *Datawarehouse* em nuvem (MPP), as regras de negócio complexas de conciliação entre o Bloco E da EFD e os XMLs de NF-e passam a ser executadas dentro do próprio motor de armazenamento de destino (*pushdown computation*). Nesse cenário, caso uma dimensão `Dim_Contribuinte` do esquema estrela sofra alteração no regime tributário do contribuinte (de Simples Nacional para Regime Normal) e a auditoria fiscal exija preservar o histórico temporal exato em cada fato gerador passado mediante a criação de uma nova linha na tabela de dimensão com nova chave substituta (*surrogate key*) e vigência de datas (`data_inicio`, `data_fim`), aplica-se a técnica de *Slowly Changing Dimension* (SCD) do **Tipo 3**.",
       "gabarito": "ERRADO",
@@ -93656,8 +93792,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 Nova linha + Surrogate Key + dt_inicio/dt_fim = SCD Tipo 2 (não Tipo 3, que usa nova coluna)."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[CD 2.1 • Score 76/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, MPO 24 e BACEN 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #061/160 (CD 01/20) • Sub 2.1 • Score 95/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, MPO 24 e BACEN 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 61
     },
     {
       "id_unico": "motor3_tic_30q_q03",
@@ -93780,8 +93917,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[CD 4.2 • Score 94/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[CD 4.2 • Score 89/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor3_tic_30q_q04",
@@ -94162,8 +94299,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 58,
-      "prob_evidencia": "[CD 9.2 • Score 58/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[CD 9.2 • Score 57/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor3_tic_30q_q09",
@@ -94221,8 +94358,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Spark: Narrow = sem shuffle; Wide = Shuffle + novo Stage; só Actions disparam o DAG Lazy."
       },
-      "prob_score": 42,
-      "prob_evidencia": "[CD 10.1 • Score 42/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 41,
+      "prob_evidencia": "[CD 10.1 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor3_tic_30q_q10",
@@ -94334,8 +94471,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A SEFAZ/AL implantou soluções de Inteligência Artificial que englobam redes neurais profundas (*Deep Learning*) para classificação de risco aduaneiro, Visão Computacional nos postos fiscais de fronteira para leitura automática de placas (OCR/ALPR) e inspeção de cargas por imagem, além de Processamento de Linguagem Natural (PLN) e Grandes Modelos de Linguagem (LLMs) com arquitetura RAG (*Retrieval-Augmented Generation*) para consulta à legislação tributária estadual (`LTE/AL`) e às normas do IBS (`LC 214/2025`).",
       "enunciado": "No treinamento de redes neurais profundas (*Deep Learning*), o uso reiterado da função de ativação sigmoide ($\\sigma(x) = \\frac{1}{1+e^{-x}}$) nas camadas ocultas favorece o fenômeno de **desvanecimento do gradiente (*vanishing gradient*)**, visto que sua derivada máxima é de apenas $0,25$, atenuando exponencialmente os gradientes propagados pela regra da cadeia no *backpropagation*. Para mitigar problemas de treinamento e sobreajuste (*overfitting*), a técnica de **Dropout** desativa aleatoriamente uma fração de neurônios tanto durante a fase de **treinamento** quanto durante a fase de **inferência em produção** (*test time*), garantindo que o modelo produza saídas estocásticas por padrão ao avaliar um contribuinte.",
       "gabarito": "ERRADO",
@@ -94410,8 +94547,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 92,
-      "prob_evidencia": "[IA 2.1 • Score 92/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #131/160 (IA 01/10) • Sub 2.1 • Score 97/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 131
     },
     {
       "id_unico": "motor3_tic_30q_q12",
@@ -94526,8 +94664,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Pooling na CNN NÃO tem pesos treináveis e REDUZ (downsampling) a dimensão espacial, nunca amplia."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[IA 5.1 • Score 60/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 59,
+      "prob_evidencia": "[IA 5.1 • Score 59/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor3_tic_30q_q14",
@@ -94585,8 +94723,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 94,
-      "prob_evidencia": "[IA 6.2 • Score 94/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 89,
+      "prob_evidencia": "[IA 6.2 • Score 89/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor3_tic_30q_q15",
@@ -94650,8 +94788,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "🪤 T→0 = determinístico (concentra); T alto = criativo. Top-k = k fixo; Top-p = soma cumulativa dinâmica."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[IA 6.2 • Score 78/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 76,
+      "prob_evidencia": "[IA 6.2 • Score 76/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor3_tic_30q_q16",
@@ -94759,8 +94897,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Reduzir WIP acelera entrega (↓Lead Time); TDD pertence ao XP com ciclo Red-Green-Refactor.",
         "takeaway": "Kanban: ↓WIP com vazão constante reduz Lead Time. TDD (XP): teste falha (Red) → passa (Green) → Refactor."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 2.1 • Score 71/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 70,
+      "prob_evidencia": "[DEV 2.1 • Score 70/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor3_tic_30q_q18",
@@ -94819,8 +94957,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "DDD: Entity tem ID e muda no tempo; Value Object (ex: endereço, R$) não tem ID e é imutável."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[DEV 4.2 • Score 72/100] DDD (Bounded Context/Aggregate/VO): TCU 26, BACEN 24, CNJ 24 e SERPRO C/E • Cruzeiro Clássico N4"
+      "prob_score": 71,
+      "prob_evidencia": "[DEV 4.2 • Score 71/100] DDD (Bounded Context/Aggregate/VO): TCU 26, BACEN 24, CNJ 24 e SERPRO C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor3_tic_30q_q19",
@@ -94935,8 +95073,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Kafka: dividir carga exige MESMO Consumer Group e até N consumidores para N partições."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[DEV 10.1 • Score 69/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 68,
+      "prob_evidencia": "[DEV 10.1 • Score 68/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor3_tic_30q_q21",
@@ -94994,8 +95132,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Java: Streams são lazy e == checa referência fora do cache -128..127. JS: Microtasks vencem setTimeout."
       },
-      "prob_score": 17,
-      "prob_evidencia": "[DEV 7.2 • Score 17/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 18,
+      "prob_evidencia": "[DEV 7.2 • Score 18/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "motor3_tic_30q_q22",
@@ -95049,8 +95187,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 git rebase reescreve hashes SHA-1 e não cria merge commit — nunca use em branches públicas."
       },
-      "prob_score": 49,
-      "prob_evidencia": "[DEV 8.1 • Score 49/100] Git comandos específicos: cobrança pontual em provas de TI pura • Cruzeiro Clássico N4"
+      "prob_score": 51,
+      "prob_evidencia": "[DEV 8.1 • Score 51/100] Git comandos específicos: cobrança pontual em provas de TI pura • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor3_tic_30q_q23",
@@ -95108,8 +95246,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "JWS assina (não oculta Base64Url); confidencialidade exige JWE. Não validar dono do {id} = BOLA (OWASP A01)."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[DEV 10.3 • Score 87/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[DEV 10.3 • Score 85/100] OAuth 2.0/OIDC/JWT: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor3_tic_30q_q24",
@@ -95250,8 +95388,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 No Kubernetes, Pods de Namespaces distintos conversam por padrão; isolamento exige NetworkPolicy."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[INFRA 1.2 • Score 79/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor3_tic_30q_q26",
@@ -95386,8 +95524,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
-      "prob_evidencia": "[INFRA 3.1 • Score 75/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 74,
+      "prob_evidencia": "[INFRA 3.1 • Score 74/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor3_tic_30q_q28",
@@ -95724,8 +95862,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 60,
-      "prob_evidencia": "[DTRIB 2.2 • Score 60/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 59,
+      "prob_evidencia": "[DTRIB 2.2 • Score 59/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q03",
@@ -95842,8 +95980,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 61,
-      "prob_evidencia": "[DTRIB 3.2 • Score 61/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 60,
+      "prob_evidencia": "[DTRIB 3.2 • Score 60/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q04",
@@ -95857,8 +95995,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No exercício da competência tributária e na constituição do crédito tributário em Alagoas, a Administração Fazendária observa as normas gerais do Código Tributário Nacional (Lei nº 5.172/1966 — CTN), as alterações introduzidas pela Lei Complementar nº 118/2005, a jurisprudência sumulada e vinculante do STF e do STJ e a tipificação dos Crimes contra a Ordem Tributária (Lei nº 8.137/1990).",
       "enunciado": "Acerca da responsabilidade pessoal de terceiros (art. 135, III do CTN) pelo inadimplemento de obrigações tributárias da pessoa jurídica, a jurisprudência consolidada do STJ (Súmulas 430 e 435) estabelece que o **mero inadimplemento do tributo não configura**, por si só, infração à lei capaz de ensejar o redirecionamento da execução fiscal contra o sócio-gerente; contudo, presume-se **dissolvida irregularmente** a empresa que deixar de funcionar no seu domicílio fiscal sem comunicação aos órgãos competentes, legitimando o redirecionamento da execução fiscal contra o sócio-gerente que exercia a administração no momento da dissolução irregular.",
       "gabarito": "CERTO",
@@ -95925,8 +96063,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 94,
-      "prob_evidencia": "[DTRIB 2.2 • Score 94/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q05",
@@ -95940,8 +96078,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No exercício da competência tributária e na constituição do crédito tributário em Alagoas, a Administração Fazendária observa as normas gerais do Código Tributário Nacional (Lei nº 5.172/1966 — CTN), as alterações introduzidas pela Lei Complementar nº 118/2005, a jurisprudência sumulada e vinculante do STF e do STJ e a tipificação dos Crimes contra a Ordem Tributária (Lei nº 8.137/1990).",
       "enunciado": "Nos termos do art. 138 do CTN e da jurisprudência do STJ, o instituto da **denúncia espontânea** exclui a responsabilidade por infrações e afasta a cobrança tanto da **multa de ofício (punitiva)** quanto da **multa de mora**, desde que acompanhada do pagamento integral do tributo devido e dos juros de mora antes do início de qualquer procedimento administrativo ou medida de fiscalização relacionados com a infração. Além disso, o benefício da denúncia espontânea do art. 138 do CTN aplica-se integralmente para afastar a multa isolada pelo atraso na entrega de obrigações acessórias autônomas (como a entrega em atraso da EFD ICMS/IPI).",
       "gabarito": "ERRADO",
@@ -95981,8 +96119,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Denúncia espontânea afasta multa punitiva e moratória da obrigação principal à vista, mas NÃO afasta multa por atraso de EFD/DCTF."
       },
-      "prob_score": 94,
-      "prob_evidencia": "[DTRIB 2.2 • Score 94/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q06",
@@ -96194,8 +96332,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No exercício da competência tributária e na constituição do crédito tributário em Alagoas, a Administração Fazendária observa as normas gerais do Código Tributário Nacional (Lei nº 5.172/1966 — CTN), as alterações introduzidas pela Lei Complementar nº 118/2005, a jurisprudência sumulada e vinculante do STF e do STJ e a tipificação dos Crimes contra a Ordem Tributária (Lei nº 8.137/1990).",
       "enunciado": "Quanto às **Imunidades Tributárias** na CF/1988 e na jurisprudência vinculante do STF:\n(i) pela **Súmula Vinculante nº 52**, ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, `c`, da Constituição Federal (partidos políticos, entidades sindicais dos trabalhadores, instituições de educação e de assistência social sem fins lucrativos), desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas;\n(ii) pela **Súmula Vinculante nº 57**, a imunidade tributária constante do art. 150, VI, `d`, da CF/88 (livros, jornais, periódicos e o papel destinado a sua impressão) aplica-se ao livro eletrônico (*e-book*), inclusive aos suportes exclusivamente utilizados para fixá-los (como CD-ROM e leitores dedicados de livros digitais — *e-readers*), mas não alcança aparelhos multifuncionais como *tablets*, *smartphones* e *notebooks*.",
       "gabarito": "CERTO",
@@ -96234,8 +96372,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "SV 52 mantém IPTU imune no imóvel alugado se renda vai às finalidades essenciais; SV 57 protege e-books e e-readers dedicados."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[DTRIB 1.2 • Score 93/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 83,
+      "prob_evidencia": "[DTRIB 1.2 • Score 83/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q09",
@@ -96293,8 +96431,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na falência (CTN 186), tributo principal vem em 3º (após garantia real), mas multas tributárias vão para 5º, atrás dos quirografários."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 3.2 • Score 84/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 3.2 • Score 82/100] Decadência e Prescrição (Súm. 555/STJ, LC 118): 12/12 Fiscos + TCU/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q10",
@@ -96308,8 +96446,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No exercício da competência tributária e na constituição do crédito tributário em Alagoas, a Administração Fazendária observa as normas gerais do Código Tributário Nacional (Lei nº 5.172/1966 — CTN), as alterações introduzidas pela Lei Complementar nº 118/2005, a jurisprudência sumulada e vinculante do STF e do STJ e a tipificação dos Crimes contra a Ordem Tributária (Lei nº 8.137/1990).",
       "enunciado": "De acordo com o art. 151 do CTN, suspendem a exigibilidade do crédito tributário: (I) a moratória; (II) o depósito do seu montante integral (em dinheiro, nos termos da Súmula 112/STJ); (III) as reclamações e os recursos, nos termos das leis reguladoras do processo tributário administrativo; (IV) a concessão de medida liminar em mandado de segurança; (V) a concessão de medida liminar ou de tutela antecipada, em outras espécies de ação judicial; e (VI) o parcelamento. A apresentação de **fiança bancária ou seguro-garantia judicial**, por si só, embora garanta o juízo na execução fiscal e permita a emissão de certidão positiva com efeitos de negativa (art. 206 do CTN), **não suspende a exigibilidade do crédito tributário** (Súmula 112/STJ e Tema 378/STJ).",
       "gabarito": "CERTO",
@@ -96344,8 +96482,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Art. 151, II CTN (Súm. 112/STJ): só depósito integral em dinheiro suspende exigibilidade; fiança/seguro apenas garantem e dão CPEN."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[DTRIB 3.1 • Score 81/100] Lançamento, Suspensão (art. 151) e Exclusão (Isenção/Anistia): 10/12 Fiscos • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #005/160 (DTRIB 05/10) • Sub 3.1 • Score 96/100] Lançamento, Suspensão (art. 151) e Exclusão (Isenção/Anistia): 10/12 Fiscos • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 5
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q11",
@@ -96440,8 +96579,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[ESTAT 1.1 • Score 88/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 85,
+      "prob_evidencia": "[ESTAT 1.1 • Score 85/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q12",
@@ -96737,8 +96876,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 P(A∩B)=0 ≠ P(A)·P(B)=0,20 → NUNCA independentes!",
         "takeaway": "🪤 Para P(A)>0 e P(B)>0, eventos mutuamente exclusivos (P(A∩B)=0) são sempre DEPENDENTES (se ocorre A, B é impossível)."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[ESTAT 3.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 43,
+      "prob_evidencia": "[ESTAT 3.1 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q15",
@@ -96845,8 +96984,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Estratificada = homogênea dentro + sorteia de todos; Conglomerados = heterogênea dentro (mini-população) + sorteia alguns."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[ESTAT 4.1 • Score 66/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 65,
+      "prob_evidencia": "[ESTAT 4.1 • Score 65/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q17",
@@ -97048,8 +97187,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Não esqueça de multiplicar pela combinação C(4,1) = 4 (são 4 posições possíveis para a irregularidade).",
         "takeaway": "Binomial B(4; 0,2): E(X)=np=0,8; Var(X)=np(1-p)=0,64; P(X=1) = 4·(0,2)·(0,8)³ = 40,96%."
       },
-      "prob_score": 47,
-      "prob_evidencia": "[ESTAT 3.1 • Score 47/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
+      "prob_score": 46,
+      "prob_evidencia": "[ESTAT 3.1 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q20",
@@ -97063,8 +97202,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "O Núcleo de Estudos Econômico-Fiscais da SEFAZ/AL realiza análises estatísticas descritivas (medidas de posição, dispersão, assimetria e curtose), cálculos de probabilidade condicional/Bayes e planos de amostragem probabilística sobre o universo de contribuintes alagoanos, respeitando rigorosamente o escopo de Estatística e Probabilidade da Prova $P_1$ (item `14.2.3`).",
       "enunciado": "Em uma distribuição de frequências moderadamente assimétrica de salários no setor formal de Alagoas, na qual a **Média aritmética** é igual a $\\text{R\\$ } 3.500,00$ e a **Mediana** é igual a $\\text{R\\$ } 3.300,00$, aplicando-se a **relação empírica de Pearson** ($\\text{Média} - \\text{Moda} \\approx 3 \\times (\\text{Média} - \\text{Mediana})$), estima-se que a **Moda** dessa distribuição seja de aproximadamente **$\\text{R\\$ } 2.900,00$**.",
       "gabarito": "CERTO",
@@ -97101,8 +97240,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Forma direta sem erro de sinal: Moda = 3·Mediana − 2·Média.",
         "takeaway": "Relação empírica de Pearson (assimetria moderada): Moda ≈ 3·Mediana − 2·Média = 3(3.300) − 2(3.500) = R$ 2.900."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[ESTAT 1.1 • Score 86/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 79,
+      "prob_evidencia": "[ESTAT 1.1 • Score 79/100] Medidas de Posição e Dispersão (CV/Desvio): 11/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q21",
@@ -97233,8 +97372,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[ECON 2.1 • Score 93/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[ECON 2.1 • Score 89/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q22",
@@ -97248,8 +97387,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A Assessoria Econômica da SEFAZ/AL analisa impactos microeconômicos da tributação sobre o consumo (elasticidades, incidência tributária, estruturas de mercado e falhas de mercado), agregados macroeconômicos das Contas Nacionais e políticas de estabilização (IS-LM), além de operações financeiras do Tesouro Estadual envolvendo amortização de dívidas (Price, SAC e SAM), descontos e taxas de juros.",
       "enunciado": "Se a demanda por determinado serviço tributado no Estado apresenta elasticidade-preço da demanda constante igual a $|E_{pd}| = 1,8$ (**demanda elástica**), então uma redução de $10\\%$ no preço final cobrado ao consumidor provocará um aumento de $18\\%$ na quantidade demandada e resultará em **queda na Receita Total** dos prestadores do serviço, visto que na faixa elástica da curva de demanda o efeito-preço supera o efeito-quantidade.",
       "gabarito": "ERRADO",
@@ -97326,8 +97465,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[ECON 2.1 • Score 90/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[ECON 2.1 • Score 82/100] Elasticidades & Incidência Tributária: 9/12 Fiscos + BACEN 24, MPO 24 e SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q23",
@@ -97379,8 +97518,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 No curto prazo, o fechamento (shutdown) olha para P < CVMe_min, e não CTMe_min (custos fixos são sunk).",
         "takeaway": "CMg corta CVMe e CTMe nos mínimos (shutdown se P < CVMe_min); pelo Índice de Lerner (1/|Epd|), monopólio opera no trecho elástico."
       },
-      "prob_score": 67,
-      "prob_evidencia": "[ECON 2.3 • Score 67/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 66,
+      "prob_evidencia": "[ECON 2.3 • Score 66/100] Concorrência Perfeita vs Monopólio (Lerner/Peso Morto): 8/12 Fiscos + BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q24",
@@ -97497,8 +97636,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Não use 1/(1−c) = 5; o imposto proporcional t reduz a propensão marginal a consumir sobre Y para c(1−t).",
         "takeaway": "Multiplicador keynesiano com tributo proporcional: k = 1/[1 − c(1−t)] = 2,5 → ΔG=100 expande renda em ΔY=250."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[ECON 3.2 • Score 83/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[ECON 3.2 • Score 80/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q26",
@@ -97602,8 +97741,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[ECON 3.2 • Score 93/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[ECON 3.2 • Score 89/100] IS-LM, Multiplicador & Políticas Fiscal/Monetária: 9/12 Fiscos + BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q27",
@@ -97814,8 +97953,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 88,
-      "prob_evidencia": "[MATFIN 3.1 • Score 88/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[MATFIN 3.1 • Score 85/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q29",
@@ -97922,8 +98061,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A Assessoria Econômica da SEFAZ/AL analisa impactos microeconômicos da tributação sobre o consumo (elasticidades, incidência tributária, estruturas de mercado e falhas de mercado), agregados macroeconômicos das Contas Nacionais e políticas de estabilização (IS-LM), além de operações financeiras do Tesouro Estadual envolvendo amortização de dívidas (Price, SAC e SAM), descontos e taxas de juros.",
       "enunciado": "No regime de **capitalização composta**, uma taxa nominal de **$24\\%$ ao ano com capitalização mensal** corresponde a uma taxa efetiva mensal proporcional de $2\\%$ ao mês e a uma **taxa efetiva anual** de $(1,02)^{12} - 1 > 24\\%$ ao ano (aproximadamente $26,82\\%$ ao ano).",
       "gabarito": "CERTO",
@@ -98025,8 +98164,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 72,
-      "prob_evidencia": "[MATFIN 1.1 • Score 72/100] Equivalência de Taxas e Convenção Linear/Exponencial: 9/12 Fiscos • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #042/160 (MATFIN 02/05) • Sub 1.1 • Score 95/100] Equivalência de Taxas e Convenção Linear/Exponencial: 9/12 Fiscos • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 42
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q31",
@@ -98085,8 +98225,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "SRP (Lei 14.133): Ata vale 1+1 ano; adesão carona limita-se a 50% por órgão e ao dobro (200%) no somatório global."
       },
-      "prob_score": 84,
-      "prob_evidencia": "[DADM 4.1 • Score 84/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q32",
@@ -98162,8 +98302,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 66,
-      "prob_evidencia": "[DADM 4.2 • Score 66/100] Fiscalização Contratual, SLAs/ANS e Esforço vs Produto: TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 65,
+      "prob_evidencia": "[DADM 4.2 • Score 65/100] Fiscalização Contratual, SLAs/ANS e Esforço vs Produto: TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q33",
@@ -98336,8 +98476,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 53,
-      "prob_evidencia": "[DADM 5.1 • Score 53/100] Crimes contra a Adm. Pública (Peculato/Concussão vs Excesso de Exação) • Cruzeiro Clássico N6"
+      "prob_score": 52,
+      "prob_evidencia": "[DADM 5.1 • Score 52/100] Crimes contra a Adm. Pública (Peculato/Concussão vs Excesso de Exação) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q35",
@@ -98525,8 +98665,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[DCON 4.1 • Score 83/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DCON 4.1 • Score 82/100] ADI/ADC/ADPF, SV e Reclamação: 9/12 Fiscos + TCU 26, TRF-6 25, CNJ 24 e STJ 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q37",
@@ -98611,8 +98751,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[DCON 3.1 • Score 76/100] Processo Legislativo, CPI e Tribunais de Contas (arts. 70–75): 9/12 Fiscos + TCU 26 e TCE-RN 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 74,
+      "prob_evidencia": "[DCON 3.1 • Score 74/100] Processo Legislativo, CPI e Tribunais de Contas (arts. 70–75): 9/12 Fiscos + TCU 26 e TCE-RN 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q38",
@@ -98924,8 +99064,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[CTBG 3.1 • Score 83/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[CTBG 3.1 • Score 80/100] Balanço Patrimonial e CPC 00: 10/12 Fiscos + TCDF 24, BACEN 24 e PF/PC-DF 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q01",
@@ -99145,8 +99285,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 3,
         "takeaway": "B-Tree brilha em alta cardinalidade (CNPJ/Chave) e ranges; Bitmap brilha em baixa cardinalidade (UF/Status) no DW."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[CD 3.2 • Score 75/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 73,
+      "prob_evidencia": "[CD 3.2 • Score 73/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q04",
@@ -99253,8 +99393,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[CD 3.2 • Score 77/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 75,
+      "prob_evidencia": "[CD 3.2 • Score 75/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q05",
@@ -99318,8 +99458,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "🪤 Label Encoding em CNAE nominal cria ordem artificial em KNN/SVM/Regressão; use One-Hot ou Target Encoding."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[CD 6.2 • Score 73/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 72,
+      "prob_evidencia": "[CD 6.2 • Score 72/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q06",
@@ -99377,8 +99517,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Data Leakage: rodar Scaler, imputação ou SMOTE na base inteira antes do k-fold contamina e infla o score."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[CD 6.2 • Score 73/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 72,
+      "prob_evidencia": "[CD 6.2 • Score 72/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q07",
@@ -99525,8 +99665,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s5_dados_estat_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 75,
-      "prob_evidencia": "[CD 8.1 • Score 75/100] SEFAZ-RN 26, SE-25, AC-24 + TCU 26, TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[CD 8.1 • Score 73/100] SEFAZ-RN 26, SE-25, AC-24 + TCU 26, TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q09",
@@ -99645,8 +99785,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "🪤 Coeficiente de Silhueta vai de -1 (mal alocado) a +1 (cluster coeso e bem separado); o ideal é próximo de +1."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[CD 8.4 • Score 70/100] SEFAZ-RN 26, AC-24 + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 69,
+      "prob_evidencia": "[CD 8.4 • Score 69/100] SEFAZ-RN 26, AC-24 + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q11",
@@ -99705,8 +99845,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A plataforma de Ciência de Dados e *Business Intelligence* da SEFAZ/AL processa dados estruturados, semiestruturados e não estruturados, publicando portais de Dados Abertos fazendários e mantendo bancos de dados relacionais, *pipelines* de pré-processamento, algoritmos de mineração de dados (classificação, regressão, clusterização, associação e anomalias) e modelos preditivos validados estatisticamente.",
       "enunciado": "Na engenharia de projetos de **Business Intelligence (BI)** e *Data Warehousing*, a abordagem arquitetural de **Bill Inmon (*Top-Down*)** preconiza a construção inicial de um *Enterprise Data Warehouse* (EDW) centralizado e normalizado (3FN), a partir do qual são derivados *Data Marts* departamentais, enquanto a abordagem de **Ralph Kimball (*Bottom-Up*)** preconiza a construção incremental de *Data Marts* dimensionais (esquema estrela) integrados por uma arquitetura de barramento (*Data Warehouse Bus*) mediante o compartilhamento de **Dimensões Conformadas (*Conformed Dimensions*)**.",
       "gabarito": "CERTO",
@@ -99745,8 +99885,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Inmon = Top-Down (EDW 3FN primeiro); Kimball = Bottom-Up (Data Marts dimensionais com dimensões conformadas)."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CD 4.2 • Score 87/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 79,
+      "prob_evidencia": "[CD 4.2 • Score 79/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q13",
@@ -99817,8 +99957,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 35,
-      "prob_evidencia": "[IA 1.1 • Score 35/100] Hierarquia introdutória IA/ML/DL: cobrança basal menos frequente • Basal N1"
+      "prob_score": 34,
+      "prob_evidencia": "[IA 1.1 • Score 34/100] Hierarquia introdutória IA/ML/DL: cobrança basal menos frequente • Basal N1"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q14",
@@ -99832,8 +99972,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "O Laboratório de Inteligência Artificial da SEFAZ/AL desenvolve sistemas baseados nos fundamentos de IA, aprendizado de máquina e *deep learning*, redes neurais artificiais, PLN/mineração de texto, visão computacional e IA generativa (LLMs e RAG).",
       "enunciado": "Em uma Rede Neural Artificial do tipo **Perceptron Multicamadas (MLP)**, um único neurônio linear sem função de ativação não linear (ou um Perceptron de camada única) é incapaz de resolver problemas que não sejam **linearmente separáveis** (como a porta lógica `XOR`). Ao empilhar múltiplas camadas lineares em uma rede profunda **sem nenhuma função de ativação não linear** entre elas, a composição de transformações lineares colapsa matematicamente em uma única transformação linear equivalente, perdendo a capacidade de aproximação universal de funções complexas.",
       "gabarito": "CERTO",
@@ -99877,8 +100017,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 73,
-      "prob_evidencia": "[IA 2.1 • Score 73/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Caput Central N2"
+      "prob_score": 48,
+      "prob_evidencia": "[IA 2.1 • Score 48/100] MLP/Ativação/Overfitting: SEFAZ-SE 25, CE-21 C/E + TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Ajuste Davi (POUCO_COBRADO)"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q15",
@@ -99936,8 +100076,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Autoencoder treinado só em padrões normais reconstrói mal transações atípicas: alto erro de reconstrução = anomalia."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[IA 3.1 • Score 75/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[IA 3.1 • Score 73/100] CNN (Weight Sharing)/LSTM/Transfer: SEFAZ-RN 26, SE-25 + TCU 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q16",
@@ -100024,8 +100164,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
-      "prob_evidencia": "[IA 4.1 • Score 65/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[IA 4.1 • Score 64/100] PLN/Tokenização/TF-IDF: SEFAZ-CE 21 C/E, Fortaleza-23 C/E + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q17",
@@ -100089,8 +100229,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Semântica rotula cada pixel (não separa 2 caminhões sobrepostos); Instância (Mask R-CNN) separa cada máscara."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[IA 5.1 • Score 59/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 58,
+      "prob_evidencia": "[IA 5.1 • Score 58/100] Visão/OCR/YOLO: SEFAZ-RN 26 + CTI/EMBRAPA 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q18",
@@ -100268,8 +100408,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "🪤 XP exige Refatoração contínua do código após entrega para eliminar dívida técnica; Scrum 2020 liga artefatos a 3 compromissos."
       },
-      "prob_score": 69,
-      "prob_evidencia": "[DEV 2.1 • Score 69/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 68,
+      "prob_evidencia": "[DEV 2.1 • Score 68/100] Scrum 2020 & Kanban: SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCE-RN 26 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q21",
@@ -100511,8 +100651,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Richardson: 0=1 URI (POX) → 1=Recursos → 2=Verbos HTTP + Status → 3=HATEOAS (API orienta próximos passos)."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[DEV 5.1 • Score 86/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 5.1 • Score 84/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q25",
@@ -100691,8 +100831,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s2_lte_fin_econ_dev_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 93,
-      "prob_evidencia": "[DEV 9.1 • Score 93/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 89,
+      "prob_evidencia": "[DEV 9.1 • Score 89/100] OWASP Top 10 & SAST/DAST: SEFAZ-SE 25, CE-21 C/E + TCU 26, TCE-RN 26, BACEN 24 e STJ 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q28",
@@ -100920,8 +101060,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "🪤 DaemonSet garante 1 cópia do Pod em cada Node de trabalho do cluster (para logs/monitoramento), não só no Master."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[INFRA 1.2 • Score 93/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[INFRA 1.2 • Score 89/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q32",
@@ -101220,8 +101360,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "MPLS comuta por rótulos (LSP) na camada 2,5; SD-WAN abstrai múltiplos links (MPLS/Internet/5G) com roteamento por aplicação."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[INFRA 5.2 • Score 59/100] SD-WAN vs MPLS & Microssegmentação: ANATEL 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 58,
+      "prob_evidencia": "[INFRA 5.2 • Score 58/100] SD-WAN vs MPLS & Microssegmentação: ANATEL 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q37",
@@ -101300,8 +101440,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[INFRA 6.1 • Score 91/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 87,
+      "prob_evidencia": "[INFRA 6.1 • Score 87/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q38",
@@ -101356,8 +101496,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Na ICP-Brasil, é vedado à AC-Raiz (ITI) emitir certificados a usuários finais — só ACs credenciadas emitem."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[INFRA 6.1 • Score 93/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[INFRA 6.1 • Score 89/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q39",
@@ -101437,8 +101577,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.2 • Score 82/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.2 • Score 80/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q40",
@@ -101496,8 +101636,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "NIST 800-61: (1) Preparação → (2) Detecção/Análise → (3) Contenção, Erradicação e Recuperação → (4) Pós-Incidente."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.2 • Score 79/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.2 • Score 77/100] PKI/ICP-Brasil/Criptografia: 9/12 Fiscos + TCU 26, PF 25, BACEN 24 e ANATEL 24 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q01",
@@ -101549,8 +101689,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Mão única constitucional: IBS/CBS não entram no IS, mas o IS INTEGRA a base do IBS e da CBS!",
         "takeaway": "🪤 Regra de mão única (CF 156-A §1º, IX): IBS/CBS ficam fora da base do IS, mas o IS integra obrigatoriamente a base de IBS e CBS."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[RETRI 10.1 • Score 56/100] Importação/Exportação de Bens e Serviços na LC 214 • Cruzeiro Clássico N4"
+      "prob_score": 55,
+      "prob_evidencia": "[RETRI 10.1 • Score 55/100] Importação/Exportação de Bens e Serviços na LC 214 • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q02",
@@ -101725,8 +101865,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 7.2 • Score 86/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 7.2 • Score 85/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q04",
@@ -102235,8 +102375,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A equipe de fiscalização do IBS da SEFAZ/AL atua na aplicação integrada da EC nº 132/2023 (`Tópico 1`), da LC nº 214/2025 (`Tópico 2`), da LC nº 227/2026 (`Tópico 3`) e da Resolução CGIBS nº 6/2026, alterada pela Resolução CGIBS nº 13/2026 (`Tópico 4`), cobrindo integralmente os tópicos `5` a `21` do Edital SEFAZ/AL 2026.",
       "enunciado": "De acordo com o art. 158, IV, `b`, e § 2º da CF/1988 (na redação dada pela EC nº 132/2023) e a LC nº 227/2026, a parcela de **$25\\%$ (vinte e cinco por cento)** do produto da arrecadação do **IBS Estadual** pertencente aos **Municípios** do respectivo Estado será distribuída entre os Municípios alagoanos segundo os seguintes critérios constitucionais obrigatórios:\n- **$65\\%$ (sessenta e cinco por cento)** na proporção do **Valor Adicionado Fiscal (VAF)** relativo às operações de circulação de bens e serviços realizadas em cada território municipal;\n- **$20\\%$ (vinte por cento)** na proporção da **população** de cada Município;\n- **$10\\%$ (dez por cento)** com base em indicadores de melhoria nos resultados de **aprendizagem e de aumento da equidade** na educação; e\n- **$5\\%$ (cinco por cento)** com base em indicadores de **preservação ambiental**.",
       "gabarito": "ERRADO",
@@ -102308,8 +102448,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[RETRI 1.1 • Score 93/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e Ciclo Federal 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #096/160 (RETRI 01/15) • Sub 1.1 • Score 98/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e Ciclo Federal 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 96
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q11",
@@ -102389,8 +102530,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[RETRI 16.1 • Score 77/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 75,
+      "prob_evidencia": "[RETRI 16.1 • Score 75/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q12",
@@ -102440,8 +102581,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Fundo de R$ 160 bi só compensa benefícios de ICMS concedidos por prazo certo e sob condição onerosa (exclui benefícios precários)."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[RETRI 16.1 • Score 74/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 73,
+      "prob_evidencia": "[RETRI 16.1 • Score 73/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q13",
@@ -102494,8 +102635,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Apuração Assistida pré-preenche via DF-e/Split Payment, mas não é imutável: contribuinte pode ajustar e Fisco pode revisar de ofício."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 17.1 • Score 86/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 17.1 • Score 85/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q14",
@@ -102764,8 +102905,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 A entrega dos recursos do FNDR aos Estados/DF pela União NÃO pode ser condicionada à adimplência fiscal do ente."
       },
-      "prob_score": 43,
-      "prob_evidencia": "[RETRI 15.1 • Score 43/100] Transição Federativa da Receita 2029–2077 e Seguro-Receita • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[RETRI 15.1 • Score 42/100] Transição Federativa da Receita 2029–2077 e Seguro-Receita • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q18",
@@ -102834,8 +102975,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Os Auditores Fiscais da SEFAZ/AL executam procedimentos de auditoria digital abrangendo integralmente os tópicos `1` a `8` de Auditoria Fiscal no Edital SEFAZ/AL 2026: SPED (`1`), MOC NF-e/NFC-e v7.0 (`2`), Guia Prático EFD ICMS/IPI v3.2.2 (`3`), MOC CT-e e CT-e OS v4.0 (`4`), MOC MDF-e v3.0b (`5`), Tabelas CFOP, CST, CSOSN e cBenef (`6`), Cruzamento e consistência entre DF-e e EFD (`7`) e Identificação de omissão de receitas, divergências, créditos indevidos e inconsistências fiscais (`8`).",
       "enunciado": "Na auditoria do **Bloco 0 (Abertura, Identificação e Referências)** da EFD ICMS/IPI v3.2.2, o registro **`0200` (Tabela de Identificação do Item)** define a unidade de medida padrão de controle de estoque de cada mercadoria (`UNID_INV`). Caso um contribuinte adquira combustível ou grãos em nota fiscal de entrada medida em **toneladas (`TON`)**, mas controle seu estoque e realize suas vendas em **quilogramas (`KG`)**, ele é obrigado a informar no registro filho **`0220` (Fatores de Conversão de Unidades)** o fator numérico de conversão (`FAT_CONV = 1000`), sob pena de gerar distorção grave e omissão fictícia na auditoria quantitativa de estoques que cruza os XMLs de entrada com os registros da EFD.",
       "gabarito": "CERTO",
@@ -102899,8 +103040,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 3.1 • Score 82/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q20",
@@ -102954,8 +103095,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "🪤 NF-e de devolução (finNFe=4) sem refNFe de 44 dígitos gera REJEIÇÃO (sanável), nunca Denegação de Uso!"
       },
-      "prob_score": 74,
-      "prob_evidencia": "[AUD 2.1 • Score 74/100] 9/12 Fiscos (Chave 44 dígitos/XML/Denegação em RN-26, SE-25, CE-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 73,
+      "prob_evidencia": "[AUD 2.1 • Score 73/100] 9/12 Fiscos (Chave 44 dígitos/XML/Denegação em RN-26, SE-25, CE-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q21",
@@ -103014,8 +103155,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "EFD v3.2.2: 0=Cadastros, B=ISS, C=Mercadorias, D=Transp/Com, E=Apuração, G=CIAP, H=Inventário, K=Produção, 1=Outras, 9=Fim."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[AUD 3.2 • Score 75/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 73,
+      "prob_evidencia": "[AUD 3.2 • Score 73/100] 9/12 Fiscos Estaduais (CIAP Bloco G/H/K em RN-26, SE-25, RJ-25, AC-24, CE-21 C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q22",
@@ -103119,8 +103260,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "MDF-e (mod. 58) vale para transportadoras (CT-e) e carga própria (NF-e); troca de condutor e carga extra fazem-se por evento sem cancelar."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 40,
+      "prob_evidencia": "[AUD 5.1 • Score 40/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q24",
@@ -103134,8 +103275,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Os Auditores Fiscais da SEFAZ/AL executam procedimentos de auditoria digital abrangendo integralmente os tópicos `1` a `8` de Auditoria Fiscal no Edital SEFAZ/AL 2026: SPED (`1`), MOC NF-e/NFC-e v7.0 (`2`), Guia Prático EFD ICMS/IPI v3.2.2 (`3`), MOC CT-e e CT-e OS v4.0 (`4`), MOC MDF-e v3.0b (`5`), Tabelas CFOP, CST, CSOSN e cBenef (`6`), Cruzamento e consistência entre DF-e e EFD (`7`) e Identificação de omissão de receitas, divergências, créditos indevidos e inconsistências fiscais (`8`).",
       "enunciado": "Em auditoria de malha fiscal sobre os registros `C170/C190` da EFD ICMS/IPI de uma rede varejista alagoana no Regime Normal, constatou-se que a empresa escriturou notas fiscais de aquisição de refrigerantes e cervejas com `CFOP 1.403 / 2.403` (*Compra para comercialização em operação com mercadoria sujeita ao regime de substituição tributária*) e `CST 060`, apropriando integralmente o crédito do ICMS destacado no campo de ICMS Próprio da NF-e do fornecedor substituto e, simultaneamente, vendendo tais bebidas ao consumidor final na NFC-e com `CFOP 5.405` e `CST 060` **sem destaque de débito de ICMS**. Nessa situação, o procedimento da varejista é **plenamente regular**, pois a não cumulatividade constitucional garante ao substituído no Regime Normal o aproveitamento do ICMS próprio suportado pelo substituto na etapa antecedente, ainda que a saída interna subsequente ocorra com tributação encerrada.",
       "gabarito": "ERRADO",
@@ -103196,8 +103337,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[AUD 6.1 • Score 71/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N5"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #089/160 (AUD 09/15) • Sub 6.1 • Score 94/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 89
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q25",
@@ -103250,8 +103392,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Autorizar NF-e de saída (cStat=100) e omiti-la no Bloco C reduz o débito do E110 — gera exigência do ICMS principal + multa de ofício."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[AUD 7.1 • Score 79/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[AUD 7.1 • Score 77/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q26",
@@ -103265,8 +103407,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Os Auditores Fiscais da SEFAZ/AL executam procedimentos de auditoria digital abrangendo integralmente os tópicos `1` a `8` de Auditoria Fiscal no Edital SEFAZ/AL 2026: SPED (`1`), MOC NF-e/NFC-e v7.0 (`2`), Guia Prático EFD ICMS/IPI v3.2.2 (`3`), MOC CT-e e CT-e OS v4.0 (`4`), MOC MDF-e v3.0b (`5`), Tabelas CFOP, CST, CSOSN e cBenef (`6`), Cruzamento e consistência entre DF-e e EFD (`7`) e Identificação de omissão de receitas, divergências, créditos indevidos e inconsistências fiscais (`8`).",
       "enunciado": "Em procedimento inverso de cruzamento eletrônico, quando o contribuinte recebe NF-e de entrada emitida por fornecedor (`cStat = 100`), não registra evento de \"Desconhecimento da Operação\" nem \"Operação não Realizada\" no prazo legal e **omite a escrituração dessa NF-e de entrada** no Bloco C da sua EFD ICMS/IPI (\"nota fiscal de compra esquecida\"), a jurisprudência administrativa e as legislações estaduais tipificam a conduta como infração grave porque a **omissão de entrada de mercadoria comprada** permite ao contribuinte: (i) ocultar o pagamento da compra efetuado com recursos extracaixa (oriundos de vendas anteriores sem nota); e (ii) dar saída posterior àquela mercadoria no varejo também sem emissão de documento fiscal sem distorcer o seu estoque escritural.",
       "gabarito": "CERTO",
@@ -103330,8 +103472,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[AUD 7.1 • Score 93/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #090/160 (AUD 10/15) • Sub 7.1 • Score 98/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 90
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q27",
@@ -103693,8 +103836,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.2 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N4"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.2 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q32",
@@ -103708,8 +103851,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Questões aprofundadas sobre os 5 tópicos de Legislação Tributária Estadual (`14.2.4`): **Lei nº 5.900/1996 (ICMS/AL — Tópico 1)**, **Lei nº 6.555/2004 (IPVA/AL — Tópico 2)**, **Lei nº 5.077/1989 (ITCD/AL — Tópico 3)**, **Lei nº 6.771/2006 (PAT/AL — Tópico 4)** e **Lei nº 8.085/2018 (Contribuinte Arretado — Tópico 5)**.",
       "enunciado": "Na sistemática da **Substituição Tributária para frente** disciplinada na **Lei Estadual nº 5.900/1996 (ICMS/AL)** e em consonância com a tese de repercussão geral do STF (Tema 201 — RE 593.849), é assegurado ao contribuinte substituído o direito à **restituição imediata e preferencial** da diferença do ICMS pago a mais no regime de substituição tributária para a frente se a **base de cálculo efetiva** da operação final a consumidor for **inferior à base de cálculo presumida**, bem como na hipótese em que o fato gerador presumido **não se realizar**.",
       "gabarito": "CERTO",
@@ -103796,8 +103939,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[LTE 1.3 • Score 93/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N4"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #126/160 (LTE 06/10) • Sub 1.3 • Score 98/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 126
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q33",
@@ -103980,8 +104124,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Questões aprofundadas sobre os 5 tópicos de Legislação Tributária Estadual (`14.2.4`): **Lei nº 5.900/1996 (ICMS/AL — Tópico 1)**, **Lei nº 6.555/2004 (IPVA/AL — Tópico 2)**, **Lei nº 5.077/1989 (ITCD/AL — Tópico 3)**, **Lei nº 6.771/2006 (PAT/AL — Tópico 4)** e **Lei nº 8.085/2018 (Contribuinte Arretado — Tópico 5)**.",
       "enunciado": "De acordo com a **Lei Estadual nº 5.077/1989 (ITCD/AL — atualizada pela Lei nº 9.440/2024)** e as normas constitucionais introduzidas pela EC nº 132/2023 na tributação das transmissões *causa mortis* e doações:\n(i) o ITCD é **progressivo em razão do valor do quinhão, do legado ou da doação**, respeitada a alíquota máxima fixada pelo Senado Federal ($8\\%$);\n(ii) relativamente a **bens móveis, títulos e créditos** (inclusive aplicações financeiras e participações societárias), na transmissão *causa mortis*, mesmo após a EC nº 132/2023 o imposto permanece competindo ao Estado **onde se processar o inventário ou arrolamento judicial ou extrajudicial**, independentemente do Estado de domicílio do *de cujus*.",
       "gabarito": "ERRADO",
@@ -104020,8 +104164,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "🪤 EC 132/23 tornou o ITCD obrigatoriamente progressivo e transferiu bens móveis causa mortis para o domicílio do de cujus (não do inventário)."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[LTE 3.1 • Score 72/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Cruzeiro Clássico N6"
+      "prob_score": 94,
+      "prob_evidencia": "[PROVA 20/12 • Item #128/160 (LTE 08/10) • Sub 3.1 • Score 94/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 128
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q36",
@@ -104125,8 +104270,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "PAT/AL: intimação via DTE/pessoal/AR (edital só subsidiário); decorridos 30 dias sem defesa ou pagamento, decreta-se a revelia."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 4.1 • Score 74/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 4.1 • Score 73/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q38",
@@ -104235,8 +104380,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Contribuinte Arretado (Lei AL 8.085/18) premia conformidade com autorregularização e atendimento ágil, excluindo fraude e contumazes."
       },
-      "prob_score": 47,
-      "prob_evidencia": "[LTE 5.1 • Score 47/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Caput Central N2"
+      "prob_score": 46,
+      "prob_evidencia": "[LTE 5.1 • Score 46/100] Específico Local AL (Lei 8.085/18 Contribuinte Arretado / FECOEP) • Caput Central N2"
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q40",
@@ -104402,8 +104547,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dizer que com r > g basta resultado primário nulo (sp = 0) para estabilizar a dívida.",
         "takeaway": "Na equação Δd = (r − g)d − sp, quando o juro real (r) supera o crescimento do PIB (g), estabilizar a Dívida/PIB EXIGE superávit primário positivo (sp > 0)."
       },
-      "prob_score": 32,
-      "prob_evidencia": "[FINP 2.2 • Score 32/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 33,
+      "prob_evidencia": "[FINP 2.2 • Score 33/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q03",
@@ -104665,8 +104810,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Estudos técnicos conduzidos pela Secretaria da Fazenda de Alagoas analisam a equidade tributária, as técnicas de orçamentação, a programação financeira, a delegação de ordenação de despesas, a oferta monetária pelo Banco Central e os impactos do balanço de pagamentos sobre a arrecadação estadual.",
       "enunciado": "Na classificação da Receita Orçamentária por Natureza, o recolhimento do principal de um empréstimo anteriormente concedido pelo Estado e a receita obtida com a alienação de imóveis públicos classificam-se como **Receitas de Capital**; pelo princípio da gravitação jurídica, o recebimento de **juros remuneratórios** incidentes sobre esse mesmo empréstimo concedido e o recebimento de aluguéis de imóveis estaduais classificam-se **igualmente como Receitas de Capital**, por derivarem diretamente de bens ou direitos de capital.",
       "gabarito": "ERRADO",
@@ -104706,8 +104851,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Amortização do principal recebido e alienação de bens = Receita de Capital; juros recebidos e aluguéis = Receita Corrente (não existe gravitação jurídica!)."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[FINP 6.1 • Score 73/100] 10/12 Fiscos + TCU 26, MPO 24 e TCDF 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #116/160 (FINP 06/10) • Sub 6.1 • Score 95/100] 10/12 Fiscos + TCU 26, MPO 24 e TCDF 24 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 116
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q08",
@@ -104762,8 +104908,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo art. 80, §2º do DL 200/67, o ordenador de despesas NÃO é responsável por prejuízos causados por subordinado que exorbitar das ordens recebidas."
       },
-      "prob_score": 40,
-      "prob_evidencia": "[FINP 7.3 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 41,
+      "prob_evidencia": "[FINP 7.3 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q09",
@@ -104815,8 +104961,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dividir por (1 + i) em vez de multiplicar — antecipada vale sempre MAIS hoje.",
         "takeaway": "Como cada pagamento da série antecipada ocorre 1 período antes (t=0), seu valor presente é maior: VP_ant = VP_post × (1 + i)."
       },
-      "prob_score": 37,
-      "prob_evidencia": "[FINP 9.1 • Score 37/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Cruzeiro Clássico N4"
+      "prob_score": 38,
+      "prob_evidencia": "[FINP 9.1 • Score 38/100] Fluxos descontados em Finanças Públicas (sobreposto a MatFin) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q10",
@@ -104937,8 +105083,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 44,
-      "prob_evidencia": "[FINP 10.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N3"
+      "prob_score": 43,
+      "prob_evidencia": "[FINP 10.1 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q11",
@@ -105025,8 +105171,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 34,
-      "prob_evidencia": "[FINP 11.1 • Score 34/100] Balanço de Pagamentos: tópico secundário em Fiscos • Cruzeiro Clássico N4"
+      "prob_score": 35,
+      "prob_evidencia": "[FINP 11.1 • Score 35/100] Balanço de Pagamentos: tópico secundário em Fiscos • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q12",
@@ -105081,8 +105227,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Bancos de Investimento são instituições privadas focadas em médio/longo prazo e administração de recursos; é VEDADO captar depósitos à vista."
       },
-      "prob_score": 34,
-      "prob_evidencia": "[FINP 10.2 • Score 34/100] Estrutura SFN: baixa frequência em SEFAZ, pontual em BACEN 24 C/E • Cruzeiro Clássico N4"
+      "prob_score": 35,
+      "prob_evidencia": "[FINP 10.2 • Score 35/100] Estrutura SFN: baixa frequência em SEFAZ, pontual em BACEN 24 C/E • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q13",
@@ -105167,8 +105313,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 72,
-      "prob_evidencia": "[CASP 1.1 • Score 72/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Caput Central N2"
+      "prob_score": 71,
+      "prob_evidencia": "[CASP 1.1 • Score 71/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q14",
@@ -105182,8 +105328,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A Contadoria Geral do Estado de Alagoas aplica integralmente os tópicos `1` a `13` de Contabilidade Pública do Edital SEFAZ/AL 2026, abrangendo patrimônio público, variações patrimoniais, ativo intangível, sistema de custos, DMPL, notas explicativas, consolidação das demonstrações contábeis, transações com e sem contraprestação e regimes contábeis.",
       "enunciado": "Segundo a **NBC TSP 08 (Ativo Intangível)** e o MCASP 11ª ed., no desenvolvimento interno de um novo *software* de fiscalização tributária pela SEFAZ/AL, os gastos incorridos durante a **fase de pesquisa** (investigação original e levantamento preliminar de alternativas) devem ser reconhecidos inicialmente como **Variação Patrimonial Diminutiva (VPD — despesa do período)**; contudo, uma vez comprovada posteriormente a viabilidade técnica e econômica na **fase de desenvolvimento**, aqueles gastos anteriormente reconhecidos na fase de pesquisa **devem ser reclassificados e ativados retroativamente** no custo total do Ativo Intangível gerado internamente.",
       "gabarito": "ERRADO",
@@ -105221,8 +105367,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "NBC TSP 08: gastos da fase de PESQUISA são sempre VPD e JAMAIS podem ser ativados retroativamente quando o projeto entra em desenvolvimento."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CASP 1.1 • Score 87/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #023/160 (CASP 03/10) • Sub 1.1 • Score 97/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 23
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q15",
@@ -105275,8 +105422,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na NBC TSP 01, impostos são transações SEM contraprestação; o Estado reconhece o valor bruto e registra a cota-parte municipal como VPD de transferência."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[CASP 1.1 • Score 76/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[CASP 1.1 • Score 74/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q16",
@@ -105515,8 +105662,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Compra de imóvel à vista é Despesa de Capital NÃO EFETIVA no orçamento e fato PERMUTATIVO (qualitativo) no patrimônio (−Caixa, +Imobilizado): o PL não muda!"
       },
-      "prob_score": 73,
-      "prob_evidencia": "[CASP 1.1 • Score 73/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 72,
+      "prob_evidencia": "[CASP 1.1 • Score 72/100] VPA vs VPD & Superávit Financeiro: 9/12 Fiscos + TCU 26 e MPO 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q20",
@@ -105571,8 +105718,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Terrenos não depreciam e intangíveis com vida útil INDEFINIDA não amortizam (só sofrem teste de impairment); exaustão aplica-se a recursos naturais."
       },
-      "prob_score": 44,
-      "prob_evidencia": "[CASP 2.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 43,
+      "prob_evidencia": "[CASP 2.1 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q21",
@@ -105624,8 +105771,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Inverter proporcionalidade tratando auditores ou horas/dia como inversamente proporcionais.",
         "takeaway": "Produtividade constante = 1.200 / (4×6×5) = 10 notas por auditor·hora. Com 6 auditores × 8h × 5 dias × 10 = 2.400 notas fiscais."
       },
-      "prob_score": 85,
-      "prob_evidencia": "[MATFIN 3.1 • Score 85/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 84,
+      "prob_evidencia": "[MATFIN 3.1 • Score 84/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q22",
@@ -105711,8 +105858,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[MATFIN 3.1 • Score 86/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 84,
+      "prob_evidencia": "[MATFIN 3.1 • Score 84/100] Sistemas Price, SAC e Rendas Uniformes: 10/12 Fiscos + BACEN 24 e FUNPRESP 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q23",
@@ -106079,8 +106226,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Anulação (ilegalidade, ex tunc) cabe à Administração ou Judiciário; Revogação (mérito, ex nunc) é EXCLUSIVA da Administração Pública!"
       },
-      "prob_score": 65,
-      "prob_evidencia": "[DADM 1.1 • Score 65/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[DADM 1.1 • Score 64/100] Atos, Poderes e Decadência Administrativa: 9/12 Fiscos + TCs C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q28",
@@ -106245,8 +106392,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Bateria de fechamento de todos os subtópicos remanescentes de Conhecimentos Básicos ($P_1$ — Item `14.2.3` do Edital SEFAZ/AL 2026) em Matemática Financeira, Direito Constitucional, Direito Administrativo, Contabilidade Geral, Direito Tributário, Estatística e Economia.",
       "enunciado": "Na **Responsabilidade Civil do Estado (art. 37, § 6º da CF/88)** e na delegação de **Serviços Públicos (Lei nº 8.987/1995)**:\n(i) as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem **objetivamente** (sob a Teoria do Risco Administrativo, que admite excludentes do nexo causal como caso fortuito externo, força maior e culpa exclusiva da vítima) pelos danos que seus agentes, nessa qualidade, causarem a terceiros (usuários ou não usuários do serviço público, conforme tese do STF), assegurado o direito de regresso contra o responsável nos casos de **dolo ou culpa**;\n(ii) na extinção da concessão de serviço público antes do termo contratual, a **Encampação** consiste na retomada do serviço pelo poder concedente por motivo de **interesse público**, exigindo **lei autorizativa específica** e **prévio pagamento da indenização**, enquanto a **Caducidade** decorre de **inadimplemento/falha grave da concessionária**, apurada em processo administrativo, independendo de lei autorizativa ou de indenização prévia.",
       "gabarito": "CERTO",
@@ -106316,8 +106463,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 66,
-      "prob_evidencia": "[DADM 2.1 • Score 66/100] Responsabilidade Civil Objetiva (art. 37 §6º) e Lei 9.784/99: 8/12 Fiscos + TRF-6 25 C/E • Cruzeiro Clássico N5"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #052/160 (DADM 02/05) • Sub 2.1 • Score 95/100] Responsabilidade Civil Objetiva (art. 37 §6º) e Lei 9.784/99: 8/12 Fiscos + TRF-6 25 C/E • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 52
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q31",
@@ -106431,8 +106579,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Lei 14.133/21: Impedimento (até 3 anos) vale SÓ no ente federativo sancionador; Inidoneidade (3 a 6 anos) alcança TODOS os entes (competência de Ministro/Secretário)."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[DADM 4.1 • Score 83/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DADM 4.1 • Score 82/100] Lei 14.133/21 & Dec. 11.462/23 (SRP/Carona): 8/8 provas 2023–26 + TCU 26, TCE-RN 26 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q33",
@@ -106663,8 +106811,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 1.2 • Score 84/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 1.2 • Score 82/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q36",
@@ -106781,8 +106929,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 2.2 • Score 83/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 81,
+      "prob_evidencia": "[DTRIB 2.2 • Score 81/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q37",
@@ -106796,8 +106944,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "Motores 1–7 (Pré-Marcador)",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "Bateria de fechamento de todos os subtópicos remanescentes de Conhecimentos Básicos ($P_1$ — Item `14.2.3` do Edital SEFAZ/AL 2026) em Matemática Financeira, Direito Constitucional, Direito Administrativo, Contabilidade Geral, Direito Tributário, Estatística e Economia.",
       "enunciado": "Acerca dos poderes de **Fiscalização** e do **Sigilo Fiscal** (arts. 194 a 200 do CTN e LC nº 105/2001):\n(i) para os efeitos da legislação tributária, **não têm aplicação quaisquer disposições legais excludentes ou limitativas** do direito de examinar mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais dos comerciantes, industriais ou produtores, ou da obrigação destes de exibi-los (art. 195 do CTN), sendo que os Auditores Fiscais, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames forem considerados indispensáveis pela autoridade administrativa competente, podem requisitar diretamente informações e extratos bancários às instituições financeiras (art. 6º da LC nº 105/2001, julgado constitucional pelo STF sem necessidade de autorização judicial);\n(ii) nos termos do art. 198, § 3º do CTN, **não é vedada a divulgação** pela Fazenda Pública de informações relativas a: (I) representações fiscais para fins penais; (II) **inscrições na Dívida Ativa da Fazenda Pública**; (III) **parcelamento ou moratória**; e (IV) **incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica**.",
       "gabarito": "CERTO",
@@ -106904,8 +107052,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 79,
-      "prob_evidencia": "[DTRIB 3.3 • Score 79/100] Garantias/Privilégios (arts. 185/185-A CTN): 9/12 Fiscos • Cruzeiro Clássico N6"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #009/160 (DTRIB 09/10) • Sub 3.3 • Score 96/100] Garantias/Privilégios (arts. 185/185-A CTN): 9/12 Fiscos • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 9
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q38",
@@ -107038,8 +107187,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
-      "prob_evidencia": "[ESTAT 4.1 • Score 64/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 65,
+      "prob_evidencia": "[ESTAT 4.1 • Score 65/100] Amostragem (AAS, Estratificada, Conglomerados): 9/12 Fiscos + TCU 26 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q39",
@@ -107363,8 +107512,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Índice composto B-Tree (A, B, C) exige a coluna líder à esquerda (A); filtrar isoladamente só por C impede Index Seek direto."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[CD 3.2 • Score 71/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 70,
+      "prob_evidencia": "[CD 3.2 • Score 70/100] 9/12 Fiscos + TCU 26, TCDF 24 e TCE-RN 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "motor8_top5_25q_q02",
@@ -107378,8 +107527,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "O núcleo de Ciência de Dados da SEFAZ/AL opera um *Data Warehouse* corporativo e *pipelines* preditivos segundo o modelo CRISP-DM para cruzamento de centenas de milhões de registros de documentos fiscais eletrônicos (NF-e, NFC-e, CT-e e MDF-e), empregando SGBDs relacionais e analíticos, modelagem dimensional e algoritmos de aprendizado de máquina.",
       "enunciado": "Na modelagem dimensional de um *Data Warehouse* tributário segundo a arquitetura de Kimball: (i) o valor do tributo destacado por item de nota fiscal constitui medida **aditiva** (somável em todas as dimensões), o saldo diário de estoque ou de conta-corrente fiscal constitui medida **semiaditiva** (somável entre produtos ou contribuintes, porém não aditiva ao longo da dimensão Tempo) e alíquotas ou margens percentuais constituem medidas **não aditivas**; (ii) o número ou a chave de acesso da NF-e armazenado diretamente na tabela fato para agrupar os itens da mesma operação, sem tabela de dimensão própria associada, caracteriza uma **dimensão degenerada (*degenerate dimension*)**; e (iii) uma tabela fato desprovida de métricas numéricas que registra apenas chaves estrangeiras de dimensões para rastrear a ocorrência de eventos (como a ciência da emissão pelo destinatário) configura uma **tabela fato sem medida (*factless fact table*)**.",
       "gabarito": "CERTO",
@@ -107423,8 +107572,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Kimball: Aditiva soma sempre; Semiaditiva (saldo) não soma no Tempo; Degenerada = nº NF na Fato; Factless = Fato só com FKs."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CD 4.2 • Score 87/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 79,
+      "prob_evidencia": "[CD 4.2 • Score 79/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor8_top5_25q_q03",
@@ -107483,8 +107632,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "🪤 Não inverta: ROLLUP gera k+1 subtotais hierárquicos; CUBE gera 2^k combinações cruzadas completas."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[CD 5.1 • Score 60/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Fronteira Densa N8"
+      "prob_score": 59,
+      "prob_evidencia": "[CD 5.1 • Score 59/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor8_top5_25q_q04",
@@ -107543,8 +107692,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Na ausência MNAR o dado falta por causa do próprio valor oculto (excluir enviesa); PCA exige padronização e cria eixos novos."
       },
-      "prob_score": 25,
-      "prob_evidencia": "[CD 6.2 • Score 25/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 24,
+      "prob_evidencia": "[CD 6.2 • Score 24/100] SEFAZ-RN 26, SE-25 + TCU 26, TCE-RN 26, BACEN 24 e CTI/EMBRAPA 25 (C/E) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "motor8_top5_25q_q05",
@@ -107596,8 +107745,8 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Jamais marque MAE ≥ RMSE: pelo quadrado dos resíduos, RMSE é sempre maior ou igual ao MAE e mais sensível a outliers.",
         "takeaway": "🪤 Em séries temporais use Time-Series Split (sem shuffle); nas métricas de regressão, RMSE é mais sensível a outliers e RMSE ≥ MAE."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[CD 9.2 • Score 93/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[CD 9.2 • Score 89/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor8_top5_25q_q06",
@@ -107738,8 +107887,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Créditos de IBS/CBS expiram em 5 anos; sucessão (fusão/cisão/incorporação) permite transferir, mas HERDA o prazo restante (não reinicia!)."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[RETRI 2.1 • Score 59/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 58,
+      "prob_evidencia": "[RETRI 2.1 • Score 58/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor8_top5_25q_q08",
@@ -108012,8 +108161,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Após Autorização de Uso (cStat=100), mesmo sem circulação, é vedada Inutilização — cabe apenas Evento de Cancelamento."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[AUD 2.2 • Score 74/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 73,
+      "prob_evidencia": "[AUD 2.2 • Score 73/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor8_top5_25q_q12",
@@ -108072,8 +108221,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "EFD: transporte/comunicação ficam no Bloco D (D100/D190); no Bloco 1, o Registro 1010 (chave S/N) é obrigatório para todo declarante."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[AUD 3.1 • Score 56/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Fronteira Densa N8"
+      "prob_score": 55,
+      "prob_evidencia": "[AUD 3.1 • Score 55/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "motor8_top5_25q_q13",
@@ -108281,8 +108430,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[AUD 8.1 • Score 93/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[AUD 8.1 • Score 89/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor8_top5_25q_q16",
@@ -108296,8 +108445,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A Secretaria de Estado da Fazenda de Alagoas assessora o Poder Executivo no monitoramento das regras de responsabilidade fiscal (LC nº 101/2000 — LRF), execução orçamentária e dívida ativa (Lei nº 4.320/1964), operacionalização de sistemas integrados de administração financeira (SIAFI) e gestão de riscos no mercado financeiro brasileiro.",
       "enunciado": "A denominada **Regra de Ouro** das finanças públicas (art. 167, III, da CF/1988) veda a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por **maioria absoluta**. Quanto às operações de crédito por **Antecipação de Receita Orçamentária (ARO)** disciplinadas no art. 38 da LRF, elas destinam-se a atender insuficiência de caixa durante o exercício financeiro (constituindo ingresso extraorçamentário integrante da dívida flutuante), somente podem ser contratadas a partir do décimo dia do início do exercício e devem ser liquidadas, com pagamento de juros e outros encargos incidentes, até o dia **10 de dezembro** de cada ano, sendo **permitida a sua contratação no último ano de mandato** do Governador desde que integralmente quitadas até 10 de dezembro.",
       "gabarito": "ERRADO",
@@ -108335,8 +108484,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 LRF art. 38 veda de forma absoluta operação de crédito por ARO no último ano de mandato — mesmo que liquidada até 10 de dezembro!"
       },
-      "prob_score": 91,
-      "prob_evidencia": "[FINP 4.2 • Score 91/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 82,
+      "prob_evidencia": "[FINP 4.2 • Score 82/100] 10/12 Fiscos + TCU 26, MPO 24, TCDF 24 e CGDF 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor8_top5_25q_q17",
@@ -108455,8 +108604,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[FINP 8.1 • Score 93/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[FINP 8.1 • Score 89/100] 12/12 Fiscos + TCU 26, TCDF 24, MPO 24, BACEN 24 e SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor8_top5_25q_q18",
@@ -108470,8 +108619,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "4 Carbon High",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "A Secretaria de Estado da Fazenda de Alagoas assessora o Poder Executivo no monitoramento das regras de responsabilidade fiscal (LC nº 101/2000 — LRF), execução orçamentária e dívida ativa (Lei nº 4.320/1964), operacionalização de sistemas integrados de administração financeira (SIAFI) e gestão de riscos no mercado financeiro brasileiro.",
       "enunciado": "Segundo a Lei nº 4.320/1964 e a doutrina orçamentária adotada pelo MCASP, a receita orçamentária compreende a etapa de planejamento (**previsão**) e os estágios de execução de **lançamento**, **arrecadação** (entrega dos recursos pelos contribuintes aos agentes arrecadadores) e **recolhimento** (transferência do produto arrecadado para a conta específica do Tesouro, atendendo ao princípio da unidade de tesouraria), admitindo-se que determinadas receitas ingressadas nos cofres públicos percorram a arrecadação e o recolhimento sem passar pelo estágio prévio do lançamento. Entretanto, quanto à inscrição em **Dívida Ativa** após o vencimento sem pagamento (art. 39 da Lei nº 4.320/1964), apenas os créditos de natureza estritamente tributária podem ser inscritos em Dívida Ativa pela Fazenda Pública, devendo os créditos de natureza não tributária (como aluguéis, foros, laudêmios, indenizações e multas administrativas) ser cobrados diretamente por ação judicial de conhecimento, sem emissão de Certidão de Dívida Ativa.",
       "gabarito": "ERRADO",
@@ -108514,8 +108663,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Art. 39 da Lei 4.320/64 abrange tanto a Dívida Ativa Tributária quanto a Não Tributária (multas adm., aluguéis, indenizações)."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[FINP 3.1 • Score 74/100] 9/12 Fiscos (AL-21/Camaçari-24 C/E) + MPO 24 e TCU 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #112/160 (FINP 02/10) • Sub 3.1 • Score 95/100] 9/12 Fiscos (AL-21/Camaçari-24 C/E) + MPO 24 e TCU 26 (C/E) • Núcleo Competitivo N3",
+      "prova_20_12_slot": 112
     },
     {
       "id_unico": "motor8_top5_25q_q19",
@@ -108629,8 +108779,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Importador teme alta do dólar → trava teto comprando CALL; Exportador teme queda do dólar → trava piso comprando PUT."
       },
-      "prob_score": 62,
-      "prob_evidencia": "[FINP 12.2 • Score 62/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 61,
+      "prob_evidencia": "[FINP 12.2 • Score 61/100] Derivativos (Termo/Futuro/Opções/Swap): BACEN 24 e FUNPRESP 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "motor8_top5_25q_q21",
@@ -108713,8 +108863,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[LTE 1.2 • Score 83/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N5"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.2 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor8_top5_25q_q22",
@@ -108873,8 +109023,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
-      "prob_evidencia": "[LTE 3.1 • Score 71/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Cruzeiro Clássico N5"
+      "prob_score": 70,
+      "prob_evidencia": "[LTE 3.1 • Score 70/100] Espelho ITCD 7/8 SEFAZ + LC 227/26 (Lei 5.077/89 compatibilizada c/ EC 132) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "motor8_top5_25q_q24",
@@ -108929,8 +109079,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 No PAT/AL, erro material corrige-se sem anular o AI; mas consulta protocolada APÓS início de ação fiscal/AI é totalmente ineficaz."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[LTE 4.1 • Score 73/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N4"
+      "prob_score": 72,
+      "prob_evidencia": "[LTE 4.1 • Score 72/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "motor8_top5_25q_q25",
@@ -109266,8 +109416,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
-      "prob_evidencia": "[RETRI 17.1 • Score 42/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
+      "prob_score": 41,
+      "prob_evidencia": "[RETRI 17.1 • Score 41/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Camada 3 Infralegal Res. CGIBS (N8)"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q05",
@@ -109429,8 +109579,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na LC 214/2025, apenas split payment e recolhimento pelo adquirente vinculam-se à operação específica; pagamento do contribuinte e compensação seguem ordem cronológica."
       },
-      "prob_score": 34,
-      "prob_evidencia": "[RETRI 9.1 • Score 34/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Fronteira Densa N8"
+      "prob_score": 33,
+      "prob_evidencia": "[RETRI 9.1 • Score 33/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q07",
@@ -109444,8 +109594,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "De acordo com a Lei Complementar nº 214/2025, ressalvada determinação constitucional em contrário quanto às hipóteses de imunidade, as operações imunes e isentas de IBS e CBS acarretam a anulação dos créditos relativos às etapas anteriores na proporção do valor dessas operações sobre o valor total de todas as operações do fornecedor, ao passo que nas operações contempladas com alíquota zero é assegurada a manutenção dos créditos das operações anteriores.",
       "gabarito": "CERTO",
@@ -109513,8 +109663,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[RETRI 8.1 • Score 93/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #103/160 (RETRI 08/15) • Sub 8.1 • Score 98/100] Núcleo Não Cumulatividade LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 103
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q08",
@@ -109579,8 +109730,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos da Lei Complementar nº 214/2025, a extinção dos débitos de IBS e de CBS mediante recolhimento efetuado pelo adquirente fica vinculada à respectiva operação; outrossim, a originação de transação de pagamento relativa a operação com bem ou serviço sem a identificação dos valores desses tributos implica opção pelo procedimento simplificado do split payment, cujos percentuais são fixados pelo CGIBS para o IBS e pela RFB para a CBS.",
       "gabarito": "CERTO",
@@ -109649,8 +109800,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 17.1 • Score 87/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #110/160 (RETRI 15/15) • Sub 17.1 • Score 97/100] Split Payment LC 214: SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 110
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q10",
@@ -109694,8 +109846,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 93,
-      "prob_evidencia": "[RETRI 2.1 • Score 93/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 89,
+      "prob_evidencia": "[RETRI 2.1 • Score 89/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q11",
@@ -110158,8 +110310,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 76,
-      "prob_evidencia": "[RETRI 13.1 • Score 76/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[RETRI 13.1 • Score 74/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q18",
@@ -110549,8 +110701,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No ICMS, excesso de créditos sobre débitos transporta-se para o período seguinte, e a ST pode abranger operações antecedentes, concomitantes ou subsequentes."
       },
-      "prob_score": 90,
-      "prob_evidencia": "[LTE 1.3 • Score 90/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q24",
@@ -110632,8 +110784,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 78,
-      "prob_evidencia": "[LTE 1.1 • Score 78/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q25",
@@ -110816,8 +110968,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O IPI sai da BC do ICMS apenas quando presentes os 3 requisitos cumulativos; no frete entre interdependentes, só o valor excedente ao normal integra o preço do bem."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q28",
@@ -110897,8 +111049,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.3 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.3 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q29",
@@ -110957,8 +111109,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Há interdependência com >50% de capital, gestor comum ou cessão de veículo de transporte; no fornecimento de alimentação e bebidas, a BC soma mercadoria e serviço."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q30",
@@ -111007,8 +111159,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na arrematação em licitação pública de bem importado apreendido/abandonado, o ICMS cabe ao Estado do local da licitação (AL), não ao domicílio do arrematante (SE)."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[LTE 1.1 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q31",
@@ -111087,8 +111239,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 90,
-      "prob_evidencia": "[LTE 1.1 • Score 90/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[LTE 1.1 • Score 87/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q32",
@@ -111141,8 +111293,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A não cumulatividade do ICMS compensa imposto de qualquer Estado, mas o crédito de uso e consumo segue travado até 01/01/2033 (não foi antecipado para 2026)."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 75,
+      "prob_evidencia": "[LTE 1.1 • Score 75/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q33",
@@ -111218,8 +111370,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 57,
-      "prob_evidencia": "[LTE 1.2 • Score 57/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
+      "prob_score": 56,
+      "prob_evidencia": "[LTE 1.2 • Score 56/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q34",
@@ -111327,8 +111479,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Mesmo sem habitualidade ou intuito comercial, são contribuintes do ICMS a PF ou PJ que importe bens (para qualquer fim) e a destinatária de serviço do exterior."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q36",
@@ -111592,8 +111744,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 6.1 • Score 83/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q40",
@@ -111716,8 +111868,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 3/10 — Fácil",
       "nivel_num": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na ITIL v4, a prática de Incident Management tem como objetivo central investigar a causa raiz definitiva de falhas recorrentes, adiando a retomada do serviço até a eliminação permanente do defeito.",
       "gabarito": "ERRADO",
@@ -111782,8 +111934,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 73,
-      "prob_evidencia": "[INFRA 3.1 • Score 73/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 65,
+      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q43",
@@ -111836,8 +111988,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "GitOps utiliza repositórios Git como fonte única de verdade declarativa para automatizar, versionar e auditar alterações em infraestrutura e aplicações."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q44",
@@ -111877,8 +112029,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "DevOps integra Dev e Ops com colaboração, automação e entrega contínua",
         "takeaway": "DevOps rompe o modelo tradicional em silos isolados, integrando desenvolvimento e operações por meio de colaboração, automação e entrega contínua."
       },
-      "prob_score": 61,
-      "prob_evidencia": "[INFRA 2.1 • Score 61/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Caput Central N2"
+      "prob_score": 60,
+      "prob_evidencia": "[INFRA 2.1 • Score 60/100] DevSecOps (Shift-Left) & IaC: TCU 26, BACEN 24 e TRF-6 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q45",
@@ -111990,8 +112142,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Um pipeline CI/CD é uma esteira automatizada (jamais estritamente manual) que executa compilação, testes, análises de segurança e implantação."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[INFRA 6.1 • Score 75/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
+      "prob_score": 73,
+      "prob_evidencia": "[INFRA 6.1 • Score 73/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q47",
@@ -112040,8 +112192,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Continuous Delivery deixa o código pronto para produção (admitindo gate manual); Continuous Deployment implanta automaticamente sem intervenção humana."
       },
-      "prob_score": 78,
-      "prob_evidencia": "[INFRA 1.2 • Score 78/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 76,
+      "prob_evidencia": "[INFRA 1.2 • Score 76/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q48",
@@ -112094,8 +112246,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Integração Contínua (CI) exige integrar alterações com frequência no repositório compartilhado, executando build e testes automáticos imediatamente."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[INFRA 6.1 • Score 75/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
+      "prob_score": 73,
+      "prob_evidencia": "[INFRA 6.1 • Score 73/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q49",
@@ -112154,8 +112306,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "IaC provisiona e gerencia infraestrutura por meio de arquivos de código/configuração, viabilizando automação, versionamento e reprodutibilidade."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[INFRA 6.1 • Score 75/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
+      "prob_score": 73,
+      "prob_evidencia": "[INFRA 6.1 • Score 73/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q50",
@@ -112208,8 +112360,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Entrega Contínua (Continuous Delivery), a aprovação manual antes da subida a produção é admitida; deploy automático sem gate é Continuous Deployment."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q01",
@@ -112459,8 +112611,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 61,
-      "prob_evidencia": "[RETRI 2.1 • Score 61/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 60,
+      "prob_evidencia": "[RETRI 2.1 • Score 60/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q05",
@@ -112514,8 +112666,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Com a LC 227/26 no art. 424 da LC 214/25, no primeiro fornecimento o contribuinte do IS é o fabricante (não o adquirente), e no leilão público é o arrematante."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 7.2 • Score 86/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 7.2 • Score 85/100] Sujeição Passiva/Nanoempreendedor/Alíquota Ref.: SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q06",
@@ -112868,8 +113020,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O redutor de ajuste imobiliário sobrevive na venda entre contribuintes do regime regular, mas extingue-se ao sair para adquirente fora dele; planos de saúde têm -60% uniforme."
       },
-      "prob_score": 49,
-      "prob_evidencia": "[RETRI 12.1 • Score 49/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 48,
+      "prob_evidencia": "[RETRI 12.1 • Score 48/100] Regimes Diferenciados (60%/30%/0%): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q12",
@@ -113132,8 +113284,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
-      "prob_evidencia": "[RETRI 12.2 • Score 77/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[RETRI 12.2 • Score 76/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q16",
@@ -113256,8 +113408,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O PAT do IBS (LC 227/26) abrange lançamento de ofício, multas acessórias e negativa de restituição/ressarcimento, com prazos em dias úteis e suspensão de 20/12 a 20/01."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[RETRI 14.1 • Score 54/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 14.1 • Score 56/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q18",
@@ -113425,8 +113577,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No ITBI (art. 41 do CTN), vence o local da situação do imóvel (nunca o cartório ou domicílio das partes); a COSIP compete aos Municípios e ao DF na forma de suas leis."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[RETRI 3.1 • Score 72/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[RETRI 3.1 • Score 71/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q20",
@@ -113692,8 +113844,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[RETRI 3.1 • Score 74/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[RETRI 3.1 • Score 73/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q24",
@@ -113831,8 +113983,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[RETRI 3.1 • Score 74/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[RETRI 3.1 • Score 73/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q26",
@@ -114026,8 +114178,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.3 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.3 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q29",
@@ -114085,8 +114237,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ST no ICMS racionaliza a arrecadação e fiscalização em 3 eixos: para trás (antecedentes/diferimento), concomitante (simultânea) e para frente (subsequentes)."
       },
-      "prob_score": 90,
-      "prob_evidencia": "[LTE 1.3 • Score 90/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q30",
@@ -114145,8 +114297,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "A data de 01/01/2033 para crédito de uso e consumo é correta, mas a questão inverte os descontos: incondicional sai da BC do ICMS, enquanto o condicional integra a base."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q31",
@@ -114199,8 +114351,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ST progressiva (para frente), o substituto (fabricante) está antes na cadeia e recolhe o imposto pelas vendas futuras dos substituídos (distribuidor e varejista)."
       },
-      "prob_score": 90,
-      "prob_evidencia": "[LTE 1.3 • Score 90/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q32",
@@ -114253,8 +114405,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A apropriação de 1/48 ao mês do ativo permanente inicia-se no PRÓPRIO mês da entrada do bem no estabelecimento (e não no mês seguinte); saldo credor segue ao mês posterior."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[LTE 1.3 • Score 86/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q33",
@@ -114362,8 +114514,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O direito ao crédito de ICMS extingue-se em 5 anos da emissão do documento fiscal, mas no ativo permanente a apropriação é à razão de 1/48 ao mês (jamais 1/12)."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[LTE 1.3 • Score 86/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q35",
@@ -114693,8 +114845,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Para mercadorias perecíveis (art. 67), o abandono ocorre em 72h OU em prazo menor fixado pelo agente apreensor; no leilão, abate-se a dívida e devolve-se a sobra atualizada."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q41",
@@ -114748,8 +114900,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Para ICMS-ST retido e não recolhido, bastam 2 meses (consecutivos ou alternados) para enquadramento como devedor contumaz; o Secretário da Fazenda pode impor RECF e reter trânsito."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[LTE 1.3 • Score 86/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q42",
@@ -114793,8 +114945,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 89,
-      "prob_evidencia": "[LTE 1.1 • Score 89/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 87,
+      "prob_evidencia": "[LTE 1.1 • Score 87/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q43",
@@ -114848,8 +115000,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Contribuintes em AL devem inscrever-se no CACEAL antes de operar, guardar documentos até a prescrição dos créditos, e desenvolvedores de sistemas de fraude são solidários."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q44",
@@ -114902,8 +115054,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Além da consulta mútua ao CACEAL, administradoras de cartões e instituições de pagamento são obrigadas por lei a informar operações à SEFAZ/AL, sem exigir ordem judicial."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q45",
@@ -115012,8 +115164,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Passe fiscal sem baixa e sem mercadoria gera presunção relativa de venda interna; já o cancelamento do CACEAL por combustível adulterado (ANP) veda atuação dos sócios por 5 anos."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q47",
@@ -115122,8 +115274,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Na Lei 5.900/96 (art. 73), pagar à vista em até 30 dias da ciência do auto reduz a multa de ofício em 70% (não 50%); no parcelamento em até 12x, atraso > 60 dias rescinde o acordo."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q49",
@@ -115181,8 +115333,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em AL (arts. 71-72), juros = 1% (mês venc.) + SELIC (intermediários) + 1% (mês pag.); se impossível precisar a data da infração, adota-se o último dia do exercício fiscalizado."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q50",
@@ -115236,8 +115388,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Transporte com nota inidônea gera multa de 100% do imposto; o destaque indevido também gera 100%, SALVO se o emitente tiver pago ou levado o valor a débito na escrita."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q01",
@@ -115454,8 +115606,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Suspensão de IBS/CBS em bens de capital (ato União + CGIBS) afasta o crédito imediato; no Reporto, peças de reposição exigem valor mínimo de 20% da máquina (e não 10%)."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[RETRI 2.1 • Score 92/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 87,
+      "prob_evidencia": "[RETRI 2.1 • Score 87/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q05",
@@ -115508,8 +115660,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na remessa internacional simplificada, o fornecedor no exterior deve inscrever-se no regime regular e é solidário; sem quitação, o destinatário responde solidariamente."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[RETRI 2.1 • Score 59/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 58,
+      "prob_evidencia": "[RETRI 2.1 • Score 58/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q06",
@@ -115563,8 +115715,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na ZPE, revender ativo antes de 2 anos (ex: 18m) exige recolher tributos suspensos com multa e juros; no Reidi, o benefício restringe-se a máquinas e equipamentos NOVOS."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[RETRI 2.1 • Score 92/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 89,
+      "prob_evidencia": "[RETRI 2.1 • Score 89/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q07",
@@ -115658,8 +115810,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 28,
-      "prob_evidencia": "[RETRI 20.1 • Score 28/100] cCredPres (Produtor Rural/TAC/Reciclador) • Fronteira Densa N8"
+      "prob_score": 27,
+      "prob_evidencia": "[RETRI 20.1 • Score 27/100] cCredPres (Produtor Rural/TAC/Reciclador) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q08",
@@ -115713,8 +115865,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O cCredPres automotivo da CBS exige tração elétrica (admitindo híbrido a biocombustível/flex), mas PROÍBE expressamente cumulação com outros benefícios federais da CBS (art. 310)."
       },
-      "prob_score": 47,
-      "prob_evidencia": "[RETRI 20.1 • Score 47/100] cCredPres (Produtor Rural/TAC/Reciclador) • Núcleo Competitivo N7"
+      "prob_score": 48,
+      "prob_evidencia": "[RETRI 20.1 • Score 48/100] cCredPres (Produtor Rural/TAC/Reciclador) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q09",
@@ -115937,8 +116089,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O CGIBS edita regulamento único, arrecada/compensa/retém/distribui e julga o PAT do IBS; no contencioso, os prazos correm em dias ÚTEIS (não corridos), suspensos 20/12–20/01."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[RETRI 14.1 • Score 54/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 14.1 • Score 56/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q13",
@@ -116085,8 +116237,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 72,
-      "prob_evidencia": "[RETRI 16.1 • Score 72/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[RETRI 16.1 • Score 71/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q16",
@@ -116195,8 +116347,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Se inviável compensar ou ceder, o CGIBS ressarce o saldo comum em 240x (nunca em parcela única); já o ICMS-ST sobre o estoque de 31/12/2032 compensa-se com o IBS em 12 parcelas."
       },
-      "prob_score": 60,
-      "prob_evidencia": "[RETRI 9.1 • Score 60/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Núcleo Competitivo N7"
+      "prob_score": 59,
+      "prob_evidencia": "[RETRI 9.1 • Score 59/100] Extinção do Débito e Ressarcimento LC 214: SEFAZ-RN 26 • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q18",
@@ -116245,8 +116397,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No PAT do IBS, nulidade deve ser alegada na 1ª manifestação, salvo de ofício; o ajuizamento de ação judicial sobre a mesma matéria gera desistência tácita do PAT."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[RETRI 14.1 • Score 54/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 14.1 • Score 56/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q19",
@@ -116325,8 +116477,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 38,
-      "prob_evidencia": "[RETRI 10.1 • Score 38/100] Importação/Exportação de Bens e Serviços na LC 214 • Fronteira Densa N8"
+      "prob_score": 37,
+      "prob_evidencia": "[RETRI 10.1 • Score 37/100] Importação/Exportação de Bens e Serviços na LC 214 • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q20",
@@ -116380,8 +116532,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Pane contínua > 60 min (6h–23h) impede vencimento de prazo no dia; quando vencido, o Fisco estadual, distrital ou municipal tem prazo em DOBRO para recorrer."
       },
-      "prob_score": 37,
-      "prob_evidencia": "[RETRI 14.1 • Score 37/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
+      "prob_score": 36,
+      "prob_evidencia": "[RETRI 14.1 • Score 36/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q21",
@@ -116732,8 +116884,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 56,
-      "prob_evidencia": "[RETRI 10.1 • Score 56/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
+      "prob_score": 55,
+      "prob_evidencia": "[RETRI 10.1 • Score 55/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q26",
@@ -116777,8 +116929,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 78,
-      "prob_evidencia": "[LTE 1.1 • Score 78/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[LTE 1.1 • Score 76/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q27",
@@ -116828,8 +116980,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No fornecimento de alimentação e bebidas, o ICMS incide sobre o valor total (mercadoria + serviço); entradas isentas, não tributadas ou alheias não geram crédito."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q28",
@@ -116909,8 +117061,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.3 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.3 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q29",
@@ -117015,8 +117167,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na remessa interestadual entre estabelecimentos do mesmo titular sem opção tributada, o crédito transferido limita-se à alíquota INTERESTADUAL (nunca à interna da origem)."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[LTE 1.2 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
+      "prob_score": 53,
+      "prob_evidencia": "[LTE 1.2 • Score 53/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q31",
@@ -117069,8 +117221,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O DIFAL para não contribuinte cabe ao Estado da entrega física efetiva (AL); na transição, alíquotas e incentivos de ICMS caem 10% (2029), 20% (2030), 30% (2031) e 40% (2032)."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[LTE 1.2 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
+      "prob_score": 53,
+      "prob_evidencia": "[LTE 1.2 • Score 53/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q32",
@@ -117124,8 +117276,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na compra interestadual de ativo imobilizado por contribuinte de AL, o destinatário recolhe DIFAL pelo valor no destino, e o Imposto Seletivo INTEGRA a BC do ICMS desde 2027."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[LTE 1.2 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
+      "prob_score": 53,
+      "prob_evidencia": "[LTE 1.2 • Score 53/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q33",
@@ -117178,8 +117330,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Transporte interestadual de passageiro não contribuinte tributa na UF de início sem DIFAL; em armazém geral interno, a venda a terceiro tributa-se no depositante."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q34",
@@ -117233,8 +117385,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "É válida a apreensão de arquivos digitais em nuvem para prova de infração; porém, bens perecíveis abandonam-se em 72 horas (ou menos), sem dever do Fisco de indenizar deterioração."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q35",
@@ -117293,8 +117445,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O ICMS monofásico ad rem abrange gasolina/EAC, diesel/biodiesel e GLP/GLGN sem crédito anterior; a restituição na escrita limita-se a 20% do saldo devedor mensal."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[LTE 1.2 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
+      "prob_score": 53,
+      "prob_evidencia": "[LTE 1.2 • Score 53/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q36",
@@ -117353,8 +117505,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Devedor contumaz tem 15 dias para regularizar antes do RECF; no auto de infração, pagar à vista em 30 dias reduz a multa em 70%, mas parcelar em até 12x reduz apenas 25%."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q37",
@@ -117408,8 +117560,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei 5.900/96, manter emissor não fiscal no atendimento é infração, omitir o Inventário presume estoque zero, e credenciadoras de cartão devem informar vendas ao Fisco."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q38",
@@ -117507,8 +117659,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Esgotada a cobrança administrativa e decorridos 30 dias da decisão irrecorrível, o Secretário da Fazenda pode declarar o devedor remisso na imprensa oficial (art. 136)."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q40",
@@ -117657,8 +117809,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 8/10 — Difícil",
       "nivel_num": 8,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "De acordo com a Lei Estadual nº 6.555/2004, os veículos novos movidos a propulsão elétrica ou híbrida gozam de isenção do IPVA no ano de aquisição, submetendo-se o veículo exclusivamente elétrico à alíquota de 0,50% no primeiro exercício subsequente; por outro lado, ocorrendo furto de automóvel em março de 2026 com registro no RENAVAM e devolução ao proprietário em outubro de 2026, a isenção abrange inclusive os meses de março e outubro, operando-se a restituição proporcional ainda dentro do exercício de 2026.",
       "gabarito": "ERRADO",
@@ -117701,8 +117853,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No IPVA/AL, furto isenta do mês seguinte ao anterior à devolução (restitui no ano seguinte), fora os meses do furto/devolução; elétrico 0km é isento no 1º ano (0,5% no 2º)."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[LTE 4.1 • Score 46/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
+      "prob_score": 45,
+      "prob_evidencia": "[LTE 4.1 • Score 45/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q43",
@@ -117783,8 +117935,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 72,
-      "prob_evidencia": "[LTE 4.1 • Score 72/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q44",
@@ -117849,8 +118001,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos da Lei Estadual nº 5.900/1996, a saída de mercadorias de gráfica em Rio Largo/AL para centro de distribuição do mesmo titular em Marechal Deodoro/AL não configura fato gerador do ICMS, mantidos os créditos das operações anteriores, ressalvada a opção do contribuinte por equipará-la a operação tributada; todavia, na posterior venda desses itens a terceiros, a não incidência aplicável a livros, jornais e periódicos não abrange livros em branco ou pautados para escrituração, agendas nem catálogos com propaganda comercial.",
       "gabarito": "CERTO",
@@ -117879,8 +118031,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 89,
-      "prob_evidencia": "[LTE 1.1 • Score 89/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q46",
@@ -117934,8 +118086,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "O DIFAL de ativo imobilizado ocorre na entrada em AL sobre o valor no destino; o depositário aduaneiro não pode entregar bem importado sem comprovante do ICMS, salvo decreto."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[LTE 1.2 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 77,
+      "prob_evidencia": "[LTE 1.2 • Score 77/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q47",
@@ -118015,8 +118167,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 60,
-      "prob_evidencia": "[LTE 1.3 • Score 60/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Fronteira Densa N8"
+      "prob_score": 59,
+      "prob_evidencia": "[LTE 1.3 • Score 59/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers12_guruja_fusao_p2_50q_q48",
@@ -118327,8 +118479,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ordem obrigatória do art. 53 da LC 214/25: 1º saldo vencido de períodos anteriores não inscrito em DA; 2º débitos do mesmo período; 3º períodos subsequentes."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[RETRI 2.1 • Score 93/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[RETRI 2.1 • Score 89/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q02",
@@ -118342,8 +118494,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos da LC nº 214/2025, os dados relativos ao consumo de bens e serviços e à renda média, para fins do procedimento simplificado de devolução personalizada (cashback), serão estimados com base na Pesquisa de Orçamentos Familiares (POF), produzida pelo IBGE, segundo metodologia definida em regulamento.",
       "gabarito": "CERTO",
@@ -118408,8 +118560,9 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
-      "prob_evidencia": "[RETRI 11.1 • Score 74/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #105/160 (RETRI 10/15) • Sub 11.1 • Score 95/100] Cashback (100%/20%/50%): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 105
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q03",
@@ -118463,8 +118616,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em doações sucessivas entre mesmas partes no prazo estadual, recalcula-se o ITCMD a CADA nova doação somando as anteriores à base e deduzindo os valores já pagos."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 16.1 • Score 86/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 16.1 • Score 85/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q04",
@@ -118517,8 +118670,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O corte de 31/12/2032 exige que as operações e a previsão legal existam até essa data, admitindo-se a escrituração fiscal regular do último período em janeiro de 2033."
       },
-      "prob_score": 19,
-      "prob_evidencia": "[RETRI 21.1 • Score 19/100] DF-e Específicos Infralegais (DeRE, NF-ABI, NFAg — Camada 3) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 20,
+      "prob_evidencia": "[RETRI 21.1 • Score 20/100] DF-e Específicos Infralegais (DeRE, NF-ABI, NFAg — Camada 3) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q05",
@@ -118928,8 +119081,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O CGIBS licita pelas normas gerais públicas, publica atos na internet e entrega RREO bimestral (até 30d), RGF quadrimestral e prestação de contas anual até 30 de abril."
       },
-      "prob_score": 73,
-      "prob_evidencia": "[RETRI 13.1 • Score 73/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 72,
+      "prob_evidencia": "[RETRI 13.1 • Score 72/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q12",
@@ -118983,8 +119136,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pegadinha (4+4+4): como a Câmara Superior do IBS tem 8 julgadores do Fisco (4 Est/DF + 4 Mun/DF), a paridade exige 8 representantes dos contribuintes (além do Presidente)."
       },
-      "prob_score": 59,
-      "prob_evidencia": "[RETRI 14.1 • Score 59/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 60,
+      "prob_evidencia": "[RETRI 14.1 • Score 60/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q13",
@@ -119110,8 +119263,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 48,
-      "prob_evidencia": "[RETRI 16.1 • Score 48/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 47,
+      "prob_evidencia": "[RETRI 16.1 • Score 47/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q15",
@@ -119366,8 +119519,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Julgador representante dos contribuintes no PAT do IBS exige dupla trava (art. 89, § 2º): graduação há >= 3 anos E >= 3 anos de experiência trib./contábil pós-formatura."
       },
-      "prob_score": 58,
-      "prob_evidencia": "[RETRI 14.1 • Score 58/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
+      "prob_score": 59,
+      "prob_evidencia": "[RETRI 14.1 • Score 59/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q19",
@@ -119492,8 +119645,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 60,
-      "prob_evidencia": "[RETRI 14.1 • Score 60/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
+      "prob_score": 61,
+      "prob_evidencia": "[RETRI 14.1 • Score 61/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q21",
@@ -119628,8 +119781,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 24,
-      "prob_evidencia": "[RETRI 20.1 • Score 24/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 25,
+      "prob_evidencia": "[RETRI 20.1 • Score 25/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q23",
@@ -120045,8 +120198,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 23,
-      "prob_evidencia": "[RETRI 20.1 • Score 23/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N7)"
+      "prob_score": 25,
+      "prob_evidencia": "[RETRI 20.1 • Score 25/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N7)"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q28",
@@ -120251,8 +120404,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na comercialização, o IS calcula-se por fora (exclui próprio IS, IBS, CBS e descontos incondicionais); nos bens minerais, o FG ocorre na extração pelo produtor-extrativista."
       },
-      "prob_score": 57,
-      "prob_evidencia": "[RETRI 10.1 • Score 57/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
+      "prob_score": 58,
+      "prob_evidencia": "[RETRI 10.1 • Score 58/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q32",
@@ -120266,8 +120419,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na matriz temporal do Imposto Seletivo estatuída pelo art. 412 da LC nº 214/2025, tratando-se de bem mineral sujeito ao tributo, considera-se ocorrido o fato gerador no próprio ato da extração, independentemente da data da comercialização ulterior; em contrapartida, na aquisição de bem apreendido e levado a leilão público oficial, o fato gerador do Imposto Seletivo desloca-se para o ato da efetiva tradição física do bem ao arrematante após a quitação do lance.",
       "gabarito": "ERRADO",
@@ -120306,8 +120459,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No IS (art. 412), o FG mineral dá-se na extração (inc. V) e em leilão público ocorre no exato momento da ARREMATAÇÃO (inc. II), e não na tradição física do bem após quitação."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[RETRI 5.1 • Score 72/100] Imposto Seletivo (IS): SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 95,
+      "prob_evidencia": "[PROVA 20/12 • Item #100/160 (RETRI 05/15) • Sub 5.1 • Score 95/100] Imposto Seletivo (IS): SEFAZ-RN 26, SE-25, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7",
+      "prova_20_12_slot": 100
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q33",
@@ -120360,8 +120514,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Arquitetura 27 + 27 + 1 (virtual): 1ª instância conta apenas com servidores de carreira do Fisco; representantes dos contribuintes ingressam somente a partir da 2ª instância."
       },
-      "prob_score": 58,
-      "prob_evidencia": "[RETRI 14.1 • Score 58/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
+      "prob_score": 59,
+      "prob_evidencia": "[RETRI 14.1 • Score 59/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q34",
@@ -120486,8 +120640,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo art. 3º da LC 227/26, cada Fisco subnacional fiscaliza quem está em seu território (mesmo operando p/ fora) e, em qualquer local, quem destine operações ao seu território."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 3.1 • Score 87/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 3.1 • Score 85/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q36",
@@ -120540,8 +120694,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Caracterizada a contumácia (3m declarados ou DA > 250k / 30% patrimônio), o contribuinte tem apenas 15 dias (não 30) para regularizar; no RECF, cabe cobrança a cada operação."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q37",
@@ -120555,8 +120709,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 7/10 — Médio-Difícil",
       "nivel_num": 7,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Suponha que uma indústria alagoana receba nota fiscal de insumos com ICMS destacado a maior por erro de alíquota, adquira máquina para seu ativo permanente e localize nota fiscal idônea de entrada emitida há 6 anos sem aproveitamento oportuno. Nos termos da Lei Estadual nº 5.900/1996, o crédito dos insumos restringe-se ao imposto legalmente exigível — excluído o excesso —, o crédito da máquina apropria-se à razão de 1/48 ao mês a partir do mês da entrada no estabelecimento e o direito ao crédito da nota de 6 anos encontra-se extinto.",
       "gabarito": "CERTO",
@@ -120595,8 +120749,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei 5.900/96: destaque a maior exclui o excesso do crédito; ativo permanente apropria 1/48 desde o mês da entrada; nota emitida há > 5 anos tem direito ao crédito extinto."
       },
-      "prob_score": 88,
-      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[LTE 1.3 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q38",
@@ -120610,8 +120764,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nos termos da Lei Estadual de Alagoas nº 5.900/1996, a denúncia espontânea referente ao descumprimento de obrigação acessória afasta a multa infracional aplicável, mesmo nos casos em que a infração tenha beneficiado terceiros com vantagens indevidas resultantes de falsificação em documentos fiscais.",
       "gabarito": "ERRADO",
@@ -120640,8 +120794,9 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 93,
-      "prob_evidencia": "[LTE 1.1 • Score 93/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #122/160 (LTE 02/10) • Sub 1.1 • Score 98/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 122
     },
     {
       "id_unico": "spoilers13_guruja_fusao_p2_40q_q39",
@@ -120804,8 +120959,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Debitar Caixa contra empréstimo simulado no Passivo superavalia artificialmente o disponível (não o subavalia) e caracteriza passivo fictício."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[AUD 8.1 • Score 79/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q02",
@@ -120862,8 +121017,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na revenda interna de mercadoria com ICMS-ST já retido, o substituído do Simples Nacional usa CFOP 5.405 combinado com CSOSN 500, nunca 201/202 (exclusivos do substituto)."
       },
-      "prob_score": 42,
-      "prob_evidencia": "[AUD 6.1 • Score 42/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Fronteira Densa N8"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 6.1 • Score 41/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q03",
@@ -121018,8 +121173,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na EFD ICMS/IPI v3.2.2, embora o Registro C100 abranja vários modelos, a NFC-e (modelo 65) não deve ser escriturada como documento de entrada."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 89,
+      "prob_evidencia": "[AUD 3.1 • Score 89/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q06",
@@ -121126,8 +121281,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na EFD, o C100 registra o cabeçalho/totais do documento fiscal, enquanto o registro filho C190 consolida os valores por combinação de CST, CFOP e alíquota."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 89,
+      "prob_evidencia": "[AUD 3.1 • Score 89/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q08",
@@ -121257,8 +121412,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[AUD 8.1 • Score 93/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[AUD 8.1 • Score 88/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q10",
@@ -121448,8 +121603,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[AUD 3.1 • Score 93/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[AUD 3.1 • Score 88/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q13",
@@ -121498,8 +121653,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Uma NF-e autorizada ausente na EFD é indício inicial (não prova definitiva): exige verificar eventos posteriores vinculados à chave, como cancelamento ou desacordo."
       },
-      "prob_score": 39,
-      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N6"
+      "prob_score": 40,
+      "prob_evidencia": "[AUD 1.1 • Score 40/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q14",
@@ -121951,8 +122106,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 85,
-      "prob_evidencia": "[RETRI 16.1 • Score 85/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 84,
+      "prob_evidencia": "[RETRI 16.1 • Score 84/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q21",
@@ -121992,8 +122147,8 @@ window.DAVI_QUESTOES_DB = {
         "focus": "Autonomia do CGIBS na LC 227/26 NÃO afasta a fiscalização pelos órgãos de controle externo",
         "takeaway": "Embora dotado de independência técnica, administrativa, orçamentária e financeira pela LC 227/2026, o CGIBS submete-se à prestação de contas perante o controle externo."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[RETRI 13.1 • Score 71/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 70,
+      "prob_evidencia": "[RETRI 13.1 • Score 70/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q22",
@@ -122157,8 +122312,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Compete à Diretoria de Procuradorias do CGIBS defender judicialmente agentes por atos regulares, desde que haja pedido expresso e compatibilidade com entendimento do CGIBS."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 13.1 • Score 86/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 13.1 • Score 85/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q25",
@@ -122212,8 +122367,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No PAT do IBS (LC 227/26), 3 faltas seguidas geram renúncia tácita (art. 100), mas usar meios ilícitos para procrastinar processos tipifica perda de mandato (art. 101, I)."
       },
-      "prob_score": 37,
-      "prob_evidencia": "[RETRI 14.1 • Score 37/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
+      "prob_score": 36,
+      "prob_evidencia": "[RETRI 14.1 • Score 36/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q26",
@@ -122480,8 +122635,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 5.900/1996, alienar bem do ativo permanente antes de completar 48 meses cessa imediatamente o direito às frações mensais remanescentes de 1/48."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[LTE 1.3 • Score 83/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[LTE 1.3 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q31",
@@ -122534,8 +122689,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pela Lei AL 6.555/2004 (c/ Lei 9.780/25), quem vende veículo sem comunicar ao DETRAN responde solidariamente pelo IPVA cujo FG ocorra até a efetiva comunicação."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[LTE 4.1 • Score 70/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q32",
@@ -122643,8 +122798,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Até 31/12/2032, a entrada de energia elétrica na Lei AL 5.900/96 só gera crédito para saída de energia, industrialização ou exportação — nunca para setor administrativo comercial."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[LTE 1.1 • Score 93/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.1 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q34",
@@ -122658,8 +122813,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Consoante a Lei Estadual de Alagoas nº 5.900/1996 vigente em agosto de 2026, aplica-se a alíquota interna de 25% tanto às operações com perfumes e cosméticos quanto às operações internas com armas de fogo e munições.",
       "gabarito": "ERRADO",
@@ -122698,8 +122853,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na Lei AL 5.900/96 com a atualização da Lei 9.519/2025, perfumes seguem em 25%, mas armas de fogo e munições passaram à alíquota interna de 12% (art. 17-A)."
       },
-      "prob_score": 91,
-      "prob_evidencia": "[LTE 1.2 • Score 91/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N6"
+      "prob_score": 98,
+      "prob_evidencia": "[PROVA 20/12 • Item #124/160 (LTE 04/10) • Sub 1.2 • Score 98/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 124
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q35",
@@ -122748,8 +122904,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 6.555/2004, se os veículos operam vinculados à filial situada em Alagoas, este é o domicílio tributário para o IPVA, ainda que licenciados na UF da matriz."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[LTE 4.1 • Score 70/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q36",
@@ -122803,8 +122959,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Para locadoras em Alagoas, o FG do IPVA de veículo novo adquirido para locação ocorre na data da aquisição, equiparando-se a estabelecimento o local onde fica à disposição."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[LTE 4.1 • Score 70/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q37",
@@ -122848,8 +123004,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 89,
-      "prob_evidencia": "[LTE 1.1 • Score 89/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 87,
+      "prob_evidencia": "[LTE 1.1 • Score 87/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q38",
@@ -122898,8 +123054,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo art. 12 da Lei AL 6.555/2004 (redação da Lei 9.780/25), a publicação do calendário anual do IPVA no DOE/AL constitui notificação válida, dispensando carnê postal."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[LTE 4.1 • Score 70/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q39",
@@ -123191,8 +123347,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na Lei 4.320/64, aumento de capital de empresa NÃO comercial nem financeira é investimento; se a empresa for comercial ou financeira, classifica-se como inversão financeira."
       },
-      "prob_score": 56,
-      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q44",
@@ -123282,8 +123438,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
-      "prob_evidencia": "[FINP 8.3 • Score 58/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 59,
+      "prob_evidencia": "[FINP 8.3 • Score 59/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q45",
@@ -123332,8 +123488,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Nos termos do art. 12, § 5º, II, da Lei 4.320/64, adquirir títulos representativos do capital de empresas já constituídas sem aumento de capital é inversão financeira."
       },
-      "prob_score": 51,
-      "prob_evidencia": "[FINP 8.3 • Score 51/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Caput Central N2"
+      "prob_score": 50,
+      "prob_evidencia": "[FINP 8.3 • Score 50/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q46",
@@ -123497,8 +123653,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "A dívida pública fundada (art. 98) abrange compromissos de exigibilidade superior a 12 meses; restos a pagar e depósitos de terceiros integram a dívida flutuante (art. 92)."
       },
-      "prob_score": 58,
-      "prob_evidencia": "[FINP 8.3 • Score 58/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q49",
@@ -123557,8 +123713,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Tesouro Selic é pós-fixado pela taxa Selic (não fixa), Tesouro IPCA+ combina IPCA com juro real fixo, e apenas o Tesouro Prefixado tem taxa nominal inteiramente fixa."
       },
-      "prob_score": 51,
-      "prob_evidencia": "[FINP 8.3 • Score 51/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Caput Central N2"
+      "prob_score": 50,
+      "prob_evidencia": "[FINP 8.3 • Score 50/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q50",
@@ -123730,8 +123886,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A LC 227/2026 alterou o art. 38, § 4º do CTN obrigando cartórios a compartilhar operações imobiliárias com os fiscos municipais e do DF."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[RETRI 3.1 • Score 77/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 76,
+      "prob_evidencia": "[RETRI 3.1 • Score 76/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q03",
@@ -123840,8 +123996,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Descumprido o art. 38, § 4º do CTN, o cartório sujeita-se à multa prevista em lei específica municipal ou distrital, sem depender de LC nacional."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[RETRI 16.1 • Score 70/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[RETRI 16.1 • Score 71/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q05",
@@ -123895,8 +124051,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Na LC 227/2026, o 2º Vice-Presidente dirige a Secretaria-Geral; ouvidoria e interlocução competem à Assessoria sob o 1º Vice."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 13.1 • Score 86/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 13.1 • Score 85/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q06",
@@ -124001,8 +124157,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O art. 82-A, § 1º, II do CTN autoriza a COSIP a custear centros integrados de operação/controle e sistemas de prevenção a desastres."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[RETRI 16.1 • Score 70/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 69,
+      "prob_evidencia": "[RETRI 16.1 • Score 69/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q08",
@@ -124149,8 +124305,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em Alagoas, não incide ICMS no transporte intermunicipal de insumos entre estabelecimentos do mesmo titular em veículo próprio ou locado."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q11",
@@ -124194,8 +124350,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 93,
-      "prob_evidencia": "[LTE 1.3 • Score 93/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q12",
@@ -124454,8 +124610,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No IPVA/AL, motos <=150cc pagam 2,0% e GNV 1,5%, mas o desconto de 5% no parcelamento exige vínculo ao Programa Nota Fiscal Cidadã."
       },
-      "prob_score": 70,
-      "prob_evidencia": "[LTE 4.1 • Score 70/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
+      "prob_score": 71,
+      "prob_evidencia": "[LTE 4.1 • Score 71/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q16",
@@ -124840,8 +124996,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[CD 5.1 • Score 93/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 5.1 • Score 88/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q21",
@@ -124905,8 +125061,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ser variável no tempo e não volátil significa justamente que o Data Warehouse armazena e preserva séries históricas de longo prazo."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[CD 4.2 • Score 81/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[CD 4.2 • Score 80/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q22",
@@ -124964,8 +125120,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No CRISP-DM, os critérios de sucesso de negócio e as metas técnicas de mineração nascem na Fase 1 (Entendimento do Negócio), não na Modelagem."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[CD 4.2 • Score 55/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[CD 4.2 • Score 54/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q23",
@@ -125052,8 +125208,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 93,
-      "prob_evidencia": "[CD 5.1 • Score 93/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 5.1 • Score 88/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q24",
@@ -125112,8 +125268,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "RNN processa sequencialmente; Transformer paraleliza via self-attention; PCA reduz dimensionalidade e não é método de reamostragem."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[CD 9.2 • Score 81/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[CD 9.2 • Score 80/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q25",
@@ -125246,8 +125402,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Inteligência Artificial e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "O modelo Word2Vec caracteriza-se como uma arquitetura de aprendizado profundo baseada em redes neurais de múltiplas camadas e mecanismos de autoatenção, capaz de gerar representações vetoriais contextuais que variam dinamicamente conforme a frase.",
       "gabarito": "ERRADO",
@@ -125291,8 +125447,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Word2Vec é uma rede neural rasa sem autoatenção que gera embeddings estáticos; embeddings contextuais profundos são marca dos Transformers."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[IA 6.2 • Score 87/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 81,
+      "prob_evidencia": "[IA 6.2 • Score 81/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q28",
@@ -125350,8 +125506,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em GANs, Gerador e Discriminador competem em um jogo adversarial minimax de objetivos antagônicos, nunca em treinamento cooperativo."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[IA 6.2 • Score 93/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[IA 6.2 • Score 88/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q29",
@@ -125405,8 +125561,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na restrição stateless do REST, o servidor não mantém estado de sessão em memória: toda requisição traz o contexto completo."
       },
-      "prob_score": 85,
-      "prob_evidencia": "[DEV 5.1 • Score 85/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 84,
+      "prob_evidencia": "[DEV 5.1 • Score 84/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q30",
@@ -125460,8 +125616,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Teste unitário valida unidade isolada (com dublês); teste de integração verifica a interação e troca de mensagens entre módulos combinados."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[DEV 1.1 • Score 54/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
+      "prob_score": 56,
+      "prob_evidencia": "[DEV 1.1 • Score 56/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q31",
@@ -125855,8 +126011,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Microsserviços são serviços pequenos, fracamente acoplados e implantáveis independentemente, organizados por capacidades de negócio."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[DEV 4.3 • Score 86/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[DEV 4.3 • Score 85/100] Microsserviços/Saga/Circuit Breaker: SEFAZ-SE 25 + TCU 26, BACEN 24, CNJ 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q38",
@@ -125870,8 +126026,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "No que se refere a Desenvolvimento de Sistemas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No processo de verificação de software, o teste unitário tem como objetivo validar isoladamente a lógica de uma pequena unidade de código, como uma função ou um método, verificando se suas saídas correspondem ao esperado para determinadas entradas.",
       "gabarito": "CERTO",
@@ -125914,8 +126070,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O teste unitário foca a menor unidade testável (função ou método) de forma isolada para validar entradas contra saídas esperadas."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[DEV 6.1 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 45,
+      "prob_evidencia": "[DEV 6.1 • Score 45/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q39",
@@ -125929,8 +126085,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Infraestrutura TIC e SegInfo e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No framework ITIL v4, o Sistema de Valor de Serviço (Service Value System — SVS) descreve como os diversos componentes e atividades de uma organização operam em conjunto, como um sistema integrado, para possibilitar a cocriação de valor por meio de serviços.",
       "gabarito": "CERTO",
@@ -125973,8 +126129,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No ITIL 4, o SVS integra componentes e atividades de forma sistêmica para cocriar valor, superando o ciclo sequencial do ITIL v3."
       },
-      "prob_score": 66,
-      "prob_evidencia": "[INFRA 3.1 • Score 66/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 72,
+      "prob_evidencia": "[INFRA 3.1 • Score 72/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q40",
@@ -126216,8 +126372,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No Docker, a Imagem é o molde estático e imutável em camadas; o Contêiner é a instância viva em execução criada a partir dela."
       },
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 1.2 • Score 83/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q44",
@@ -126275,8 +126431,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Um Dockerfile é um arquivo texto com instruções passo a passo para construir uma imagem Docker, nunca um banco binário de tráfego."
       },
-      "prob_score": 63,
-      "prob_evidencia": "[INFRA 1.2 • Score 63/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Basal N1"
+      "prob_score": 62,
+      "prob_evidencia": "[INFRA 1.2 • Score 62/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Basal N1"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q45",
@@ -126389,8 +126545,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Kubernetes, o Deployment gerencia declarativamente ReplicaSets e Pods, executando escalonamento, rollouts e rollbacks de versões."
       },
-      "prob_score": 93,
-      "prob_evidencia": "[INFRA 1.2 • Score 93/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 88,
+      "prob_evidencia": "[INFRA 1.2 • Score 88/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q47",
@@ -126439,8 +126595,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022, o Controle 7.10 (Mídias de Armazenamento) pertence aos controles Físicos (grupo 7), e não aos Tecnológicos (grupo 8)."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[INFRA 6.1 • Score 89/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[INFRA 6.1 • Score 87/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q48",
@@ -126484,8 +126640,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 92,
-      "prob_evidencia": "[INFRA 6.1 • Score 92/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 88,
+      "prob_evidencia": "[INFRA 6.1 • Score 88/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q49",
@@ -126539,8 +126695,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo Controle 5.35 da ISO 27002:2022, a análise crítica independente ocorre em intervalos planejados OU diante de mudanças significativas."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[INFRA 6.1 • Score 89/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[INFRA 6.1 • Score 87/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q50",
@@ -126598,8 +126754,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pela ISO/IEC 27002:2022 (Controle 8.33), informações usadas em testes devem ser criteriosamente selecionadas, protegidas e gerenciadas."
       },
-      "prob_score": 89,
-      "prob_evidencia": "[INFRA 6.1 • Score 89/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 87,
+      "prob_evidencia": "[INFRA 6.1 • Score 87/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q01",
@@ -126683,8 +126839,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 91,
-      "prob_evidencia": "[AUD 3.1 • Score 91/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[AUD 3.1 • Score 88/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q02",
@@ -126796,8 +126952,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na NF-e, a CC-e não é cumulativa: a última transmitida substitui integralmente as anteriores e deve consolidar todas as correções."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[AUD 2.2 • Score 72/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
+      "prob_score": 71,
+      "prob_evidencia": "[AUD 2.2 • Score 71/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q04",
@@ -127094,8 +127250,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O MDF-e (mod. 58) substituiu o mod. 25, vincula os DF-e ao veículo/carga e encerra via evento ao fim do trajeto ou troca de veículo."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[AUD 5.1 • Score 41/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
+      "prob_score": 42,
+      "prob_evidencia": "[AUD 5.1 • Score 42/100] Incidência seletiva (MDF-e v3.0b em Fiscos Estaduais recentes) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q09",
@@ -127377,8 +127533,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No multimodal, o OTM emite CT-e do percurso total (modal 06) e cada executor de trecho emite CT-e com tpServ=4 referenciando o CT-e do OTM."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[AUD 4.1 • Score 50/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
+      "prob_score": 51,
+      "prob_evidencia": "[AUD 4.1 • Score 51/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q14",
@@ -127437,8 +127593,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No CT-e, Expedidor entrega (se ≠ remetente) e Recebedor recebe (se ≠ destinatário); no redespacho intermediário (tpServ=3), preenchem-se ambos."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[AUD 4.1 • Score 50/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
+      "prob_score": 51,
+      "prob_evidencia": "[AUD 4.1 • Score 51/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q15",
@@ -127523,8 +127679,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 36,
-      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
+      "prob_score": 35,
+      "prob_evidencia": "[AUD 1.1 • Score 35/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q16",
@@ -127637,8 +127793,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No Simples Nacional (CRT=1), livros imunes usam CSOSN 300 (imune), enquanto CSOSN 500 indica ICMS cobrado anteriormente por ST/antecipação."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[AUD 6.1 • Score 68/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N6"
+      "prob_score": 69,
+      "prob_evidencia": "[AUD 6.1 • Score 69/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q18",
@@ -127692,8 +127848,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No transporte de carga fracionada com CT-e, quem emite o MDF-e é a transportadora emitente dos CT-e, nunca o remetente das NF-e."
       },
-      "prob_score": 34,
-      "prob_evidencia": "[AUD 1.1 • Score 34/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N7"
+      "prob_score": 36,
+      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q19",
@@ -127751,8 +127907,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 2.2 • Score 80/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 2.2 • Score 78/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q20",
@@ -127891,8 +128047,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 83,
-      "prob_evidencia": "[AUD 8.1 • Score 83/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[AUD 8.1 • Score 82/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q22",
@@ -128218,8 +128374,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O art. 5º da Lei 4.320/64 veda dotações globais indiferenciadas na LOA, ressalvando expressamente os programas especiais do art. 20."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[FINP 8.3 • Score 55/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 56,
+      "prob_evidencia": "[FINP 8.3 • Score 56/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q28",
@@ -128411,8 +128567,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No SFN, o CMN é puramente normativo (fixa meta de inflação e diretrizes); autorizar e supervisionar financeiras e leasing cabe ao BCB."
       },
-      "prob_score": 52,
-      "prob_evidencia": "[FINP 8.3 • Score 52/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 53,
+      "prob_evidencia": "[FINP 8.3 • Score 53/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q31",
@@ -128535,8 +128691,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Funções de janela OVER(PARTITION BY) são avaliadas após o WHERE; filtrar por média/desvio de janela exige CTE ou subconsulta externa."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[CD 9.2 • Score 55/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[CD 9.2 • Score 54/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q33",
@@ -128685,8 +128841,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 89,
-      "prob_evidencia": "[CD 4.2 • Score 89/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[CD 4.2 • Score 86/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q35",
@@ -128740,8 +128896,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No Hadoop, Sqoop transfere dados em lote entre bancos relacionais e HDFS; Hive provê camada de DW e consultas SQL-like (HiveQL)."
       },
-      "prob_score": 42,
-      "prob_evidencia": "[CD 10.1 • Score 42/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
+      "prob_score": 43,
+      "prob_evidencia": "[CD 10.1 • Score 43/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q36",
@@ -128799,8 +128955,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Kafka, o commit de offset não remove mensagens do log da partição; vários consumer groups leem o mesmo tópico de modo independente."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[CD 4.2 • Score 75/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[CD 4.2 • Score 74/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q37",
@@ -128907,8 +129063,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 5.1 • Score 88/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q38",
@@ -129045,8 +129201,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[CD 5.1 • Score 92/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[CD 5.1 • Score 88/100] 11/12 Fiscos + TCU 26, TCE-RN 26, BACEN 24 e MPO 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q39",
@@ -129060,8 +129216,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Ciência de Dados e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em mineração de dados aplicada à malha fiscal, a descoberta de grupos homogêneos de contribuintes por similaridade intrínseca de comportamento de emissão de NF-e, sem categorias predefinidas nem histórico rotulado de auditorias, caracteriza a tarefa de classificação, ao passo que a atribuição de novas declarações EFD a perfis discretos de risco mediante modelo treinado sobre autos de infração previamente categorizados caracteriza a tarefa de aglomeração (clusterização).",
       "gabarito": "ERRADO",
@@ -129100,8 +129256,9 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Classificação é supervisionada (exige histórico rotulado); Aglomeração/Clusterização é não supervisionada (descobre grupos sem rótulos)."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CD 8.1 • Score 87/100] SEFAZ-RN 26, SE-25, AC-24 + TCU 26, TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #075/160 (CD 15/20) • Sub 8.1 • Score 97/100] SEFAZ-RN 26, SE-25, AC-24 + TCU 26, TCE-RN 26, BACEN 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N6",
+      "prova_20_12_slot": 75
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q40",
@@ -129269,8 +129426,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 6/10 — Médio",
       "nivel_num": 6,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Ciência de Dados e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na teoria da gestão da informação aplicada a sistemas fazendários (taxonomia de Davenport e Prusak), a informação distingue-se do dado por constituir o registro sintático elementar facilmente estruturado, obtido de modo direto por máquinas, frequentemente quantificável e transferível entre sistemas sem exigência de mediação interpretativa, ao passo que o dado corresponde ao conteúdo já contextualizado e dotado de relevância e propósito para apoiar a decisão.",
       "gabarito": "ERRADO",
@@ -129309,8 +129466,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Para Davenport e Prusak, Dado é o registro bruto fácil de capturar/transferir por máquinas; Informação é dado contextualizado com propósito."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[CD 4.2 • Score 87/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 80,
+      "prob_evidencia": "[CD 4.2 • Score 80/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q43",
@@ -129612,8 +129769,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[IA 6.2 • Score 80/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[IA 6.2 • Score 79/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q48",
@@ -129727,8 +129884,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Mesmo com ferramenta de IA generativa homologada pelo órgão, o agente público mantém responsabilidade integral e deve fazer revisão crítica."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[IA 6.2 • Score 92/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[IA 6.2 • Score 88/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q50",
@@ -129786,8 +129943,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Modelos Transformer usam autoatenção para capturar dependências contextuais de longo alcance em descrições livres (xProd) e validar NCMs."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[IA 6.2 • Score 81/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[IA 6.2 • Score 80/100] RAG/Embeddings/VectorDB: TCU 26, TCE-RN 26, BACEN 24, TRF-6 25 e Telebras 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q01",
@@ -129846,8 +130003,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A NFC-e (mod. 65) restringe-se a operações internas para consumidor final; venda interestadual ou a contribuinte exige NF-e (mod. 55)."
       },
-      "prob_score": 72,
-      "prob_evidencia": "[AUD 2.2 • Score 72/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
+      "prob_score": 71,
+      "prob_evidencia": "[AUD 2.2 • Score 71/100] 10/12 Fiscos (RN-26, SE-25, RJ-25, PVH-26, CE-21 C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q02",
@@ -130009,8 +130166,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 36,
-      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
+      "prob_score": 35,
+      "prob_evidencia": "[AUD 1.1 • Score 35/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q04",
@@ -130227,8 +130384,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No Bloco 0 da EFD ICMS/IPI, o registro 0150 cadastra participantes (clientes/fornecedores) e o 0200 cadastra itens (produtos/serviços)."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[AUD 3.1 • Score 92/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N4"
+      "prob_score": 88,
+      "prob_evidencia": "[AUD 3.1 • Score 88/100] 11/12 Fiscos (RN-26, SE-25, RJ-25, AC-24, CE-21/AL-21 C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q08",
@@ -130278,8 +130435,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Registro 1601 da EFD ICMS/IPI v3.2.2, informam-se as operações eletrônicas por instituição/intermediador, EXCLUÍDOS estornos e cancelamentos."
       },
-      "prob_score": 34,
-      "prob_evidencia": "[AUD 1.1 • Score 34/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N7"
+      "prob_score": 36,
+      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q09",
@@ -130469,8 +130626,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 52,
-      "prob_evidencia": "[RETRI 13.1 • Score 52/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 51,
+      "prob_evidencia": "[RETRI 13.1 • Score 51/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q12",
@@ -130707,8 +130864,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No PAT-IBS (LC 227/26), a intimação é preferencial via DTE (com vias subsidiárias) e o julgamento estrutura-se em 3 instâncias, incluindo uniformização."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[RETRI 14.1 • Score 54/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 14.1 • Score 56/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q16",
@@ -130985,8 +131142,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 18,
-      "prob_evidencia": "[RETRI 20.1 • Score 18/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N9)"
+      "prob_score": 19,
+      "prob_evidencia": "[RETRI 20.1 • Score 19/100] cCredPres (Produtor Rural/TAC/Reciclador) • Camada 3 Infralegal Res. CGIBS (N9)"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q20",
@@ -131093,8 +131250,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Uma API define regras, contratos e mecanismos padronizados para viabilizar a comunicação desacoplada entre sistemas ou componentes."
       },
-      "prob_score": 42,
-      "prob_evidencia": "[DEV 1.1 • Score 42/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 40,
+      "prob_evidencia": "[DEV 1.1 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q22",
@@ -131108,8 +131265,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "No que se refere a Desenvolvimento de Sistemas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No ciclo de verificação de software, o teste de integração restringe-se à avaliação isolada de uma única função ou método de classe, validando sua lógica interna sem qualquer interação com outros módulos ou sistemas.",
       "gabarito": "ERRADO",
@@ -131148,8 +131305,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "O teste de integração verifica a interação e troca de mensagens entre múltiplos módulos ou serviços; isolar uma função é teste unitário."
       },
-      "prob_score": 46,
-      "prob_evidencia": "[DEV 6.1 • Score 46/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 45,
+      "prob_evidencia": "[DEV 6.1 • Score 45/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q23",
@@ -131300,8 +131457,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "APIs REST seguem as restrições do estilo arquitetural REST (stateless, interface uniforme, recursos) utilizando tipicamente o protocolo HTTP."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 5.1 • Score 71/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 70,
+      "prob_evidencia": "[DEV 5.1 • Score 70/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q26",
@@ -131451,8 +131608,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No TDD, o ciclo inicia obrigatoriamente pelo teste que falha (Red), seguido do código mínimo (Green) e da refatoração (Refactor)."
       },
-      "prob_score": 45,
-      "prob_evidencia": "[DEV 6.1 • Score 45/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 44,
+      "prob_evidencia": "[DEV 6.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q29",
@@ -131505,8 +131662,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em APIs REST, toda entidade ou informação disponibilizada é um recurso identificado de forma padronizada por uma URI."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[DEV 1.1 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 40,
+      "prob_evidencia": "[DEV 1.1 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q30",
@@ -131565,8 +131722,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na semântica HTTP, GET apenas recupera representações: é um método seguro (read-only) e idempotente, sem mutação persistente no servidor."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 5.1 • Score 71/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 70,
+      "prob_evidencia": "[DEV 5.1 • Score 70/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q31",
@@ -131620,8 +131777,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "REST é o estilo arquitetural abstrato; RESTful designa a aplicação ou API que adere concretamente às suas restrições."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 5.1 • Score 71/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 70,
+      "prob_evidencia": "[DEV 5.1 • Score 70/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q32",
@@ -131675,8 +131832,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Em APIs REST, PUT realiza a substituição integral do recurso (idempotente), enquanto PATCH aplica modificações parciais."
       },
-      "prob_score": 71,
-      "prob_evidencia": "[DEV 5.1 • Score 71/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
+      "prob_score": 70,
+      "prob_evidencia": "[DEV 5.1 • Score 70/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q33",
@@ -131729,8 +131886,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s2_lte_fin_econ_dev_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 35,
-      "prob_evidencia": "[DEV 1.1 • Score 35/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Fronteira Densa N8"
+      "prob_score": 34,
+      "prob_evidencia": "[DEV 1.1 • Score 34/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q34",
@@ -131783,8 +131940,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Um processo de negócio não é tarefa avulsa: é um conjunto estruturado e encadeado de atividades que gera valor ao cliente."
       },
-      "prob_score": 41,
-      "prob_evidencia": "[DEV 1.1 • Score 41/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
+      "prob_score": 40,
+      "prob_evidencia": "[DEV 1.1 • Score 40/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Basal N1"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q35",
@@ -132015,8 +132172,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 81,
-      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q38",
@@ -132270,8 +132427,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Kubernetes, contêineres de um mesmo Pod executam co-alocados no mesmo Node, compartilhando volumes e IP (comunicação via localhost)."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 1.2 • Score 81/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q42",
@@ -132325,8 +132482,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Docker Compose orquestra aplicações multicontêiner via YAML em host único; cluster multi-host com consenso Raft/failover é Swarm ou K8s."
       },
-      "prob_score": 77,
-      "prob_evidencia": "[INFRA 1.2 • Score 77/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 76,
+      "prob_evidencia": "[INFRA 1.2 • Score 76/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q43",
@@ -132384,8 +132541,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Como Pods têm IPs efêmeros, o Service no Kubernetes provê acesso de rede estável e roteia tráfego dinamicamente usando label selectors."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 1.2 • Score 82/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 1.2 • Score 81/100] Docker vs Podman & K8s: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24, MPO 24 e TRF-6 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q44",
@@ -132498,8 +132655,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "No Kubernetes, o Secret armazena dados sensíveis apenas codificados em Base64 no etcd por padrão — criptografia em repouso exige config extra."
       },
-      "prob_score": 57,
-      "prob_evidencia": "[INFRA 6.1 • Score 57/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Fronteira Densa N8"
+      "prob_score": 56,
+      "prob_evidencia": "[INFRA 6.1 • Score 56/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q46",
@@ -132558,8 +132715,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27001:2022, a SoA lista os controles necessários, seu status de implementação e justifica inclusões e exclusões do Anexo A."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q47",
@@ -132603,8 +132760,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 81,
-      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q48",
@@ -132653,8 +132810,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27001:2022, apenas controles do Anexo A podem ser excluídos justificadamente na SoA; as cláusulas 4 a 10 são obrigatórias."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q49",
@@ -132708,8 +132865,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pela cláusula 4.3 da ISO 27001:2022, o escopo do SGSI considera questões internas/externas, requisitos de partes e dependências com terceiros."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q50",
@@ -132750,8 +132907,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Os requisitos da ISO/IEC 27001:2022 são genéricos e aplicáveis a qualquer organização, pública ou privada, independentemente do porte ou setor."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q01",
@@ -132862,8 +133019,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Toda decisão e acórdão no contencioso do IBS deve indicar pressupostos de fato e de direito, não havendo dispensa de motivação quando o resultado for favorável ao contribuinte."
       },
-      "prob_score": 58,
-      "prob_evidencia": "[RETRI 14.1 • Score 58/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
+      "prob_score": 59,
+      "prob_evidencia": "[RETRI 14.1 • Score 59/100] Contencioso Virtual Unificado IBS (LC 227/26) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q03",
@@ -133147,8 +133304,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 3.1 • Score 86/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 3.1 • Score 85/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q07",
@@ -133162,8 +133319,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Nas operações e importações de combustíveis sujeitos à incidência única (art. 113, I, da LC nº 227/2026), a diferença entre o IBS extinto pelo conjunto dos sujeitos passivos e o crédito apropriado nas aquisições será distribuída aos Estados, ao DF e aos Municípios de destino das operações que não tenham gerado creditamento — exceto as destinadas à comercialização, distribuição ou revenda —, na proporção do IBS dessas operações.",
       "gabarito": "CERTO",
@@ -133202,8 +133359,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Nos combustíveis monofásicos, a diferença (IBS extinto - crédito) vai ao destino das operações sem creditamento, excetuadas comercialização, distribuição ou revenda."
       },
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 12.2 • Score 86/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 96,
+      "prob_evidencia": "[PROVA 20/12 • Item #107/160 (RETRI 12/15) • Sub 12.2 • Score 96/100] Regimes Específicos (Combustíveis/Imóveis/Fin.): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 107
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q08",
@@ -133314,8 +133472,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 48,
-      "prob_evidencia": "[RETRI 16.1 • Score 48/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 47,
+      "prob_evidencia": "[RETRI 16.1 • Score 47/100] Transição 2026–2033 (0,9% CBS + 0,1% IBS): SEFAZ-RN 26, RJ-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q09",
@@ -133419,8 +133577,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 59,
-      "prob_evidencia": "[RETRI 10.1 • Score 59/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
+      "prob_score": 60,
+      "prob_evidencia": "[RETRI 10.1 • Score 60/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q11",
@@ -133563,8 +133721,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 52,
-      "prob_evidencia": "[RETRI 13.1 • Score 52/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
+      "prob_score": 51,
+      "prob_evidencia": "[RETRI 13.1 • Score 51/100] CGIBS 27+27 & Quóruns (art. 156-B/LC 227): SEFAZ-RN 26, SE-25 + SEPLAG-AL 26 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q13",
@@ -133578,8 +133736,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 5/10 — Fácil-Médio",
       "nivel_num": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na apuração da receita média de referência prevista no art. 116 da Lei Complementar nº 227/2026, o CGIBS pode considerar outras fontes legais de informação, como receitas do Simples Nacional informadas pelo banco arrecadador, desde que adote metodologia uniforme para todos os entes, bem como estimar a arrecadação do ente omisso ou com dados inconsistentes após divulgação prévia dos critérios objetivos da estimativa.",
       "gabarito": "CERTO",
@@ -133618,8 +133776,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo art. 116 da LC 227/26, o CGIBS pode usar outras fontes legais com método uniforme e estimar a receita de ente omisso ou inconsistente mediante critérios objetivos prévios."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[RETRI 3.1 • Score 87/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #099/160 (RETRI 04/15) • Sub 3.1 • Score 97/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5",
+      "prova_20_12_slot": 99
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q14",
@@ -134650,8 +134809,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Doações em 12 meses somam-se na Lei 5.077/89 (faixas 1%/1,5%/2%), deduzindo o pago; isentam-se pensões a herdeiros, fundações públicas e imóveis de EP em calamidade pública."
       },
-      "prob_score": 25,
-      "prob_evidencia": "[LTE 4.1 • Score 25/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 24,
+      "prob_evidencia": "[LTE 4.1 • Score 24/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q30",
@@ -135262,8 +135421,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Sem escrita de Lucro Real, omissão presumida relativa apura-se por (CMV + 30%) menos saídas declaradas; agendas, livros em branco e sacolas de papel a supermercados sofrem ICMS."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q40",
@@ -135386,8 +135545,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 5.900/96 (art. 22, IV), embora a saída se repute do remetente do gado, o frigorífico/abatedor responde solidariamente pelo ICMS ao dar saída à carne sem NF."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q42",
@@ -135674,8 +135833,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo art. 4º, § 2º, da Lei AL 5.900/96, descumprida condição da isenção, o ICMS é devido desde o momento da operação originária, e não da notificação fiscal."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[LTE 1.1 • Score 80/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q47",
@@ -136223,8 +136382,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 92,
-      "prob_evidencia": "[AUD 8.1 • Score 92/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[AUD 8.1 • Score 88/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q03",
@@ -136335,8 +136494,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[AUD 8.1 • Score 89/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[AUD 8.1 • Score 87/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q04",
@@ -136577,8 +136736,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 53,
-      "prob_evidencia": "[AUD 4.1 • Score 53/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
+      "prob_score": 54,
+      "prob_evidencia": "[AUD 4.1 • Score 54/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q07",
@@ -137027,8 +137186,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O silêncio na apuração assistida constitui o crédito; porém, o optante do Simples no regime regular não pode dele sair se recebeu ressarcimento no ano corrente OU no anterior."
       },
-      "prob_score": 18,
-      "prob_evidencia": "[RETRI 20.1 • Score 18/100] cCredPres (Produtor Rural/TAC/Reciclador) • Rodapé/Exceção N9 (teto Média)"
+      "prob_score": 19,
+      "prob_evidencia": "[RETRI 20.1 • Score 19/100] cCredPres (Produtor Rural/TAC/Reciclador) • Rodapé/Exceção N9 (teto Média)"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q13",
@@ -137305,8 +137464,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
-      "prob_evidencia": "[LTE 1.1 • Score 58/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 57,
+      "prob_evidencia": "[LTE 1.1 • Score 57/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q17",
@@ -137414,8 +137573,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei 5.900/96, transferência ao mesmo titular não sofre ICMS (salvo opção); já na comunicação paga por ficha ou cartão, o fato gerador ocorre no fornecimento do instrumento."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q19",
@@ -137532,8 +137691,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei 5.900/96 (art. 27), cabe restituir ICMS-ST se o FG não ocorrer ou na venda final menor; porém, o silêncio administrativo que libera crédito é de 90 dias (não 30)."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q21",
@@ -137961,8 +138120,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Restos a pagar são despesas empenhadas e não pagas até 31/12: se já passaram pela liquidação, são Processados; se ainda não foram liquidados, são Não Processados."
       },
-      "prob_score": 58,
-      "prob_evidencia": "[FINP 8.3 • Score 58/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 57,
+      "prob_evidencia": "[FINP 8.3 • Score 57/100] SIAFI (NE/NL/OB/Conta Única): TCU 26, MPO 24 e SEFAZ-AL 21 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q29",
@@ -138160,8 +138319,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Com VP=72, FP=18, FN=8 e VN=102 (N=200): Acurácia = 174/200 = 87%, Recall = 72/80 = 90% e Precisão = 72/90 = 80% (diferença exata de 10 p.p.)."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[CD 9.2 • Score 55/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[CD 9.2 • Score 54/100] SEFAZ-RN 26, SE-25, Fortaleza-23 C/E + TCU 26, TCE-RN 26, BACEN 24 e EMBRAPA 25 (C/E) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q33",
@@ -138359,8 +138518,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Dashboards de BI unem 3 camadas (monitoramento de KPIs, análise com drill-down e gerenciamento) e são criados visualmente em plataformas sem codificação extensiva."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[CD 4.2 • Score 81/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[CD 4.2 • Score 79/100] 9/12 Fiscos (CE-21/Fortaleza-23 C/E, RN-26, SE-25) + TCU 26 e BACEN 24 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q36",
@@ -138470,8 +138629,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No TDD (Red -> Green -> Refactor), os testes automatizados são redigidos ANTES do código funcional para guiar o design, e nunca apenas após a conclusão para validar produção."
       },
-      "prob_score": 45,
-      "prob_evidencia": "[DEV 6.1 • Score 45/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 44,
+      "prob_evidencia": "[DEV 6.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q38",
@@ -138842,8 +139001,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ISO/IEC 27001 define os requisitos certificáveis de um SGSI; a ISO/IEC 27002 fornece diretrizes e orientações de implementação de controles para tratar riscos."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q45",
@@ -138897,8 +139056,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022, controle é toda medida que MANTÉM ou MODIFICA o risco; não se restringe apenas a medidas que reduzem o nível de risco."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q46",
@@ -138951,8 +139110,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 83,
-      "prob_evidencia": "[INFRA 6.1 • Score 83/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q47",
@@ -139001,8 +139160,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Apesar de envolver computadores e redes, o controle 6.7 (Trabalho Remoto) é classificado na ISO/IEC 27002:2022 como Controle de PESSOAS, e não Tecnológico."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[INFRA 6.1 • Score 78/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q48",
@@ -139062,8 +139221,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ISO/IEC 27001:2022 reorganizou o Anexo A de 114 controles/14 domínios (2013) para 93 controles distribuídos em 4 temas: organizacionais, pessoas, físicos e tecnológicos."
       },
-      "prob_score": 80,
-      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q49",
@@ -139122,8 +139281,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na ISO/IEC 27002:2022, apenas o controle geral 5.15 (Controle de Acesso) é organizacional; 8.2 (Acesso Privilegiado) e 8.3 (Restrição de Acesso) são controles TECNOLÓGICOS."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q50",
@@ -139177,8 +139336,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na auditoria interna do SGSI (ISO 27001, 9.2), o programa de auditoria DEVE considerar a criticidade dos processos envolvidos e os resultados de auditorias anteriores."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q01",
@@ -139253,8 +139412,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 40,
-      "prob_evidencia": "[AUD 1.1 • Score 40/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 1.1 • Score 41/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q02",
@@ -139308,8 +139467,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na EFD, extemporâneos usam COD_SIT 1, 3 ou 7: entradas extemporâneas permitem crédito na apuração (conforme UF), já saídas não totalizam débito no período atual."
       },
-      "prob_score": 38,
-      "prob_evidencia": "[AUD 1.1 • Score 38/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 39,
+      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q03",
@@ -139417,8 +139576,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Registro 0200 da EFD-ICMS/IPI, o COD_ITEM nunca pode ser duplicado para itens distintos nem reutilizado para outro produto, ainda que a mercadoria antiga tenha saído de linha."
       },
-      "prob_score": 38,
-      "prob_evidencia": "[AUD 1.1 • Score 38/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 39,
+      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q05",
@@ -139495,8 +139654,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 40,
-      "prob_evidencia": "[AUD 1.1 • Score 40/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 41,
+      "prob_evidencia": "[AUD 1.1 • Score 41/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q06",
@@ -139572,8 +139731,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
-      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N3"
+      "prob_score": 38,
+      "prob_evidencia": "[AUD 1.1 • Score 38/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q07",
@@ -139653,8 +139812,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 36,
-      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
+      "prob_score": 35,
+      "prob_evidencia": "[AUD 1.1 • Score 35/100] Decreto 6.022/07: cobrança literal ocasional • Caput Central N2"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q08",
@@ -139781,8 +139940,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 53,
-      "prob_evidencia": "[AUD 4.1 • Score 53/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
+      "prob_score": 54,
+      "prob_evidencia": "[AUD 4.1 • Score 54/100] Fiscos Estaduais (CT-e v4.0 em RN-26, SE-25, AC-24) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q10",
@@ -139831,8 +139990,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A validação cruzada entre CST e cBenef (8 posições alfanuméricas) na NF-e é facultativa por UF: a SEFAZ/AL não exige o preenchimento do cBenef para seus contribuintes."
       },
-      "prob_score": 42,
-      "prob_evidencia": "[AUD 6.1 • Score 42/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Fronteira Densa N8"
+      "prob_score": 40,
+      "prob_evidencia": "[AUD 6.1 • Score 40/100] 8/12 Fiscos (CFOP/CST/CSOSN/cBenef em RN-26, SE-25, RJ-25) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q11",
@@ -140586,8 +140745,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
-      "prob_evidencia": "[RETRI 3.1 • Score 86/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 85,
+      "prob_evidencia": "[RETRI 3.1 • Score 85/100] LC 227/26 ITCMD Nacional & Governança: SEFAZ-RN 26 + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q21",
@@ -140763,8 +140922,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em 2026 (Lei 5.900/96 e art. 33, II, LC 87), energia elétrica gera crédito de ICMS só: (1) na saída de energia, (2) na industrialização e (3) na proporção exportada."
       },
-      "prob_score": 75,
-      "prob_evidencia": "[LTE 1.1 • Score 75/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 74,
+      "prob_evidencia": "[LTE 1.1 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q24",
@@ -140882,8 +141041,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O ICMS incide sobre fornecimento de alimentação e bebidas em bares/restaurantes, mas NÃO alcança transporte intramunicipal (ISS) nem recepção livre e gratuita de rádio/TV aberta."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q26",
@@ -140998,8 +141157,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Leasing só sofre ICMS na venda final ao arrendatário; contribuem sem habitualidade: importador, tomador externo, arrematante e comprador interestadual de energia/derivados."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q28",
@@ -141111,8 +141270,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "ST interestadual pede acordo e diferimento vence até em saída isenta; na restituição, art. 10 da LC 87 cita só inocorrência, mas Lei 5.900 e Tema 201 cobrem base menor."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q30",
@@ -141161,8 +141320,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Arrematante de apreendidos e comprador de energia/derivados contribuem sem habitualidade; porém, carga com nota inidônea fixa o local da operação onde se encontre."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q31",
@@ -141295,8 +141454,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 86,
-      "prob_evidencia": "[DEV 10.2 • Score 86/100] Teorema CAP & Transações Distribuídas: BACEN 24, TCU 26, TCE-AC 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 85,
+      "prob_evidencia": "[DEV 10.2 • Score 85/100] Teorema CAP & Transações Distribuídas: BACEN 24, TCU 26, TCE-AC 24 e Petrobras 24 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q33",
@@ -141402,8 +141561,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "O teste unitário avalia funções ou métodos isolados; já o teste de integração verifica exatamente a comunicação e o funcionamento conjunto entre componentes."
       },
-      "prob_score": 45,
-      "prob_evidencia": "[DEV 6.1 • Score 45/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
+      "prob_score": 44,
+      "prob_evidencia": "[DEV 6.1 • Score 44/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Caput Central N2"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q35",
@@ -141417,8 +141576,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 4/10 — Quase Fácil",
       "nivel_num": 4,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Desenvolvimento de Sistemas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Em sistemas distribuídos, a idempotência consiste na propriedade de uma operação produzir o mesmo efeito final ao ser executada uma única vez ou repetidas vezes com os mesmos parâmetros.",
       "gabarito": "CERTO",
@@ -141453,8 +141612,9 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em sistemas distribuídos, uma operação idempotente produz exatamente o mesmo efeito final quer seja executada uma única vez ou repetidas vezes com os mesmos parâmetros."
       },
-      "prob_score": 87,
-      "prob_evidencia": "[DEV 5.1 • Score 87/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 97,
+      "prob_evidencia": "[PROVA 20/12 • Item #144/160 (DEV 04/10) • Sub 5.1 • Score 97/100] REST/HTTP/Idempotência: 8/12 Fiscos TI + TCU 26, TCE-RN 26, BACEN 24 e CNJ 24 (C/E) • Cruzeiro Clássico N4",
+      "prova_20_12_slot": 144
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q36",
@@ -141617,8 +141777,8 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
       "nivel": "Nível 2/10 — Muito Fácil",
       "nivel_num": 2,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Desenvolvimento de Sistemas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Na comunicação por mensageria, enquanto na fila de mensagens cada mensagem é normalmente processada por um consumidor, no modelo publicação/assinatura (Pub/Sub) uma mesma mensagem pode ser entregue a múltiplos assinantes.",
       "gabarito": "CERTO",
@@ -141656,8 +141816,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na fila de mensagens (point-to-point), cada mensagem é normalmente consumida por apenas um consumidor; no modelo Pub/Sub, uma mesma mensagem é entregue a múltiplos assinantes."
       },
-      "prob_score": 68,
-      "prob_evidencia": "[DEV 10.1 • Score 68/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Caput Central N2"
+      "prob_score": 62,
+      "prob_evidencia": "[DEV 10.1 • Score 62/100] EDA & Kafka vs RabbitMQ: BACEN 24, TCU 26 e Petrobras 24 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q40",
@@ -141715,8 +141875,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO 27002:2022, nem todo controle de acesso tem mesmo tema: 5.15 (Controle de Acesso) é organizacional, mas 8.2 (Privilegiado) e 8.3 (Restrição) são tecnológicos."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q41",
@@ -141771,8 +141931,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022, Identificar, Proteger, Detectar, Responder e Recuperar formam o atributo 'Conceitos de Segurança Cibernética' (não confundir com Propriedades da SI: C-I-D)."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q42",
@@ -141813,8 +141973,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ISO/IEC 27002:2022 não é rol fechado ou exaustivo: seus controles são ponto de partida flexível, podendo a organização criar controles próprios ou usar outras fontes."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q43",
@@ -141866,8 +142026,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO 27002:2022, classificação (5.12) define o nível de proteção da informação, enquanto rotulagem (5.13) implementa os meios para representar e comunicar essa classe."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q44",
@@ -141921,8 +142081,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022, o controle 5.9 exige manter inventário atualizado de informações e ativos associados E identificar obrigatoriamente seus respectivos proprietários."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q45",
@@ -142040,8 +142200,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022, a definição dos controles deve considerar a avaliação de riscos, os requisitos legais/regulatórios/contratuais e as necessidades e objetivos do negócio."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q47",
@@ -142095,8 +142255,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Memorize a conta exata da ISO/IEC 27002:2022: 37 Organizacionais + 8 de Pessoas + 14 Físicos + 34 Tecnológicos = 93 controles (não 114 da versão 2013)."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q48",
@@ -142154,8 +142314,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022: 5.19 trata do relacionamento amplo com fornecedores, 5.20 aborda requisitos de SI nos CONTRATOS com fornecedores e 5.21 foca a cadeia de suprimentos de TIC."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q49",
@@ -142204,8 +142364,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo controle 5.25 da ISO/IEC 27002:2022, evento detectado não é automaticamente incidente: ele deve ser avaliado para decidir se será categorizado como incidente."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[INFRA 3.1 • Score 64/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q50",
@@ -142259,8 +142419,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na ISO 27002:2022, Preventivo, Detectivo e Corretivo são valores do atributo 'Tipo de Controle'; os 4 temas principais são Organizacional, Pessoas, Físico e Tecnológico."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q01",
@@ -142313,8 +142473,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Divergências no cruzamento NF-e x EFD são indícios relevantes para iniciar a auditoria, mas não comprovam infração automática."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[AUD 7.1 • Score 74/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 73,
+      "prob_evidencia": "[AUD 7.1 • Score 73/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q02",
@@ -142394,8 +142554,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 8.1 • Score 78/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q03",
@@ -142448,8 +142608,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A circularização externa confronta os recebimentos contabilizados com a resposta dos clientes, revelando baixas fictícias."
       },
-      "prob_score": 76,
-      "prob_evidencia": "[AUD 8.1 • Score 76/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 74,
+      "prob_evidencia": "[AUD 8.1 • Score 74/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q04",
@@ -142525,8 +142685,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
-      "prob_evidencia": "[AUD 8.1 • Score 80/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 78,
+      "prob_evidencia": "[AUD 8.1 • Score 78/100] 11/12 Fiscos (CE-21 C/E, Fortaleza-23 C/E, RN-26, RJ-25, AC-24) + SEPLAG/ARSAL 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q05",
@@ -142674,8 +142834,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Mesmo após autorização formal de uso, a NF-e pode ser declarada inidônea diante de dolo, fraude, simulação ou erro lesivo ao Fisco."
       },
-      "prob_score": 36,
-      "prob_evidencia": "[AUD 1.1 • Score 36/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N3"
+      "prob_score": 35,
+      "prob_evidencia": "[AUD 1.1 • Score 35/100] Decreto 6.022/07: cobrança literal ocasional • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q08",
@@ -142728,8 +142888,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na NF-e de importação autorizada, a UF do emitente transmite o arquivo à RFB e também à UF onde ocorreu o desembaraço aduaneiro."
       },
-      "prob_score": 38,
-      "prob_evidencia": "[AUD 1.1 • Score 38/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
+      "prob_score": 39,
+      "prob_evidencia": "[AUD 1.1 • Score 39/100] Decreto 6.022/07: cobrança literal ocasional • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q09",
@@ -142792,8 +142952,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 77,
-      "prob_evidencia": "[AUD 7.1 • Score 77/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
+      "prob_score": 75,
+      "prob_evidencia": "[AUD 7.1 • Score 75/100] 10/12 Fiscos (Malha XML×EFD em RN-26, SE-25, RJ-25, Fortaleza-23 C/E) + TCU 26 C/E • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q10",
@@ -143332,8 +143492,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 56,
-      "prob_evidencia": "[RETRI 10.1 • Score 56/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
+      "prob_score": 55,
+      "prob_evidencia": "[RETRI 10.1 • Score 55/100] Importação/Exportação de Bens e Serviços na LC 214 • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q19",
@@ -143724,8 +143884,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na LC 227/2026, a Escola Nacional de Tributação mantida pelo CGIBS atende público amplo, mas tem VEDADO o financiamento e PERMITIDA a cobrança de tarifas."
       },
-      "prob_score": 13,
-      "prob_evidencia": "[RETRI 14.1 • Score 13/100] Contencioso Virtual Unificado IBS (LC 227/26) • Branco Tático N10 (Zebra)"
+      "prob_score": 14,
+      "prob_evidencia": "[RETRI 14.1 • Score 14/100] Contencioso Virtual Unificado IBS (LC 227/26) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q25",
@@ -143788,8 +143948,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No PAT-IBS, o julgador determina diligências de ofício, a nulidade própria é vedada e a desistência tácita por ação judicial atinge só quem a ajuizou."
       },
-      "prob_score": 36,
-      "prob_evidencia": "[RETRI 14.1 • Score 36/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
+      "prob_score": 35,
+      "prob_evidencia": "[RETRI 14.1 • Score 35/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q26",
@@ -143866,8 +144026,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 82,
-      "prob_evidencia": "[LTE 1.3 • Score 82/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.3 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q27",
@@ -144059,8 +144219,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s2_lte_fin_econ_dev_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 92,
-      "prob_evidencia": "[LTE 1.3 • Score 92/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.3 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: Crédito, Estorno, CIAP 1/48 e ST) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q30",
@@ -144237,8 +144397,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No IPVA/AL (Lei 6.555/04, art. 35, II), furtado em maio veículo já quitado em fevereiro, a restituição proporcional de jun-dez só ocorre no exercício seguinte."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[LTE 4.1 • Score 50/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
+      "prob_score": 49,
+      "prob_evidencia": "[LTE 4.1 • Score 49/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q33",
@@ -144437,8 +144597,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Lei AL 5.900/96: documentos de transporte levam visto em Postos Fiscais; relação de operações sob intimação tem prazo de 30 dias (+30 a pedido)."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[LTE 1.1 • Score 92/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
+      "prob_score": 88,
+      "prob_evidencia": "[LTE 1.1 • Score 88/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q36",
@@ -144497,8 +144657,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na Lei AL 5.900/96, a multa de 60% por crédito indevido exige sua efetiva utilização com falta de recolhimento do imposto, não bastando mero registro."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q37",
@@ -144552,8 +144712,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Lei AL 5.077/89: falecido fora com herdeiro em AL gera ITCD-AL; doação lavrada em AL vence na lavratura; sucessão provisória exige imposto imediato."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[LTE 4.1 • Score 50/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
+      "prob_score": 49,
+      "prob_evidencia": "[LTE 4.1 • Score 49/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q38",
@@ -144715,8 +144875,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No controle 5.30 da ISO/IEC 27002:2022, a prontidão de TIC para continuidade deve ser planejada, implementada, mantida e testada periodicamente."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q40",
@@ -144769,8 +144929,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O controle 5.27 da ISO 27002 determina usar o conhecimento obtido com incidentes passados para fortalecer e aperfeiçoar os controles existentes."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[INFRA 3.1 • Score 64/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q41",
@@ -144828,8 +144988,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO 27002 (controle 5.28), a coleta de evidências segue quatro verbos essenciais: identificação, coleta, aquisição e preservação."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q42",
@@ -144873,8 +145033,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q43",
@@ -144928,8 +145088,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na ISO 27002, exclusão (8.10) elimina dados desnecessários; mascaramento (8.11) apenas oculta ou limita a exposição sem remoção definitiva."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q44",
@@ -144971,8 +145131,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo controle 8.2 da ISO 27002, acessos privilegiados nunca são amplos por simples autenticação: devem ser estritamente restritos e gerenciados."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q45",
@@ -145025,8 +145185,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No controle 8.8 da ISO 27002, gerenciar vulnerabilidades técnicas exige obter informações, avaliar exposição e aplicar medidas de tratamento."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q46",
@@ -145080,8 +145240,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Antes de descartar ou reutilizar equipamentos com mídia (7.14), deve-se remover ou sobrescrever tanto dados sensíveis quanto softwares licenciados."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q47",
@@ -145139,8 +145299,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q48",
@@ -145193,8 +145353,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O controle 8.12 (DLP) na ISO 27002 busca tanto detectar quanto impedir a divulgação ou extração não autorizada de informações."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q49",
@@ -145258,8 +145418,8 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na ISO 27002:2022, Trabalho Remoto (controle 6.7) pertence ao tema Pessoas, e não a Tecnológicos, apesar do uso de VPN e dispositivos."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q50",
@@ -145312,8 +145472,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo controle 6.5 da ISO 27002, as responsabilidades de segurança da informação (como sigilo) permanecem válidas após o término contratual."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q01",
@@ -145487,8 +145647,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s1_reforma_trib_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 39,
-      "prob_evidencia": "[RETRI 14.1 • Score 39/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
+      "prob_score": 38,
+      "prob_evidencia": "[RETRI 14.1 • Score 38/100] Contencioso Virtual Unificado IBS (LC 227/26) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q04",
@@ -145538,8 +145698,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na LC 214/2025, só o desconto incondicional na NF sai da BC do IBS/CBS; em Fernando de Noronha, Pernambuco acumula a competência municipal."
       },
-      "prob_score": 92,
-      "prob_evidencia": "[RETRI 2.1 • Score 92/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 88,
+      "prob_evidencia": "[RETRI 2.1 • Score 88/100] SEFAZ-RN 26, SE-25, RJ-25, ISS-PVH 26 + SEPLAG-AL 26 e ANSA 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q05",
@@ -145832,8 +145992,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 13,
-      "prob_evidencia": "[RETRI 14.1 • Score 13/100] Contencioso Virtual Unificado IBS (LC 227/26) • Branco Tático N10 (Zebra)"
+      "prob_score": 14,
+      "prob_evidencia": "[RETRI 14.1 • Score 14/100] Contencioso Virtual Unificado IBS (LC 227/26) • Branco Tático N10 (Zebra)"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q09",
@@ -146197,8 +146357,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No contencioso do IBS (LC 227/2026), os julgadores têm mandato de 2 anos com recondução admitida, e a uniformização delibera provimentos vinculantes."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[RETRI 14.1 • Score 54/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 14.1 • Score 56/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q14",
@@ -146526,8 +146686,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No PAT-IBS (LC 227/2026), o recurso tem prazo de 20 dias (em dobro para a Fazenda vencida), e o pedido de retificação tempestivo INTERROMPE o prazo."
       },
-      "prob_score": 54,
-      "prob_evidencia": "[RETRI 14.1 • Score 54/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
+      "prob_score": 56,
+      "prob_evidencia": "[RETRI 14.1 • Score 56/100] Contencioso Virtual Unificado IBS (LC 227/26) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q19",
@@ -146581,8 +146741,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No Contribuinte Arretado (AL), o ICMS-importação pode ser liquidado por compensação ou rito simplificado, com dispensa de acessórias e TI para Fisco e contribuintes."
       },
-      "prob_score": 50,
-      "prob_evidencia": "[LTE 4.1 • Score 50/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
+      "prob_score": 49,
+      "prob_evidencia": "[LTE 4.1 • Score 49/100] Espelho PAT 8/8 SEFAZ + SEFAZ/AL C/E (Lei 6.771/06 + Lei 9.780/25: Prazos, Revelia e CTE) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q20",
@@ -146891,8 +147051,8 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 89,
-      "prob_evidencia": "[LTE 1.1 • Score 89/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 86,
+      "prob_evidencia": "[LTE 1.1 • Score 86/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q25",
@@ -146946,8 +147106,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 5.900/96, é contribuinte quem atua com habitualidade OU volume comercial, sendo autônomo cada estabelecimento para escrituração mesmo no mesmo local."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q26",
@@ -147001,8 +147161,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 5.900/96, a sucessora por fusão/incorporação responde até o ato; se indeterminado o estabelecimento, usa-se o local da operação/mercadoria, não a matriz."
       },
-      "prob_score": 81,
-      "prob_evidencia": "[LTE 1.1 • Score 81/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
+      "prob_score": 79,
+      "prob_evidencia": "[LTE 1.1 • Score 79/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q27",
@@ -147109,8 +147269,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na Lei AL 5.900/96, venda interna de lote destinado à exportação cobra o ICMS da saída; na remessa interna para demonstração, a suspensão é de 60 dias (não 90)."
       },
-      "prob_score": 55,
-      "prob_evidencia": "[LTE 1.1 • Score 55/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
+      "prob_score": 54,
+      "prob_evidencia": "[LTE 1.1 • Score 54/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Fronteira Densa N8"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q29",
@@ -147169,8 +147329,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "São interdependentes empresas com >50% de capital, gestor comum ou cessão de veículo de carga; em bares/restaurantes, a BC soma mercadoria e serviço."
       },
-      "prob_score": 74,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
+      "prob_score": 73,
+      "prob_evidencia": "[LTE 1.2 • Score 73/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: BC por Dentro, Frete, Alíquotas e DIFAL) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q30",
@@ -147451,8 +147611,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 90,
-      "prob_evidencia": "[LTE 1.1 • Score 90/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
+      "prob_score": 87,
+      "prob_evidencia": "[LTE 1.1 • Score 87/100] Espelho 8/8 SEFAZ + SEFAZ/AL C/E (Lei 5.900/96: FG, Local da Operação e Imunidades) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q35",
@@ -147779,8 +147939,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo controle 8.30 da ISO 27002, terceirizar desenvolvimento não transfere a responsabilidade pela segurança: a organização deve dirigir, monitorar e revisar."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q41",
@@ -147833,8 +147993,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O controle 8.17 da ISO 27002 exige sincronizar relógios com fontes aprovadas para permitir correlação confiável de eventos/logs em investigações."
       },
-      "prob_score": 65,
-      "prob_evidencia": "[INFRA 3.1 • Score 65/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 64,
+      "prob_evidencia": "[INFRA 3.1 • Score 64/100] ITIL v4 (SVS/4 Dimensões/Práticas): SEFAZ-AL 21 C/E, SE-25 + TCU 26, TCDF 24 e CNJ 24 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q42",
@@ -147887,8 +148047,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo controle 8.26 da ISO 27002, requisitos de segurança devem ser identificados, especificados e aprovados durante o desenvolvimento ou aquisição (jamais só depois)."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q43",
@@ -147946,8 +148106,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O controle 8.15 da ISO 27002 exige que logs sejam produzidos, armazenados, protegidos e também ANALISADOS — integridade não dispensa revisão."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q44",
@@ -148000,8 +148160,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Para atender ao controle 8.13 da ISO 27002, não basta armazenar cópias atualizadas: é obrigatório testar regularmente a restauração dos backups."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q45",
@@ -148059,8 +148219,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A ISO/IEC 27002:2022 soma 93 controles (37 organizacionais, 8 pessoas, 14 físicos, 34 tecnológicos), aplicados de forma flexível conforme o risco."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q46",
@@ -148113,8 +148273,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A separação dos ambientes de desenvolvimento, teste e produção (controle 8.31) integra o tema Tecnológico da ISO/IEC 27002:2022."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q47",
@@ -148168,8 +148328,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O controle 8.22 da ISO 27002 determina segregar grupos de serviços, usuários e sistemas nas redes da organização para conter ataques e acessos."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q48",
@@ -148227,8 +148387,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na ISO/IEC 27002:2022: Trabalho Remoto (6.7) é de Pessoas; Mídia de Armazenamento (7.10) é Físico; Uso de Criptografia (8.24) é Tecnológico."
       },
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
+      "prob_score": 81,
+      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q49",
@@ -148272,8 +148432,8 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 82,
-      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 80,
+      "prob_evidencia": "[INFRA 6.1 • Score 80/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q50",
@@ -148322,8 +148482,8 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A filtragem da web (8.23) visa gerenciar o acesso a sites externos para reduzir exposição a ameaças, não bloquear irrestritamente todo acesso."
       },
-      "prob_score": 79,
-      "prob_evidencia": "[INFRA 6.1 • Score 79/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 77,
+      "prob_evidencia": "[INFRA 6.1 • Score 77/100] Zero Trust (NIST 800-207), IAM & MFA: SEFAZ-SE 25 + TCU 26, TCE-RN 26, BACEN 24 e PF 25 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q01",
@@ -148384,8 +148544,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🔴 Notion (7 Cards)",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 67,
-      "prob_evidencia": "[DTRIB 2.2 • Score 67/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Caput Central N2"
+      "prob_score": 66,
+      "prob_evidencia": "[DTRIB 2.2 • Score 66/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Caput Central N2"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q03",
@@ -148415,8 +148575,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🗺️ Mapas Lulu",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N3"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q04",
@@ -148446,8 +148606,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🔴 Notion (7 Cards)",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 47,
-      "prob_evidencia": "[DTRIB 1.3 • Score 47/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
+      "prob_score": 48,
+      "prob_evidencia": "[DTRIB 1.3 • Score 48/100] 12 Fiscos Cebraspe (>300k, 2021–2026) + TCs/Elite C/E (2024–2026) • Cruzeiro Clássico N4"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q05",
@@ -148477,8 +148637,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🔴 Notion (7 Cards)",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q06",
@@ -148508,8 +148668,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🔴 Notion (7 Cards)",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N5"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q07",
@@ -148540,8 +148700,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🎯 Spoilers Guruja",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q08",
@@ -148572,8 +148732,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🎯 Spoilers Guruja",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Cruzeiro Clássico N6"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q09",
@@ -148603,8 +148763,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "⚖️ Jurisprudência Guruja",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 83,
-      "prob_evidencia": "[DTRIB 1.2 • Score 83/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 81,
+      "prob_evidencia": "[DTRIB 1.2 • Score 81/100] Limitações, Anterioridades e Imunidades (CF): 12/12 Fiscos + TRF-6 25/SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q10",
@@ -148634,8 +148794,8 @@ window.DAVI_QUESTOES_DB = {
       "fonte_origem_badge": "🗺️ Mapas Lulu",
       "marcador_lulu": "",
       "marcador_lulu_badge": "",
-      "prob_score": 84,
-      "prob_evidencia": "[DTRIB 2.2 • Score 84/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
+      "prob_score": 82,
+      "prob_evidencia": "[DTRIB 2.2 • Score 82/100] Obrigação, Responsabilidade (arts. 135/138 CTN): 12/12 Fiscos + SEPLAG-AL 26 (C/E) • Núcleo Competitivo N7"
     }
   ]
 };

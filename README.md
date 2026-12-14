@@ -3,4 +3,4 @@
 - **Banco embarcado**: `2185` questões inéditas Cebraspe (`Certo/Errado`)
 - **Motor Metacognitivo**: `NEURO-CIA v2.2 + Kahneman (S1/S2)` + `FSRS Reta Final` + `7 Cards Notion`
 - **Painel Reta Final 10 Dias (`QC | TEC | PWA`)**: [`painel_reta_final_10d.html`](./painel_reta_final_10d.html)
-- **Service Worker Cache**: `davi-sefaz-interior-v16-aa65d3f0` (auto-update em segundo plano)
+- **Service Worker Cache**: `davi-sefaz-interior-v16-62c82e98` (auto-update em segundo plano)
