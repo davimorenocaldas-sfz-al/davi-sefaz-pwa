@@ -945,7 +945,7 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 13px 14px;
-      margin-bottom: 16px;
+      margin: 14px 0 16px;
     }
 
     .diag-top-row {
@@ -4038,7 +4038,7 @@
 window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
-  "gerado_em": "2026-12-14T12:12:01.253114+00:00",
+  "gerado_em": "2026-12-14T15:24:46.178342+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
@@ -154778,10 +154778,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <span style="font-size:0.8rem; opacity:0.9;">${secsStr}Tentativas: ${(r.historico || []).length}</span>
             </div>
 
+            ${renderNeuroVizBlock(q, "gabarito")}
             ${diagHtml}
             ${renderFsrsMemoryBarHtml(q, r)}
             ${nbmBridgeHtml}
-            ${renderNeuroVizBlock(q, "gabarito")}
             ${renderSpeedLearningAnchorsBar(q)}
             ${renderNotionGatilhosBlock(q)}
 

@@ -8,7 +8,7 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v16-c8fb16dd";
+const CACHE_NAME = "davi-sefaz-interior-v16-899ed0d6";
 
 const CORE_ASSETS = [
   "./",
