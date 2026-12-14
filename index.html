@@ -1402,9 +1402,13 @@
       border: 1px solid rgba(56, 189, 248, 0.35);
       border-radius: 8px;
       padding: 14px 16px;
-      margin-top: 12px;
+      margin: 12px 0 14px;
       font-family: var(--font-mono);
       font-size: 0.9rem;
+    }
+
+    .gabarito-panel > :last-child {
+      margin-bottom: 0;
     }
 
     .notion-gatilho-card {
@@ -4102,7 +4106,7 @@ window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v1.0",
-  "gerado_em": "2026-12-14T15:26:47.009034+00:00",
+  "gerado_em": "2026-12-14T15:31:40.590629+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
@@ -159260,9 +159264,6 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </div>
 
             ${renderNeuroVizBlock(q, "gabarito")}
-            ${diagHtml}
-            ${renderFsrsMemoryBarHtml(q, r)}
-            ${nbmBridgeHtml}
             ${renderSpeedLearningAnchorsBar(q)}
             ${renderNotionGatilhosBlock(q)}
 
@@ -159280,6 +159281,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <strong>💊 PÍLULA FLASHCARD:</strong><br>
               ${formatCommentaryScanHtml(q.pilula_flashcard)}
             </div>
+
+            ${diagHtml}
+            ${renderFsrsMemoryBarHtml(q, r)}
+            ${nbmBridgeHtml}
           </div>
         `;
       }

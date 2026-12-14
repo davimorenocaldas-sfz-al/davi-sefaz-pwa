@@ -3,7 +3,7 @@ window.DAVI_PRESET_GAS_URL = "";
 window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v1.0",
-  "gerado_em": "2026-12-14T15:26:47.009034+00:00",
+  "gerado_em": "2026-12-14T15:31:40.590629+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2185,
   "baterias": [
