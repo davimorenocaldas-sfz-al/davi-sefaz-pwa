@@ -4597,7 +4597,7 @@ window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v3.0",
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
-  "gerado_em": "2026-12-17T13:11:31.896328+00:00",
+  "gerado_em": "2026-12-17T13:22:09.405961+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -187412,7 +187412,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           </div>
           <div class="form-group">
             <label>Radar de Incidência</label>
-            <select id="fltProb" class="form-control" onchange="applyFilters()">
+            <select id="fltProb" class="form-control" onchange="onProbFilterUserChange()">
               <option value="ALL">🎯 Todas as Incidências</option>
               <option value="PROVA_20_12">🚨 Top 160 — Prova 20/12 (Proporção 1:1)</option>
               <option value="TOP_ELITE">🚨+🔥 Top 160 + Carimbadas (Top 18%)</option>
@@ -187816,6 +187816,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     let sessionS1Streak = 0;
     let cascadeAlertDismissedStreak = 0;
     let lockedStatusFilter = "UNSOLVED"; // Default fixo: 🆕 Não Resolvidas (só muda quando o usuário altera #fltStatus)
+    let userManuallyChangedProbFilter = false; // Enquanto false, #fltProb usa PROVA_20_12 como default enquanto restarem itens não resolvidos no Top 160
     let tempStatusFilterOverride = "";
     let pinnedDeepLinkQid = "";
 
@@ -188355,6 +188356,40 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       return qProbKey === filterVal;
     }
 
+    function countRemainingTop160Questions() {
+      if (!db || !Array.isArray(db.questoes)) return 0;
+      let cnt = 0;
+      for (const q of db.questoes) {
+        if (normalizeQuestionProbKey(q) !== "PROVA_20_12") continue;
+        const flags = evalQuestionStatusFlags(q);
+        if (!flags.isEliminated && !flags.answered) cnt++;
+      }
+      return cnt;
+    }
+
+    function getDefaultProbFilterValue(effectiveStatus) {
+      const st = effectiveStatus || tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
+      if (st !== "UNSOLVED") return "ALL";
+      return countRemainingTop160Questions() > 0 ? "PROVA_20_12" : "ALL";
+    }
+
+    function syncDefaultProbFilterIfAuto(effectiveStatus) {
+      if (userManuallyChangedProbFilter) return false;
+      const selProb = document.getElementById("fltProb");
+      if (!selProb) return false;
+      const target = getDefaultProbFilterValue(effectiveStatus);
+      if (selProb.value !== target) {
+        selProb.value = target;
+        return true;
+      }
+      return false;
+    }
+
+    function onProbFilterUserChange() {
+      userManuallyChangedProbFilter = true;
+      applyFilters();
+    }
+
     function getQuestionProbMeta(q) {
       const key = normalizeQuestionProbKey(q);
       const base = PROB_TIER_CATALOG[key] || PROB_TIER_CATALOG.MEDIA;
@@ -188505,15 +188540,20 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function toggleQuickFsrsQueue() {
       const diagEl = document.getElementById("fltDiagCausa");
       const selSt = document.getElementById("fltStatus");
+      const selProb = document.getElementById("fltProb");
       if (!diagEl) return;
       if (diagEl.value === "FSRS_DUE") {
         const restoreSt = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.status) || "UNSOLVED";
         const restoreDiag = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.diag && prevStateBeforeQuickFsrs.diag !== "FSRS_DUE")
           ? prevStateBeforeQuickFsrs.diag
           : "ALL";
+        const restoreProbManual = Boolean(prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.probManual);
+        const restoreProb = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.prob) || getDefaultProbFilterValue(restoreSt);
         prevStateBeforeQuickFsrs = null;
         lockedStatusFilter = restoreSt;
+        userManuallyChangedProbFilter = restoreProbManual;
         if (selSt) selSt.value = restoreSt;
+        if (selProb) selProb.value = restoreProbManual ? restoreProb : getDefaultProbFilterValue(restoreSt);
         diagEl.value = restoreDiag;
         applyFilters();
         switchTab("resolver");
@@ -188524,7 +188564,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       prevStateBeforeQuickFsrs = {
         status: lockedStatusFilter || (selSt ? selSt.value : "UNSOLVED"),
-        diag: diagEl.value || "ALL"
+        diag: diagEl.value || "ALL",
+        prob: selProb ? (selProb.value || "ALL") : "ALL",
+        probManual: userManuallyChangedProbFilter
       };
       jumpToNeuroFilter("FSRS_DUE", "ALL");
       if (typeof showNbmToast === "function") {
@@ -188587,8 +188629,25 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       };
     }
 
+    function maybeAutoExitExhaustedTop160() {
+      const selProbEl = document.getElementById("fltProb");
+      const curSt = tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
+      const diagVal = (document.getElementById("fltDiagCausa") || {}).value || "ALL";
+      if (selProbEl && selProbEl.value === "PROVA_20_12" && curSt === "UNSOLVED" && diagVal === "ALL" && countRemainingTop160Questions() === 0) {
+        userManuallyChangedProbFilter = false;
+        selProbEl.value = "ALL";
+        applyFilters();
+        if (typeof showNbmToast === "function") {
+          showNbmToast("🏁 Top 160 concluído! Filtro Radar voltou para Todas as Incidências.");
+        }
+        return true;
+      }
+      return false;
+    }
+
     function goToNextUnsolved() {
       if (!Array.isArray(filteredQuestions) || filteredQuestions.length === 0) return;
+      if (maybeAutoExitExhaustedTop160()) return;
       const info = getTecNavPoolInfo();
       if (info.candidates.length === 0) {
         if (typeof showNbmToast === "function") {
@@ -188639,6 +188698,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function goToRandomUnsolved() {
       if (!Array.isArray(filteredQuestions) || filteredQuestions.length === 0) return;
+      if (maybeAutoExitExhaustedTop160()) return;
       const info = getTecNavPoolInfo();
       if (info.candidates.length === 0) {
         if (typeof showNbmToast === "function") {
@@ -189647,6 +189707,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         const pDisc = pDiscRaw ? normalizeCanonicalDisciplina(pDiscRaw) : "";
         const pTop = (initParams.get("topico") || "").trim();
         const pSub = (initParams.get("subtopico") || "").trim();
+        const pProb = (initParams.get("prob") || "").trim();
+        const pQid = (initParams.get("q") || "").trim();
+        if (pProb) {
+          const selProbInit = document.getElementById("fltProb");
+          if (selProbInit && [...selProbInit.options].some(o => o.value === pProb)) {
+            selProbInit.value = pProb;
+            userManuallyChangedProbFilter = true;
+          }
+        } else if (pDisc || pTop || pSub || pQid) {
+          userManuallyChangedProbFilter = true;
+        }
         if (pDisc || pTop || pSub) {
           const selDiscInit = document.getElementById("fltDisciplina");
           if (pDisc && selDiscInit && [...selDiscInit.options].some(o => o.value === pDisc)) {
@@ -189658,6 +189729,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           populateSubtopicosDropdown(curDiscInit, curTopInit, pSub || "ALL");
         }
       } catch (e) {}
+      syncDefaultProbFilterIfAuto();
       applyFilters();
       try {
         const targetQid = (new URLSearchParams(window.location.search).get("q") || "").trim();
@@ -189745,15 +189817,18 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       return n;
     }
 
-    function refreshResolverAfterDbChange(prevCount, prevGenTs, forceReapply, prevAnsweredCount) {
+    function refreshResolverAfterDbChange(prevCount, prevGenTs, forceReapply, prevAnsweredCount, prevTop160Rem) {
       const newCount = (db && Array.isArray(db.questoes)) ? db.questoes.length : 0;
       const newGenTs = String((db && (db.gerado_em || db.generated_at)) || "");
       const newAnsweredCount = countAnsweredInProgress();
+      const newTop160Rem = countRemainingTop160Questions();
       const remoteAnswersMerged = typeof prevAnsweredCount === "number" && newAnsweredCount !== prevAnsweredCount && !draftChoice && !showCommentary;
-      if (forceReapply || newCount !== prevCount || (newGenTs && newGenTs !== prevGenTs) || remoteAnswersMerged) {
+      const top160AvailabilityChanged = typeof prevTop160Rem === "number" && newTop160Rem !== prevTop160Rem && !draftChoice && !showCommentary;
+      if (forceReapply || newCount !== prevCount || (newGenTs && newGenTs !== prevGenTs) || remoteAnswersMerged || top160AvailabilityChanged) {
         const curQid = filteredQuestions[currentIndex] ? filteredQuestions[currentIndex].id_unico : null;
         const savedPinned = pinnedDeepLinkQid;
         populateFilterDropdowns(true);
+        syncDefaultProbFilterIfAuto();
         applyFilters(Boolean(tempStatusFilterOverride));
         if (savedPinned && curQid === savedPinned && !filteredQuestions.some(q => q.id_unico === savedPinned) && db && Array.isArray(db.questoes)) {
           const pinObj = db.questoes.find(q => q && q.id_unico === savedPinned);
@@ -189783,6 +189858,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         const prevCount = (db && Array.isArray(db.questoes)) ? db.questoes.length : 0;
         const prevGenTs = String((db && (db.gerado_em || db.generated_at)) || "");
         const prevAns = countAnsweredInProgress();
+        const prevTop160Rem = countRemainingTop160Questions();
         let ok = false;
         if (getPendingCount() > 0) {
           ok = await flushOfflineQueue();
@@ -189791,7 +189867,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           ok = await fetchCloudGasState();
         }
         if (shouldProbeLocalServer()) await fetchServerState();
-        refreshResolverAfterDbChange(prevCount, prevGenTs, false, prevAns);
+        refreshResolverAfterDbChange(prevCount, prevGenTs, false, prevAns, prevTop160Rem);
         // No Poco X6 Pro (Android), após desligar Modo Avião, o DNS/5G pode levar 3-10s para estabilizar:
         if (!ok && navigator.onLine && (getPendingCount() > 0 || lastSyncError) && reconnectAttempt < 4) {
           const backoffDelays = [3000, 5000, 8000, 12000];
@@ -189808,6 +189884,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const prevCount = (db && Array.isArray(db.questoes)) ? db.questoes.length : 0;
       const prevGenTs = String((db && (db.gerado_em || db.generated_at)) || "");
       const prevAns = countAnsweredInProgress();
+      const prevTop160Rem = countRemainingTop160Questions();
       if (navigator.onLine && getPendingCount() > 0) {
         await flushOfflineQueue();
       }
@@ -189817,7 +189894,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (navigator.onLine) {
         await fetchCloudGasState();
       }
-      refreshResolverAfterDbChange(prevCount, prevGenTs, false, prevAns);
+      refreshResolverAfterDbChange(prevCount, prevGenTs, false, prevAns, prevTop160Rem);
     }
 
     function toggleMobileFilters(forceCollapse) {
@@ -190446,6 +190523,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       applyFilters();
       const st = computeStudyCounters();
       if (filteredQuestions.length === 0 && st.resolvidasAtivas < st.totalBanco) {
+        userManuallyChangedProbFilter = true;
         const resetIds = ["fltBateria", "fltVizQuality", "fltDisciplina", "fltTopicoEdital", "fltSubtopicoEdital", "fltNivel", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
         for (const id of resetIds) {
           const el = document.getElementById(id);
@@ -191432,6 +191510,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function resetCumulativeFilters() {
+      userManuallyChangedProbFilter = true;
       const ids = ["fltBateria", "fltVizQuality", "fltDisciplina", "fltTopicoEdital", "fltSubtopicoEdital", "fltNivel", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
       for (const id of ids) {
         const el = document.getElementById(id);
@@ -191598,6 +191677,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function clearOtherFiltersKeepNivel() {
+      userManuallyChangedProbFilter = true;
       const ids = ["fltBateria", "fltVizQuality", "fltDisciplina", "fltTopicoEdital", "fltSubtopicoEdital", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
       for (const id of ids) {
         const el = document.getElementById(id);
@@ -192188,6 +192268,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function jumpToNivelDaviFilter() {
+      userManuallyChangedProbFilter = true;
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
@@ -192208,6 +192289,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function jumpToNivelValueFilter(nivVal) {
+      userManuallyChangedProbFilter = true;
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
@@ -192227,6 +192309,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function jumpToFonteOrigemFilter(fonteSlug) {
+      userManuallyChangedProbFilter = true;
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
@@ -192246,6 +192329,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function jumpToMarcadorLuluFilter(marcCode) {
+      userManuallyChangedProbFilter = true;
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
@@ -192316,6 +192400,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (selStatusEl && selStatusEl.value !== lockedStatusFilter) {
         selStatusEl.value = lockedStatusFilter;
       }
+      const st = tempStatusFilterOverride || lockedStatusFilter;
+      const diagFlt = document.getElementById("fltDiagCausa") ? document.getElementById("fltDiagCausa").value : "ALL";
+      syncDefaultProbFilterIfAuto(st);
       const bat = document.getElementById("fltBateria").value;
       const vizQFlt = document.getElementById("fltVizQuality") ? document.getElementById("fltVizQuality").value : "ALL";
       const disc = document.getElementById("fltDisciplina").value;
@@ -192326,8 +192413,6 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const mod = document.getElementById("fltModelo") ? document.getElementById("fltModelo").value : "ALL";
       const fonteFlt = document.getElementById("fltFonteOrigem") ? document.getElementById("fltFonteOrigem").value : "ALL";
       const marcFlt = document.getElementById("fltMarcadorLulu") ? document.getElementById("fltMarcadorLulu").value : "ALL";
-      const st = tempStatusFilterOverride || lockedStatusFilter;
-      const diagFlt = document.getElementById("fltDiagCausa") ? document.getElementById("fltDiagCausa").value : "ALL";
 
       filteredQuestions = db.questoes.filter(q => {
         if (bat !== "ALL" && q.bateria_id !== bat) return false;
@@ -195735,6 +195820,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (activeSt === "ELIMINATED") {
         renderAllResolver();
       } else {
+        const selProbEl = document.getElementById("fltProb");
+        if (selProbEl && selProbEl.value === "PROVA_20_12" && activeSt === "UNSOLVED" && countRemainingTop160Questions() === 0) {
+          userManuallyChangedProbFilter = false;
+          selProbEl.value = "ALL";
+        }
         applyFiltersPreservingCursor(prevIdx);
       }
 
@@ -195794,7 +195884,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const selSt = document.getElementById("fltStatus");
       lockedStatusFilter = "ELIMINATED";
       tempStatusFilterOverride = "";
+      userManuallyChangedProbFilter = true;
       if (selSt) selSt.value = "ELIMINATED";
+      if (document.getElementById("fltProb")) document.getElementById("fltProb").value = "ALL";
       const elDiag = document.getElementById("fltDiagCausa");
       if (elDiag) elDiag.value = "ALL";
       applyFilters();
@@ -195951,6 +196043,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function jumpToNeuroFilter(diagValue, statusValue) {
+      userManuallyChangedProbFilter = true;
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
@@ -196483,6 +196576,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     function jumpToQuestionById(qid) {
+      userManuallyChangedProbFilter = true;
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
