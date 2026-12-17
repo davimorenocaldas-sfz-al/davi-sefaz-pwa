@@ -6,9 +6,9 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T17:34:49.227020+00:00",
+  "gerado_em": "2026-12-17T17:40:52.335632+00:00",
   "hostname_gerador": "devbox",
-  "total_questoes": 2495,
+  "total_questoes": 2505,
   "baterias": [
     {
       "id": "aud1_sped_dfe_ouro_50q",
@@ -416,6 +416,14 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "OMEGA-VACINA-DIFAL v3.1",
       "arquivo_enunciados": "vacina_difal_art155_n1a7_10q_enunciados.md",
       "arquivo_gabarito": "vacina_difal_art155_n1a7_10q_gabarito.md",
+      "total_itens": 10
+    },
+    {
+      "id": "vacina_git_quadro_mestre_4zonas_10q",
+      "titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "arquivo_enunciados": "vacina_git_quadro_mestre_4zonas_10q_enunciados.md",
+      "arquivo_gabarito": "vacina_git_quadro_mestre_4zonas_10q_gabarito.md",
       "total_itens": 10
     }
   ],
@@ -29885,17 +29893,6 @@ window.DAVI_QUESTOES_DB = {
         }
       ]
     },
-    "LC214__ART_25": {
-      "diploma": "Lei Complementar nº 214/2025 (IBS, CBS e Imposto Seletivo)",
-      "dispositivo": "Art. 25",
-      "linhas": [
-        {
-          "k": "caput",
-          "tag": "Art. 25",
-          "txt": "As responsabilidades de que trata esta Lei Complementar compreendem a obrigação pelo pagamento do IBS e da CBS, acrescidos de correção e atualização monetária, multa de mora, multas punitivas e demais encargos."
-        }
-      ]
-    },
     "LC214__ART_251": {
       "diploma": "Lei Complementar nº 214/2025 (IBS, CBS e Imposto Seletivo)",
       "dispositivo": "Art. 251",
@@ -33336,29 +33333,6 @@ window.DAVI_QUESTOES_DB = {
           "tag": "§ 3º",
           "par": "3",
           "txt": "Quando do retorno ao encomendante, de bens submetidos a industrialização por encomenda, o crédito presumido de que trata o caput se aplica, tão somente, ao valor agregado neste processo de industrialização."
-        }
-      ]
-    },
-    "LC214__ART_449": {
-      "diploma": "Lei Complementar nº 214/2025 (IBS, CBS e Imposto Seletivo)",
-      "dispositivo": "Art. 449",
-      "linhas": [
-        {
-          "k": "caput",
-          "tag": "Art. 449",
-          "txt": "Fica concedido à indústria incentivada na Zona Franca de Manaus, sujeita ao regime regular do IBS e da CBS, crédito presumido de IBS relativo à aquisição de bem intermediário produzido na referida área, desde que o bem esteja contemplado pela redução a zero de alíquota estabelecida pelo art. 448 desta Lei Complementar e seja utilizado para incorporação ou consumo na produção de bens finais."
-        },
-        {
-          "k": "par",
-          "tag": "§ 1º",
-          "par": "1",
-          "txt": "O crédito presumido de que trata o caput será calculado mediante aplicação do percentual de 7,5% (sete inteiros e cinco décimos por cento) sobre o valor da operação contemplada pela redução a zero da alíquota do IBS estabelecida pelo art. 448 desta Lei Complementar."
-        },
-        {
-          "k": "par",
-          "tag": "§ 2º",
-          "par": "2",
-          "txt": "No momento do retorno ao encomendante, de bens submetidos a industrialização por encomenda, o crédito presumido de que trata o caput se aplica, tão somente, ao valor agregado neste processo de industrialização."
         }
       ]
     },
@@ -50835,6 +50809,38 @@ window.DAVI_QUESTOES_DB = {
         }
       ]
     },
+    "LEI_8137__ART_9": {
+      "diploma": "Lei nº 8.137/1990 (Crimes contra a Ordem Tributária)",
+      "dispositivo": "Art. 9º",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "Art. 9º",
+          "txt": "A pena de detenção ou reclusão poderá ser convertida em multa de valor equivalente a:"
+        },
+        {
+          "k": "inc",
+          "tag": "I",
+          "par": "",
+          "inc": "I",
+          "txt": "200.000 (duzentos mil) até 5.000.000 (cinco milhões) de BTN, nos crimes definidos no art. 4°;"
+        },
+        {
+          "k": "inc",
+          "tag": "II",
+          "par": "",
+          "inc": "II",
+          "txt": "5.000 (cinco mil) até 200.000 (duzentos mil) BTN, nos crimes definidos nos arts. 5° e 6°;"
+        },
+        {
+          "k": "inc",
+          "tag": "III",
+          "par": "",
+          "inc": "III",
+          "txt": "50.000 (cinqüenta mil) até 1.000.000 (um milhão de BTN), nos crimes definidos no art. 7°."
+        }
+      ]
+    },
     "LEI_8429__ART_11": {
       "diploma": "Lei nº 8.429/1992 (Lei de Improbidade Administrativa)",
       "dispositivo": "Art. 11",
@@ -62191,66 +62197,6 @@ window.DAVI_QUESTOES_DB = {
         }
       ]
     },
-    "LRF__ART_63": {
-      "diploma": "Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal — LRF)",
-      "dispositivo": "Art. 63",
-      "linhas": [
-        {
-          "k": "caput",
-          "tag": "Art. 63",
-          "txt": "É facultado aos Municípios com população inferior a cinqüenta mil habitantes optar por:"
-        },
-        {
-          "k": "inc",
-          "tag": "I",
-          "par": "",
-          "inc": "I",
-          "txt": "aplicar o disposto no art. 22 e no § 4º do art. 30 ao final do semestre;"
-        },
-        {
-          "k": "inc",
-          "tag": "II",
-          "par": "",
-          "inc": "II",
-          "txt": "divulgar semestralmente:"
-        },
-        {
-          "k": "ali",
-          "tag": "b)",
-          "par": "",
-          "inc": "II",
-          "ali": "b",
-          "txt": "o Relatório de Gestão Fiscal;"
-        },
-        {
-          "k": "ali",
-          "tag": "c)",
-          "par": "",
-          "inc": "II",
-          "ali": "c",
-          "txt": "os demonstrativos de que trata o art. 53;"
-        },
-        {
-          "k": "inc",
-          "tag": "III",
-          "par": "",
-          "inc": "III",
-          "txt": "elaborar o Anexo de Política Fiscal do plano plurianual, o Anexo de Metas Fiscais e o Anexo de Riscos Fiscais da lei de diretrizes orçamentárias e o anexo de que trata o inciso I do art. 5º a partir do quinto exercício seguinte ao da publicação desta Lei Complementar."
-        },
-        {
-          "k": "par",
-          "tag": "§ 1º",
-          "par": "1",
-          "txt": "A divulgação dos relatórios e demonstrativos deverá ser realizada em até trinta dias após o encerramento do semestre."
-        },
-        {
-          "k": "par",
-          "tag": "§ 2º",
-          "par": "2",
-          "txt": "Se ultrapassados os limites relativos à despesa total com pessoal ou à dívida consolidada, enquanto perdurar esta situação, o Município ficará sujeito aos mesmos prazos de verificação e de retorno ao limite definidos para os demais entes."
-        }
-      ]
-    },
     "LRF__ART_8": {
       "diploma": "Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal — LRF)",
       "dispositivo": "Art. 8º",
@@ -68409,10 +68355,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "No Simples Nacional, o CSOSN 101 habilita o destinatário do regime normal a apropriar o ICMS efetivamente devido no DAS pelo remetente (LC 123, art. 23)."
       },
-      "prob_score": 35,
+      "prob_score": 34,
       "prob_raw_score": 27.299,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[AUD 6.1 • Score 35/100] CSOSN 101/102/500 crédito e transição cClassTrib • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/CE 2021 (CFOP/CST/CSOSN; cBenef recente) | E2: Cobertura residual em E2 (CFOP/CST/cBenef raros em TCs/Controladorias) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[AUD 6.1 • Score 34/100] CSOSN 101/102/500 crédito e transição cClassTrib • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/CE 2021 (CFOP/CST/CSOSN; cBenef recente) | E2: Cobertura residual em E2 (CFOP/CST/cBenef raros em TCs/Controladorias) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -68485,10 +68431,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Subcontratação transfere a totalidade do trajeto na origem; se a transportadora faz parte do trecho e repassa o restante, configura-se Redespacho."
       },
-      "prob_score": 48,
+      "prob_score": 47,
       "prob_raw_score": 54.499,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 4.1 • Score 48/100] Distinção entre subcontratação e redespacho no CT-e • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AC 2024 (CT-e; menor frequência que NF-e/EFD) | E2: Cobertura mínima em E2 (CT-e v4.0 é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[AUD 4.1 • Score 47/100] Distinção entre subcontratação e redespacho no CT-e • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AC 2024 (CT-e; menor frequência que NF-e/EFD) | E2: Cobertura mínima em E2 (CT-e v4.0 é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -70125,10 +70071,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Antes de autuar estoque, converta caixas pelo 0220, expurgue bens de terceiros (IND_PROP=2) e some os próprios em poder de terceiros (IND_PROP=1)."
       },
-      "prob_score": 73,
+      "prob_score": 74,
       "prob_raw_score": 83.407,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 7.1 • Score 73/100] Levantamento quantitativo estoque 0220 e IND_PROP • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020 Q156-160, SEFIN 2023 (Malha XML x EFD) | E2: TCU 26 AUFC-TI, CGE-AL 26, CGE-RJ 24, TCE-RN 26 (cruzamento de bases/notas fiscais em contratos públicos) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[AUD 7.1 • Score 74/100] Levantamento quantitativo estoque 0220 e IND_PROP • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020 Q156-160, SEFIN 2023 (Malha XML x EFD) | E2: TCU 26 AUFC-TI, CGE-AL 26, CGE-RJ 24, TCE-RN 26 (cruzamento de bases/notas fiscais em contratos públicos) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
@@ -70728,10 +70674,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No CFOP, 1, 2 e 3 indicam Entradas (3.xxx = importação), enquanto 5, 6 e 7 indicam Saídas (7.xxx = exportação), espelhados na visão do informante."
       },
-      "prob_score": 70,
+      "prob_score": 69,
       "prob_raw_score": 79.246,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 6.1 • Score 70/100] Estrutura CFOP dígitos 3 e 7 exterior • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/CE 2021 (CFOP/CST/CSOSN; cBenef recente) | E2: Cobertura residual em E2 (CFOP/CST/cBenef raros em TCs/Controladorias) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[AUD 6.1 • Score 69/100] Estrutura CFOP dígitos 3 e 7 exterior • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/CE 2021 (CFOP/CST/CSOSN; cBenef recente) | E2: Cobertura residual em E2 (CFOP/CST/cBenef raros em TCs/Controladorias) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -74414,6 +74360,10 @@ window.DAVI_QUESTOES_DB = {
         {
           "id": "CGIBS6__ART_253",
           "alvo": "Art. 253"
+        },
+        {
+          "id": "CGIBS6__ART_254",
+          "alvo": "Art. 254"
         }
       ],
       "doutrina_refs": [
@@ -74984,8 +74934,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 5,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere ao regime imobiliário, às multas de ofício do IBS, à disciplina nacional do ITCMD na Lei Complementar nº 227/2026 e aos bens de uso pessoal, julgue os itens subsequentes.",
       "enunciado": "Nos termos da Lei Complementar nº 227/2026, incide obrigatoriamente o ITCMD sobre valores pagos aos beneficiários de planos de previdência complementar aberta como VGBL.",
       "gabarito": "ERRADO",
@@ -75038,10 +74988,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 84,
+      "prob_score": 74,
       "prob_raw_score": 83.492,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 10.1 • Score 84/100] ITCMD sobre VGBL na LC 227/2026 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Importação/Exportação IBS/CBS) | E2: SEPLAG-AL 26, ARSAL 26 (imunidade exportação / base importação pontual em E2) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[RETRI 10.1 • Score 74/100] ITCMD sobre VGBL na LC 227/2026 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Importação/Exportação IBS/CBS) | E2: SEPLAG-AL 26, ARSAL 26 (imunidade exportação / base importação pontual em E2) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
@@ -76114,10 +76064,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O evento de encerramento do MDF-e é obrigatório ao término da viagem; pendência bloqueia novas emissões para o mesmo veículo."
       },
-      "prob_score": 45,
+      "prob_score": 44,
       "prob_raw_score": 48.289,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 5.1 • Score 45/100] Obrigatoriedade de encerramento do MDF-e • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[AUD 5.1 • Score 44/100] Obrigatoriedade de encerramento do MDF-e • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -77965,10 +77915,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 74,
+      "prob_score": 75,
       "prob_raw_score": 84.331,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 3.1 • Score 74/100] Alíquota do ITCD na abertura da sucessão • E1: SEFAZ/AL 2020 Q101-105 e ITCMD em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[LTE 3.1 • Score 75/100] Alíquota do ITCD na abertura da sucessão • E1: SEFAZ/AL 2020 Q101-105 e ITCMD em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -78627,8 +78577,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com relação a modelagem BPMN 2.0, TDD, tokens JWT, Teorema CAP, codificação segura OWASP e linguagem Java, julgue os itens seguintes.",
       "enunciado": "Na linguagem Java, uma classe concreta pode estender simultaneamente múltiplas superclasses por herança direta, mas não pode implementar mais de uma interface.",
       "gabarito": "ERRADO",
@@ -78691,10 +78641,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
+      "prob_score": 70,
       "prob_raw_score": 79.291,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 7.1 • Score 65/100] Herança de classes e interfaces em Java • E1: SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI, ISS Aracaju 2021 (Java POO/Streams/Exceptions) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RJ 22 TI (Java POO/Streams C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[DEV 7.1 • Score 70/100] Herança de classes e interfaces em Java • E1: SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI, ISS Aracaju 2021 (Java POO/Streams/Exceptions) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RJ 22 TI (Java POO/Streams C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
@@ -80389,10 +80339,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 63,
+      "prob_score": 64,
       "prob_raw_score": 76.658,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[MATFIN 3.1 • Score 63/100] Dinâmica das parcelas no sistema SAC • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025, SEEC/DF 2020 Q72, SEFAZ/CE 2021, ISS Aracaju 2021 (Rendas/Price/SAC) | E4: TSE 2024 Contab, STM 2025 Contab, PCDF 2025 (rendas uniformes, Price, SAC e SAM). • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[MATFIN 3.1 • Score 64/100] Dinâmica das parcelas no sistema SAC • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025, SEEC/DF 2020 Q72, SEFAZ/CE 2021, ISS Aracaju 2021 (Rendas/Price/SAC) | E4: TSE 2024 Contab, STM 2025 Contab, PCDF 2025 (rendas uniformes, Price, SAC e SAM). • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "MATFIN",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -81401,10 +81351,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 75,
+      "prob_score": 76,
       "prob_raw_score": 84.966,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ESTAT 4.1 • Score 75/100] Estrutura eficiente da amostragem por conglomerados • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/SE 2022, SEFAZ/CE 2021 (AAS, Estratificada, Conglomerados) | E3: TELEBRAS 2025, SUSEP 2025, TSE 2024, ANATEL 2024, EMBRAPA 2025 (AAS, estratificada de Neyman, sistemática e conglomerados). • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[ESTAT 4.1 • Score 76/100] Estrutura eficiente da amostragem por conglomerados • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/SE 2022, SEFAZ/CE 2021 (AAS, Estratificada, Conglomerados) | E3: TELEBRAS 2025, SUSEP 2025, TSE 2024, ANATEL 2024, EMBRAPA 2025 (AAS, estratificada de Neyman, sistemática e conglomerados). • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -82500,10 +82450,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
+      "prob_score": 57,
       "prob_raw_score": 70.554,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[CD 5.2 • Score 58/100] Comandos DCL GRANT e REVOKE SQL • E1: SEFAZ/SE 2025, SEFAZ/CE 2021 TI, SEFAZ/AL 2021 (DDL/DML/TCL) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (DDL/DML/DCL/TCL C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[CD 5.2 • Score 57/100] Comandos DCL GRANT e REVOKE SQL • E1: SEFAZ/SE 2025, SEFAZ/CE 2021 TI, SEFAZ/AL 2021 (DDL/DML/TCL) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (DDL/DML/DCL/TCL C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "CD",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
@@ -85814,10 +85764,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Ocorrendo transbordo, redespacho, subcontratação ou troca de veículo/contêiner, deve-se encerrar o anterior e emitir novo MDF-e."
       },
-      "prob_score": 45,
+      "prob_score": 44,
       "prob_raw_score": 48.289,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 5.1 • Score 45/100] Novo MDF-e por alterações no percurso • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[AUD 5.1 • Score 44/100] Novo MDF-e por alterações no percurso • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -87473,9 +87423,9 @@ window.DAVI_QUESTOES_DB = {
       "tema_subitem": "`Lei AL 5.900/1996` — Regularização Espontânea de Obrigação Acessória `[🔴 Notion Card 5 (Tributário/CF)]`",
       "topicos_edital": "1 Lei Estadual nº 5.900/1996 — denúncia espontânea",
       "modelo_gerador": "OMEGA-N1A3 v7",
-      "nivel": "Nível 4/5 — Difícil",
-      "nivel_num": 4,
-      "nivel_num_10": 7,
+      "nivel": "Nível 3/5 — Médio",
+      "nivel_num": 3,
+      "nivel_num_10": 6,
       "probabilidade": "PROVAVEL",
       "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "À luz das Leis Estaduais de Alagoas nº 5.900/1996 (ICMS), nº 6.555/2004 (IPVA), nº 5.077/1989 (ITCD), nº 6.771/2006 (PAT/AL) e nº 8.085/2018 (Contribuinte Arretado), julgue os itens a seguir.",
@@ -88060,8 +88010,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 5,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Com relação a ágeis Scrum, controle de versão Git, modelagem BPMN 2.0, JavaScript moderno, transações distribuídas Saga e API Gateways, julgue os itens seguintes.",
       "enunciado": "No controle de versão Git, o comando git revert reescreve destrutivamente o histórico público apagando commits anteriores sem criar novo commit.",
       "gabarito": "ERRADO",
@@ -88124,10 +88074,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
+      "prob_score": 70,
       "prob_raw_score": 80.008,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 8.1 • Score 65/100] Comportamento não destrutivo do git revert • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[DEV 8.1 • Score 70/100] Comportamento não destrutivo do git revert • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
@@ -89548,10 +89498,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O RAG mitiga alucinações factuais, mas NÃO elimina o risco de Indirect Prompt Injection se documentos recuperados tiverem comandos."
       },
-      "prob_score": 75,
+      "prob_score": 76,
       "prob_raw_score": 84.925,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[IA 6.2 • Score 75/100] Prompt injection indireto em sistemas RAG • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[IA 6.2 • Score 76/100] Prompt injection indireto em sistemas RAG • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
@@ -92791,8 +92741,8 @@ window.DAVI_QUESTOES_DB = {
           "alvo": "Art. 247"
         },
         {
-          "id": "LC214__ART_25",
-          "alvo": "Art. 25, § 14"
+          "id": "CGIBS6__ART_254",
+          "alvo": "Art. 254"
         }
       ],
       "doutrina_refs": [
@@ -93330,8 +93280,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "",
       "enunciado": "Em aprendizado de máquina supervisionado aplicado à malha fiscal, um modelo excessivamente complexo que memoriza ruídos peculiares da amostra de treinamento e perde capacidade de generalização sobre novos contribuintes apresenta **alto viés (*bias*) e baixa variância**, fenômeno denominado sobreajuste (*overfitting*).",
       "gabarito": "ERRADO",
@@ -93394,10 +93344,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Overfitting (memoriza ruído do treino) combina BAIXO viés e ALTA variância; já Underfitting tem alto viés e baixa variância."
       },
-      "prob_score": 83,
+      "prob_score": 89,
       "prob_raw_score": 92.287,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CD 8.6 • Score 83/100] Relação entre overfitting, baixo viés e alta variância • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2021 (overfitting, k-fold, viés-variância) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (Validação cruzada/Overfitting C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[CD 8.6 • Score 89/100] Relação entre overfitting, baixo viés e alta variância • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2021 (overfitting, k-fold, viés-variância) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (Validação cruzada/Overfitting C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "CD",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.6",
@@ -93521,10 +93471,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Contrato particular + DIRPF não bastam: para afastar omissão em suprimento de sócio, exige-se também prova bancária da efetiva entrega."
       },
-      "prob_score": 40,
+      "prob_score": 39,
       "prob_raw_score": 34.589,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[AUD 8.1 • Score 40/100] Comprovação cumulativa no suprimento de caixa por sócios • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025, SEFAZ/AL 2020 Q136-145, SEFAZ/CE 2021, SEFAZ/RS 2019 (Presunções omissão) | E2: CGE-AL 26, TCE-RN 26, TCE-RS 25, CGDF 23, SECONT-ES 22 (anomalias contábeis/caixa/passivo fictício) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
+      "prob_evidencia": "[AUD 8.1 • Score 39/100] Comprovação cumulativa no suprimento de caixa por sócios • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025, SEFAZ/AL 2020 Q136-145, SEFAZ/CE 2021, SEFAZ/RS 2019 (Presunções omissão) | E2: CGE-AL 26, TCE-RN 26, TCE-RS 25, CGDF 23, SECONT-ES 22 (anomalias contábeis/caixa/passivo fictício) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
@@ -94745,10 +94695,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 62,
+      "prob_score": 63,
       "prob_raw_score": 75.848,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[DTRIB 3.3 • Score 62/100] Requisição direta de sigilo bancário pelo Fisco estadual • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEEC/DF 2020, SEFAZ/CE 2021 (Garantias, art. 185/198 CTN, CND) | E2: SEPLAG-AL 26 (Q4370346 art. 185 CTN), CGE-AL 26, TCE-RN 26 (Garantias/Dívida Ativa/Sigilo C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[DTRIB 3.3 • Score 63/100] Requisição direta de sigilo bancário pelo Fisco estadual • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEEC/DF 2020, SEFAZ/CE 2021 (Garantias, art. 185/198 CTN, CND) | E2: SEPLAG-AL 26 (Q4370346 art. 185 CTN), CGE-AL 26, TCE-RN 26 (Garantias/Dívida Ativa/Sigilo C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.3",
@@ -95094,10 +95044,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 Não inverta: Conglomerados são internamente heterogêneos (espelham a população) e sorteiam apenas alguns clusters; Estratificada é o oposto."
       },
-      "prob_score": 71,
+      "prob_score": 72,
       "prob_raw_score": 81.852,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ESTAT 4.1 • Score 71/100] Distinção entre amostragem por conglomerados e estratificada • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/SE 2022, SEFAZ/CE 2021 (AAS, Estratificada, Conglomerados) | E3: TELEBRAS 2025, SUSEP 2025, TSE 2024, ANATEL 2024, EMBRAPA 2025 (AAS, estratificada de Neyman, sistemática e conglomerados). • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[ESTAT 4.1 • Score 72/100] Distinção entre amostragem por conglomerados e estratificada • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/SE 2022, SEFAZ/CE 2021 (AAS, Estratificada, Conglomerados) | E3: TELEBRAS 2025, SUSEP 2025, TSE 2024, ANATEL 2024, EMBRAPA 2025 (AAS, estratificada de Neyman, sistemática e conglomerados). • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -96832,10 +96782,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Em uma Put, o Titular paga prêmio e detém o DIREITO (nunca obrigação) de vender o ativo pelo strike; o Lançador assume a obrigação de comprar."
       },
-      "prob_score": 55,
+      "prob_score": 54,
       "prob_raw_score": 67.354,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[FINP 12.2 • Score 55/100] Direitos e obrigações em opção de venda put • E1: SEFAZ/RJ 2025 AFP, SEFAZ/RN 2026 (Termo, Futuro, Opções Call/Put) | E2: FUNPRESP-JUD 26, FUNPRESP-EXE 25, FUNPRESP-EXE 22 (Derivativos Termo/Futuro/Opções C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[FINP 12.2 • Score 54/100] Direitos e obrigações em opção de venda put • E1: SEFAZ/RJ 2025 AFP, SEFAZ/RN 2026 (Termo, Futuro, Opções Call/Put) | E2: FUNPRESP-JUD 26, FUNPRESP-EXE 25, FUNPRESP-EXE 22 (Derivativos Termo/Futuro/Opções C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "FINP",
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
@@ -98139,10 +98089,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Escada de ressarcimento (Art. 39 Res. CGIBS 6/26): 30 dias (Imobilizado em conformidade), 60 dias (demais imobilizados/exportação/alíquota zero-reduzida), 180 dias (geral)."
       },
-      "prob_score": 23,
+      "prob_score": 22,
       "prob_raw_score": 14.861,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 4.1 • Score 23/100] Prazo de ressarcimento de créditos de ativo imobilizado • E1: Camada 3 infralegal 2026 (Res. CGIBS 6 e 13/2026); baixíssima incidência empírica nos Fiscos E1 | E2: Baixa incidência em E2 (Res. CGIBS nº 6 e nº 13/26 operacional é mais restrita a Fiscos) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
+      "prob_evidencia": "[RETRI 4.1 • Score 22/100] Prazo de ressarcimento de créditos de ativo imobilizado • E1: Camada 3 infralegal 2026 (Res. CGIBS 6 e 13/2026); baixíssima incidência empírica nos Fiscos E1 | E2: Baixa incidência em E2 (Res. CGIBS nº 6 e nº 13/26 operacional é mais restrita a Fiscos) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -98397,8 +98347,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "",
       "enunciado": "Nos termos expressos do art. 3º do Decreto nº 6.022/2007, os empresários, as sociedades empresárias e os microempresários integram o rol legal de **usuários** do Sistema Público de Escrituração Digital (`SPED`).",
       "gabarito": "ERRADO",
@@ -98455,10 +98405,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 68,
+      "prob_score": 63,
       "prob_raw_score": 76.623,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 1.1 • Score 68/100] Usuários do SPED previstos no Decreto nº 6.022/2007 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEEC/DF 2020, SEFAZ/AL 2020 (SPED Dec. 6.022/07) | E2: CGE-AL 26, TCE-RN 26, CGDF 23, CGE-RJ 24 (SPED/certificação ICP-Brasil pontual; foco E2 é NBASP) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[AUD 1.1 • Score 63/100] Usuários do SPED previstos no Decreto nº 6.022/2007 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEEC/DF 2020, SEFAZ/AL 2020 (SPED Dec. 6.022/07) | E2: CGE-AL 26, TCE-RN 26, CGDF 23, CGE-RJ 24 (SPED/certificação ICP-Brasil pontual; foco E2 é NBASP) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -98647,10 +98597,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Na Rejeição da NF-e, o erro XML é sanável e o número não é consumido: basta corrigir e retransmitir com a mesma numeração (diferente da Denegação)."
       },
-      "prob_score": 73,
+      "prob_score": 74,
       "prob_raw_score": 83.436,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 2.1 • Score 73/100] Conceito de rejeição e não consumo de numeração NF-e • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/AL 2020, SEFIN 2023 (NF-e XML/44 dig/rejeição) | E2: Cobertura residual em E2 (foco de TCs/Controladorias é auditoria governamental, não leiaute NF-e MOC) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[AUD 2.1 • Score 74/100] Conceito de rejeição e não consumo de numeração NF-e • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/AL 2020, SEFIN 2023 (NF-e XML/44 dig/rejeição) | E2: Cobertura residual em E2 (foco de TCs/Controladorias é auditoria governamental, não leiaute NF-e MOC) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -100017,10 +99967,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 64,
+      "prob_score": 65,
       "prob_raw_score": 78.614,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CD 1.1 • Score 64/100] Formato nativo BSON/JSON no banco orientado a documentos MongoDB • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2021 (NoSQL/BSON, semiestruturados) | E2: TCU 26 AUFC-TI (Q3906551 MongoDB/BSON), SEPLAG-AL 26, TCE-RN 26 TI, MPO 24 TI (C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[CD 1.1 • Score 65/100] Formato nativo BSON/JSON no banco orientado a documentos MongoDB • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2021 (NoSQL/BSON, semiestruturados) | E2: TCU 26 AUFC-TI (Q3906551 MongoDB/BSON), SEPLAG-AL 26, TCE-RN 26 TI, MPO 24 TI (C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "CD",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -100606,10 +100556,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 47,
+      "prob_score": 46,
       "prob_raw_score": 51.258,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[LTE 3.1 • Score 47/100] ITCMD sobre ativos no exterior e renúncia translativa • E1: SEFAZ/AL 2020 Q101-105 e ITCMD em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[LTE 3.1 • Score 46/100] ITCMD sobre ativos no exterior e renúncia translativa • E1: SEFAZ/AL 2020 Q101-105 e ITCMD em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -101101,10 +101051,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pelo Teorema CAP, diante de uma partição de rede (P), o sistema distribuído precisa escolher entre Consistência imediata (CP) ou Disponibilidade (AP)."
       },
-      "prob_score": 75,
+      "prob_score": 76,
       "prob_raw_score": 84.927,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 6.1 • Score 75/100] Escolha entre consistência e disponibilidade no Teorema CAP • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (TDD e Pirâmide de testes) | E2: TCU 26 AUFC-TI, FUNPRESP-JUD 26 (Q4199173 TDD), TCE-RN 26 TI, MPO 24 TI (TDD/Pirâmide C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[DEV 6.1 • Score 76/100] Escolha entre consistência e disponibilidade no Teorema CAP • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (TDD e Pirâmide de testes) | E2: TCU 26 AUFC-TI, FUNPRESP-JUD 26 (Q4199173 TDD), TCE-RN 26 TI, MPO 24 TI (TDD/Pirâmide C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -101973,10 +101923,10 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dizer que a soma das remunerações dos fatores já dá diretamente o PIB a preços de mercado.",
         "takeaway": "A soma das remunerações dos fatores (salários, juros, aluguéis, lucros) resulta no produto a CUSTO DE FATORES; somando T_ind − Subsídios obtém-se a preços de mercado."
       },
-      "prob_score": 77,
+      "prob_score": 78,
       "prob_raw_score": 86.128,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ECON 3.1 • Score 77/100] Diferença entre produto a custo de fatores e mercado • E1: SEFAZ/RN 2026, SEFAZ/AL 2021 Q109, SEFAZ/RJ 2025 AFP, SEFAZ/CE 2021 (Contas Nacionais/PIB) | E2: SEPLAG-AL 26, ARSAL 26, MPO 24, FUNPRESP-JUD 26, SEPLAG-CE 24 (PIB/PNB/Deflator C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[ECON 3.1 • Score 78/100] Diferença entre produto a custo de fatores e mercado • E1: SEFAZ/RN 2026, SEFAZ/AL 2021 Q109, SEFAZ/RJ 2025 AFP, SEFAZ/CE 2021 (Contas Nacionais/PIB) | E2: SEPLAG-AL 26, ARSAL 26, MPO 24, FUNPRESP-JUD 26, SEPLAG-CE 24 (PIB/PNB/Deflator C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "ECON",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -103129,10 +103079,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
+      "prob_score": 78,
       "prob_raw_score": 86.16,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ESTAT 4.1 • Score 77/100] Identificação prática de amostragem por conglomerados • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/SE 2022, SEFAZ/CE 2021 (AAS, Estratificada, Conglomerados) | E3: TELEBRAS 2025, SUSEP 2025, TSE 2024, ANATEL 2024, EMBRAPA 2025 (AAS, estratificada de Neyman, sistemática e conglomerados). • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[ESTAT 4.1 • Score 78/100] Identificação prática de amostragem por conglomerados • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/SE 2022, SEFAZ/CE 2021 (AAS, Estratificada, Conglomerados) | E3: TELEBRAS 2025, SUSEP 2025, TSE 2024, ANATEL 2024, EMBRAPA 2025 (AAS, estratificada de Neyman, sistemática e conglomerados). • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -103234,10 +103184,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
+      "prob_score": 66,
       "prob_raw_score": 80.1,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[ESTAT 1.1 • Score 65/100] Divisor n no cálculo da média aritmética amostral • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q74-75, SEFAZ/SE 2022, SEFAZ/RS 2019 (Média/Mediana/Moda/DP/CV) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (médias, mediana, moda, variância, DP e CV). • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[ESTAT 1.1 • Score 66/100] Divisor n no cálculo da média aritmética amostral • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q74-75, SEFAZ/SE 2022, SEFAZ/RS 2019 (Média/Mediana/Moda/DP/CV) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (médias, mediana, moda, variância, DP e CV). • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -104076,10 +104026,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
+      "prob_score": 66,
       "prob_raw_score": 80.139,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[CTBG 3.2 • Score 65/100] Proibição de itens extraordinários na DRE pela NBC TG 26 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020 Q70-77, SEFAZ/CE 2021 (DRE e CPC 26) | E2: SEPLAG-AL 26 (Q4370573 DRE), UNEAL 26 (Q4234499), CGE-AL 26, TCE-RN 26, TCE-RS 25 (DRE/CPC 26 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[CTBG 3.2 • Score 66/100] Proibição de itens extraordinários na DRE pela NBC TG 26 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020 Q70-77, SEFAZ/CE 2021 (DRE e CPC 26) | E2: SEPLAG-AL 26 (Q4370573 DRE), UNEAL 26 (Q4234499), CGE-AL 26, TCE-RN 26, TCE-RS 25 (DRE/CPC 26 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "CTBG",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
@@ -106224,10 +106174,10 @@ window.DAVI_QUESTOES_DB = {
         "focus": "🪤 Gap Notion: MDF-e NÃO admite Carta de Correção Eletrônica!",
         "takeaway": "Diferentemente da NF-e e do CT-e, o MDF-e (MOC v3.0b) VEDA expressamente a Carta de Correção Eletrônica — erros devem ser tratados por cancelamento ou inclusão."
       },
-      "prob_score": 42,
+      "prob_score": 41,
       "prob_raw_score": 41.047,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[AUD 5.1 • Score 42/100] Vedação de Carta de Correção no Manifesto Eletrônico MDF-e • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[AUD 5.1 • Score 41/100] Vedação de Carta de Correção no Manifesto Eletrônico MDF-e • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -106704,10 +106654,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Nas compras da Adm. Direta, Autarquias e Fundações, aplica-se redutor de alíquota e 100% da arrecadação de IBS/CBS pertence ao ente contratante (não inclui EP/SEM)."
       },
-      "prob_score": 27,
+      "prob_score": 26,
       "prob_raw_score": 18.947,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 4.1 • Score 27/100] Redutor e destinação integral nas compras governamentais • E1: Camada 3 infralegal 2026 (Res. CGIBS 6 e 13/2026); baixíssima incidência empírica nos Fiscos E1 | E2: Baixa incidência em E2 (Res. CGIBS nº 6 e nº 13/26 operacional é mais restrita a Fiscos) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
+      "prob_evidencia": "[RETRI 4.1 • Score 26/100] Redutor e destinação integral nas compras governamentais • E1: Camada 3 infralegal 2026 (Res. CGIBS 6 e 13/2026); baixíssima incidência empírica nos Fiscos E1 | E2: Baixa incidência em E2 (Res. CGIBS nº 6 e nº 13/26 operacional é mais restrita a Fiscos) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -106823,10 +106773,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 22,
+      "prob_score": 21,
       "prob_raw_score": 12.548,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 17.1 • Score 22/100] Vedação de creditamento ao adquirente no split simplificado • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 (Split Payment na LC 214/25) | E2: SEPLAG-AL 26 (split payment pontual em E2; forte mesmo é em Fiscos E1) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
+      "prob_evidencia": "[RETRI 17.1 • Score 21/100] Vedação de creditamento ao adquirente no split simplificado • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 (Split Payment na LC 214/25) | E2: SEPLAG-AL 26 (split payment pontual em E2; forte mesmo é em Fiscos E1) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "17",
       "edital_subtopico_cod": "17.1",
@@ -107290,8 +107240,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 95,
       "prob_raw_score": 84.461,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #104/160 (RETRI 09/15) • Sub 12.1 • Score 95/100] Redução de 30% para profissões intelectuais regulamentadas • E1: SEFAZ/RN 2026 Q3961311, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Reduções 60%/30%/0%) | E2: SEPLAG-AL 26, CGE-AL 26 (regimes diferenciados 60%/30%/0% 2026 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
-      "prova_20_12_slot": 104,
+      "prob_evidencia": "[PROVA 20/12 • Item #105/160 (RETRI 10/15) • Sub 12.1 • Score 95/100] Redução de 30% para profissões intelectuais regulamentadas • E1: SEFAZ/RN 2026 Q3961311, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Reduções 60%/30%/0%) | E2: SEPLAG-AL 26, CGE-AL 26 (regimes diferenciados 60%/30%/0% 2026 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prova_20_12_slot": 105,
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.1",
@@ -108787,10 +108737,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Em CNNs, as camadas de pooling reduzem a dimensionalidade espacial dos mapas de características, diminuem parâmetros e conferem invariância a pequenas translações."
       },
-      "prob_score": 69,
+      "prob_score": 68,
       "prob_raw_score": 77.59,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[IA 5.1 • Score 69/100] Função das camadas de pooling em redes convolucionais • E1: SEFAZ/RN 2026 (OCR/CNN documentos fiscais), SEFAZ/SE 2025 TI; menor peso histórico | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI (Visão Computacional/OCR/YOLO C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[IA 5.1 • Score 68/100] Função das camadas de pooling em redes convolucionais • E1: SEFAZ/RN 2026 (OCR/CNN documentos fiscais), SEFAZ/SE 2025 TI; menor peso histórico | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI (Visão Computacional/OCR/YOLO C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -109054,8 +109004,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "Acerca de modelagem de processos de negócio em BPMN, práticas de integração e entrega contínuas e projeto orientado a domínio, julgue os itens a seguir.",
       "enunciado": "Nas esteiras de automação de software, a prática de entrega contínua publica automaticamente em ambiente de produção toda alteração aprovada nos testes automatizados, sem intervenção humana, ao passo que a implantação contínua exige aprovação manual prévia para a liberação final.",
       "gabarito": "ERRADO",
@@ -109099,10 +109049,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Delivery = pronto p/ produção com portão MANUAL; Deployment = publicação AUTOMÁTICA após testes."
       },
-      "prob_score": 65,
+      "prob_score": 70,
       "prob_raw_score": 79.786,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 3.1 • Score 65/100] Diferença entre entrega contínua e implantação contínua • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (CI/CD, Blue-Green, Canary) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (CI/CD/Blue-Green/Canary C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[DEV 3.1 • Score 70/100] Diferença entre entrega contínua e implantação contínua • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (CI/CD, Blue-Green, Canary) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (CI/CD/Blue-Green/Canary C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -111708,10 +111658,10 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 PMgC + PMgS soma sempre 1, jamais zero!",
         "takeaway": "No modelo keynesiano simples, toda renda adicional é consumida ou poupada: PMgC + PMgS = 1 (nunca zero)."
       },
-      "prob_score": 64,
+      "prob_score": 65,
       "prob_raw_score": 78.513,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[ECON 3.2 • Score 64/100] Soma das propensões marginais a consumir e poupar • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025 AFP, SEFAZ/AL 2020 Q85-89, SEEC/DF 2020 Q53-55 (Keynesiano/IS-LM/Mundell-Fleming) | E2: ARSAL 26, SEPLAG-AL 26, MPO 24, FUNPRESP-JUD 26, CGDF 23 (Keynesiano/IS-LM/Mundell-Fleming C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[ECON 3.2 • Score 65/100] Soma das propensões marginais a consumir e poupar • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025 AFP, SEFAZ/AL 2020 Q85-89, SEEC/DF 2020 Q53-55 (Keynesiano/IS-LM/Mundell-Fleming) | E2: ARSAL 26, SEPLAG-AL 26, MPO 24, FUNPRESP-JUD 26, CGDF 23 (Keynesiano/IS-LM/Mundell-Fleming C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "ECON",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
@@ -112365,10 +112315,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Desviar tributo recebido indevidamente é excesso de exação qualificado (art. 316, § 2º CP — reclusão 2 a 12 anos)."
       },
-      "prob_score": 51,
+      "prob_score": 50,
       "prob_raw_score": 61.533,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DADM 5.1 • Score 51/100] Tipificação do excesso de exação qualificado pelo desvio • E1: SEFAZ/AL 2020 Q41-42, SEEC/DF 2020 Q51, SEFAZ/RS 2019 (Crimes contra Adm. Pública) | E2: CGE-AL 26, TCE-RN 26, TCDF 24, TCE-PB 22 (Crimes contra Adm. Pública/Licitações C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[DADM 5.1 • Score 50/100] Tipificação do excesso de exação qualificado pelo desvio • E1: SEFAZ/AL 2020 Q41-42, SEEC/DF 2020 Q51, SEFAZ/RS 2019 (Crimes contra Adm. Pública) | E2: CGE-AL 26, TCE-RN 26, TCDF 24, TCE-PB 22 (Crimes contra Adm. Pública/Licitações C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "DADM",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -113208,10 +113158,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
+      "prob_score": 78,
       "prob_raw_score": 86.142,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CD 3.2 • Score 77/100] Impacto de índices B-Tree em leitura e escrita • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFIN Fort. 2023, SEFAZ/AL 2021 (PK/FK, B-Tree, View) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (PK/FK/Índices/Views C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[CD 3.2 • Score 78/100] Impacto de índices B-Tree em leitura e escrita • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFIN Fort. 2023, SEFAZ/AL 2021 (PK/FK, B-Tree, View) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (PK/FK/Índices/Views C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "CD",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
@@ -114361,8 +114311,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 94,
       "prob_raw_score": 78.934,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #106/160 (RETRI 11/15) • Sub 13.1 • Score 94/100] Quórum federativo de deliberação no Conselho Superior • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, ISS Camaçari 2024 (CGIBS 27+27/quórum) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (CGIBS 27+27 e quóruns na CF/LC 227 2026 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
-      "prova_20_12_slot": 106,
+      "prob_evidencia": "[PROVA 20/12 • Item #107/160 (RETRI 12/15) • Sub 13.1 • Score 94/100] Quórum federativo de deliberação no Conselho Superior • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, ISS Camaçari 2024 (CGIBS 27+27/quórum) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (CGIBS 27+27 e quóruns na CF/LC 227 2026 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prova_20_12_slot": 107,
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "13",
       "edital_subtopico_cod": "13.1",
@@ -114875,6 +114825,10 @@ window.DAVI_QUESTOES_DB = {
         {
           "id": "CGIBS6__ART_54",
           "alvo": "Art. 54"
+        },
+        {
+          "id": "CGIBS6__ART_506",
+          "alvo": "Art. 506"
         }
       ],
       "doutrina_refs": [
@@ -115063,10 +115017,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 28,
+      "prob_score": 27,
       "prob_raw_score": 20.035,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 8.1 • Score 28/100] Crédito sobre uniformes e EPIs fora do consumo pessoal • E1: SEFAZ/RN 2026 Q3961313, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Não cumulatividade plena) | E2: SEPLAG-AL 26, CGE-AL 26 (não cumulatividade plena e isenção vs alíquota zero 2026 C/E) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
+      "prob_evidencia": "[RETRI 8.1 • Score 27/100] Crédito sobre uniformes e EPIs fora do consumo pessoal • E1: SEFAZ/RN 2026 Q3961313, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Não cumulatividade plena) | E2: SEPLAG-AL 26, CGE-AL 26 (não cumulatividade plena e isenção vs alíquota zero 2026 C/E) • Trava Anti-Zebra (LOCK_INFRALEGAL_OPERACIONAL)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
@@ -115218,6 +115172,10 @@ window.DAVI_QUESTOES_DB = {
           "hl_idx": [
             0
           ]
+        },
+        {
+          "id": "CGIBS6__ART_254",
+          "alvo": "Art. 254"
         }
       ],
       "doutrina_refs": [
@@ -115550,6 +115508,10 @@ window.DAVI_QUESTOES_DB = {
         {
           "id": "LC214__ART_273",
           "alvo": "Art. 273"
+        },
+        {
+          "id": "CGIBS6__ART_396",
+          "alvo": "Art. 396"
         }
       ],
       "doutrina_refs": [
@@ -118785,9 +118747,9 @@ window.DAVI_QUESTOES_DB = {
       "tema_subitem": "Redes Neurais — Função de Ativação *Softmax* `[🔴 Notion Card 6 (TI & Dados)]`",
       "topicos_edital": "2 Redes neurais artificiais; 3 Deep learning",
       "modelo_gerador": "OMEGA-N1A4 v5",
-      "nivel": "Nível 2/5 — Fácil",
-      "nivel_num": 2,
-      "nivel_num_10": 3,
+      "nivel": "Nível 4/5 — Difícil",
+      "nivel_num": 4,
+      "nivel_num_10": 7,
       "probabilidade": "CARIMBADA",
       "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No que concerne a redes neurais profundas, processamento de linguagem natural, visão computacional, modelos de linguagem de grande escala e geração aumentada por recuperação, julgue os itens subsequentes.",
@@ -119086,8 +119048,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 4/5 — Difícil",
       "nivel_num": 4,
       "nivel_num_10": 8,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "No que concerne a redes neurais profundas, processamento de linguagem natural, visão computacional, modelos de linguagem de grande escala e geração aumentada por recuperação, julgue os itens subsequentes.",
       "enunciado": "Em redes neurais convolucionais aplicadas à visão computacional, ampliar o passo de deslocamento (*stride*) do filtro de um para dois duplica as dimensões espaciais de altura e largura do mapa de características gerado.",
       "gabarito": "ERRADO",
@@ -119148,10 +119110,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 46,
+      "prob_score": 45,
       "prob_raw_score": 49.122,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[IA 5.1 • Score 46/100] Efeito do parâmetro stride nas dimensões em CNN • E1: SEFAZ/RN 2026 (OCR/CNN documentos fiscais), SEFAZ/SE 2025 TI; menor peso histórico | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI (Visão Computacional/OCR/YOLO C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[IA 5.1 • Score 45/100] Efeito do parâmetro stride nas dimensões em CNN • E1: SEFAZ/RN 2026 (OCR/CNN documentos fiscais), SEFAZ/SE 2025 TI; menor peso histórico | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI (Visão Computacional/OCR/YOLO C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -119716,10 +119678,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 53,
+      "prob_score": 52,
       "prob_raw_score": 64.882,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 7.1 • Score 53/100] Imutabilidade de String e comparação via equals em Java • E1: SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI, ISS Aracaju 2021 (Java POO/Streams/Exceptions) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RJ 22 TI (Java POO/Streams C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[DEV 7.1 • Score 52/100] Imutabilidade de String e comparação via equals em Java • E1: SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI, ISS Aracaju 2021 (Java POO/Streams/Exceptions) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RJ 22 TI (Java POO/Streams C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
@@ -120204,10 +120166,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 53,
+      "prob_score": 52,
       "prob_raw_score": 64.976,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 2.1 • Score 53/100] Prática shift-left e uso de SCA em DevSecOps • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DevSecOps/IaC) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra (DevSecOps/IaC Terraform/Ansible C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[INFRA 2.1 • Score 52/100] Prática shift-left e uso de SCA em DevSecOps • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DevSecOps/IaC) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra (DevSecOps/IaC Terraform/Ansible C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -122814,6 +122776,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_key": "DTRIB:4",
       "edital_subtopico_key": "DTRIB:4.1",
       "lei_refs": [
+        {
+          "id": "LEI_8137__ART_9",
+          "alvo": "Art. 9º, § 2º"
+        },
         {
           "id": "LEI_9430__ART_83",
           "alvo": "Art. 83, § 2º, § 4º",
@@ -125519,8 +125485,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 94,
       "prob_raw_score": 83.07,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #103/160 (RETRI 08/15) • Sub 10.1 • Score 94/100] Inclusão do Imposto Seletivo na base IBS/CBS • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Importação/Exportação IBS/CBS) | E2: SEPLAG-AL 26, ARSAL 26 (imunidade exportação / base importação pontual em E2) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
-      "prova_20_12_slot": 103,
+      "prob_evidencia": "[PROVA 20/12 • Item #104/160 (RETRI 09/15) • Sub 10.1 • Score 94/100] Inclusão do Imposto Seletivo na base IBS/CBS • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Importação/Exportação IBS/CBS) | E2: SEPLAG-AL 26, ARSAL 26 (imunidade exportação / base importação pontual em E2) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prova_20_12_slot": 104,
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
@@ -128105,10 +128071,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "No SIAFI, a Ordem Bancária (OB) efetua o pagamento financeiro a terceiros; o registro contábil da liquidação faz-se por Nota de Lançamento (NL)."
       },
-      "prob_score": 55,
+      "prob_score": 54,
       "prob_raw_score": 67.403,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[FINP 8.3 • Score 55/100] Finalidade de pagamento da Ordem Bancária no SIAFI • E1: SEFAZ/RJ 2025 AFP, SEFAZ/AC 2024, SEEC/DF 2020 (SIAFI e Conta Única) | E2: TCU 25/26, MPO 24, TCDF 24, CGE-RJ 24, CGDF 23 (SIAFI NE/NL/OB/Conta Única C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[FINP 8.3 • Score 54/100] Finalidade de pagamento da Ordem Bancária no SIAFI • E1: SEFAZ/RJ 2025 AFP, SEFAZ/AC 2024, SEEC/DF 2020 (SIAFI e Conta Única) | E2: TCU 25/26, MPO 24, TCDF 24, CGE-RJ 24, CGDF 23 (SIAFI NE/NL/OB/Conta Única C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "FINP",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
@@ -128345,10 +128311,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Para veículo usado já registrado em AL (Lei 6.555/04), o fato gerador do IPVA ocorre em 1º de janeiro, e não no vencimento."
       },
-      "prob_score": 72,
+      "prob_score": 73,
       "prob_raw_score": 82.7,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 2.1 • Score 72/100] Momento do fato gerador anual do IPVA usado • E1: SEFAZ/AL 2020 Q108-109 e IPVA em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[LTE 2.1 • Score 73/100] Momento do fato gerador anual do IPVA usado • E1: SEFAZ/AL 2020 Q108-109 e IPVA em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -130671,10 +130637,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Instruções na janela de contexto guiam a geração apenas temporariamente na inferência; alterar pesos exige fine-tuning."
       },
-      "prob_score": 70,
+      "prob_score": 71,
       "prob_raw_score": 80.597,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[IA 6.1 • Score 70/100] Imutabilidade dos pesos na janela de contexto LLM • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (LLMs, Transformer, Self-Attention, Alucinação) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCE-RS 25 (LLMs/Transformer/Alucinação C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[IA 6.1 • Score 71/100] Imutabilidade dos pesos na janela de contexto LLM • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (LLMs, Transformer, Self-Attention, Alucinação) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCE-RS 25 (LLMs/Transformer/Alucinação C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -135216,10 +135182,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Cidadania Fiscal não se confunde com Cashback: estimula a pedir nota, abrange público geral e sua instituição por CGIBS/RFB é facultativa."
       },
-      "prob_score": 61,
+      "prob_score": 60,
       "prob_raw_score": 73.933,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 11.1 • Score 61/100] Distinção entre cidadania fiscal e cashback na LC 214 • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Cashback e Cesta Básica) | E2: SEPLAG-AL 26 (Q4370349 Cashback não é no IR), CGE-AL 26, TCE-RN 26 (Cesta Básica 2026 C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[RETRI 11.1 • Score 60/100] Distinção entre cidadania fiscal e cashback na LC 214 • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Cashback e Cesta Básica) | E2: SEPLAG-AL 26 (Q4370349 Cashback não é no IR), CGE-AL 26, TCE-RN 26 (Cesta Básica 2026 C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "11",
       "edital_subtopico_cod": "11.1",
@@ -137422,13 +137388,14 @@ window.DAVI_QUESTOES_DB = {
         },
         {
           "id": "CF88__ART_5",
-          "alvo": "Art. 5º, inc. II",
+          "alvo": "Art. 5º, § 8º, inc. II, IV, V",
           "slice_idx": [
-            0,
-            2
+            0
           ],
           "hl_idx": [
-            2
+            2,
+            4,
+            5
           ]
         }
       ],
@@ -138370,10 +138337,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na importação (art. 14 LC 87/96), o câmbio do ICMS é o mesmo utilizado no cálculo do II, sem qualquer acréscimo ou devolução por variação cambial até o pagamento."
       },
-      "prob_score": 70,
+      "prob_score": 69,
       "prob_raw_score": 79.267,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.2 • Score 70/100] Conversão cambial na base de cálculo do ICMS-Importação • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[LTE 1.2 • Score 69/100] Conversão cambial na base de cálculo do ICMS-Importação • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -138475,10 +138442,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 41,
+      "prob_score": 40,
       "prob_raw_score": 37.182,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 1.1 • Score 41/100] Critérios de enquadramento do devedor contumaz em Alagoas • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Rodapé/Exceção N5/5 (teto Média)",
+      "prob_evidencia": "[LTE 1.1 • Score 40/100] Critérios de enquadramento do devedor contumaz em Alagoas • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Rodapé/Exceção N5/5 (teto Média)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -140029,8 +139996,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 98,
       "prob_raw_score": 92.364,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #144/160 (DEV 04/10) • Sub 4.3 • Score 98/100] Isolamento lógico de banco de dados em microsserviços • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF (Microsserviços, Circuit Breaker) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (Microsserviços/Saga/Circuit Breaker C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
-      "prova_20_12_slot": 144,
+      "prob_evidencia": "[PROVA 20/12 • Item #143/160 (DEV 03/10) • Sub 4.3 • Score 98/100] Isolamento lógico de banco de dados em microsserviços • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF (Microsserviços, Circuit Breaker) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (Microsserviços/Saga/Circuit Breaker C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prova_20_12_slot": 143,
       "edital_disc_id": "DEV",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.3",
@@ -140323,10 +140290,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Axios é lib JS isomórfica (browser + Node) com interceptores e rejeição automática fora de 2xx; na Fetch API nativa, erros 4xx/5xx NÃO rejeitam a Promise por padrão."
       },
-      "prob_score": 37,
+      "prob_score": 36,
       "prob_raw_score": 29.112,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[DEV 7.2 • Score 37/100] Diferenças entre cliente Axios e Fetch API em JavaScript • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (JavaScript Promises/Event Loop) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (JavaScript Event Loop/Promises C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 7.2 • Score 36/100] Diferenças entre cliente Axios e Fetch API em JavaScript • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (JavaScript Promises/Event Loop) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (JavaScript Event Loop/Promises C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
@@ -140741,10 +140708,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "DevOps une desenvolvimento e operações para eliminar silos e acelerar entregas com segurança, apoiando-se em colaboração, responsabilidade compartilhada, automação e feedback."
       },
-      "prob_score": 81,
+      "prob_score": 82,
       "prob_raw_score": 89.174,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 2.1 • Score 81/100] Princípios de colaboração e automação na cultura DevOps • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DevSecOps/IaC) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra (DevSecOps/IaC Terraform/Ansible C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[INFRA 2.1 • Score 82/100] Princípios de colaboração e automação na cultura DevOps • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DevSecOps/IaC) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra (DevSecOps/IaC Terraform/Ansible C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -141851,7 +141818,7 @@ window.DAVI_QUESTOES_DB = {
       "modelo_gerador": "DESTAQUES-BIZUS v1.0",
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
-      "nivel_num_10": 4,
+      "nivel_num_10": 3,
       "probabilidade": "PROVA_20_12",
       "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "",
@@ -144261,10 +144228,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Transporte interno a cooperativa usa CFOP 5.353 e saída isenta encerra diferimento; já na venda interestadual a não contribuinte (6.108), quem recolhe o DIFAL é o REMETENTE."
       },
-      "prob_score": 36,
+      "prob_score": 35,
       "prob_raw_score": 27.838,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[AUD 5.1 • Score 36/100] CFOP de transporte, diferimento em cooperativa e DIFAL • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[AUD 5.1 • Score 35/100] CFOP de transporte, diferimento em cooperativa e DIFAL • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -146234,10 +146201,23 @@ window.DAVI_QUESTOES_DB = {
           "alvo": "Art. 52"
         },
         {
-          "id": "LRF__ART_63",
-          "alvo": "Art. 63, inc. II, al. \"b\"",
+          "id": "LRF__ART_20",
+          "alvo": "Art. 20",
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
           "hl_idx": [
-            3
+            0
           ]
         }
       ],
@@ -147907,10 +147887,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 25,
+      "prob_score": 24,
       "prob_raw_score": 17.438,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 1.2 • Score 25/100] Interdependência de empresas e recomposição de frete no ICMS/AL • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • Rodapé/Exceção N5/5 (teto Média)",
+      "prob_evidencia": "[LTE 1.2 • Score 24/100] Interdependência de empresas e recomposição de frete no ICMS/AL • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • Rodapé/Exceção N5/5 (teto Média)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -151197,10 +151177,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 47,
+      "prob_score": 46,
       "prob_raw_score": 51.212,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[DTRIB 4.1 • Score 47/100] CPEN municipal, risco de caducidade e responsabilidade no CTN • E1: SEEC/DF 2020 Q51, SEFAZ/AL 2020 Q40, SEFAZ/AL 2021 Q39, SEFAZ/SE 2025 (Lei 8.137/90) | E2: CGE-AL 26, TCE-RN 26, TCDF 24 (Lei 8.137/90 pontual em controle interno/externo C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[DTRIB 4.1 • Score 46/100] CPEN municipal, risco de caducidade e responsabilidade no CTN • E1: SEEC/DF 2020 Q51, SEFAZ/AL 2020 Q40, SEFAZ/AL 2021 Q39, SEFAZ/SE 2025 (Lei 8.137/90) | E2: CGE-AL 26, TCE-RN 26, TCDF 24 (Lei 8.137/90 pontual em controle interno/externo C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -152063,10 +152043,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A transferência especial aplica-se apenas a emendas individuais (não às de bancada) e nunca integra a receita do ente recebedor para limites de pessoal ou dívida."
       },
-      "prob_score": 50,
+      "prob_score": 49,
       "prob_raw_score": 59.386,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[DCON 4.1 • Score 50/100] Emendas impositivas individuais e de bancada na CF/88 • E1: SEFAZ/AL 2021 Q21-24, SEFIN Fort. 2023 Q115-117, SEEC/DF 2020, SEFAZ/RN 2026 (Controle de constitucionalidade/STF) | E2: TCE-RN 26, CGE-AL 26, TCU 25/26, TCDF 24, MPC-SC 22, TCE-PB 22 (Controle Const./TJxSTF C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[DCON 4.1 • Score 49/100] Emendas impositivas individuais e de bancada na CF/88 • E1: SEFAZ/AL 2021 Q21-24, SEFIN Fort. 2023 Q115-117, SEEC/DF 2020, SEFAZ/RN 2026 (Controle de constitucionalidade/STF) | E2: TCE-RN 26, CGE-AL 26, TCU 25/26, TCDF 24, MPC-SC 22, TCE-PB 22 (Controle Const./TJxSTF C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "DCON",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -152879,10 +152859,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 58,
+      "prob_score": 57,
       "prob_raw_score": 70.556,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 2.2 • Score 58/100] Efeito impeditivo da confirmação da operação sobre cancelamento • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[AUD 2.2 • Score 57/100] Efeito impeditivo da confirmação da operação sobre cancelamento • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -156009,10 +155989,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pela ISO/IEC 27002, rótulos explícitos de sigilo facilitam que ameaças identifiquem ativos valiosos; por isso, rotulagem não deve ficar desacoplada dos controles de proteção."
       },
-      "prob_score": 48,
+      "prob_score": 47,
       "prob_raw_score": 54.868,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[INFRA 6.1 • Score 48/100] Classificação, rotulagem e proteção na ISO 27002 • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/AL 2021 Q153-160, SEFIN 2023 AF (IAM/MFA/Zero Trust) | E2: TCU 26 AUFC-TI, ARSAL 26 (Q4250234 MFA), TCE-RN 26 TI, TCDF 24 Infra, MPO 24 TI (IAM/Zero Trust C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[INFRA 6.1 • Score 47/100] Classificação, rotulagem e proteção na ISO 27002 • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/AL 2021 Q153-160, SEFIN 2023 AF (IAM/MFA/Zero Trust) | E2: TCU 26 AUFC-TI, ARSAL 26 (Q4250234 MFA), TCE-RN 26 TI, TCDF 24 Infra, MPO 24 TI (IAM/Zero Trust C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -157994,10 +157974,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Descentralização de Créditos (NC: Provisão interna / Destaque externo) = transfere execução mantendo valor, programação e UO titular ≠ Créditos Adicionais =…"
       },
-      "prob_score": 51,
+      "prob_score": 50,
       "prob_raw_score": 61.566,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[FINP 8.3 • Score 51/100] Descentralização orçamentária por provisão e destaque no SIAFI • E1: SEFAZ/RJ 2025 AFP, SEFAZ/AC 2024, SEEC/DF 2020 (SIAFI e Conta Única) | E2: TCU 25/26, MPO 24, TCDF 24, CGE-RJ 24, CGDF 23 (SIAFI NE/NL/OB/Conta Única C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[FINP 8.3 • Score 50/100] Descentralização orçamentária por provisão e destaque no SIAFI • E1: SEFAZ/RJ 2025 AFP, SEFAZ/AC 2024, SEEC/DF 2020 (SIAFI e Conta Única) | E2: TCU 25/26, MPO 24, TCDF 24, CGE-RJ 24, CGDF 23 (SIAFI NE/NL/OB/Conta Única C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "FINP",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
@@ -158500,10 +158480,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Fluxos de Valor (Value Streams) na ITIL 4 = combinações flexíveis, não lineares e iterativas de atividades conforme a demanda ≠ Sequência linear fixa = visão…"
       },
-      "prob_score": 62,
+      "prob_score": 63,
       "prob_raw_score": 75.81,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 6.1 • Score 62/100] Flexibilidade dos fluxos de valor na ITIL 4 • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/AL 2021 Q153-160, SEFIN 2023 AF (IAM/MFA/Zero Trust) | E2: TCU 26 AUFC-TI, ARSAL 26 (Q4250234 MFA), TCE-RN 26 TI, TCDF 24 Infra, MPO 24 TI (IAM/Zero Trust C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[INFRA 6.1 • Score 63/100] Flexibilidade dos fluxos de valor na ITIL 4 • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/AL 2021 Q153-160, SEFIN 2023 AF (IAM/MFA/Zero Trust) | E2: TCU 26 AUFC-TI, ARSAL 26 (Q4250234 MFA), TCE-RN 26 TI, TCDF 24 Infra, MPO 24 TI (IAM/Zero Trust C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -159264,10 +159244,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Núcleo do LLM Transformer = embeddings densos + autoatenção (Q, K, V) + feed-forward ≠ Arquiteturas pré-Transformer = filtros convolucionais ou transições…"
       },
-      "prob_score": 56,
+      "prob_score": 55,
       "prob_raw_score": 68.434,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[IA 6.2 • Score 56/100] Embeddings densos e autoatenção em LLMs Transformer • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[IA 6.2 • Score 55/100] Embeddings densos e autoatenção em LLMs Transformer • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
@@ -161148,10 +161128,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_flag": 1,
       "viz_v2_shard": "lote4_20q_lulu_poco_v34.json",
       "viz_v2_ver": 3.4,
-      "prob_score": 82,
+      "prob_score": 83,
       "prob_raw_score": 91.885,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CD 8.1 • Score 82/100] Mineração de dados e limite de causalidade • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFIN 2023, SEFAZ/AL 2021 (Árvores/RF/Boosting/SVM) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (Classificação/Árvores/Boosting C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[CD 8.1 • Score 83/100] Mineração de dados e limite de causalidade • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFIN 2023, SEFAZ/AL 2021 (Árvores/RF/Boosting/SVM) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (Classificação/Árvores/Boosting C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "CD",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
@@ -167063,8 +167043,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 4,
-      "probabilidade": "PROVA_20_12",
-      "probabilidade_badge": "🚨 TOP 160 (20/12)",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Desenvolvimento de Sistemas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Modelos iterativos e incrementais de engenharia de software estruturam o desenvolvimento em ciclos sucessivos que permitem incorporar refinamentos de requisitos e entregar partes funcionais do sistema de maneira progressiva, alinhando-se às práticas ágeis do Scrum e do Extreme Programming (XP) e à automação de integração e entrega contínuas (CI/CD).",
       "gabarito": "CERTO",
@@ -167107,11 +167087,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Abordagens iterativas e incrementais integram-se a Scrum, XP e CI/CD para entregar incrementos validados em ciclos curtos."
       },
-      "prob_score": 95,
+      "prob_score": 75,
       "prob_raw_score": 84.684,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #143/160 (DEV 03/10) • Sub 3.1 • Score 95/100] Iteratividade, incremento, métodos ágeis e entrega contínua • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (CI/CD, Blue-Green, Canary) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (CI/CD/Blue-Green/Canary C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
-      "prova_20_12_slot": 143,
+      "prob_evidencia": "[DEV 3.1 • Score 75/100] Iteratividade, incremento, métodos ágeis e entrega contínua • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (CI/CD, Blue-Green, Canary) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (CI/CD/Blue-Green/Canary C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -167261,10 +167240,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s6_ia_dev_infra_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 64,
+      "prob_score": 65,
       "prob_raw_score": 78.548,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 64/100] Reengenharia em BPM e fluxos entre raias BPMN • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 1.1 • Score 65/100] Reengenharia em BPM e fluxos entre raias BPMN • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -167603,10 +167582,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 49,
+      "prob_score": 48,
       "prob_raw_score": 57.519,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[INFRA 1.2 • Score 49/100] Diretórios padrão /etc, /dev e /boot no Linux • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (Docker/Podman/K8s) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra, TCE-RS 25 (Docker/Podman/K8s C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[INFRA 1.2 • Score 48/100] Diretórios padrão /etc, /dev e /boot no Linux • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (Docker/Podman/K8s) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra, TCE-RS 25 (Docker/Podman/K8s C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -169896,10 +169875,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 63,
+      "prob_score": 64,
       "prob_raw_score": 76.746,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 3.3 • Score 63/100] Garantias do crédito tributário e bens penhoráveis • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEEC/DF 2020, SEFAZ/CE 2021 (Garantias, art. 185/198 CTN, CND) | E2: SEPLAG-AL 26 (Q4370346 art. 185 CTN), CGE-AL 26, TCE-RN 26 (Garantias/Dívida Ativa/Sigilo C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N1/5",
+      "prob_evidencia": "[DTRIB 3.3 • Score 64/100] Garantias do crédito tributário e bens penhoráveis • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEEC/DF 2020, SEFAZ/CE 2021 (Garantias, art. 185/198 CTN, CND) | E2: SEPLAG-AL 26 (Q4370346 art. 185 CTN), CGE-AL 26, TCE-RN 26 (Garantias/Dívida Ativa/Sigilo C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N1/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.3",
@@ -171150,9 +171129,9 @@ window.DAVI_QUESTOES_DB = {
       "tema_subitem": "Responsabilidade por Substituição Regressiva e Responsabilidade de Terceiros [🗺️ Lulu: Dir. Tributário • p.64]",
       "topicos_edital": "Obrigação e Responsabilidade Tributária (CTN arts. 113 a 138)",
       "modelo_gerador": "LULU-OMEGA v1.0",
-      "nivel": "Nível 1/5 — Muito Fácil",
-      "nivel_num": 1,
-      "nivel_num_10": 2,
+      "nivel": "Nível 2/5 — Fácil",
+      "nivel_num": 2,
+      "nivel_num_10": 3,
       "probabilidade": "MEDIA",
       "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
@@ -171806,8 +171785,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A competência para legislar sobre direito tributário é concorrente entre União, Estados e Distrito Federal, ao passo que a competência tributária para instituir tributos é distribuída privativamente ou em comum pela Constituição Federal, não sendo a titularidade dessa competência alterada pelo fato de a própria Carta determinar a repartição ou destinação do produto da arrecadação a outro ente federado.",
       "gabarito": "CERTO",
@@ -171862,10 +171841,11 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 80,
+      "prob_score": 96,
       "prob_raw_score": 87.86,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 1.2 • Score 80/100] Competência legislativa concorrente e repartição de receitas • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #002/160 (DTRIB 02/10) • Sub 1.2 • Score 96/100] Competência legislativa concorrente e repartição de receitas • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prova_20_12_slot": 2,
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -171908,8 +171888,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Tributário e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Conforme o Código Tributário Nacional, tributo é prestação pecuniária compulsória que não constitui sanção de ato ilícito, podendo incidir sobre rendas ilícitas pelo princípio da pecúnia non olet; constitucionalmente, municípios e o Distrito Federal podem instituir contribuição para custeio, expansão e melhoria da iluminação pública e de sistemas de monitoramento para segurança de logradouros públicos.",
       "gabarito": "CERTO",
@@ -171949,10 +171929,11 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O tributo não é sanção, mas alcança fatos econômicos ilícitos (pecunia non olet); a EC 132/2023 ampliou a COSIP para sistemas de monitoramento."
       },
-      "prob_score": 78,
+      "prob_score": 95,
       "prob_raw_score": 86.804,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 1.2 • Score 78/100] Pecúnia non olet e COSIP após EC 132/2023 • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #003/160 (DTRIB 03/10) • Sub 1.2 • Score 95/100] Pecúnia non olet e COSIP após EC 132/2023 • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prova_20_12_slot": 3,
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -172432,10 +172413,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 71,
+      "prob_score": 72,
       "prob_raw_score": 81.808,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ESTAT 2.1 • Score 71/100] Amplitude interquartílica e ordem em assimetria positiva • E1: SEFAZ/RN 2026, SEEC/DF 2020 Q76, SEFAZ/CE 2021, SEFAZ/AC 2024 (Box-plot, Assimetria, Curtose) | E3: SUSEP 2025, EMBRAPA 2025, ANATEL 2024, TSE 2024, Petrobras 2022 (box-plot IQR/outliers, assimetria e curtose). • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[ESTAT 2.1 • Score 72/100] Amplitude interquartílica e ordem em assimetria positiva • E1: SEFAZ/RN 2026, SEEC/DF 2020 Q76, SEFAZ/CE 2021, SEFAZ/AC 2024 (Box-plot, Assimetria, Curtose) | E3: SUSEP 2025, EMBRAPA 2025, ANATEL 2024, TSE 2024, Petrobras 2022 (box-plot IQR/outliers, assimetria e curtose). • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -172501,10 +172482,10 @@ window.DAVI_QUESTOES_DB = {
         "trap": "Inverter a ordem para MH > MG > MA ou esquecer que a igualdade exige termos idênticos",
         "takeaway": "Para valores positivos não todos iguais, vale sempre MA > MG > MH; a média geométrica preserva o produto dos elementos."
       },
-      "prob_score": 43,
+      "prob_score": 42,
       "prob_raw_score": 43.86,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[ESTAT 1.1 • Score 43/100] Média geométrica e desigualdade entre médias • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q74-75, SEFAZ/SE 2022, SEFAZ/RS 2019 (Média/Mediana/Moda/DP/CV) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (médias, mediana, moda, variância, DP e CV). • Rodapé/Exceção N5/5 (teto Média)",
+      "prob_evidencia": "[ESTAT 1.1 • Score 42/100] Média geométrica e desigualdade entre médias • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q74-75, SEFAZ/SE 2022, SEFAZ/RS 2019 (Média/Mediana/Moda/DP/CV) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (médias, mediana, moda, variância, DP e CV). • Rodapé/Exceção N5/5 (teto Média)",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -174183,10 +174164,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 86,
+      "prob_score": 85,
       "prob_raw_score": 88.424,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 5.1 • Score 86/100] Segregação por destinação e linhas do Balanço Financeiro • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, SEEC/DF 2020 Q19-26 (DCASP: BO/BF/BP/DVP) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24, TCE-SC 22 (DCASP BO/BF/BP/DVP C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[CASP 5.1 • Score 85/100] Segregação por destinação e linhas do Balanço Financeiro • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, SEEC/DF 2020 Q19-26 (DCASP: BO/BF/BP/DVP) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24, TCE-SC 22 (DCASP BO/BF/BP/DVP C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -174452,10 +174433,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A Contabilidade Pública é ciência social e ramo da ciência contábil, não uma ciência exata isolada."
       },
-      "prob_score": 55,
+      "prob_score": 54,
       "prob_raw_score": 67.414,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 5.2 • Score 55/100] Natureza científica da CASP e relação contábil • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, SEFAZ/CE 2021 (MCASP/NBC TSP/Consolidação) | E2: TCE-RN 26 (Q4027193 Estatais), SEPLAG-AL 26 (Q4370547 NBC TSP 23), CGE-AL 26, TCE-RS 25 (MCASP 11ª C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[CASP 5.2 • Score 54/100] Natureza científica da CASP e relação contábil • E1: SEFAZ/RN 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, SEFAZ/CE 2021 (MCASP/NBC TSP/Consolidação) | E2: TCE-RN 26 (Q4027193 Estatais), SEPLAG-AL 26 (Q4370547 NBC TSP 23), CGE-AL 26, TCE-RS 25 (MCASP 11ª C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
@@ -174592,10 +174573,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Estoque para distribuição gratuita usa custo corrente de reposição, e almoxarifado usa preço médio ponderado."
       },
-      "prob_score": 52,
+      "prob_score": 51,
       "prob_raw_score": 63.077,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 2.1 • Score 52/100] Mensuração de estoques gratuitos e almoxarifado • E1: SEFAZ/RJ 2025, SEFAZ/AC 2024, SEFAZ/CE 2021 Cargo 4 (Imobilizado/Depreciação/Impairment) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-SC 22 (Imobilizado/Impairment C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[CASP 2.1 • Score 51/100] Mensuração de estoques gratuitos e almoxarifado • E1: SEFAZ/RJ 2025, SEFAZ/AC 2024, SEFAZ/CE 2021 Cargo 4 (Imobilizado/Depreciação/Impairment) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-SC 22 (Imobilizado/Impairment C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -174723,10 +174704,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Gastos da fase de pesquisa são sempre VPD; apenas a fase de desenvolvimento admite ativação cumpridos os requisitos."
       },
-      "prob_score": 71,
+      "prob_score": 72,
       "prob_raw_score": 81.849,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 2.1 • Score 71/100] Intangível interno: fase de pesquisa e desenvolvimento • E1: SEFAZ/RJ 2025, SEFAZ/AC 2024, SEFAZ/CE 2021 Cargo 4 (Imobilizado/Depreciação/Impairment) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-SC 22 (Imobilizado/Impairment C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[CASP 2.1 • Score 72/100] Intangível interno: fase de pesquisa e desenvolvimento • E1: SEFAZ/RJ 2025, SEFAZ/AC 2024, SEFAZ/CE 2021 Cargo 4 (Imobilizado/Depreciação/Impairment) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-SC 22 (Imobilizado/Impairment C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -175119,10 +175100,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O Patrimônio Líquido é o valor residual após deduzir do Ativo (aplicações) todo o Passivo (obrigações)."
       },
-      "prob_score": 72,
+      "prob_score": 73,
       "prob_raw_score": 82.677,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 1.1 • Score 72/100] Equação patrimonial: aplicações, origens e valor residual • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, ISS Camaçari 2024 (VPA/VPD/Patrimônio) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24 (Regime/VPA/VPD C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[CASP 1.1 • Score 73/100] Equação patrimonial: aplicações, origens e valor residual • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, ISS Camaçari 2024 (VPA/VPD/Patrimônio) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24 (Regime/VPA/VPD C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -175675,10 +175656,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 65,
+      "prob_score": 66,
       "prob_raw_score": 80.013,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ECON 2.3 • Score 65/100] Monopólio natural, economias de escala e eficiência • E1: SEFAZ/RN 2026, SEFAZ/AL 2021 Q105 (Bens públicos), SEFAZ/RJ 2025, ISS Camaçari 2024 (Mercados/Falhas) | E2: ARSAL 26 (Regulação/Monopólio), SEPLAG-AL 26, MPO 24, TCE-PR 24, TCE-SC 22 (Falhas de Mercado C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[ECON 2.3 • Score 66/100] Monopólio natural, economias de escala e eficiência • E1: SEFAZ/RN 2026, SEFAZ/AL 2021 Q105 (Bens públicos), SEFAZ/RJ 2025, ISS Camaçari 2024 (Mercados/Falhas) | E2: ARSAL 26 (Regulação/Monopólio), SEPLAG-AL 26, MPO 24, TCE-PR 24, TCE-SC 22 (Falhas de Mercado C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "ECON",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
@@ -175774,10 +175755,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 77,
+      "prob_score": 78,
       "prob_raw_score": 86.125,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ECON 2.3 • Score 77/100] Lucro normal e equilíbrio de longo prazo • E1: SEFAZ/RN 2026, SEFAZ/AL 2021 Q105 (Bens públicos), SEFAZ/RJ 2025, ISS Camaçari 2024 (Mercados/Falhas) | E2: ARSAL 26 (Regulação/Monopólio), SEPLAG-AL 26, MPO 24, TCE-PR 24, TCE-SC 22 (Falhas de Mercado C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[ECON 2.3 • Score 78/100] Lucro normal e equilíbrio de longo prazo • E1: SEFAZ/RN 2026, SEFAZ/AL 2021 Q105 (Bens públicos), SEFAZ/RJ 2025, ISS Camaçari 2024 (Mercados/Falhas) | E2: ARSAL 26 (Regulação/Monopólio), SEPLAG-AL 26, MPO 24, TCE-PR 24, TCE-SC 22 (Falhas de Mercado C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "ECON",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
@@ -178287,8 +178268,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "PROVA_20_12",
-      "probabilidade_badge": "🚨 TOP 160 (20/12)",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "No que se refere a Direito Constitucional e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "A garantia constitucional da livre manifestação do pensamento veda o anonimato e não alberga o discurso de ódio nem o incitamento à prática de crimes, razão pela qual escritos apócrifos ou denúncias anônimas não podem, por si sós e sem prévias diligências preliminares de verificação de plausibilidade, servir de fundamento exclusivo para a instauração formal de procedimento investigativo ou punitivo.",
       "gabarito": "CERTO",
@@ -178326,11 +178307,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Denúncia anônima não funda diretamente investigação ou PAD; exige diligências preliminares para colher indícios mínimos."
       },
-      "prob_score": 94,
+      "prob_score": 73,
       "prob_raw_score": 83.305,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #046/160 (DCON 01/05) • Sub 1.1 • Score 94/100] Liberdade de expressão e validade da denúncia anônima • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020/2021, ISS Camaçari 2024 (Direitos fundamentais/aplicabilidade) | E2: FUNPRESP-JUD 26 (Q4173593 Aplicabilidade), TCU 25/26, TCE-RN 26, SEPLAG-AL 26, CGE-AL 26 (C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
-      "prova_20_12_slot": 46,
+      "prob_evidencia": "[DCON 1.1 • Score 73/100] Liberdade de expressão e validade da denúncia anônima • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020/2021, ISS Camaçari 2024 (Direitos fundamentais/aplicabilidade) | E2: FUNPRESP-JUD 26 (Q4173593 Aplicabilidade), TCU 25/26, TCE-RN 26, SEPLAG-AL 26, CGE-AL 26 (C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DCON",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -178523,8 +178503,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Direito Constitucional e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "O exercício do direito constitucional de reunião em locais abertos ao público prescinde de autorização estatal, mas depende de notificação formal escrita protocolada previamente junto à autoridade policial, não sendo suficiente a mera divulgação pública do evento; ademais, eventual ato abusivo que impeça a realização da reunião deve ser impugnado mediante habeas corpus, por tutelar a liberdade de locomoção.",
       "gabarito": "ERRADO",
@@ -178553,10 +178533,11 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 73,
+      "prob_score": 94,
       "prob_raw_score": 83.355,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DCON 1.1 • Score 73/100] Requisitos do direito de reunião e mandado cabível • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020/2021, ISS Camaçari 2024 (Direitos fundamentais/aplicabilidade) | E2: FUNPRESP-JUD 26 (Q4173593 Aplicabilidade), TCU 25/26, TCE-RN 26, SEPLAG-AL 26, CGE-AL 26 (C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #046/160 (DCON 01/05) • Sub 1.1 • Score 94/100] Requisitos do direito de reunião e mandado cabível • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020/2021, ISS Camaçari 2024 (Direitos fundamentais/aplicabilidade) | E2: FUNPRESP-JUD 26 (Q4173593 Aplicabilidade), TCU 25/26, TCE-RN 26, SEPLAG-AL 26, CGE-AL 26 (C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prova_20_12_slot": 46,
       "edital_disc_id": "DCON",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -180309,10 +180290,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Cabe exclusivamente ao Congresso Nacional sustar atos do Executivo que exorbitem da delegação/regulamento e fiscalizar a Adm. Indireta."
       },
-      "prob_score": 64,
+      "prob_score": 65,
       "prob_raw_score": 78.634,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DADM 4.2 • Score 64/100] Sustação de atos executivos pelo controle externo • E1: SEFAZ/AL 2021 Q121-128, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (Fiscalização/SLAs/Esforço vs Produto) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (SLAs/Fiscalização de Contratos TIC C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[DADM 4.2 • Score 65/100] Sustação de atos executivos pelo controle externo • E1: SEFAZ/AL 2021 Q121-128, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (Fiscalização/SLAs/Esforço vs Produto) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (SLAs/Fiscalização de Contratos TIC C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DADM",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
@@ -183413,10 +183394,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "LULU",
-      "prob_score": 80,
+      "prob_score": 81,
       "prob_raw_score": 88.209,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DADM 1.1 • Score 80/100] Distinção entre polícia administrativa e polícia judiciária • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q14, SEFAZ/AL 2020/2021, SEFIN 2023 (Atos/Poderes/Org. Adm.) | E2: TCU 25/26, TCE-RN 26, SEPLAG-AL 26, CGE-AL 26, ARSAL 26, MPO 24, TCDF 24 (Atos/Poderes/Org. Adm. C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DADM 1.1 • Score 81/100] Distinção entre polícia administrativa e polícia judiciária • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q14, SEFAZ/AL 2020/2021, SEFIN 2023 (Atos/Poderes/Org. Adm.) | E2: TCU 25/26, TCE-RN 26, SEPLAG-AL 26, CGE-AL 26, ARSAL 26, MPO 24, TCDF 24 (Atos/Poderes/Org. Adm. C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DADM",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -186161,8 +186142,9 @@ window.DAVI_QUESTOES_DB = {
         },
         {
           "id": "LC227__ART_10",
-          "alvo": "Art. 10, inc. II",
+          "alvo": "Art. 10, inc. I, II",
           "hl_idx": [
+            1,
             4
           ]
         }
@@ -186438,16 +186420,37 @@ window.DAVI_QUESTOES_DB = {
       "edital_subtopico_key": "RETRI:20.1",
       "lei_refs": [
         {
+          "id": "LC214__ART_164",
+          "alvo": "Art. 164",
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "hl_idx": [
+            0
+          ]
+        },
+        {
+          "id": "LC214__ART_168",
+          "alvo": "Art. 168, § 8º",
+          "slice_idx": [
+            0,
+            16
+          ],
+          "hl_idx": [
+            16
+          ]
+        },
+        {
           "id": "LC214__ART_444",
           "alvo": "Art. 444"
-        },
-        {
-          "id": "LC214__ART_447",
-          "alvo": "Art. 447"
-        },
-        {
-          "id": "LC214__ART_449",
-          "alvo": "Art. 449"
         }
       ],
       "doutrina_refs": [
@@ -186804,8 +186807,15 @@ window.DAVI_QUESTOES_DB = {
       "edital_subtopico_key": "RETRI:14.1",
       "lei_refs": [
         {
-          "id": "LC227__ART_89",
-          "alvo": "Art. 89",
+          "id": "LC227__ART_92",
+          "alvo": "Art. 92",
+          "hl_idx": [
+            0
+          ]
+        },
+        {
+          "id": "LC227__ART_94",
+          "alvo": "Art. 94",
           "slice_idx": [
             0,
             1,
@@ -186819,6 +186829,13 @@ window.DAVI_QUESTOES_DB = {
             9,
             10
           ],
+          "hl_idx": [
+            0
+          ]
+        },
+        {
+          "id": "LC227__ART_96",
+          "alvo": "Art. 96",
           "hl_idx": [
             0
           ]
@@ -187074,10 +187091,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 51,
+      "prob_score": 50,
       "prob_raw_score": 61.542,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 9.1 • Score 51/100] Prazos de ressarcimento de créditos acumulados IBS/CBS • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Extinção e ressarcimento) | E2: SEPLAG-AL 26, CGE-AL 26 (extinção/ressarcimento LC 214 pontual em E2) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 9.1 • Score 50/100] Prazos de ressarcimento de créditos acumulados IBS/CBS • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Extinção e ressarcimento) | E2: SEPLAG-AL 26, CGE-AL 26 (extinção/ressarcimento LC 214 pontual em E2) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
@@ -189397,10 +189414,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 39,
+      "prob_score": 38,
       "prob_raw_score": 31.951,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[AUD 2.2 • Score 39/100] Contingência offline exclusiva para NFC-e no MOC • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • PERIFERICA_OPERACIONAL • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[AUD 2.2 • Score 38/100] Contingência offline exclusiva para NFC-e no MOC • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • PERIFERICA_OPERACIONAL • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -191566,10 +191583,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s3_dirpub_fin_casp_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 49,
+      "prob_score": 48,
       "prob_raw_score": 57.52,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 3.1 • Score 49/100] Sistema de custos públicos e itens excluídos NBC TSP 34 • E1: SEEC/DF 2020 Q22-24, SEFAZ/AC 2024, SEFAZ/CE 2021 (Sistema de Custos/NBC TSP 34) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, MPO 24, TCDF 24, CGDF 23 (NBC TSP 34 Custos C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[CASP 3.1 • Score 48/100] Sistema de custos públicos e itens excluídos NBC TSP 34 • E1: SEEC/DF 2020 Q22-24, SEFAZ/AC 2024, SEFAZ/CE 2021 (Sistema de Custos/NBC TSP 34) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, MPO 24, TCDF 24, CGDF 23 (NBC TSP 34 Custos C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -191630,10 +191647,10 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dizer que se apura no Balanço Financeiro ou excluir Restos a Pagar do Passivo [F].",
         "takeaway": "Superávit Financeiro = Ativo Financeiro [F] − Passivo Financeiro [F], apurado no Balanço Patrimonial (não no Financeiro!), servindo de fonte a créditos."
       },
-      "prob_score": 86,
+      "prob_score": 85,
       "prob_raw_score": 88.424,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 5.1 • Score 86/100] Ativo e passivo financeiro e superávit financeiro • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, SEEC/DF 2020 Q19-26 (DCASP: BO/BF/BP/DVP) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24, TCE-SC 22 (DCASP BO/BF/BP/DVP C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[CASP 5.1 • Score 85/100] Ativo e passivo financeiro e superávit financeiro • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, SEEC/DF 2020 Q19-26 (DCASP: BO/BF/BP/DVP) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24, TCE-SC 22 (DCASP BO/BF/BP/DVP C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -192080,10 +192097,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Se o crédito já estava no Ativo, sua inscrição em Dívida Ativa é fato PERMUTATIVO pelo principal; apenas novos encargos/atualizações geram VPA."
       },
-      "prob_score": 72,
+      "prob_score": 73,
       "prob_raw_score": 82.677,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CASP 1.1 • Score 72/100] Contabilização da inscrição em dívida ativa tributária • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, ISS Camaçari 2024 (VPA/VPD/Patrimônio) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24 (Regime/VPA/VPD C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[CASP 1.1 • Score 73/100] Contabilização da inscrição em dívida ativa tributária • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, ISS Camaçari 2024 (VPA/VPD/Patrimônio) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24 (Regime/VPA/VPD C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -194616,10 +194633,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s3_dados_ia_infra_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 56,
+      "prob_score": 55,
       "prob_raw_score": 68.434,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[IA 6.2 • Score 56/100] Arquitetura RAG versus fine-tuning em modelos de linguagem • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[IA 6.2 • Score 55/100] Arquitetura RAG versus fine-tuning em modelos de linguagem • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
@@ -195130,8 +195147,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A Superintendência de Tecnologia da SEFAZ/AL está modernizando o Sistema Integrado de Administração Tributária (SIAT), redesenhando os processos de trabalho em BPMN 2.0 (do estado atual *AS-IS* para o estado futuro *TO-BE*) e migrando um sistema legado monolítico para uma arquitetura de microsserviços orientada a eventos e guiada por *Domain-Driven Design* (DDD), com pipelines CI/CD, cobertura de testes via TDD, backend em Java, frontend em JavaScript e segurança de APIs alinhada ao OWASP e OAuth 2.0/OIDC.",
       "enunciado": "No fluxo de trabalho com **Git** integrado a uma esteira de **CI/CD**, o comando `git rebase main` executado a partir de uma *branch* de funcionalidade (`feature/malha-pix`) preserva intactos os hashes SHA-1 originais dos *commits* da *branch* de funcionalidade e cria um *commit* explícito de junção (*merge commit*) com dois pais, sendo por isso a estratégia obrigatória recomendada em repositórios remotos públicos compartilhados para evitar reescrita de histórico.",
       "gabarito": "ERRADO",
@@ -195170,10 +195187,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "🪤 git rebase reescreve hashes SHA-1 e não cria merge commit — nunca use em branches públicas."
       },
-      "prob_score": 65,
+      "prob_score": 69,
       "prob_raw_score": 78.841,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 8.1 • Score 65/100] Reescrita de histórico entre git rebase e merge • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[DEV 8.1 • Score 69/100] Reescrita de histórico entre git rebase e merge • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
@@ -195470,10 +195487,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "DevSecOps: SAST = código estático; SCA = dependências/CVEs; DAST = testes dinâmicos black-box em runtime."
       },
-      "prob_score": 63,
+      "prob_score": 64,
       "prob_raw_score": 76.929,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 2.1 • Score 63/100] Diferenciação entre SAST, SCA e DAST em DevSecOps • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DevSecOps/IaC) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra (DevSecOps/IaC Terraform/Ansible C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[INFRA 2.1 • Score 64/100] Diferenciação entre SAST, SCA e DAST em DevSecOps • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DevSecOps/IaC) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 Infra (DevSecOps/IaC Terraform/Ansible C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -196296,10 +196313,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Denúncia espontânea afasta multa punitiva e moratória da obrigação principal à vista, mas NÃO afasta multa por atraso de EFD/DCTF."
       },
-      "prob_score": 62,
+      "prob_score": 63,
       "prob_raw_score": 75.768,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 2.2 • Score 62/100] Denúncia espontânea na multa moratória e obrigação acessória • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N1/5",
+      "prob_evidencia": "[DTRIB 2.2 • Score 63/100] Denúncia espontânea na multa moratória e obrigação acessória • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N1/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -196544,10 +196561,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 42,
+      "prob_score": 41,
       "prob_raw_score": 41.157,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[DTRIB 4.1 • Score 42/100] Crimes funcionais fazendários do artigo 3º da Lei 8.137/90 • E1: SEEC/DF 2020 Q51, SEFAZ/AL 2020 Q40, SEFAZ/AL 2021 Q39, SEFAZ/SE 2025 (Lei 8.137/90) | E2: CGE-AL 26, TCE-RN 26, TCDF 24 (Lei 8.137/90 pontual em controle interno/externo C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[DTRIB 4.1 • Score 41/100] Crimes funcionais fazendários do artigo 3º da Lei 8.137/90 • E1: SEEC/DF 2020 Q51, SEFAZ/AL 2020 Q40, SEFAZ/AL 2021 Q39, SEFAZ/SE 2025 (Lei 8.137/90) | E2: CGE-AL 26, TCE-RN 26, TCDF 24 (Lei 8.137/90 pontual em controle interno/externo C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -196576,8 +196593,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "PROVA_20_12",
-      "probabilidade_badge": "🚨 TOP 160 (20/12)",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No exercício da competência tributária e na constituição do crédito tributário em Alagoas, a Administração Fazendária observa as normas gerais do Código Tributário Nacional (Lei nº 5.172/1966 — CTN), as alterações introduzidas pela Lei Complementar nº 118/2005, a jurisprudência sumulada e vinculante do STF e do STJ e a tipificação dos Crimes contra a Ordem Tributária (Lei nº 8.137/1990).",
       "enunciado": "Quanto às **Imunidades Tributárias** na CF/1988 e na jurisprudência vinculante do STF:\n(i) pela **Súmula Vinculante nº 52**, ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, `c`, da Constituição Federal (partidos políticos, entidades sindicais dos trabalhadores, instituições de educação e de assistência social sem fins lucrativos), desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas;\n(ii) pela **Súmula Vinculante nº 57**, a imunidade tributária constante do art. 150, VI, `d`, da CF/88 (livros, jornais, periódicos e o papel destinado a sua impressão) aplica-se ao livro eletrônico (*e-book*), inclusive aos suportes exclusivamente utilizados para fixá-los (como CD-ROM e leitores dedicados de livros digitais — *e-readers*), mas não alcança aparelhos multifuncionais como *tablets*, *smartphones* e *notebooks*.",
       "gabarito": "CERTO",
@@ -196616,11 +196633,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "SV 52 mantém IPTU imune no imóvel alugado se renda vai às finalidades essenciais; SV 57 protege e-books e e-readers dedicados."
       },
-      "prob_score": 96,
+      "prob_score": 86,
       "prob_raw_score": 88.916,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #002/160 (DTRIB 02/10) • Sub 1.2 • Score 96/100] Súmulas Vinculantes 52 e 57 sobre imunidades tributárias • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
-      "prova_20_12_slot": 2,
+      "prob_evidencia": "[DTRIB 1.2 • Score 86/100] Súmulas Vinculantes 52 e 57 sobre imunidades tributárias • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -198701,10 +198717,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 96,
+      "prob_score": 97,
       "prob_raw_score": 89.293,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #041/160 (MATFIN 01/05) • Sub 1.1 • Score 96/100] Conversão de taxa nominal mensalizada em taxa efetiva anual • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q71, SEFAZ/SE 2022, SEFAZ/RS 2019 (Juros/Taxas/Fisher) | E4: PCDF 2025 Adm/Cont, TSE 2024 Contab, STM 2025 Contab (juros simples/compostos e equivalência de taxas). • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #041/160 (MATFIN 01/05) • Sub 1.1 • Score 97/100] Conversão de taxa nominal mensalizada em taxa efetiva anual • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q71, SEFAZ/SE 2022, SEFAZ/RS 2019 (Juros/Taxas/Fisher) | E4: PCDF 2025 Adm/Cont, TSE 2024 Contab, STM 2025 Contab (juros simples/compostos e equivalência de taxas). • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "prova_20_12_slot": 41,
       "edital_disc_id": "MATFIN",
       "edital_topico_cod": "1",
@@ -201352,8 +201368,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 6,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A fábrica de software da SEFAZ/AL aplica todos os 10 tópicos e subtópicos do Edital `14.2.4` em Desenvolvimento de Sistemas: modelagem de processos de negócio (`1.1` a `1.3`), metodologias ágeis (`2`), CI/CD (`3`), arquitetura 3 camadas, DDD, SOA e microsserviços (`4.1` a `4.4`), integração e API REST (`5.1`), testes e TDD (`6`), Java e JavaScript (`7.1` e `7.2`), Git (`8`), programação segura e OWASP (`9.1` e `9.2`), e conceitos avançados de eventos, mensageria, transações distribuídas/CAP, OAuth 2.0/JWT e API Gateways (`10.1` a `10.5`).",
       "enunciado": "Na gestão por processos de negócio (BPM):\n(i) a **identificação e delimitação** de um processo de negócio ponta a ponta (*end-to-end*) define claramente o seu evento de início (gatilho), as entradas, as transformações que agregam valor de forma transversal às áreas funcionais e a entrega final de valor ao cliente/cidadão, classificando os processos em **Primários (Finalísticos)**, de **Suporte (Apoio)** e de **Gerenciamento**;\n(ii) na transição do mapeamento **AS-IS** (diagnóstico da situação atual, identificando gargalos, retrabalhos e atividades que não agregam valor) para o desenho **TO-BE** (situação futura otimizada), o uso em BPMN 2.0 de um **Gateway Inclusivo (`OR` — losango com círculo interno)** na divergência permite ativar simultaneamente um, vários ou todos os caminhos de saída cuja condição lógica seja verdadeira, exigindo na convergência correspondente a sincronização apenas dos ramos que foram efetivamente ativados.",
       "gabarito": "CERTO",
@@ -201397,10 +201413,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Gateway Inclusivo (O) ativa 1 ou N caminhos cujas condições forem verdadeiras e sincroniza apenas os disparados."
       },
-      "prob_score": 66,
+      "prob_score": 71,
       "prob_raw_score": 80.657,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 66/100] Processos primários, AS-IS/TO-BE e gateway inclusivo BPMN • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[DEV 1.1 • Score 71/100] Processos primários, AS-IS/TO-BE e gateway inclusivo BPMN • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -201712,10 +201728,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Aggregate Root protege invariantes sendo o único ponto de acesso externo; ACL blinda o domínio contra modelos legados."
       },
-      "prob_score": 55,
+      "prob_score": 54,
       "prob_raw_score": 67.366,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 4.2 • Score 55/100] Raiz de agregado e camada anticorrupção no DDD • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DDD Bounded Context/Aggregate) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (DDD Bounded Context/Aggregate C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 4.2 • Score 54/100] Raiz de agregado e camada anticorrupção no DDD • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DDD Bounded Context/Aggregate) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (DDD Bounded Context/Aggregate C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
@@ -201808,8 +201824,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 4,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "A fábrica de software da SEFAZ/AL aplica todos os 10 tópicos e subtópicos do Edital `14.2.4` em Desenvolvimento de Sistemas: modelagem de processos de negócio (`1.1` a `1.3`), metodologias ágeis (`2`), CI/CD (`3`), arquitetura 3 camadas, DDD, SOA e microsserviços (`4.1` a `4.4`), integração e API REST (`5.1`), testes e TDD (`6`), Java e JavaScript (`7.1` e `7.2`), Git (`8`), programação segura e OWASP (`9.1` e `9.2`), e conceitos avançados de eventos, mensageria, transações distribuídas/CAP, OAuth 2.0/JWT e API Gateways (`10.1` a `10.5`).",
       "enunciado": "Na engenharia de **Testes de Software** e **TDD**:\n(i) segundo a **Pirâmide de Testes** de Mike Cohn, a base da pirâmide deve conter uma grande quantidade de **Testes Unitários** (rápidos, isolados e de baixo custo de manutenção), a camada intermediária deve conter **Testes de Integração** (validando a interação real com bancos de dados, filas ou APIs externas) e o topo estreito deve conter poucos **Testes Ponta a Ponta (E2E / UI)**;\n(ii) no uso de dublês de teste (*Test Doubles*), um **Stub** fornece respostas prontas pré-programadas às chamadas feitas durante o teste (foco no estado), enquanto um **Mock** é um objeto pré-programado com expectativas que verifica o **comportamento/interação** (por exemplo, aferindo se determinado método do repositório foi invocado exatamente uma vez com o parâmetro esperado).",
       "gabarito": "CERTO",
@@ -201853,10 +201869,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Pirâmide tem base larga de testes unitários rápidos. Stub fornece estado pronto; Mock valida interações/chamadas."
       },
-      "prob_score": 66,
+      "prob_score": 71,
       "prob_raw_score": 80.548,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 6.1 • Score 66/100] Pirâmide de testes e diferença entre stub e mock • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (TDD e Pirâmide de testes) | E2: TCU 26 AUFC-TI, FUNPRESP-JUD 26 (Q4199173 TDD), TCE-RN 26 TI, MPO 24 TI (TDD/Pirâmide C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DEV 6.1 • Score 71/100] Pirâmide de testes e diferença entre stub e mock • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (TDD e Pirâmide de testes) | E2: TCU 26 AUFC-TI, FUNPRESP-JUD 26 (Q4199173 TDD), TCE-RN 26 TI, MPO 24 TI (TDD/Pirâmide C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -202413,10 +202429,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "ITIL v4 separa Deployment (mover artefato para produção) de Release (disponibilizar o serviço ao usuário final)."
       },
-      "prob_score": 74,
+      "prob_score": 75,
       "prob_raw_score": 84.307,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 3.1 • Score 74/100] Cocriação de valor, dimensões e liberação versus implantação ITIL • E1: SEFAZ/SE 2025 TI, SEFAZ/AL 2021 Q119, SEFAZ/CE 2021 TI, SEFAZ/SE 2022 TI (ITIL v4) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 Infra, TCE-SC 22 (ITIL v4 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[INFRA 3.1 • Score 75/100] Cocriação de valor, dimensões e liberação versus implantação ITIL • E1: SEFAZ/SE 2025 TI, SEFAZ/AL 2021 Q119, SEFAZ/CE 2021 TI, SEFAZ/SE 2022 TI (ITIL v4) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 Infra, TCE-SC 22 (ITIL v4 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -202489,10 +202505,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Criptografia esconde conteúdo; Esteganografia esconde existência. NIST 800-88: Clear (wipe) < Purge (crypto-erase) < Destroy."
       },
-      "prob_score": 58,
+      "prob_score": 57,
       "prob_raw_score": 70.53,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 4.1 • Score 58/100] Esteganografia versus criptografia e sanitização NIST SP 800-88 • E1: SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI, SEFAZ/AL 2021 (Forense/Volatilidade; mais raro em fiscos) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, TCDF 24 Infra, TCE-RJ 22 TI (Forense/Volatilidade/Cadeia Custódia C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[INFRA 4.1 • Score 57/100] Esteganografia versus criptografia e sanitização NIST SP 800-88 • E1: SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI, SEFAZ/AL 2021 (Forense/Volatilidade; mais raro em fiscos) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, TCDF 24 Infra, TCE-RJ 22 TI (Forense/Volatilidade/Cadeia Custódia C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -202784,10 +202800,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "🪤 Na ICP-Brasil, é vedado à AC-Raiz (ITI) emitir certificados a usuários finais — só ACs credenciadas emitem."
       },
-      "prob_score": 81,
+      "prob_score": 82,
       "prob_raw_score": 89.19,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[INFRA 6.1 • Score 81/100] Controle RBAC versus ABAC e competência da AC-Raiz • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/AL 2021 Q153-160, SEFIN 2023 AF (IAM/MFA/Zero Trust) | E2: TCU 26 AUFC-TI, ARSAL 26 (Q4250234 MFA), TCE-RN 26 TI, TCDF 24 Infra, MPO 24 TI (IAM/Zero Trust C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[INFRA 6.1 • Score 82/100] Controle RBAC versus ABAC e competência da AC-Raiz • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/AL 2021 Q153-160, SEFIN 2023 AF (IAM/MFA/Zero Trust) | E2: TCU 26 AUFC-TI, ARSAL 26 (Q4250234 MFA), TCE-RN 26 TI, TCDF 24 Infra, MPO 24 TI (IAM/Zero Trust C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "INFRA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -205498,10 +205514,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 70,
+      "prob_score": 71,
       "prob_raw_score": 80.552,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 6.1 • Score 70/100] Vedação de crédito na aquisição com ICMS-ST e CST 060 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/CE 2021 (CFOP/CST/CSOSN; cBenef recente) | E2: Cobertura residual em E2 (CFOP/CST/cBenef raros em TCs/Controladorias) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[AUD 6.1 • Score 71/100] Vedação de crédito na aquisição com ICMS-ST e CST 060 • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/CE 2021 (CFOP/CST/CSOSN; cBenef recente) | E2: Cobertura residual em E2 (CFOP/CST/cBenef raros em TCs/Controladorias) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -207227,10 +207243,10 @@ window.DAVI_QUESTOES_DB = {
         "trap": "🪤 Dizer que com r > g basta resultado primário nulo (sp = 0) para estabilizar a dívida.",
         "takeaway": "Na equação Δd = (r − g)d − sp, quando o juro real (r) supera o crescimento do PIB (g), estabilizar a Dívida/PIB EXIGE superávit primário positivo (sp > 0)."
       },
-      "prob_score": 94,
+      "prob_score": 95,
       "prob_raw_score": 83.876,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #111/160 (FINP 01/10) • Sub 2.2 • Score 94/100] Dinâmica dívida/PIB e superávit primário quando r supera g • E1: SEFAZ/RJ 2025 AFP, SEFIN Fort. 2023, SEFAZ/AC 2024 (Dívida pública e Dívida/PIB) | E2: MPO 24, ARSAL 26, TCE-RN 26, TCE-RS 25, SEPLAG-CE 24 (Dívida/PIB/Crédito Público C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #111/160 (FINP 01/10) • Sub 2.2 • Score 95/100] Dinâmica dívida/PIB e superávit primário quando r supera g • E1: SEFAZ/RJ 2025 AFP, SEFIN Fort. 2023, SEFAZ/AC 2024 (Dívida pública e Dívida/PIB) | E2: MPO 24, ARSAL 26, TCE-RN 26, TCE-RS 25, SEPLAG-CE 24 (Dívida/PIB/Crédito Público C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "prova_20_12_slot": 111,
       "edital_disc_id": "FINP",
       "edital_topico_cod": "2",
@@ -208562,10 +208578,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Compra de imóvel à vista é Despesa de Capital NÃO EFETIVA no orçamento e fato PERMUTATIVO (qualitativo) no patrimônio (−Caixa, +Imobilizado): o PL não muda!"
       },
-      "prob_score": 64,
+      "prob_score": 65,
       "prob_raw_score": 78.528,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[CASP 1.1 • Score 64/100] Despesa orçamentária não efetiva e variação patrimonial qualitativa • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, ISS Camaçari 2024 (VPA/VPD/Patrimônio) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24 (Regime/VPA/VPD C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
+      "prob_evidencia": "[CASP 1.1 • Score 65/100] Despesa orçamentária não efetiva e variação patrimonial qualitativa • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/RJ 2025, SEFAZ/AC 2024, ISS Camaçari 2024 (VPA/VPD/Patrimônio) | E2: TCE-RN 26, CGE-AL 26, SEPLAG-AL 26, TCE-RS 25, TCDF 24, TCE-AC 24 (Regime/VPA/VPD C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N1/5",
       "edital_disc_id": "CASP",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -213903,10 +213919,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A = CTN, art. 156, XI: dação em bens imóveis, na forma da lei ≠ B = STF, ADI 2.405: dação em bens móveis por lei estadual, se respeitada a licitação"
       },
-      "prob_score": 60,
+      "prob_score": 59,
       "prob_raw_score": 72.834,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 3.1 • Score 60/100] Dação em pagamento em bens imóveis e dação em bens móveis por le • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020/2021, SEFIN 2023, ISS Camaçari 2024 (Lançamento/Suspensão/Exclusão) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Lançamento/Suspensão art. 151/Exclusão C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DTRIB 3.1 • Score 59/100] Dação em pagamento em bens imóveis e dação em bens móveis por le • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020/2021, SEFIN 2023, ISS Camaçari 2024 (Lançamento/Suspensão/Exclusão) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Lançamento/Suspensão art. 151/Exclusão C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -213995,10 +214011,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A = hipóteses de exclusão, suspensão e extinção: lei ordinária (art. 97, VI, CTN) ≠ B = prazos de prescrição e decadência: lei complementar (art. 146, III, b; SV 8)"
       },
-      "prob_score": 64,
+      "prob_score": 65,
       "prob_raw_score": 78.627,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 3.2 • Score 64/100] Reserva de lei complementar para prazos de decadência e prescriç • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/AL 2020 Q58, SEFAZ/RS 2019, SEFIN 2023 (Extinção/Decadência/Prescrição) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-PR 24, TCE-SC 22 (Decadência/Prescrição CTN C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DTRIB 3.2 • Score 65/100] Reserva de lei complementar para prazos de decadência e prescriç • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/AL 2020 Q58, SEFAZ/RS 2019, SEFIN 2023 (Extinção/Decadência/Prescrição) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-PR 24, TCE-SC 22 (Decadência/Prescrição CTN C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
@@ -214164,10 +214180,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A = série temporal/geográfica/específica: varia um elemento ≠ B = série mista: dois ou mais elementos variam simultaneamente"
       },
-      "prob_score": 60,
+      "prob_score": 59,
       "prob_raw_score": 72.776,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ESTAT 1.1 • Score 60/100] Série estatística mista versus série temporal • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q74-75, SEFAZ/SE 2022, SEFAZ/RS 2019 (Média/Mediana/Moda/DP/CV) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (médias, mediana, moda, variância, DP e CV). • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[ESTAT 1.1 • Score 59/100] Série estatística mista versus série temporal • E1: SEFAZ/RN 2026, ISS PVH 2026, SEEC/DF 2020 Q74-75, SEFAZ/SE 2022, SEFAZ/RS 2019 (Média/Mediana/Moda/DP/CV) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (médias, mediana, moda, variância, DP e CV). • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -214306,10 +214322,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A = pelo menos um: P(A ∪ B) ≠ B = exatamente um: P(A ∪ B) − P(A ∩ B) = P(A) + P(B) − 2·P(A ∩ B)"
       },
-      "prob_score": 54,
+      "prob_score": 53,
       "prob_raw_score": 66.575,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[ESTAT 3.2 • Score 54/100] Probabilidade de ocorrer exatamente um entre dois eventos • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFIN Fort. 2023 Q128, SEFAZ/AC 2024, SEFAZ/CE 2021 (Condicional/Bayes) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (probabilidade condicional, independência e Bayes). • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[ESTAT 3.2 • Score 53/100] Probabilidade de ocorrer exatamente um entre dois eventos • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFIN Fort. 2023 Q128, SEFAZ/AC 2024, SEFAZ/CE 2021 (Condicional/Bayes) | E3: SUSEP 2025, TELEBRAS 2025, TRF6 2025, TSE 2024, ANATEL 2024, BCB 2024 (probabilidade condicional, independência e Bayes). • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
@@ -214519,10 +214535,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "A = erro padrão: σ/√n, cai com a raiz de n ≠ B = desvio padrão: σ, não depende do tamanho da amostra; metade do EP exige 4n"
       },
-      "prob_score": 38,
+      "prob_score": 37,
       "prob_raw_score": 30.337,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[ESTAT 2.1 • Score 38/100] Erro padrão da média e efeito do tamanho da amostra • E1: SEFAZ/RN 2026, SEEC/DF 2020 Q76, SEFAZ/CE 2021, SEFAZ/AC 2024 (Box-plot, Assimetria, Curtose) | E3: SUSEP 2025, EMBRAPA 2025, ANATEL 2024, TSE 2024, Petrobras 2022 (box-plot IQR/outliers, assimetria e curtose). • Rodapé/Exceção N5/5 (teto Média)",
+      "prob_evidencia": "[ESTAT 2.1 • Score 37/100] Erro padrão da média e efeito do tamanho da amostra • E1: SEFAZ/RN 2026, SEEC/DF 2020 Q76, SEFAZ/CE 2021, SEFAZ/AC 2024 (Box-plot, Assimetria, Curtose) | E3: SUSEP 2025, EMBRAPA 2025, ANATEL 2024, TSE 2024, Petrobras 2022 (box-plot IQR/outliers, assimetria e curtose). • Rodapé/Exceção N5/5 (teto Média)",
       "edital_disc_id": "ESTAT",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -216175,9 +216191,9 @@ window.DAVI_QUESTOES_DB = {
       "tema_subitem": "TIR como taxa que anula o VPL e leitura gráfica do perfil do VPL `[💡 Bizus Guruja: Leidi Meta-05 • Bloco B - Sistemas de Amortização, Análise de Investimento… (Bizu Destacado)]`",
       "topicos_edital": "3.1 Rendas Uniformes/Perpetuidades e Sistemas Price (Francês), SAC e SAM (média aritmética entre SAC e Price)",
       "modelo_gerador": "Opus5.5",
-      "nivel": "Nível 2/5 — Fácil",
-      "nivel_num": 2,
-      "nivel_num_10": 4,
+      "nivel": "Nível 3/5 — Médio",
+      "nivel_num": 3,
+      "nivel_num_10": 5,
       "probabilidade": "MEDIA",
       "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "",
@@ -216507,10 +216523,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Desconto comercial (por fora) = N·i·n, incide sobre o nominal ≠ desconto racional (por dentro) = N·i·n/(1 + i·n), incide sobre o valor atual"
       },
-      "prob_score": 24,
+      "prob_score": 23,
       "prob_raw_score": 16.031,
       "prob_elig_tier": 0,
-      "prob_evidencia": "[MATFIN 2.1 • Score 24/100] Diferença entre desconto comercial e racional simples com ano co • E1: SEFAZ/SE 2025, SEEC/DF 2020 Q71-73, SEFAZ/RR 2021, SEFAZ/RS 2019 (Desconto racional/comercial) | E4: TSE 2024 Contab, STM 2025 Contab, PCDF 2025 (desconto racional vs comercial e equivalência de capitais). • Branco Tático N5/5 (Zebra)",
+      "prob_evidencia": "[MATFIN 2.1 • Score 23/100] Diferença entre desconto comercial e racional simples com ano co • E1: SEFAZ/SE 2025, SEEC/DF 2020 Q71-73, SEFAZ/RR 2021, SEFAZ/RS 2019 (Desconto racional/comercial) | E4: TSE 2024 Contab, STM 2025 Contab, PCDF 2025 (desconto racional vs comercial e equivalência de capitais). • Branco Tático N5/5 (Zebra)",
       "edital_disc_id": "MATFIN",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -216850,10 +216866,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Controle interno → apoio e ciência de irregularidades ao TCE (art. 74) ≠ subordinação hierárquica ao TCE = ofensa ao art. 2º da CF"
       },
-      "prob_score": 63,
+      "prob_score": 64,
       "prob_raw_score": 76.886,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DCON 3.1 • Score 63/100] Relação entre Tribunal de Contas estadual e controle interno dos • E1: SEFAZ/SE 2025 P2 Q60, SEEC/DF 2020 Q37, SEFAZ/AL 2020, SEFIN 2023 (Poderes/Processo Legislativo/TCs) | E2: TCU 25/26, TCE-RN 26, TCDF 24, TCE-RS 25, TCE-AC 24, TCE-SC 22, MPC-SC 22 (TCs art. 71/Legislativo/CPI C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DCON 3.1 • Score 64/100] Relação entre Tribunal de Contas estadual e controle interno dos • E1: SEFAZ/SE 2025 P2 Q60, SEEC/DF 2020 Q37, SEFAZ/AL 2020, SEFIN 2023 (Poderes/Processo Legislativo/TCs) | E2: TCU 25/26, TCE-RN 26, TCDF 24, TCE-RS 25, TCE-AC 24, TCE-SC 22, MPC-SC 22 (TCs art. 71/Legislativo/CPI C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DCON",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -217161,10 +217177,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Crimes licitatórios (arts. 337-E a 337-P do CP) = ação penal pública incondicionada ≠ ação condicionada = exige previsão legal expressa de representação"
       },
-      "prob_score": 75,
+      "prob_score": 76,
       "prob_raw_score": 84.954,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DADM 4.1 • Score 75/100] Natureza da ação penal nos crimes em licitações e contratos admi • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 AFP 059_001_01, ISS Camaçari 2024 (14.133 + Dec. 11.462) | E2: TCE-RN 26 (Q4019750), TCU 25/26, CGE-AL 26, SEPLAG-AL 26, MPO 24, TCDF 24, TCE-RS 25 (Lei 14.133/SRP C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DADM 4.1 • Score 76/100] Natureza da ação penal nos crimes em licitações e contratos admi • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 AFP 059_001_01, ISS Camaçari 2024 (14.133 + Dec. 11.462) | E2: TCE-RN 26 (Q4019750), TCU 25/26, CGE-AL 26, SEPLAG-AL 26, MPO 24, TCDF 24, TCE-RS 25 (Lei 14.133/SRP C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DADM",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -217740,9 +217756,9 @@ window.DAVI_QUESTOES_DB = {
       "tema_subitem": "Distinção entre valor realizável líquido e valor justo na mensuração de estoques `[💡 Bizus Guruja: Leidi Meta-05 • Resolução de Questões Favoritas. (Bizu Destacado)]`",
       "topicos_edital": "2.2 Operações com Mercadorias/Tributos, Folha, Variação Monetária/Cambial, PCLD/Provisões, Depreciação (Linear/Soma dos Dígitos) e Baixa de Ativos",
       "modelo_gerador": "Opus5.5",
-      "nivel": "Nível 3/5 — Médio",
-      "nivel_num": 3,
-      "nivel_num_10": 6,
+      "nivel": "Nível 1/5 — Muito Fácil",
+      "nivel_num": 1,
+      "nivel_num_10": 2,
       "probabilidade": "MEDIA",
       "probabilidade_badge": "🎯 MÉDIA",
       "texto_base": "",
@@ -219209,10 +219225,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Projeto lógico = DER para tabelas, PK e FK ≠ Projeto físico = índices, particionamento e arquivos no SGBD"
       },
-      "prob_score": 53,
+      "prob_score": 52,
       "prob_raw_score": 65.026,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[CD 3.2 • Score 53/100] Projeto lógico e projeto físico de banco de dados (Bizu Destacad • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFIN Fort. 2023, SEFAZ/AL 2021 (PK/FK, B-Tree, View) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (PK/FK/Índices/Views C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[CD 3.2 • Score 52/100] Projeto lógico e projeto físico de banco de dados (Bizu Destacad • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFIN Fort. 2023, SEFAZ/AL 2021 (PK/FK, B-Tree, View) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (PK/FK/Índices/Views C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "CD",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
@@ -219458,10 +219474,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Ciência da Operação = mero conhecimento, não conclusivo ≠ Confirmação, Desconhecimento e Operação não Realizada = manifestações conclusivas"
       },
-      "prob_score": 60,
+      "prob_score": 59,
       "prob_raw_score": 72.932,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 2.2 • Score 60/100] Ciência da Operação versus eventos conclusivos de manifestação d • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[AUD 2.2 • Score 59/100] Ciência da Operação versus eventos conclusivos de manifestação d • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -220819,6 +220835,26 @@ window.DAVI_QUESTOES_DB = {
           ],
           "hl_idx": [
             1
+          ]
+        },
+        {
+          "id": "LC214__ART_4",
+          "alvo": "Art. 4º",
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "hl_idx": [
+            0
           ]
         }
       ],
@@ -223104,10 +223140,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Ativo permanente = crédito em 1/48 desde o mês da entrada ≠ Insumo/mercadoria = crédito integral no período"
       },
-      "prob_score": 80,
+      "prob_score": 81,
       "prob_raw_score": 88.174,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.3 • Score 80/100] Crédito do ICMS na entrada de bem do ativo permanente e fraciona • E1: SEFAZ/AL 2020 Q115-118 e espelhamento ICMS-ST/crédito em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[LTE 1.3 • Score 81/100] Crédito do ICMS na entrada de bem do ativo permanente e fraciona • E1: SEFAZ/AL 2020 Q115-118 e espelhamento ICMS-ST/crédito em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.3",
@@ -224503,10 +224539,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "202 Accepted = aceito para processar, conclusão pendente ≠ PATCH = método de alteração parcial do recurso"
       },
-      "prob_score": 54,
+      "prob_score": 53,
       "prob_raw_score": 66.637,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 5.1 • Score 54/100] HTTP 202 Accepted e processamento assíncrono em API REST (Bizu D • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (API REST) | E2: TCU 26 AUFC-TI, SEPLAG-AL 26 (Q4248410 REST), TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (API REST/HTTP C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 5.1 • Score 53/100] HTTP 202 Accepted e processamento assíncrono em API REST (Bizu D • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (API REST) | E2: TCU 26 AUFC-TI, SEPLAG-AL 26 (Q4248410 REST), TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (API REST/HTTP C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -224574,10 +224610,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Stateless = servidor sem contexto de sessão entre requisições ≠ servidor sem dados = recursos seguem persistidos no backend"
       },
-      "prob_score": 54,
+      "prob_score": 53,
       "prob_raw_score": 66.637,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 5.1 • Score 54/100] Restrição stateless do REST e armazenamento de dados no servidor • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (API REST) | E2: TCU 26 AUFC-TI, SEPLAG-AL 26 (Q4248410 REST), TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (API REST/HTTP C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 5.1 • Score 53/100] Restrição stateless do REST e armazenamento de dados no servidor • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (API REST) | E2: TCU 26 AUFC-TI, SEPLAG-AL 26 (Q4248410 REST), TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (API REST/HTTP C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -224742,8 +224778,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 4/5 — Difícil",
       "nivel_num": 4,
       "nivel_num_10": 8,
-      "probabilidade": "MEDIA",
-      "probabilidade_badge": "🎯 MÉDIA",
+      "probabilidade": "BAIXA",
+      "probabilidade_badge": "🧊 BAIXA",
       "texto_base": "",
       "enunciado": "Em um sistema fazendário modelado segundo o DDD, o termo contribuinte pode ter um significado no contexto de arrecadação e outro no contexto de fiscalização sem que isso configure falha de modelagem, já que a consistência do modelo e de sua linguagem é buscada dentro de cada contexto delimitado.",
       "gabarito": "CERTO",
@@ -224787,10 +224823,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Bounded context = modelo consistente dentro da fronteira ≠ modelo global único = não exigido pelo DDD"
       },
-      "prob_score": 46,
+      "prob_score": 45,
       "prob_raw_score": 49.061,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[DEV 4.2 • Score 46/100] Bounded context e polissemia de termos do domínio no DDD • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DDD Bounded Context/Aggregate) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (DDD Bounded Context/Aggregate C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 4.2 • Score 45/100] Bounded context e polissemia de termos do domínio no DDD • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (DDD Bounded Context/Aggregate) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI, TCE-RS 25 (DDD Bounded Context/Aggregate C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
@@ -224858,10 +224894,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Análise = entender o AS-IS e seus problemas ≠ Desenho = projetar o TO-BE a partir da análise"
       },
-      "prob_score": 50,
+      "prob_score": 49,
       "prob_raw_score": 59.365,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 50/100] Relação entre análise e desenho no ciclo de vida BPM (Bizu Desta • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 1.1 • Score 49/100] Relação entre análise e desenho no ciclo de vida BPM (Bizu Desta • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -224929,10 +224965,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "EPM = portfólio de processos alinhado à estratégia corporativa ≠ projeto BPM = melhoria de um processo específico"
       },
-      "prob_score": 50,
+      "prob_score": 49,
       "prob_raw_score": 59.365,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 50/100] Gerenciamento corporativo de processos (EPM) e portfólio (Bizu D • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[DEV 1.1 • Score 49/100] Gerenciamento corporativo de processos (EPM) e portfólio (Bizu D • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -226354,8 +226390,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "PROVA_20_12",
-      "probabilidade_badge": "🚨 TOP 160 (20/12)",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "",
       "enunciado": "Segundo a jurisprudência vinculante do Supremo Tribunal Federal, embora a imunidade tributária dos livros alcance o livro eletrônico comercializado no mercado interno, ela não se estende aos aparelhos leitores dedicados à sua leitura quando dotados de funcionalidades acessórias, como acesso à internet para download de obras, ficando tais equipamentos sujeitos normalmente ao ICMS.",
       "gabarito": "ERRADO",
@@ -226399,11 +226435,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Súmula Vinculante 57/STF: E-book e e-reader dedicado SÃO IMUNES (mesmo com funcionalidades acessórias) ≠ Tablet/Smartphone multifuncional = NÃO imune."
       },
-      "prob_score": 97,
+      "prob_score": 86,
       "prob_raw_score": 89.444,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #001/160 (DTRIB 01/10) • Sub 1.2 • Score 97/100] Alcance da Imunidade Cultural aos Livros Eletrônicos e Leitores  • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
-      "prova_20_12_slot": 1,
+      "prob_evidencia": "[DTRIB 1.2 • Score 86/100] Alcance da Imunidade Cultural aos Livros Eletrônicos e Leitores  • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -227063,8 +227098,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "De acordo com as normas gerais introduzidas pela Lei Complementar nº 190/2022 na Lei Kandir, o cálculo do diferencial de alíquotas obedece à sistemática de base dupla nas remessas interestaduais destinadas a consumidor final não contribuinte e à sistemática de base de cálculo única nas entradas interestaduais de bens destinados ao ativo imobilizado ou ao uso e consumo de destinatário contribuinte do ICMS.",
       "gabarito": "ERRADO",
@@ -227108,10 +227143,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "BC do DIFAL na LC 87/96 (pós-LC 190/22): Destinatário CONTRIBUINTE (art. 13, IX, § 6º) = BASE DUPLA ≠ Destinatário NÃO CONTRIBUINTE (art. 13, X, § 7º) = BASE ÚNICA!"
       },
-      "prob_score": 85,
+      "prob_score": 80,
       "prob_raw_score": 88.082,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 2.2 • Score 85/100] Sistemática de Base Dupla para Contribuinte versus Base Única pa • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DTRIB 2.2 • Score 80/100] Sistemática de Base Dupla para Contribuinte versus Base Única pa • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -227655,8 +227690,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 3,
-      "probabilidade": "CARIMBADA",
-      "probabilidade_badge": "🔥 CARIMBADA",
+      "probabilidade": "PROVAVEL",
+      "probabilidade_badge": "⚡ PROVÁVEL",
       "texto_base": "",
       "enunciado": "Nos termos da Lei Complementar nº 192/2022, o ICMS incidirá uma única vez, qualquer que seja a sua finalidade e ainda que as operações se iniciem no exterior, sobre a gasolina e o etanol anidro combustível, o diesel e o biodiesel, bem como sobre o gás liquefeito de petróleo, inclusive o derivado do gás natural.",
       "gabarito": "CERTO",
@@ -227702,10 +227737,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Rol Taxativo ICMS Monofásico (Art. 2º LC 192/22): 1) Gasolina + Etanol ANIDRO; 2) Diesel + Biodiesel; 3) GLP, INCLUSIVE derivado de gás natural (qualquer…"
       },
-      "prob_score": 85,
+      "prob_score": 80,
       "prob_raw_score": 88.082,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 2.2 • Score 85/100] Rol de Combustíveis Sujeitos à Incidência Monofásica do ICMS na  • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DTRIB 2.2 • Score 80/100] Rol de Combustíveis Sujeitos à Incidência Monofásica do ICMS na  • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -227982,8 +228017,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 96,
       "prob_raw_score": 88.916,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #003/160 (DTRIB 03/10) • Sub 1.2 • Score 96/100] Alíquotas Específicas Ad Rem Uniformes e Redução e Restabelecime • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
-      "prova_20_12_slot": 3,
+      "prob_evidencia": "[PROVA 20/12 • Item #001/160 (DTRIB 01/10) • Sub 1.2 • Score 96/100] Alíquotas Específicas Ad Rem Uniformes e Redução e Restabelecime • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFAZ/AL 2020/2021, SEFIN 2023 (Limitações/Imunidades) | E2: SEPLAG-AL 26, ARSAL 26, CGE-AL 26, TCE-RN 26, MPC-SC 22 (Legalidade/Anterioridade/Imunidades C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "prova_20_12_slot": 1,
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -228175,10 +228210,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Momento do FG no ICMS Monofásico (Art. 5º LC 192/22): Operação interna/interestadual = SAÍDA do produtor/equiparado (exceto mesmo titular); Importação =…"
       },
-      "prob_score": 63,
+      "prob_score": 64,
       "prob_raw_score": 76.693,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 2.2 • Score 63/100] Momento da Ocorrência do Fato Gerador no ICMS Monofásico sobre C • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DTRIB 2.2 • Score 64/100] Momento da Ocorrência do Fato Gerador no ICMS Monofásico sobre C • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -228416,10 +228451,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Ponte LC 192/22 + LC 194/22: Mesmo sendo específicas (R$/litro ou R$/kg — ad rem), a calibragem das alíquotas monofásicas dos combustíveis submete-se ao teto da…"
       },
-      "prob_score": 62,
+      "prob_score": 63,
       "prob_raw_score": 75.745,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DTRIB 2.2 • Score 62/100] Observância do Limite da Alíquota Geral na Definição das Alíquot • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N2/5",
+      "prob_evidencia": "[DTRIB 2.2 • Score 63/100] Observância do Limite da Alíquota Geral na Definição das Alíquot • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEEC/DF 2020 Q131, SEFAZ/CE 2021 Cargo 3 (Obrigação/Responsabilidade) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26, TCE-SC 22 (FG/Solidariedade art. 124/Responsabilidade C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N2/5",
       "edital_disc_id": "DTRIB",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -229128,10 +229163,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Ajuste SINIEF 19/16: MEI (CRT 4) → GTIN, CEST e NCM são FACULTATIVOS! NFC-e CANCELADA → DEVE ser escriturada SEM valores monetários (diferente da rejeitada, que…"
       },
-      "prob_score": 57,
+      "prob_score": 56,
       "prob_raw_score": 69.394,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 2.2 • Score 57/100] Campos Facultativos para o MEI na NFC-e e Dever de Escrituração  • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[AUD 2.2 • Score 56/100] Campos Facultativos para o MEI na NFC-e e Dever de Escrituração  • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -229254,10 +229289,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Mapa de Eventos DF-e: Manifestação do Destinatário e CC-e (entre 55/65/58) = SÓ NF-e (55)! Encerramento = SÓ MDF-e (58)! Inutilização até dia 10 = NF-e (55) e…"
       },
-      "prob_score": 32,
+      "prob_score": 31,
       "prob_raw_score": 24.46,
       "prob_elig_tier": 0,
-      "prob_evidencia": "[AUD 2.2 • Score 32/100] Aplicabilidade dos Eventos de Manifestação do Destinatário e Enc • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • Branco Tático N5/5 (Zebra)",
+      "prob_evidencia": "[AUD 2.2 • Score 31/100] Aplicabilidade dos Eventos de Manifestação do Destinatário e Enc • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEFIN 2023 Q74 (Eventos NF-e/EPEC/CC-e) | E2: Cobertura residual em E2 (eventos específicos de NF-e/NFC-e raramente caem em TCs/Controladorias) • Branco Tático N5/5 (Zebra)",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
@@ -229940,10 +229975,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Ajustes na EFD (Cl. 5ª, § 2º, Ajuste SINIEF 02/09 — E111/C197): PROIBIDO usar código genérico de ajuste na apuração, SALVO quando NÃO existir código específico na…"
       },
-      "prob_score": 59,
+      "prob_score": 58,
       "prob_raw_score": 71.508,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 3.1 • Score 59/100] Vedação de Uso de Código Genérico de Ajuste na Apuração do Impos • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEEC/DF 2020 Q96-98, SEFIN 2023 Q73 (EFD C100/E110) | E2: Aparição pontual em CGE-AL 26 e SECONT-ES 22; registros EFD ICMS/IPI são típicos de Fiscos E1 • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[AUD 3.1 • Score 58/100] Vedação de Uso de Código Genérico de Ajuste na Apuração do Impos • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025, SEEC/DF 2020 Q96-98, SEFIN 2023 Q73 (EFD C100/E110) | E2: Aparição pontual em CGE-AL 26 e SECONT-ES 22; registros EFD ICMS/IPI são típicos de Fiscos E1 • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -232130,6 +232165,14 @@ window.DAVI_QUESTOES_DB = {
             5,
             6
           ]
+        },
+        {
+          "id": "LC214__ART_319",
+          "alvo": "Art. 319, inc. I, al. \"a\", \"b\"",
+          "hl_idx": [
+            2,
+            3
+          ]
         }
       ],
       "doutrina_refs": [
@@ -232308,10 +232351,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a2plus_s2_lteal_aud_v40.json",
       "viz_v2_ver": 4.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 76,
+      "prob_score": 77,
       "prob_raw_score": 85.615,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Contribuinte ICMS habitualidade e arrematação em licitação • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[LTE 1.1 • Score 77/100] Contribuinte ICMS habitualidade e arrematação em licitação • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -236647,10 +236690,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 41,
+      "prob_score": 40,
       "prob_raw_score": 37.037,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 2.1 • Score 41/100] Alíquota zero automóveis e medicamentos para doenças raras • E1: SEFAZ/RN 2026 Q3961293, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (LC 214/25 FG/operações) | E2: SEPLAG-AL 26 (LC 214/25 FG/estrutura), CGE-AL 26, TCE-RN 26 (2026 C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[RETRI 2.1 • Score 40/100] Alíquota zero automóveis e medicamentos para doenças raras • E1: SEFAZ/RN 2026 Q3961293, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (LC 214/25 FG/operações) | E2: SEPLAG-AL 26 (LC 214/25 FG/estrutura), CGE-AL 26, TCE-RN 26 (2026 C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -237375,9 +237418,9 @@ window.DAVI_QUESTOES_DB = {
       "tema_subitem": "Base de cálculo do ICMS no fornecimento de mercadorias com serviços fora da LC nº 116/2003 `[🎯 Spoilers Guruja: LTE/AL • Lei Kandir (#S63+S64)]`",
       "topicos_edital": "Legislação Tributária do Estado de Alagoas (Leis Estaduais nº 5.900/96, 6.555/04, 5.077/89, 6.771/06 e 8.085/18)",
       "modelo_gerador": "SPOILERS-GURUJA v1.0",
-      "nivel": "Nível 3/5 — Médio",
-      "nivel_num": 3,
-      "nivel_num_10": 5,
+      "nivel": "Nível 2/5 — Fácil",
+      "nivel_num": 2,
+      "nivel_num_10": 4,
       "probabilidade": "PROVA_20_12",
       "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Legislação Tributária Estadual (LTE/AL) e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
@@ -238702,10 +238745,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Recusada a entrega de mercadorias em residência particular intimada, exige-se busca judicial (art. 62); após o Termo de Apreensão, há 30 dias para regularizar ou impugnar."
       },
-      "prob_score": 37,
+      "prob_score": 36,
       "prob_raw_score": 29.018,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 1.1 • Score 37/100] Busca em moradia e prazo de abandono de apreendidos • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[LTE 1.1 • Score 36/100] Busca em moradia e prazo de abandono de apreendidos • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -239127,10 +239170,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Além da consulta mútua ao CACEAL, administradoras de cartões e instituições de pagamento são obrigadas por lei a informar operações à SEFAZ/AL, sem exigir ordem judicial."
       },
-      "prob_score": 76,
+      "prob_score": 77,
       "prob_raw_score": 85.607,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Consulta cadastral CACEAL e dever de meios de pagamento • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[LTE 1.1 • Score 77/100] Consulta cadastral CACEAL e dever de meios de pagamento • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -240222,10 +240265,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 31,
+      "prob_score": 30,
       "prob_raw_score": 23.498,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 20.1 • Score 31/100] Faixas de crédito presumido ZFM e Prouni na CBS • E1: Camada 3/operacional (cCredPres; poucas questões diretas em RN 2026 / PVH 2026) | E2: Baixa incidência em E2 (tabela cCredPres é típica de E1 Fiscos) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[RETRI 20.1 • Score 30/100] Faixas de crédito presumido ZFM e Prouni na CBS • E1: Camada 3/operacional (cCredPres; poucas questões diretas em RN 2026 / PVH 2026) | E2: Baixa incidência em E2 (tabela cCredPres é típica de E1 Fiscos) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "20",
       "edital_subtopico_cod": "20.1",
@@ -241022,8 +241065,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 3/5 — Médio",
       "nivel_num": 3,
       "nivel_num_10": 5,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Segundo o regime de transição do ICMS previsto na LC nº 227/2026, a inviabilidade de compensação ou de transferência a terceiros do saldo credor comum homologado não autoriza o seu ressarcimento em parcela única e integral, devendo o desembolso pelo CGIBS observar o cronograma de duzentas e quarenta parcelas mensais — ou o prazo remanescente de compensação já iniciada —, ao passo que o crédito de ICMS-ST apurado sobre o estoque existente em 31/12/2032 compensa-se com o IBS em doze parcelas mensais.",
       "gabarito": "CERTO",
@@ -241062,10 +241105,11 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 0,
         "takeaway": "Se inviável compensar ou ceder, o CGIBS ressarce o saldo comum em 240x (nunca em parcela única); já o ICMS-ST sobre o estoque de 31/12/2032 compensa-se com o IBS em 12 parcelas."
       },
-      "prob_score": 69,
+      "prob_score": 94,
       "prob_raw_score": 77.604,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 9.1 • Score 69/100] Cronograma de ressarcimento ICMS e estoque ICMS-ST • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Extinção e ressarcimento) | E2: SEPLAG-AL 26, CGE-AL 26 (extinção/ressarcimento LC 214 pontual em E2) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #103/160 (RETRI 08/15) • Sub 9.1 • Score 94/100] Cronograma de ressarcimento ICMS e estoque ICMS-ST • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Extinção e ressarcimento) | E2: SEPLAG-AL 26, CGE-AL 26 (extinção/ressarcimento LC 214 pontual em E2) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prova_20_12_slot": 103,
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
@@ -241129,10 +241173,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "No PAT do IBS, nulidade deve ser alegada na 1ª manifestação, salvo de ofício; o ajuizamento de ação judicial sobre a mesma matéria gera desistência tácita do PAT."
       },
-      "prob_score": 52,
+      "prob_score": 51,
       "prob_raw_score": 63.042,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 14.1 • Score 52/100] Preclusão de nulidade e ação judicial no PAT IBS • E1: SEFAZ/RN 2026, ISS PVH 2026 (PAT-IBS na LC 227/26; tema novo com baixa amostra em E1) | E2: CGE-AL 26, SEPLAG-AL 26 (PAT-IBS na LC 227; baixa frequência em E2) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 14.1 • Score 51/100] Preclusão de nulidade e ação judicial no PAT IBS • E1: SEFAZ/RN 2026, ISS PVH 2026 (PAT-IBS na LC 227/26; tema novo com baixa amostra em E1) | E2: CGE-AL 26, SEPLAG-AL 26 (PAT-IBS na LC 227; baixa frequência em E2) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "14",
       "edital_subtopico_cod": "14.1",
@@ -244956,6 +245000,13 @@ window.DAVI_QUESTOES_DB = {
           "hl_idx": [
             1
           ]
+        },
+        {
+          "id": "LC227__ART_154",
+          "alvo": "Art. 154, inc. I",
+          "hl_idx": [
+            1
+          ]
         }
       ],
       "doutrina_refs": [
@@ -245678,10 +245729,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Processo A (1.080 UPFs > 1.000 UPFs) foge ao rito sumário; Processo B (exclusão de parcelamento) entra pela matéria; recursos correm em 20d (contribuinte) e 40d (Fisco)."
       },
-      "prob_score": 14,
+      "prob_score": 13,
       "prob_raw_score": 5.0,
       "prob_elig_tier": 0,
-      "prob_evidencia": "[RETRI 14.1 • Score 14/100] Alçada em UPFs no rito sumário e prazos recursais IBS • E1: SEFAZ/RN 2026, ISS PVH 2026 (PAT-IBS na LC 227/26; tema novo com baixa amostra em E1) | E2: CGE-AL 26, SEPLAG-AL 26 (PAT-IBS na LC 227; baixa frequência em E2) • Trava Anti-Zebra Severa (LOCK_INFRALEGAL_OPERACIONAL+LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[RETRI 14.1 • Score 13/100] Alçada em UPFs no rito sumário e prazos recursais IBS • E1: SEFAZ/RN 2026, ISS PVH 2026 (PAT-IBS na LC 227/26; tema novo com baixa amostra em E1) | E2: CGE-AL 26, SEPLAG-AL 26 (PAT-IBS na LC 227; baixa frequência em E2) • Trava Anti-Zebra Severa (LOCK_INFRALEGAL_OPERACIONAL+LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "14",
       "edital_subtopico_cod": "14.1",
@@ -247166,8 +247217,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 94,
       "prob_raw_score": 80.48,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #105/160 (RETRI 10/15) • Sub 12.2 • Score 94/100] Monofasia do Imposto Seletivo e momento em prognósticos • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 P2 (Regimes específicos combustíveis/financeiro/imóveis) | E2: ARSAL 26, SEPLAG-AL 26 (regimes específicos combustíveis/financeiros 2026 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
-      "prova_20_12_slot": 105,
+      "prob_evidencia": "[PROVA 20/12 • Item #106/160 (RETRI 11/15) • Sub 12.2 • Score 94/100] Monofasia do Imposto Seletivo e momento em prognósticos • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 P2 (Regimes específicos combustíveis/financeiro/imóveis) | E2: ARSAL 26, SEPLAG-AL 26 (regimes específicos combustíveis/financeiros 2026 C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prova_20_12_slot": 106,
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
@@ -247467,8 +247518,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 4,
-      "probabilidade": "PROVA_20_12",
-      "probabilidade_badge": "🚨 TOP 160 (20/12)",
+      "probabilidade": "CARIMBADA",
+      "probabilidade_badge": "🔥 CARIMBADA",
       "texto_base": "No que se refere a Reforma Tributária e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "Segundo a repartição federativa estabelecida no caput do art. 2º da LC nº 227/2026, compreendem-se entre as competências administrativas exercidas pelos Estados, pelo Distrito Federal e pelos Municípios por intermédio exclusivo do CGIBS a edição de regulamento único com uniformização interpretativa da legislação, a arrecadação acompanhada das compensações, retenções legais e distribuição do produto arrecadado, a decisão do contencioso administrativo e a fiscalização direta dos sujeitos passivos.",
       "gabarito": "ERRADO",
@@ -247523,11 +247574,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 95,
+      "prob_score": 84,
       "prob_raw_score": 85.68,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #107/160 (RETRI 12/15) • Sub 14.1 • Score 95/100] Competências exclusivas do CGIBS versus fiscalização pelos entes • E1: SEFAZ/RN 2026, ISS PVH 2026 (PAT-IBS na LC 227/26; tema novo com baixa amostra em E1) | E2: CGE-AL 26, SEPLAG-AL 26 (PAT-IBS na LC 227; baixa frequência em E2) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
-      "prova_20_12_slot": 107,
+      "prob_evidencia": "[RETRI 14.1 • Score 84/100] Competências exclusivas do CGIBS versus fiscalização pelos entes • E1: SEFAZ/RN 2026, ISS PVH 2026 (PAT-IBS na LC 227/26; tema novo com baixa amostra em E1) | E2: CGE-AL 26, SEPLAG-AL 26 (PAT-IBS na LC 227; baixa frequência em E2) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "14",
       "edital_subtopico_cod": "14.1",
@@ -255252,10 +255302,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O crédito de ICMS-ST em estoque em 31/12/2032 exige inventário e envio ao Estado/CGIBS, mas compensa-se em 12 parcelas mensais (não 240) e exclui o Simples Nacional."
       },
-      "prob_score": 48,
+      "prob_score": 47,
       "prob_raw_score": 54.44,
       "prob_elig_tier": 2,
-      "prob_evidencia": "[RETRI 16.1 • Score 48/100] Créditos de ICMS-ST em estoque na transição 2032 • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Transição 2026–2033) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (transição 2026–2033 0,9% CBS + 0,1% IBS C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 16.1 • Score 47/100] Créditos de ICMS-ST em estoque na transição 2032 • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Transição 2026–2033) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (transição 2026–2033 0,9% CBS + 0,1% IBS C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "16",
       "edital_subtopico_cod": "16.1",
@@ -257212,10 +257262,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "O CGIBS é entidade pública sob regime especial sem subordinação nem tutela ministerial, preservando a governança interfederativa."
       },
-      "prob_score": 86,
+      "prob_score": 85,
       "prob_raw_score": 88.429,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 13.1 • Score 86/100] Natureza jurídica especial e autonomia do CGIBS • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, ISS Camaçari 2024 (CGIBS 27+27/quórum) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (CGIBS 27+27 e quóruns na CF/LC 227 2026 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[RETRI 13.1 • Score 85/100] Natureza jurídica especial e autonomia do CGIBS • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, ISS Camaçari 2024 (CGIBS 27+27/quórum) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (CGIBS 27+27 e quóruns na CF/LC 227 2026 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "13",
       "edital_subtopico_cod": "13.1",
@@ -257291,10 +257341,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A LC 227/2026 alterou o art. 38, § 4º do CTN obrigando cartórios a compartilhar operações imobiliárias com os fiscos municipais e do DF."
       },
-      "prob_score": 59,
+      "prob_score": 58,
       "prob_raw_score": 71.416,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[RETRI 3.1 • Score 59/100] Compartilhamento de dados imobiliários por cartórios • E1: SEFAZ/RN 2026 (parcial), ISS PVH 2026; LC 227/26 recente sem lastro em 2024–2025 | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (LC 227/26 governança CGIBS e ITCMD 2026 C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[RETRI 3.1 • Score 58/100] Compartilhamento de dados imobiliários por cartórios • E1: SEFAZ/RN 2026 (parcial), ISS PVH 2026; LC 227/26 recente sem lastro em 2024–2025 | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (LC 227/26 governança CGIBS e ITCMD 2026 C/E) • SECUNDARIA_COMPETITIVA • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -261223,10 +261273,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "Na Tabela B do CST do ICMS: 40 = Isenta, 41 = Não tributada, 50 = Suspensão e 51 = Diferimento."
       },
-      "prob_score": 57,
+      "prob_score": 56,
       "prob_raw_score": 69.391,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 5.1 • Score 57/100] Codificação CST do ICMS para isenta e não tributada • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prob_evidencia": "[AUD 5.1 • Score 56/100] Codificação CST do ICMS para isenta e não tributada • E1: SEFAZ/SE 2025, SEFAZ/AC 2024; cobrança pontual frente a NF-e/EFD | E2: Cobertura mínima em E2 (MDF-e v3.0b é específico de Auditor Fiscal estadual E1) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -264885,10 +264935,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 56,
+      "prob_score": 55,
       "prob_raw_score": 68.434,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[IA 6.2 • Score 56/100] Erros de over-stemming e under-stemming em PLN • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[IA 6.2 • Score 55/100] Erros de over-stemming e under-stemming em PLN • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 TI (RAG, Embeddings, Banco Vetorial) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCE-RS 25 (RAG/Chunking/Banco Vetorial C/E) • SECUNDARIA_COMPETITIVA • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "IA",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
@@ -266105,10 +266155,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 35,
+      "prob_score": 34,
       "prob_raw_score": 27.126,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 13.1 • Score 35/100] Conselho Superior, Secretaria-Geral e controle externo CGIBS • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, ISS Camaçari 2024 (CGIBS 27+27/quórum) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (CGIBS 27+27 e quóruns na CF/LC 227 2026 C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[RETRI 13.1 • Score 34/100] Conselho Superior, Secretaria-Geral e controle externo CGIBS • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, ISS Camaçari 2024 (CGIBS 27+27/quórum) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (CGIBS 27+27 e quóruns na CF/LC 227 2026 C/E) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "13",
       "edital_subtopico_cod": "13.1",
@@ -267156,8 +267206,8 @@ window.DAVI_QUESTOES_DB = {
       "nivel": "Nível 2/5 — Fácil",
       "nivel_num": 2,
       "nivel_num_10": 4,
-      "probabilidade": "PROVAVEL",
-      "probabilidade_badge": "⚡ PROVÁVEL",
+      "probabilidade": "PROVA_20_12",
+      "probabilidade_badge": "🚨 TOP 160 (20/12)",
       "texto_base": "No que se refere a Desenvolvimento de Sistemas e aos subtópicos exigidos no Edital nº 1/2026 da SEFAZ/AL (corte normativo em 25/08/2026), julgue os itens a seguir.",
       "enunciado": "No ciclo de verificação de software, o teste de integração restringe-se à avaliação isolada de uma única função ou método de classe, validando sua lógica interna sem qualquer interação com outros módulos ou sistemas.",
       "gabarito": "ERRADO",
@@ -267196,10 +267246,11 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 1,
         "takeaway": "O teste de integração verifica a interação e troca de mensagens entre múltiplos módulos ou serviços; isolar uma função é teste unitário."
       },
-      "prob_score": 81,
+      "prob_score": 96,
       "prob_raw_score": 89.011,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 6.1 • Score 81/100] Escopo e finalidade do teste de integração • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (TDD e Pirâmide de testes) | E2: TCU 26 AUFC-TI, FUNPRESP-JUD 26 (Q4199173 TDD), TCE-RN 26 TI, MPO 24 TI (TDD/Pirâmide C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[PROVA 20/12 • Item #145/160 (DEV 05/10) • Sub 6.1 • Score 96/100] Escopo e finalidade do teste de integração • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (TDD e Pirâmide de testes) | E2: TCU 26 AUFC-TI, FUNPRESP-JUD 26 (Q4199173 TDD), TCE-RN 26 TI, MPO 24 TI (TDD/Pirâmide C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prova_20_12_slot": 145,
       "edital_disc_id": "DEV",
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
@@ -267315,10 +267366,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "BPM é a disciplina contínua de gestão de processos (da modelagem à melhoria); BPMN é apenas a notação gráfica usada para desenhá-los."
       },
-      "prob_score": 79,
+      "prob_score": 80,
       "prob_raw_score": 87.381,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 79/100] Conceito e ciclo de vida do BPM • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[DEV 1.1 • Score 80/100] Conceito e ciclo de vida do BPM • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -267838,8 +267889,8 @@ window.DAVI_QUESTOES_DB = {
       "prob_score": 99,
       "prob_raw_score": 95.344,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[PROVA 20/12 • Item #145/160 (DEV 05/10) • Sub 5.1 • Score 99/100] Diferença semântica entre métodos HTTP PUT e PATCH • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (API REST) | E2: TCU 26 AUFC-TI, SEPLAG-AL 26 (Q4248410 REST), TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (API REST/HTTP C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
-      "prova_20_12_slot": 145,
+      "prob_evidencia": "[PROVA 20/12 • Item #144/160 (DEV 04/10) • Sub 5.1 • Score 99/100] Diferença semântica entre métodos HTTP PUT e PATCH • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFIN Fort. 2023 AF, SEFAZ/CE 2021 TI (API REST) | E2: TCU 26 AUFC-TI, SEPLAG-AL 26 (Q4248410 REST), TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (API REST/HTTP C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N3/5",
+      "prova_20_12_slot": 144,
       "edital_disc_id": "DEV",
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
@@ -268036,10 +268087,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O BPM engloba modelagem, análise, execução, monitoramento e melhoria contínua dos processos de negócio organizacionais."
       },
-      "prob_score": 78,
+      "prob_score": 79,
       "prob_raw_score": 86.809,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 78/100] Pilares da gestão por processos de negócio • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[DEV 1.1 • Score 79/100] Pilares da gestão por processos de negócio • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -269687,10 +269738,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 30,
+      "prob_score": 29,
       "prob_raw_score": 22.658,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 3.1 • Score 30/100] Receita média estadual e rateio em fundos IBS • E1: SEFAZ/RN 2026 (parcial), ISS PVH 2026; LC 227/26 recente sem lastro em 2024–2025 | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (LC 227/26 governança CGIBS e ITCMD 2026 C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 3.1 • Score 29/100] Receita média estadual e rateio em fundos IBS • E1: SEFAZ/RN 2026 (parcial), ISS PVH 2026; LC 227/26 recente sem lastro em 2024–2025 | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (LC 227/26 governança CGIBS e ITCMD 2026 C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
@@ -270011,10 +270062,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "IBS extinto abrange compensação, pagamento, split payment, adquirente e responsável; compras de rural/TAC não contribuintes e encargos sem vínculo usam média de 12 meses."
       },
-      "prob_score": 32,
+      "prob_score": 31,
       "prob_raw_score": 24.438,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 17.1 • Score 32/100] Modalidades de IBS extinto e rateio proporcional • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 (Split Payment na LC 214/25) | E2: SEPLAG-AL 26 (split payment pontual em E2; forte mesmo é em Fiscos E1) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 17.1 • Score 31/100] Modalidades de IBS extinto e rateio proporcional • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025 (Split Payment na LC 214/25) | E2: SEPLAG-AL 26 (split payment pontual em E2; forte mesmo é em Fiscos E1) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "17",
       "edital_subtopico_cod": "17.1",
@@ -273395,10 +273446,10 @@ window.DAVI_QUESTOES_DB = {
         "trap_row": 2,
         "takeaway": "Em AL: leasing paga IPVA no domicílio do arrendatário e estoque p/ capital não sofre ICMS; porém, saldo credor próprio (50k) NÃO compensa ICMS-ST devido (40k)."
       },
-      "prob_score": 40,
+      "prob_score": 39,
       "prob_raw_score": 34.69,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 1.1 • Score 40/100] Compensação de ST, integralização de capital e IPVA leasing • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[LTE 1.1 • Score 39/100] Compensação de ST, integralização de capital e IPVA leasing • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -274712,10 +274763,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 19,
+      "prob_score": 18,
       "prob_raw_score": 7.632,
       "prob_elig_tier": 0,
-      "prob_evidencia": "[AUD 4.1 • Score 19/100] Consumo indevido e intervalo de consulta no CT-e • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AC 2024 (CT-e; menor frequência que NF-e/EFD) | E2: Cobertura mínima em E2 (CT-e v4.0 é específico de Auditor Fiscal estadual E1) • RODAPE_INFRALEGAL_ZEBRA • ATOMICA_CLASSICA • N4/5",
+      "prob_evidencia": "[AUD 4.1 • Score 18/100] Consumo indevido e intervalo de consulta no CT-e • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AC 2024 (CT-e; menor frequência que NF-e/EFD) | E2: Cobertura mínima em E2 (CT-e v4.0 é específico de Auditor Fiscal estadual E1) • RODAPE_INFRALEGAL_ZEBRA • ATOMICA_CLASSICA • N4/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -275210,44 +275261,23 @@ window.DAVI_QUESTOES_DB = {
       "edital_subtopico_key": "RETRI:2.1",
       "lei_refs": [
         {
-          "id": "CF88__ART_156-A",
-          "alvo": "Art. 156-A",
+          "id": "LC214__ART_22",
+          "alvo": "Art. 22, § 2º",
           "slice_idx": [
             0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
+            13,
+            14,
+            15,
+            16,
+            17
           ],
           "hl_idx": [
-            0
+            13
           ]
         },
         {
-          "id": "LC214__ART_4",
-          "alvo": "Art. 4º",
-          "slice_idx": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ],
-          "hl_idx": [
-            0
-          ]
+          "id": "LC214__ART_15",
+          "alvo": "Art. 15"
         }
       ],
       "doutrina_refs": [
@@ -280774,10 +280804,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 44,
+      "prob_score": 43,
       "prob_raw_score": 44.971,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 1.1 • Score 44/100] ICMS sobre transporte, comunicação e serviços do exterior • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[LTE 1.1 • Score 43/100] ICMS sobre transporte, comunicação e serviços do exterior • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -281141,10 +281171,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "A adoção interestadual de ST depende de acordo entre UFs; no diferimento, o imposto diferido deve ser recolhido mesmo que a saída subsequente promovida pelo substituto seja isenta."
       },
-      "prob_score": 43,
+      "prob_score": 42,
       "prob_raw_score": 43.753,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 1.3 • Score 43/100] Base da substituição tributária, acordo e diferimento • E1: SEFAZ/AL 2020 Q115-118 e espelhamento ICMS-ST/crédito em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[LTE 1.3 • Score 42/100] Base da substituição tributária, acordo e diferimento • E1: SEFAZ/AL 2020 Q115-118 e espelhamento ICMS-ST/crédito em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.3",
@@ -281225,10 +281255,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Leasing só sofre ICMS na venda final ao arrendatário; contribuem sem habitualidade: importador, tomador externo, arrematante e comprador interestadual de energia/derivados."
       },
-      "prob_score": 76,
+      "prob_score": 77,
       "prob_raw_score": 85.607,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.1 • Score 76/100] Leasing e contribuintes sem habitualidade no ICMS • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[LTE 1.1 • Score 77/100] Leasing e contribuintes sem habitualidade no ICMS • E1: SEFAZ/AL 2020 Q112-114 e espelhamento ICMS em SEFAZ/RN 2026, SE 2025, RJ 2025, CE 2021 (FG/incidência) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -281536,10 +281566,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "O teste de regressão verifica após correções ou novas implementações se não foram introduzidos defeitos em funcionalidades que já existiam e funcionavam anteriormente."
       },
-      "prob_score": 78,
+      "prob_score": 79,
       "prob_raw_score": 86.809,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[DEV 1.1 • Score 78/100] Finalidade do teste de regressão em software • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[DEV 1.1 • Score 79/100] Finalidade do teste de regressão em software • E1: SEFAZ/AL 2021 Q81-85/120, SEFAZ/AL 2020 Q92-93, SEFAZ/SE 2025 TI, SEFAZ/CE 2021 TI (BPMN) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, SEPLAG-AL 26, MPO 24 TI, TCDF 24 TI (BPM/BPMN 2.0 C/E) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "DEV",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
@@ -283644,10 +283674,10 @@ window.DAVI_QUESTOES_DB = {
       "viz_v2_shard": "a3plus_s1_ref_aud_v50.json",
       "viz_v2_ver": 5.0,
       "viz_v2_src": "BIZUS_GURUJA",
-      "prob_score": 79,
+      "prob_score": 80,
       "prob_raw_score": 87.442,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[AUD 7.1 • Score 79/100] Cruzamento eletrônico de divergências entre NF-e e EFD • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020 Q156-160, SEFIN 2023 (Malha XML x EFD) | E2: TCU 26 AUFC-TI, CGE-AL 26, CGE-RJ 24, TCE-RN 26 (cruzamento de bases/notas fiscais em contratos públicos) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
+      "prob_evidencia": "[AUD 7.1 • Score 80/100] Cruzamento eletrônico de divergências entre NF-e e EFD • E1: SEFAZ/RN 2026, SEFAZ/SE 2025, SEFAZ/AL 2020 Q156-160, SEFIN 2023 (Malha XML x EFD) | E2: TCU 26 AUFC-TI, CGE-AL 26, CGE-RJ 24, TCE-RN 26 (cruzamento de bases/notas fiscais em contratos públicos) • CORE_MATRIZ • ATOMICA_CLASSICA • N2/5",
       "edital_disc_id": "AUD",
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
@@ -284388,10 +284418,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Na LC 214/2025, o Reidi cobre serviços e locação para imobilizado por 5 anos; no Renaval, embarcação no REB vira alíquota zero após 12 meses."
       },
-      "prob_score": 33,
+      "prob_score": 32,
       "prob_raw_score": 25.275,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 2.1 • Score 33/100] Regimes Reidi e Renaval no âmbito da LC 214 • E1: SEFAZ/RN 2026 Q3961293, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (LC 214/25 FG/operações) | E2: SEPLAG-AL 26 (LC 214/25 FG/estrutura), CGE-AL 26, TCE-RN 26 (2026 C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 2.1 • Score 32/100] Regimes Reidi e Renaval no âmbito da LC 214 • E1: SEFAZ/RN 2026 Q3961293, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (LC 214/25 FG/operações) | E2: SEPLAG-AL 26 (LC 214/25 FG/estrutura), CGE-AL 26, TCE-RN 26 (2026 C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
@@ -284927,6 +284957,26 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_key": "RETRI:13",
       "edital_subtopico_key": "RETRI:13.1",
       "lei_refs": [
+        {
+          "id": "LC227__ART_8",
+          "alvo": "Art. 8º",
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "hl_idx": [
+            0
+          ]
+        },
         {
           "id": "CF88__ART_156-B",
           "alvo": "Art. 156-B, § 3º, inc. II",
@@ -285494,10 +285544,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 34,
+      "prob_score": 33,
       "prob_raw_score": 26.106,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[LTE 4.1 • Score 34/100] Garantias e prazo de autorregularização no Contribuinte Arretado • E1: SEFAZ/AL 2020 Q126-128 e PAT estadual em SEFAZ/SE 2025, RJ 2025, CE 2021 • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[LTE 4.1 • Score 33/100] Garantias e prazo de autorregularização no Contribuinte Arretado • E1: SEFAZ/AL 2020 Q126-128 e PAT estadual em SEFAZ/SE 2025, RJ 2025, CE 2021 • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -285766,10 +285816,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "IPVA/AL: desvio escolar retroage FG a 1º/jan; débito de ICMS barra isenção de taxista; roubo em março com retorno em agosto isenta de abril a julho."
       },
-      "prob_score": 17,
+      "prob_score": 16,
       "prob_raw_score": 5.2,
       "prob_elig_tier": 0,
-      "prob_evidencia": "[LTE 4.1 • Score 17/100] Imunidade educacional, taxista e roubo no IPVA alagoano • E1: SEFAZ/AL 2020 Q126-128 e PAT estadual em SEFAZ/SE 2025, RJ 2025, CE 2021 • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
+      "prob_evidencia": "[LTE 4.1 • Score 16/100] Imunidade educacional, taxista e roubo no IPVA alagoano • E1: SEFAZ/AL 2020 Q126-128 e PAT estadual em SEFAZ/SE 2025, RJ 2025, CE 2021 • Trava Anti-Zebra (LOCK_FRANKENSTEIN_3PLUS)",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
@@ -287749,6 +287799,18 @@ window.DAVI_QUESTOES_DB = {
           "hl_idx": [
             2
           ]
+        },
+        {
+          "id": "LC214__ART_12",
+          "alvo": "Art. 12, § 2º, inc. III",
+          "slice_idx": [
+            0,
+            8,
+            11
+          ],
+          "hl_idx": [
+            11
+          ]
         }
       ],
       "doutrina_refs": [
@@ -288659,10 +288721,10 @@ window.DAVI_QUESTOES_DB = {
           }
         }
       ],
-      "prob_score": 29,
+      "prob_score": 28,
       "prob_raw_score": 21.272,
       "prob_elig_tier": 1,
-      "prob_evidencia": "[RETRI 16.1 • Score 29/100] Distribuição complementar do IBS e homologação saldo ICMS • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Transição 2026–2033) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (transição 2026–2033 0,9% CBS + 0,1% IBS C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
+      "prob_evidencia": "[RETRI 16.1 • Score 28/100] Distribuição complementar do IBS e homologação saldo ICMS • E1: SEFAZ/RN 2026, ISS PVH 2026, SEFAZ/SE 2025, SEFAZ/RJ 2025 (Transição 2026–2033) | E2: SEPLAG-AL 26, CGE-AL 26, TCE-RN 26 (transição 2026–2033 0,9% CBS + 0,1% IBS C/E) • PERIFERICA_OPERACIONAL • COMPOSTA_PADRAO • N4/5",
       "edital_disc_id": "RETRI",
       "edital_topico_cod": "16",
       "edital_subtopico_cod": "16.1",
@@ -289426,10 +289488,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "Pela Lei AL 5.900/96, integram a BC do ICMS seguro, juros, desconto condicional, frete do remetente e a montagem ou instalação vinculada à venda de máquina."
       },
-      "prob_score": 74,
+      "prob_score": 75,
       "prob_raw_score": 84.34,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Encargos acessórios e montagem vinculada na base do ICMS • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[LTE 1.2 • Score 75/100] Encargos acessórios e montagem vinculada na base do ICMS • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -290108,10 +290170,10 @@ window.DAVI_QUESTOES_DB = {
         ],
         "takeaway": "São interdependentes empresas com >50% de capital, gestor comum ou cessão de veículo de carga; em bares/restaurantes, a BC soma mercadoria e serviço."
       },
-      "prob_score": 74,
+      "prob_score": 75,
       "prob_raw_score": 84.34,
       "prob_elig_tier": 3,
-      "prob_evidencia": "[LTE 1.2 • Score 74/100] Interdependência empresarial e base de alimentação no ICMS • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "prob_evidencia": "[LTE 1.2 • Score 75/100] Interdependência empresarial e base de alimentação no ICMS • E1: SEFAZ/AL 2020 Q115-116 e espelhamento ICMS/DIFAL em SEFAZ/RN 2026, SE 2025, RJ 2025, AC 2024 • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
       "edital_disc_id": "LTE",
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
@@ -292669,6 +292731,706 @@ window.DAVI_QUESTOES_DB = {
       "doutrina_refs": [
         "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
         "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q01",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 1,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Estado inicial após `git init` e arquivos no diretório de trabalho",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Estado Inicial (git init e arquivos untracked)",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 1/5 — Muito Fácil",
+      "nivel_num": 1,
+      "nivel_num_10": 2,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Acerca da arquitetura distribuída de quatro zonas do sistema de controle de versão Git — Diretório Local (*working directory*), Área de *Staging* (*index/stage*), Repositório Local (`.git`) e Repositório Remoto — e do comportamento operacional de seus comandos fundamentais, julgue os itens a seguir.",
+      "enunciado": "Ao se executar o comando `git init` em um diretório local e nele criar um novo arquivo de código-fonte, esse arquivo passa a ser rastreado automaticamente pelo Git na *branch* ativa, ficando pronto para compor o primeiro *commit* sem necessidade de indexação prévia.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-init / Pro Git 2nd Ed., Cap. 2.2` · `Frame 2 do Quadro-Mestre`):** O comando `git init` cria apenas o subdiretório `.git` com a estrutura inicial vazia do Repositório Local. Qualquer arquivo criado posteriormente no Diretório Local (*working directory*), por exemplo via `touch codigo.txt` ou pelo editor, nasce no estado **não rastreado (*untracked*)** e **não entra na Área de *Staging*** nem passa a ser monitorado automaticamente: o início do rastreamento e a indexação dependem da execução explícita de `git add`.",
+      "anatomia_pegadinha": "Armadilha do **Frame 2 (`01:23 — Estado Inicial`)** do Quadro-Mestre: induz o candidato a supor que estar dentro de uma pasta com `.git` já torna novos arquivos `tracked` ou `staged`. Sem `git add`, o `git commit` falhará com *nothing added to commit but untracked files present*.",
+      "pilula_flashcard": "Frame 2 (git init + novo arquivo): Arquivo nasce UNTRACKED no Diretório Local! NÃO entra em Staging nem em rastreamento automático sem git add explícito!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 2 — Estado Inicial: git init + Novo Arquivo no Working Dir",
+        "cols": [
+          "Comando / Evento",
+          "Zona Atingida",
+          "Estado Real vs. Pegadinha"
+        ],
+        "rows": [
+          [
+            "git init",
+            "Repositório Local (.git)",
+            "Cria pasta .git vazia (sem commits)"
+          ],
+          [
+            "Criar arquivo (touch)",
+            "Diretório Local (working dir)",
+            "Permanece UNTRACKED (não rastreado)"
+          ],
+          [
+            "Pegadinha Cebraspe",
+            "Área de Staging (index)",
+            "Fica VAZIA até execução explícita de git add"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "git init + criar arquivo NÃO rastreia nem coloca em Staging automaticamente: o arquivo fica untracked no Diretório Local até git add."
+      },
+      "prob_score": 56,
+      "prob_raw_score": 68.785,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 56/100] Controle de Versão Git: Estado inicial após `git init` e arquivo • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N1/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q02",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 2,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Fronteira local de atuação do comando `git commit`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Isolamento Offline do git commit vs. Repositório Remoto",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 2/5 — Fácil",
+      "nivel_num": 2,
+      "nivel_num_10": 3,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Acerca da arquitetura distribuída de quatro zonas do sistema de controle de versão Git — Diretório Local (*working directory*), Área de *Staging* (*index/stage*), Repositório Local (`.git`) e Repositório Remoto — e do comportamento operacional de seus comandos fundamentais, julgue os itens a seguir.",
+      "enunciado": "Por atuar em arquitetura de versionamento colaborativo, a execução bem-sucedida do comando `git commit -m \"ajuste fiscal\"` depende de conectividade ativa com o servidor de hospedagem (como GitHub ou GitLab), uma vez que essa operação transfere as alterações da Área de *Staging* diretamente para o repositório remoto da equipe.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-commit / Pro Git 2nd Ed., Cap. 1.3 e 2.2` · `Frame 1 e Seta git commit`):** O Git é um sistema de controle de versão **distribuído (DVCS)**. O comando `git commit` é uma operação **100% local e offline**, cuja transição ocorre estritamente da **Área de *Staging* (*index*) para o Repositório Local (`.git`)**, gerando um *snapshot* imutável identificado por *hash* (ex.: `043cac7`). A transferência de *commits* do Repositório Local para o Repositório Remoto (GitHub/GitLab) cabe exclusivamente ao comando `git push`.",
+      "anatomia_pegadinha": "Pegadinha clássica do **Frame 1 (`Visão Geral das 8 Setas`)**: transplantar a mentalidade de sistemas centralizados antigos (SVN/CVS, em que o *commit* ia direto ao servidor central pela rede) para o Git, pulando a fronteira `.git` → Remoto.",
+      "pilula_flashcard": "Fronteira do git commit: Staging → Repositório Local (.git), 100% OFFLINE! Quem envia do Repo Local (.git) ao GitHub/GitLab é o git push!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 1 — Fronteira Local do git commit vs. Publicação com git push",
+        "cols": [
+          "Comando",
+          "Transição entre Zonas",
+          "Exige Rede / Servidor Remoto?"
+        ],
+        "rows": [
+          [
+            "git add",
+            "Diretório Local → Staging",
+            "Não (100% local)"
+          ],
+          [
+            "git commit",
+            "Staging → Repo Local (.git)",
+            "Não (100% local / offline — gera hash)"
+          ],
+          [
+            "git push",
+            "Repo Local (.git) → Repo Remoto",
+            "Sim (envia commits locais ao GitHub/GitLab)"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "git commit é 100% offline e grava apenas de Staging para .git; quem envia ao Repositório Remoto é git push."
+      },
+      "prob_score": 61,
+      "prob_raw_score": 73.99,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 61/100] Controle de Versão Git: Fronteira local de atuação do comando `g • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q03",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 3,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Efeitos arquiteturais do comando `git clone`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Operação Completa do Comando git clone",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 2/5 — Fácil",
+      "nivel_num": 2,
+      "nivel_num_10": 3,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Acerca da arquitetura distribuída de quatro zonas do sistema de controle de versão Git — Diretório Local (*working directory*), Área de *Staging* (*index/stage*), Repositório Local (`.git`) e Repositório Remoto — e do comportamento operacional de seus comandos fundamentais, julgue os itens a seguir.",
+      "enunciado": "O comando `git clone <url>`, quando executado para obter uma cópia local de um projeto existente em servidor remoto, dispensa a execução prévia de `git init`, pois cria o subdiretório `.git` com o histórico baixado, configura por padrão o apelido remoto `origin` e realiza o *checkout* da *branch* padrão no diretório de trabalho.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-clone / Pro Git 2nd Ed., Cap. 2.1` · `Seta git clone`):** O comando `git clone <url>` executa uma cópia completa inicial em um único passo: cria o diretório do projeto e inicializa dentro dele a pasta `.git`, baixa todos os objetos/histórico do Repositório Remoto, registra automaticamente o apelido remoto padrão `origin` apontando para `<url>` e faz o *checkout* da *branch* ativa padrão para o Diretório Local — **dispensando por completo `git init` prévio**.",
+      "anatomia_pegadinha": "Candidatos inseguros costumam duvidar do trecho *\"dispensa a execução prévia de `git init`\"* ou da configuração automática do remoto `origin`. No Git, `git init` serve para iniciar repositório do zero localmente; para projeto remoto existente, basta `git clone`.",
+      "pilula_flashcard": "git clone <url>: Remoto → Repo Local (.git) + Working Dir! Cria .git, configura o remoto \"origin\" automaticamente e faz checkout da branch padrão (NÃO exige git init prévio)!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Seta git clone — Cópia Inicial Completa vs. git init",
+        "cols": [
+          "Ação Executada",
+          "git init (Projeto Novo Local)",
+          "git clone <url> (Projeto Remoto Existente)"
+        ],
+        "rows": [
+          [
+            "Cria pasta .git local",
+            "Sim (repositório vazio)",
+            "Sim (com todo o histórico baixado)"
+          ],
+          [
+            "Configura remoto origin",
+            "Não (exige git remote add)",
+            "Sim (aponta origin automaticamente p/ <url>)"
+          ],
+          [
+            "Pré-requisito",
+            "Pasta local qualquer",
+            "Dispensa totalmente git init prévio + faz checkout"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "git clone <url> cria .git, configura o remoto origin automaticamente e faz checkout da branch padrão no Working Dir sem exigir git init prévio."
+      },
+      "prob_score": 60,
+      "prob_raw_score": 72.934,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 60/100] Controle de Versão Git: Efeitos arquiteturais do comando `git cl • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q04",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 4,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Seletividade da Área de *Staging* no comando `git add`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Seletividade do Comando git add e Filtro de Staging",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 2/5 — Fácil",
+      "nivel_num": 2,
+      "nivel_num_10": 4,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Acerca da arquitetura distribuída de quatro zonas do sistema de controle de versão Git — Diretório Local (*working directory*), Área de *Staging* (*index/stage*), Repositório Local (`.git`) e Repositório Remoto — e do comportamento operacional de seus comandos fundamentais, julgue os itens a seguir.",
+      "enunciado": "Caso um desenvolvedor, atuando na *branch* `feature-a`, execute `git add validador_dfe.py` e, logo em seguida, crie o arquivo `rascunho.sql` no mesmo diretório de trabalho sem executar novo comando de adição, a consulta a `git status` indicará `validador_dfe.py` preparado na Área de *Staging* para o próximo *commit* e manterá `rascunho.sql` retido no Diretório Local como arquivo não rastreado (*untracked*).",
+      "gabarito": "CERTO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-add / Pro Git 2nd Ed., Cap. 2.2` · `Frame 3 do Quadro-Mestre`):** A Área de *Staging* (*index*) funciona como um **filtro seletivo** entre o Diretório Local e o próximo *snapshot*. Quando o usuário executa `git add validador_dfe.py`, apenas esse arquivo é promovido para *Staging* (*Changes to be committed*). O arquivo `rascunho.sql`, criado em seguida sem novo `git add`, permanece isolado na primeira zona (Diretório Local) como *untracked* e não integrará o próximo *commit*.",
+      "anatomia_pegadinha": "Reproduz com fidelidade cirúrgica a mecânica do **Frame 3 (`03:42 — Filtro de Staging`)**, em que o candidato apressado desconfia que ambos os arquivos da mesma *branch* iriam juntos para o próximo *commit*.",
+      "pilula_flashcard": "Frame 3 (Filtro Seletivo de Staging): git add <arq1> promove SÓ <arq1> para Staging; <arq2> criado depois fica retido no Working Dir como untracked e fora do commit!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 3 — Filtro Seletivo da Área de Staging (git add <arquivo>)",
+        "cols": [
+          "Arquivo no Working Dir",
+          "Comando Executado",
+          "Zona / Status Resultante"
+        ],
+        "rows": [
+          [
+            "validador_dfe.py",
+            "git add validador_dfe.py",
+            "Área de Staging (staged — entrará no commit)"
+          ],
+          [
+            "rascunho.sql (criado depois)",
+            "Nenhum git add adicional",
+            "Diretório Local (untracked — fora do commit)"
+          ],
+          [
+            "Regra de Ouro",
+            "Seletividade por arquivo",
+            "Staging filtra exatamente o que irá ao snapshot"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "git add <arq1> promove apenas o arquivo especificado para Staging; novos arquivos sem git add ficam retidos no Working Dir como untracked."
+      },
+      "prob_score": 62,
+      "prob_raw_score": 74.931,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 62/100] Controle de Versão Git: Seletividade da Área de *Staging* no com • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N2/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q05",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 5,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Isolamento de versão indexada versus edição posterior no Diretório Local",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Snapshot da Área de Staging no git commit",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 3/5 — Médio",
+      "nivel_num": 3,
+      "nivel_num_10": 5,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Acerca da arquitetura distribuída de quatro zonas do sistema de controle de versão Git — Diretório Local (*working directory*), Área de *Staging* (*index/stage*), Repositório Local (`.git`) e Repositório Remoto — e do comportamento operacional de seus comandos fundamentais, julgue os itens a seguir.",
+      "enunciado": "Suponha que um desenvolvedor modifique um arquivo já rastreado, execute `git add apuracao.java` e, antes de consolidar o *snapshot*, realize uma segunda alteração nesse mesmo arquivo no Diretório Local, executando imediatamente `git commit -m \"corrige regra\"` sem parâmetros adicionais. Nessa situação, o *commit* gravado no Repositório Local (`.git`) incorporará a segunda alteração, visto que o arquivo já se encontrava listado na Área de *Staging*.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-add & git-commit / Pro Git 2nd Ed., Cap. 2.2` · `Frame 4 do Quadro-Mestre`):** O comando `git add` **não** registra apenas \"o nome do arquivo\", mas indexa na Área de *Staging* **o conteúdo exato (*blob*) em que o arquivo estava no instante da execução de `git add`**. Se o desenvolvedor editar novamente `apuracao.java` após o `git add`, o arquivo passará a constar simultaneamente com uma versão *staged* (primeira edição) e outra *modified / not staged* (segunda edição no Diretório Local). Ao rodar `git commit -m \"...\"` (sem `-a` e sem novo `git add`), o *snapshot* gravado em `.git` registrará **apenas a primeira versão que estava na Área de *Staging***.",
+      "anatomia_pegadinha": "Elevação fina do **Frame 4 (`04:30 — Isolamento do Snapshot`)** que derruba candidatos experientes no Sistema 1: achar que colocar um arquivo em *Staging* cria um \"vínculo vivo\" com edições futuras feitas no Diretório Local antes do *commit*.",
+      "pilula_flashcard": "Pegadinha Clássica Cebraspe (Staging = Foto Estática): Editou de novo APÓS git add e deu git commit direto? O commit grava SÓ a versão do git add anterior; a 2ª edição fica de fora no Working Dir!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 4 — Snapshot Estático do Staging vs. 2ª Edição no Working Dir",
+        "cols": [
+          "Etapa Cronológica",
+          "Área de Staging (index)",
+          "Diretório Local / Repo .git"
+        ],
+        "rows": [
+          [
+            "1. 1ª edição + git add",
+            "Congela blob da 1ª edição",
+            "Working Dir alinhado ao index"
+          ],
+          [
+            "2. 2ª edição (sem novo add)",
+            "Mantém SÓ a 1ª edição",
+            "2ª edição fica modified (unstaged) em dir"
+          ],
+          [
+            "3. git commit -m 'msg'",
+            "Grava SÓ a 1ª edição em .git",
+            "2ª edição NÃO entra no commit!"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "Staging guarda uma fotografia estática do momento do git add: edições posteriores no mesmo arquivo sem novo git add (ou -a) ficam fora do git commit."
+      },
+      "prob_score": 63,
+      "prob_raw_score": 76.008,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 63/100] Controle de Versão Git: Isolamento de versão indexada versus edi • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q06",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 6,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Escopo de objetos transferidos pelo comando `git push`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Escopo Estrito de Envio do Comando git push",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 3/5 — Médio",
+      "nivel_num": 3,
+      "nivel_num_10": 5,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Considerando o gerenciamento de *branches*, ponteiros de referência (`HEAD` e `origin/*`), integração de histórico e sincronização entre repositórios locais e remotos no Git em fluxos de integração contínua (CI/CD), julgue os itens subsequentes.",
+      "enunciado": "Se um desenvolvedor modificar arquivos na *branch* `feature-a`, promovê-los para a Área de *Staging* mediante `git add` e executar em seguida `git push origin feature-a` sem ter executado `git commit`, o Git enviará ao repositório remoto tanto os *commits* locais anteriores dessa *branch* quanto o conteúdo já indexado na Área de *Staging*.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-push / Pro Git 2nd Ed., Cap. 2.5` · `Frame 5 e Seta git push`):** Na arquitetura das 4 zonas, a seta `git push` conecta exclusivamente o **Repositório Local (`.git`) ao Repositório Remoto**. Ela transfere apenas objetos e *commits* já consolidados no grafo `.git` da *branch* especificada; alterações que ainda estejam no Diretório Local (*modified*/*untracked*) ou apenas preparadas na Área de *Staging* (*staged* sem `git commit`) **jamais** são enviadas pelo `git push`.",
+      "anatomia_pegadinha": "Explora a falsa intuição de que *\"se já dei `git add`, está pronto para subir no `git push`\"*. Sem atravessar a ponte `Staging → .git` via `git commit`, o `git push` ignora completamente o *index*.",
+      "pilula_flashcard": "Seta git push: Repo Local (.git) → Repo Remoto! Envia SOMENTE commits já gravados em .git; arquivos no Working Dir ou apenas em Staging NUNCA sobem no push!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 5 — Fronteira Estrita do git push (.git → Remoto)",
+        "cols": [
+          "Onde está a alteração?",
+          "Sobe com git push?",
+          "Motivo Arquitetural"
+        ],
+        "rows": [
+          [
+            "Diretório Local (untracked/modified)",
+            "NÃO",
+            "Fora do grafo de commits .git"
+          ],
+          [
+            "Área de Staging (git add sem commit)",
+            "NÃO",
+            "Index local nunca é transferido pelo push"
+          ],
+          [
+            "Repositório Local (.git — commitado)",
+            "SIM",
+            "git push transfere apenas commits gravados em .git"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "git push transfere exclusivamente commits já gravados no Repositório Local (.git); arquivos retidos em Staging ou Working Dir nunca são enviados."
+      },
+      "prob_score": 62,
+      "prob_raw_score": 75.469,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 62/100] Controle de Versão Git: Escopo de objetos transferidos pelo coma • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q07",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 7,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Contraste de zonas atingidas por `git fetch` e `git pull`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Contraste Arquitetural entre git fetch e git pull",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 3/5 — Médio",
+      "nivel_num": 3,
+      "nivel_num_10": 6,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Considerando o gerenciamento de *branches*, ponteiros de referência (`HEAD` e `origin/*`), integração de histórico e sincronização entre repositórios locais e remotos no Git em fluxos de integração contínua (CI/CD), julgue os itens subsequentes.",
+      "enunciado": "Enquanto o comando `git fetch` transfere novos objetos e atualiza as referências de rastreamento remoto (como `origin/main`) dentro do Repositório Local (`.git`) sem alterar os arquivos abertos no Diretório Local de trabalho, o comando `git pull` encadeia essa busca remota com uma etapa automática de integração — por `merge` ou, se assim configurado, por `rebase` — atualizando o Diretório Local.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-fetch & git-pull / Pro Git 2nd Ed., Cap. 2.5 e 3.5` · `Frame 5 — Fetch vs. Pull`):** O contraste entre `git fetch` e `git pull` é a **pegadinha campeã de provas de TI do Cebraspe**: `git fetch` percorre apenas o trecho **Repositório Remoto → Repositório Local (`.git`)**, baixando os objetos novos e atualizando os ponteiros remotos (`origin/*`) sem tocar nos arquivos abertos no Diretório Local. Já `git pull` equivale ao atalho em duas etapas **`git fetch` seguido de `git merge`** (ou `git rebase`, quando acionado com `--rebase` / `pull.rebase`), propagando as mudanças até o Diretório Local.",
+      "anatomia_pegadinha": "Item `CERTO` completo e preciso que testa inclusive a nuance técnica da segunda etapa do `git pull` (`merge` por padrão, ou `rebase` se configurado), blindando contra hipercorreção.",
+      "pilula_flashcard": "Pegadinha Campeã (Frame 5): git fetch = Remoto → PARA em .git (atualiza origin/*, NÃO mexe no Working Dir) ≠ git pull = git fetch + git merge (ou rebase), atualizando até o Working Dir!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 5 — Pegadinha Campeã Cebraspe: git fetch vs. git pull",
+        "cols": [
+          "Dimensão",
+          "git fetch",
+          "git pull"
+        ],
+        "rows": [
+          [
+            "Rota nas 4 Zonas",
+            "Remoto → PARA em Repo Local (.git)",
+            "Remoto → Repo Local (.git) + Working Dir"
+          ],
+          [
+            "Efeito nas referências",
+            "Atualiza apenas origin/* em .git",
+            "Baixa (fetch) + integra na branch ativa"
+          ],
+          [
+            "Arquivos abertos em dir",
+            "Ficam 100% INTACTOS",
+            "Atualizados via merge (ou rebase, se config.)"
+          ]
+        ],
+        "trap_row": 2,
+        "takeaway": "git fetch baixa atualizações do Remoto e PARA em .git sem tocar no Diretório Local; git pull executa fetch + merge (ou rebase) até o Diretório Local."
+      },
+      "prob_score": 64,
+      "prob_raw_score": 77.624,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 64/100] Controle de Versão Git: Contraste de zonas atingidas por `git fe • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q08",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 8,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Movimentação do ponteiro `HEAD` em `git checkout -b`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Ponteiro HEAD e Troca de Ramo (git checkout -b / git switch)",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 3/5 — Médio",
+      "nivel_num": 3,
+      "nivel_num_10": 6,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Considerando o gerenciamento de *branches*, ponteiros de referência (`HEAD` e `origin/*`), integração de histórico e sincronização entre repositórios locais e remotos no Git em fluxos de integração contínua (CI/CD), julgue os itens subsequentes.",
+      "enunciado": "Ao executar `git checkout -b feature-malha` a partir da *branch* `main` em um repositório local com árvore de trabalho limpa, o Git cria o novo ramo apontando para o *commit* atual e move o ponteiro `HEAD` para `feature-malha` sem acionar o repositório remoto, de modo que novos *commits* realizados nessa sessão avançarão a referência de `feature-malha` enquanto o ponteiro local da `main` permanecerá no *commit* de partida.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-checkout & git-switch / Pro Git 2nd Ed., Cap. 3.1` · `Frame 3 e Seta git checkout`):** Em Git, uma *branch* é um ponteiro móvel leve para um *commit*, e `HEAD` é o ponteiro especial que indica a *branch* local ativa. O comando `git checkout -b feature-malha` (equivalente moderno: `git switch -c feature-malha`) cria localmente a referência `feature-malha` no mesmo *commit* da `main` e redireciona `HEAD → feature-malha`, tudo dentro de `.git` / Diretório Local sem tráfego de rede. A partir daí, cada novo `git commit` avança apenas `feature-malha`, preservando `main` intacta no *commit* original.",
+      "anatomia_pegadinha": "Verifica se o candidato domina o modelo de ponteiros (`HEAD → branch → commit`) mostrado nos *badges* de topo do Quadro-Mestre (`HEAD → main` / `HEAD → feature-a`) e sabe que criar *branch* não publica nada no remoto até um `git push`.",
+      "pilula_flashcard": "git checkout -b <nova> (ou git switch -c): Operação 100% local! Cria ponteiro <nova> no commit atual e move HEAD → <nova>; commits seguintes avançam SÓ <nova>, mantendo main parada!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Ponteiro HEAD e Criação Local de Branch (git checkout -b / switch -c)",
+        "cols": [
+          "Elemento",
+          "Antes de checkout -b",
+          "Após checkout -b + novo commit"
+        ],
+        "rows": [
+          [
+            "Ponteiro HEAD",
+            "HEAD → main",
+            "HEAD → feature-malha"
+          ],
+          [
+            "Ponteiro main",
+            "Commit inicial C0",
+            "Permanece parado em C0"
+          ],
+          [
+            "Rede / Repo Remoto",
+            "Sem tráfego",
+            "100% local (só vai ao remoto com git push)"
+          ]
+        ],
+        "trap_row": 1,
+        "takeaway": "git checkout -b cria o ramo localmente e move HEAD para ele sem rede; novos commits avançam apenas a nova branch enquanto main permanece no commit de partida."
+      },
+      "prob_score": 61,
+      "prob_raw_score": 74.392,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 61/100] Controle de Versão Git: Movimentação do ponteiro `HEAD` em `git  • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N3/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q09",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 9,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Comportamento de fusão linear (*Fast-Forward*) em `git merge`",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Fusão Linear Fast-Forward no Comando git merge",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 4/5 — Difícil",
+      "nivel_num": 4,
+      "nivel_num_10": 7,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Considerando o gerenciamento de *branches*, ponteiros de referência (`HEAD` e `origin/*`), integração de histórico e sincronização entre repositórios locais e remotos no Git em fluxos de integração contínua (CI/CD), julgue os itens subsequentes.",
+      "enunciado": "Considere que a *branch* `feature-b` tenha sido criada a partir do *commit* `043cac7` da *branch* `main` e tenha recebido dois novos *commits* até atingir o *hash* `51d1564`, sem que nenhum outro *commit* tenha sido adicionado à `main` nesse intervalo. Nessa hipótese, ao se alternar para a `main` e executar `git merge feature-b` com comportamento padrão, o Git criará um novo *commit* de mesclagem (*merge commit*) com dois pais para registrar a junção das linhas de desenvolvimento.",
+      "gabarito": "ERRADO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — git-merge / Pro Git 2nd Ed., Cap. 3.2` · `Frame 6 — Fast-Forward`):** Quando o *commit* apontado pela *branch* de destino (`main` em `043cac7`) é **ancestral linear direto** do *commit* da *branch* mesclada (`feature-b` em `51d1564`) — isto é, não houve divergência com *commits* paralelos na `main` —, o comportamento padrão de `git merge feature-b` (sem a opção `--no-ff`) é realizar uma fusão ***Fast-Forward***: o Git simplesmente **desliza o ponteiro `main` para a frente (`043cac7..51d1564`)** e atualiza os arquivos no Diretório Local, **sem criar nenhum *merge commit* extra com dois pais**.",
+      "anatomia_pegadinha": "Armadilha de corte do **Frame 6 (`06:54 — Merge main Fast-Forward`)**: o Sistema 1 associa a palavra `merge` sempre a uma bifurcação fechada por um novo *merge commit* de dois pais (o que só ocorre por padrão no *3-way merge* quando as duas *branches* divergiram, ou quando se força `git merge --no-ff`).",
+      "pilula_flashcard": "Frame 6 (git merge padrão): Histórico linear (main é ancestral direta de feature-b)? Faz FAST-FORWARD (só avança o ponteiro da main + atualiza Working Dir, SEM criar merge commit extra)!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Frame 6 — Fusão Linear Fast-Forward vs. 3-Way Merge Commit",
+        "cols": [
+          "Topologia das Branches",
+          "Comportamento Padrão (git merge)",
+          "Cria Merge Commit Extra?"
+        ],
+        "rows": [
+          [
+            "Linear (main ancestral direta 043cac7..51d1564)",
+            "Fast-Forward (desliza ponteiro main + atualiza dir)",
+            "NÃO (sem commit extra)"
+          ],
+          [
+            "Históricos divergentes (commits paralelos)",
+            "3-Way Merge",
+            "SIM (merge commit com 2 pais)"
+          ],
+          [
+            "Linear forçando --no-ff",
+            "No-Fast-Forward explícito",
+            "SIM (apenas quando --no-ff é exigido)"
+          ]
+        ],
+        "trap_row": 0,
+        "takeaway": "Quando main é ancestral linear direta da branch mesclada, git merge padrão faz Fast-Forward: apenas avança o ponteiro main sem criar commit de merge extra."
+      },
+      "prob_score": 62,
+      "prob_raw_score": 75.046,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 62/100] Controle de Versão Git: Comportamento de fusão linear (*Fast-For • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N4/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
+    },
+    {
+      "id_unico": "vacina_git_quadro_mestre_4zonas_10q_q10",
+      "bateria_id": "vacina_git_quadro_mestre_4zonas_10q",
+      "bateria_titulo": "Simulado Cebraspe — Vacina Intensiva Git (Quadro-Mestre das 4 Zonas, 6 Frames e 8 Setas): 10 Itens Certo/Errado (Escada Progressiva Níveis 2 a 7)",
+      "numero": 10,
+      "bloco_disciplina": "Desenvolvimento de Sistemas",
+      "sigla_bloco": "DEV",
+      "tema_subitem": "Controle de Versão Git: Rastreamento encadeado das 4 zonas em sequência de *hotfix*",
+      "topicos_edital": "Desenvolvimento de Sistemas — Controle de Versão Git: Rastreamento Encadeado das 4 Zonas em Fluxo de Hotfix",
+      "modelo_gerador": "OMEGA-VACINA-GIT-4ZONAS v3.1",
+      "nivel": "Nível 4/5 — Difícil",
+      "nivel_num": 4,
+      "nivel_num_10": 7,
+      "probabilidade": "MEDIA",
+      "probabilidade_badge": "🎯 MÉDIA",
+      "texto_base": "Considerando o gerenciamento de *branches*, ponteiros de referência (`HEAD` e `origin/*`), integração de histórico e sincronização entre repositórios locais e remotos no Git em fluxos de integração contínua (CI/CD), julgue os itens subsequentes.",
+      "enunciado": "Suponha que, a partir da *branch* `main` limpa e posicionada no *commit* `a1b2c3d`, um analista execute sequencialmente e sem erros os comandos: `git checkout -b hotfix-xml`, edite o arquivo já versionado `emissor.java`, crie o novo arquivo `rascunho.log`, execute `git add emissor.java`, rode `git commit -m \"corrige schema\"` e finalize com `git push -u origin hotfix-xml`. Ao término dessa sequência, o Repositório Remoto terá recebido o novo *commit* na *branch* `hotfix-xml`, a Área de *Staging* local estará vazia, a *branch* `main` continuará apontando para `a1b2c3d` e o arquivo `rascunho.log` permanecerá restrito ao Diretório Local como *untracked*.",
+      "gabarito": "CERTO",
+      "fundamentacao": "**🏛️ Fonte: Prova Cebraspe Fisco (Molde SEFAZ/AL):** **📘 Fonte Oficial (`Git SCM Docs — Fluxo Integrado 4 Zonas / Pro Git 2nd Ed., Cap. 2 e 3` · `Frames 2 a 5 do Quadro-Mestre`):** Rastreando passo a passo as 4 zonas:\n  1. `git checkout -b hotfix-xml`: cria `hotfix-xml` em `a1b2c3d` e move `HEAD → hotfix-xml` (`main` fica estacionada em `a1b2c3d`);\n  2. Edição de `emissor.java` (*modified* em `dir`) + criação de `rascunho.log` (*untracked* em `dir`);\n  3. `git add emissor.java`: move apenas `emissor.java` para *Staging*; `rascunho.log` continua *untracked* no Diretório Local;\n  4. `git commit -m \"corrige schema\"`: grava o novo *snapshot* em `.git` avançando `hotfix-xml` e esvaziando a Área de *Staging* (*staging limpo*); `rascunho.log` segue ignorado como *untracked*;\n  5. `git push -u origin hotfix-xml`: publica a *branch* `hotfix-xml` e seu *commit* no Repositório Remoto, sem tocar na `main` (`a1b2c3d`) nem enviar `rascunho.log`.",
+      "anatomia_pegadinha": "Questão de rastreamento multi-etapas padrão Cebraspe TI/Fisco (`4` verificações simultâneas ao final do *pipeline*: `Remoto`, `Staging`, `ponteiro main` e `Working Dir untracked`). Todas as quatro asserções finais são matematicamente verdadeiras.",
+      "pilula_flashcard": "Trace 4 Zonas (checkout -b → add arq1 → commit → push): arq1 vai até o Remoto (Staging fica limpo e main fica parada no hash antigo), enquanto arq2 sem git add continua UNTRACKED só no Working Dir!",
+      "revisado_por": "Auditoria OMEGA-VACINA-GIT-4ZONAS v3.1 + Blindagem Quadro-Mestre 4 Zonas do Git (SEFAZ/AL 20/12/2026)",
+      "data_revisao": "2026-12-17",
+      "fonte_conferida": "oficial",
+      "lulu_ref": "",
+      "fonte_origem": "provas_cebraspe",
+      "fonte_origem_badge": "🏛️ Provas Cebraspe Fisco",
+      "marcador_lulu": "",
+      "marcador_lulu_badge": "",
+      "viz": {
+        "t": "MATRIX",
+        "title": "Rastreamento Completo das 4 Zonas — Pipeline de Hotfix",
+        "cols": [
+          "Zona / Ponteiro",
+          "Estado Final após push -u origin hotfix-xml",
+          "Verificação Cebraspe"
+        ],
+        "rows": [
+          [
+            "Diretório Local (dir)",
+            "emissor.java (Clean) + rascunho.log (untracked)",
+            "rascunho.log nunca recebeu git add"
+          ],
+          [
+            "Área de Staging (index)",
+            "Vazia / Limpa",
+            "Esvaziada pelo git commit"
+          ],
+          [
+            "Repo Local & Remoto",
+            "main parada em a1b2c3d; hotfix-xml sincronizada em origin",
+            "4/4 zonas consistentes (CERTO)"
+          ]
+        ],
+        "trap_row": 0,
+        "takeaway": "No fluxo checkout -b → add arq1 → commit → push, arq1 chega ao Remoto, Staging limpa, main permanece no hash antigo e arq2 sem add segue untracked em dir."
+      },
+      "prob_score": 60,
+      "prob_raw_score": 73.462,
+      "prob_elig_tier": 3,
+      "prob_evidencia": "[DEV 8.1 • Score 60/100] Controle de Versão Git: Rastreamento encadeado das 4 zonas em se • E1: SEFAZ/SE 2025 TI, ISS PVH 2026, SEFAZ/CE 2021 TI (Git merge/rebase) | E2: TCU 26 AUFC-TI, TCE-RN 26 TI, MPO 24 TI, TCDF 24 TI (Git branching/merge/rebase C/E) • CORE_MATRIZ • COMPOSTA_PADRAO • N4/5",
+      "edital_disc_id": "DEV",
+      "edital_topico_cod": "8",
+      "edital_subtopico_cod": "8.1",
+      "edital_topico_key": "DEV:8",
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
       ]
     }
   ]
