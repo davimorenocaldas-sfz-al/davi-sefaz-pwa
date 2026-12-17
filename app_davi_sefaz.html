@@ -4597,7 +4597,7 @@ window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v3.0",
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
-  "gerado_em": "2026-12-17T13:22:09.405961+00:00",
+  "gerado_em": "2026-12-17T13:54:01.583937+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -194600,9 +194600,39 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       "notion-hl-gray", "notion-bg-gray"
     ];
 
+    const NOTION_NAMED_HTML_ENTITIES = {
+      amp: "&",
+      lt: "<",
+      gt: ">",
+      quot: '"',
+      apos: "'",
+      nbsp: "\u00A0"
+    };
+
+    function decodeNotionHtmlEntitiesOnce(str) {
+      if (!str) return "";
+      return String(str).replace(/&(?:#x([0-9a-fA-F]+)|#([0-9]+)|([a-zA-Z]+));/g, (full, hex, dec, named) => {
+        if (hex) {
+          const cp = parseInt(hex, 16);
+          return (cp > 0 && cp <= 0x10FFFF) ? String.fromCodePoint(cp) : full;
+        }
+        if (dec) {
+          const cp = parseInt(dec, 10);
+          return (cp > 0 && cp <= 0x10FFFF) ? String.fromCodePoint(cp) : full;
+        }
+        if (named) {
+          const key = named.toLowerCase();
+          if (Object.prototype.hasOwnProperty.call(NOTION_NAMED_HTML_ENTITIES, key)) {
+            return NOTION_NAMED_HTML_ENTITIES[key];
+          }
+        }
+        return full;
+      });
+    }
+
     function sanitizeNotionRichSnippet(raw) {
       if (!raw) return "";
-      let s = String(raw);
+      let s = String(raw).replace(/@@N_/g, "@@N\u200B_");
       const tokens = [];
       NOTION_ALLOWED_OPEN_SPANS.forEach((cls, idx) => {
         tokens.push([`<span class="${cls}">`, `@@N_SP_${idx}_O@@`]);
@@ -194620,6 +194650,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         ["<br>", "@@N_BR@@"]
       );
       for (const [tag, tok] of tokens) s = s.split(tag).join(tok);
+      s = decodeNotionHtmlEntitiesOnce(s);
       s = formatRichText(s);
       for (const [tag, tok] of tokens) s = s.split(tok).join(tag);
       return s;
@@ -194665,16 +194696,18 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         if (Array.isArray(g.tree_lines) && g.tree_lines.length > 0) {
           treeHtml = g.tree_lines.map(tl => {
             const role = tl.role || "main";
+            const lineHtml = tl.rich_html ? sanitizeNotionRichSnippet(tl.rich_html) : formatRichText(tl.plain || "");
             if (role === "note") {
-              return `<div class="notion-tree-line is-note">📌 ${sanitizeNotionRichSnippet(tl.rich_html || "")}</div>`;
+              return `<div class="notion-tree-line is-note">📌 ${lineHtml}</div>`;
             }
             if (role === "child") {
-              return `<div class="notion-tree-line is-child"><span style="opacity:0.55;margin-right:5px;">↳</span>${sanitizeNotionRichSnippet(tl.rich_html || "")}</div>`;
+              return `<div class="notion-tree-line is-child"><span style="opacity:0.55;margin-right:5px;">↳</span>${lineHtml}</div>`;
             }
-            return `<div class="notion-tree-line"><span style="opacity:0.48;margin-right:6px;">•</span>${sanitizeNotionRichSnippet(tl.rich_html || "")}</div>`;
+            return `<div class="notion-tree-line"><span style="opacity:0.48;margin-right:6px;">•</span>${lineHtml}</div>`;
           }).join("");
         } else {
-          treeHtml = `<div class="notion-tree-line">${sanitizeNotionRichSnippet(g.rich_html || g.plain || "")}</div>`;
+          const fallbackHtml = g.rich_html ? sanitizeNotionRichSnippet(g.rich_html) : formatRichText(g.plain || "");
+          treeHtml = `<div class="notion-tree-line">${fallbackHtml}</div>`;
         }
 
         const linksHtml = Array.isArray(g.links) && g.links.length > 0
