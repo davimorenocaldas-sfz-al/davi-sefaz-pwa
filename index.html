@@ -6271,7 +6271,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T17:40:52.335632+00:00",
+  "gerado_em": "2026-12-17T18:14:26.753106+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2505,
   "baterias": [
@@ -300349,6 +300349,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     let pendingTop160RolloverWave = null; // Guarda onda recém-gerada na confirmação do 160º item p/ carregar ao avançar (preservando comentário aberto)
     let tempStatusFilterOverride = "";
     let pinnedDeepLinkQid = "";
+    const ACTIVE_FILTERS_STORAGE_KEY = "DAVI_SEFAZ_ACTIVE_FILTERS_V1";
+    const IDB_ACTIVE_FILTERS_KEY = "active_filters_v1";
+    let filterPersistenceReady = false;
 
     // Estado TEC-NAV-INTERLEAVING & FSRS-TURBO v2.2
     let sessionRecentTopics = [];        // Últimos 3 tópicos visitados (evita repetição em sequência)
@@ -300990,6 +300993,140 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const st = tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
       const diag = (document.getElementById("fltDiagCausa") || {}).value || "ALL";
       return [bat, vizQ, disc, topEd, subEd, niv, prob, mod, fonte, marc, st, diag].join("|");
+    }
+
+    function setSelectValueIfValid(selectId, targetVal, fallbackVal) {
+      const el = document.getElementById(selectId);
+      if (!el) return fallbackVal;
+      const wanted = String(targetVal || fallbackVal);
+      if ([...el.options].some(o => o.value === wanted)) {
+        el.value = wanted;
+        return wanted;
+      }
+      if ([...el.options].some(o => o.value === fallbackVal)) {
+        el.value = fallbackVal;
+      }
+      return el.value || fallbackVal;
+    }
+
+    function buildCurrentFilterStateSnapshot() {
+      const getVal = (id, fallback) => {
+        const el = document.getElementById(id);
+        return (el && el.value) ? String(el.value) : fallback;
+      };
+      const curQ = (Array.isArray(filteredQuestions) && filteredQuestions[currentIndex])
+        ? filteredQuestions[currentIndex]
+        : null;
+      const activeWave = extractBestTop160WaveFromProgObj(progress);
+      return {
+        schema: 1,
+        updated_at: new Date().toISOString(),
+        bateria: getVal("fltBateria", "ALL"),
+        vizQuality: getVal("fltVizQuality", "ALL"),
+        disciplina: getVal("fltDisciplina", "ALL"),
+        topico: getVal("fltTopicoEdital", "ALL"),
+        subtopico: getVal("fltSubtopicoEdital", "ALL"),
+        nivel: getVal("fltNivel", "ALL"),
+        prob: getVal("fltProb", "ALL"),
+        probManual: Boolean(userManuallyChangedProbFilter),
+        modelo: getVal("fltModelo", "ALL"),
+        fonteOrigem: getVal("fltFonteOrigem", "ALL"),
+        marcadorLulu: getVal("fltMarcadorLulu", "ALL"),
+        status: lockedStatusFilter || getVal("fltStatus", "UNSOLVED"),
+        tempStatusOverride: tempStatusFilterOverride || "",
+        diagCausa: getVal("fltDiagCausa", "ALL"),
+        prevQuickFsrs: (prevStateBeforeQuickFsrs && typeof prevStateBeforeQuickFsrs === "object")
+          ? { ...prevStateBeforeQuickFsrs }
+          : null,
+        currentQid: (curQ && curQ.id_unico) ? String(curQ.id_unico) : "",
+        currentIndex: (Number.isFinite(currentIndex) && currentIndex >= 0) ? currentIndex : 0,
+        top160WaveNum: activeWave ? (Number(activeWave.wave_num) || 1) : 1,
+        filterSig: getCurrentFilterSessionSig()
+      };
+    }
+
+    function savePersistedFilterState() {
+      if (!filterPersistenceReady) return;
+      const snap = buildCurrentFilterStateSnapshot();
+      try {
+        localStorage.setItem(ACTIVE_FILTERS_STORAGE_KEY, JSON.stringify(snap));
+      } catch (e) {}
+      try {
+        idbSet(IDB_ACTIVE_FILTERS_KEY, snap);
+      } catch (e) {}
+    }
+
+    async function loadPersistedFilterStateAsync() {
+      let best = null;
+      try {
+        const rawLs = localStorage.getItem(ACTIVE_FILTERS_STORAGE_KEY);
+        if (rawLs) {
+          const parsed = JSON.parse(rawLs);
+          if (parsed && typeof parsed === "object") best = parsed;
+        }
+      } catch (e) {}
+      try {
+        const idbSnap = await idbGet(IDB_ACTIVE_FILTERS_KEY);
+        if (idbSnap && typeof idbSnap === "object") {
+          const lsTs = best ? String(best.updated_at || "") : "";
+          const idbTs = String(idbSnap.updated_at || "");
+          if (!best || idbTs > lsTs) {
+            best = idbSnap;
+          }
+        }
+      } catch (e) {}
+      return best;
+    }
+
+    function restorePersistedFilterState(saved) {
+      if (!saved || typeof saved !== "object") return false;
+
+      const restoredStatus = setSelectValueIfValid("fltStatus", saved.status, "UNSOLVED");
+      lockedStatusFilter = restoredStatus;
+
+      const selStatus = document.getElementById("fltStatus");
+      const rawTemp = String(saved.tempStatusOverride || "");
+      if (rawTemp && selStatus && [...selStatus.options].some(o => o.value === rawTemp)) {
+        tempStatusFilterOverride = rawTemp;
+      } else {
+        tempStatusFilterOverride = "";
+      }
+
+      if (saved.prevQuickFsrs && typeof saved.prevQuickFsrs === "object") {
+        prevStateBeforeQuickFsrs = { ...saved.prevQuickFsrs };
+      } else {
+        prevStateBeforeQuickFsrs = null;
+      }
+
+      setSelectValueIfValid("fltBateria", saved.bateria, "ALL");
+      setSelectValueIfValid("fltVizQuality", saved.vizQuality, "ALL");
+      setSelectValueIfValid("fltNivel", saved.nivel, "ALL");
+      setSelectValueIfValid("fltModelo", saved.modelo, "ALL");
+      setSelectValueIfValid("fltFonteOrigem", saved.fonteOrigem, "ALL");
+      setSelectValueIfValid("fltMarcadorLulu", saved.marcadorLulu, "ALL");
+      setSelectValueIfValid("fltDiagCausa", saved.diagCausa, "ALL");
+
+      const rawDisc = String(saved.disciplina || "ALL").trim();
+      const canonDisc = (!rawDisc || rawDisc === "ALL") ? "ALL" : normalizeCanonicalDisciplina(rawDisc);
+      const effDisc = setSelectValueIfValid("fltDisciplina", canonDisc, "ALL");
+
+      populateTopicosDropdown(effDisc, String(saved.topico || "ALL"), false);
+      const effTop = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
+      populateSubtopicosDropdown(effDisc, effTop, String(saved.subtopico || "ALL"), false);
+
+      const effSt = tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
+      if (typeof saved.probManual === "boolean") {
+        userManuallyChangedProbFilter = saved.probManual;
+      } else {
+        const defP = getDefaultProbFilterValue(effSt);
+        userManuallyChangedProbFilter = Boolean(saved.prob && saved.prob !== defP);
+      }
+      if (userManuallyChangedProbFilter) {
+        setSelectValueIfValid("fltProb", saved.prob, "ALL");
+      } else {
+        syncDefaultProbFilterIfAuto(effSt);
+      }
+      return true;
     }
 
     function recordSessionNavigationVisit(q) {
@@ -303077,7 +303214,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       saveLocalFallback();
 
       // 5. RENDERIZAR IMEDIATAMENTE (<50ms) SEM ESPERAR REDE (Crucial p/ sinal fraco no interior!)
+      const savedFilterState = await loadPersistedFilterStateAsync();
       populateFilterDropdowns();
+      let hasDeepLinkFilterParams = false;
+      let targetQid = "";
       try {
         const initParams = new URLSearchParams(window.location.search);
         const pDiscRaw = (initParams.get("disc") || "").trim();
@@ -303086,30 +303226,40 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         const pSub = (initParams.get("subtopico") || "").trim();
         const pProb = (initParams.get("prob") || "").trim();
         const pQid = (initParams.get("q") || "").trim();
-        if (pProb) {
-          const selProbInit = document.getElementById("fltProb");
-          if (selProbInit && [...selProbInit.options].some(o => o.value === pProb)) {
-            selProbInit.value = pProb;
+        targetQid = pQid;
+        hasDeepLinkFilterParams = Boolean(pDisc || pTop || pSub || pProb || pQid);
+
+        if (hasDeepLinkFilterParams) {
+          if (pProb) {
+            const selProbInit = document.getElementById("fltProb");
+            if (selProbInit && [...selProbInit.options].some(o => o.value === pProb)) {
+              selProbInit.value = pProb;
+              userManuallyChangedProbFilter = true;
+            }
+          } else if (pDisc || pTop || pSub || pQid) {
             userManuallyChangedProbFilter = true;
           }
-        } else if (pDisc || pTop || pSub || pQid) {
-          userManuallyChangedProbFilter = true;
-        }
-        if (pDisc || pTop || pSub) {
-          const selDiscInit = document.getElementById("fltDisciplina");
-          if (pDisc && selDiscInit && [...selDiscInit.options].some(o => o.value === pDisc)) {
-            selDiscInit.value = pDisc;
+          if (pDisc || pTop || pSub) {
+            const selDiscInit = document.getElementById("fltDisciplina");
+            if (pDisc && selDiscInit && [...selDiscInit.options].some(o => o.value === pDisc)) {
+              selDiscInit.value = pDisc;
+            }
+            const curDiscInit = selDiscInit ? selDiscInit.value : "ALL";
+            populateTopicosDropdown(curDiscInit, pTop || "ALL");
+            const curTopInit = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
+            populateSubtopicosDropdown(curDiscInit, curTopInit, pSub || "ALL");
           }
-          const curDiscInit = selDiscInit ? selDiscInit.value : "ALL";
-          populateTopicosDropdown(curDiscInit, pTop || "ALL");
-          const curTopInit = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
-          populateSubtopicosDropdown(curDiscInit, curTopInit, pSub || "ALL");
+        } else if (savedFilterState) {
+          restorePersistedFilterState(savedFilterState);
         }
-      } catch (e) {}
+      } catch (e) {
+        if (savedFilterState) {
+          try { restorePersistedFilterState(savedFilterState); } catch (_err) {}
+        }
+      }
       syncDefaultProbFilterIfAuto();
-      applyFilters();
+      applyFilters(Boolean(tempStatusFilterOverride));
       try {
-        const targetQid = (new URLSearchParams(window.location.search).get("q") || "").trim();
         if (targetQid && Array.isArray(filteredQuestions)) {
           let qIdx = filteredQuestions.findIndex(item => item && item.id_unico === targetQid);
           if (qIdx < 0 && db && Array.isArray(db.questoes)) {
@@ -303124,8 +303274,34 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             switchTab("resolver");
             goToQuestion(qIdx);
           }
+        } else if (!hasDeepLinkFilterParams && savedFilterState && Array.isArray(filteredQuestions) && filteredQuestions.length > 0) {
+          const wantedQid = String(savedFilterState.currentQid || "");
+          let restoredIdx = wantedQid ? filteredQuestions.findIndex(item => item && item.id_unico === wantedQid) : -1;
+          if (restoredIdx < 0 && savedFilterState.filterSig && savedFilterState.filterSig === getCurrentFilterSessionSig()) {
+            const curWave = extractBestTop160WaveFromProgObj(progress);
+            const curWaveNum = curWave ? (Number(curWave.wave_num) || 1) : 1;
+            const savedWaveNum = Number(savedFilterState.top160WaveNum) || 1;
+            const prevSavedIdx = Number(savedFilterState.currentIndex) || 0;
+            if (savedWaveNum === curWaveNum && prevSavedIdx > 0) {
+              restoredIdx = Math.min(prevSavedIdx, filteredQuestions.length - 1);
+            }
+          }
+          if (restoredIdx > 0) {
+            goToQuestion(restoredIdx);
+          }
+        }
+        if (hasDeepLinkFilterParams) {
+          const cleanParams = new URLSearchParams(window.location.search);
+          for (const k of ["disc", "topico", "subtopico", "prob", "q"]) {
+            cleanParams.delete(k);
+          }
+          const cleanSearch = cleanParams.toString();
+          const cleanUrl = window.location.pathname + (cleanSearch ? "?" + cleanSearch : "") + window.location.hash;
+          try { window.history.replaceState({}, "", cleanUrl); } catch (_e) {}
         }
       } catch (e) {}
+      filterPersistenceReady = true;
+      savePersistedFilterState();
       updateOfflineQueueUI();
       if (!shouldProbeLocalServer()) {
         updateSyncBarUI(null, false);
@@ -303161,7 +303337,30 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           }
         } else {
           pauseQuestionStopwatch();
+          savePersistedFilterState();
         }
+      });
+      window.addEventListener("pagehide", () => {
+        savePersistedFilterState();
+      });
+      window.addEventListener("pageshow", (ev) => {
+        if (!ev || !ev.persisted || !filterPersistenceReady) return;
+        try {
+          const rawSaved = localStorage.getItem(ACTIVE_FILTERS_STORAGE_KEY);
+          if (!rawSaved) return;
+          const saved = JSON.parse(rawSaved);
+          if (!saved || typeof saved !== "object") return;
+          if (saved.filterSig && saved.filterSig !== getCurrentFilterSessionSig()) {
+            const keepQid = String(saved.currentQid || "");
+            restorePersistedFilterState(saved);
+            syncDefaultProbFilterIfAuto();
+            applyFilters(Boolean(tempStatusFilterOverride));
+            if (keepQid && filteredQuestions.length > 0) {
+              const qIdx = filteredQuestions.findIndex(item => item && item.id_unico === keepQid);
+              if (qIdx > 0) goToQuestion(qIdx);
+            }
+          }
+        } catch (_e) {}
       });
       // Retry suave a cada 20s APENAS se houver itens na fila ou erro pendente e aparelho reportar sinal
       setInterval(() => {
@@ -303205,6 +303404,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const remoteAnswersMerged = typeof prevAnsweredCount === "number" && newAnsweredCount !== prevAnsweredCount && !draftChoice && !showCommentary;
       const top160AvailabilityChanged = (typeof prevTop160Rem === "number" && newTop160Rem !== prevTop160Rem && !draftChoice && !showCommentary) || (waveSyncedOrRolled && !draftChoice && !showCommentary);
       if (forceReapply || newCount !== prevCount || (newGenTs && newGenTs !== prevGenTs) || remoteAnswersMerged || top160AvailabilityChanged) {
+        const prevCurIdx = currentIndex;
         const curQid = filteredQuestions[currentIndex] ? filteredQuestions[currentIndex].id_unico : null;
         const savedPinned = pinnedDeepLinkQid;
         populateFilterDropdowns(true);
@@ -303221,7 +303421,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         }
         if (curQid) {
           const idx = filteredQuestions.findIndex(q => q.id_unico === curQid);
-          if (idx >= 0) goToQuestion(idx);
+          if (idx >= 0) {
+            goToQuestion(idx);
+          } else if (!waveSyncedOrRolled && prevCurIdx > 0 && filteredQuestions.length > 0) {
+            goToQuestion(Math.min(prevCurIdx, filteredQuestions.length - 1));
+          }
         }
       } else if (!draftChoice) {
         renderLiveScoreStrip();
@@ -304943,6 +305147,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function resetCumulativeFilters() {
       userManuallyChangedProbFilter = true;
+      prevStateBeforeQuickFsrs = null;
       const ids = ["fltBateria", "fltVizQuality", "fltDisciplina", "fltTopicoEdital", "fltSubtopicoEdital", "fltNivel", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
       for (const id of ids) {
         const el = document.getElementById(id);
@@ -306184,6 +306389,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       currentIndex = 0;
       loadQuestionStateForCurrent();
       renderAllResolver();
+      savePersistedFilterState();
     }
 
     function loadQuestionStateForCurrent() {
@@ -306390,6 +306596,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       currentIndex = idx;
       loadQuestionStateForCurrent();
       renderAllResolver();
+      savePersistedFilterState();
       setTimeout(() => {
         const curDot = document.querySelector(".q-dot.current");
         if (curDot && curDot.scrollIntoView) {
@@ -310720,6 +310927,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         currentIndex = Math.min(safeTarget, filteredQuestions.length - 1);
         loadQuestionStateForCurrent();
         renderAllResolver();
+        savePersistedFilterState();
       }
     }
 
