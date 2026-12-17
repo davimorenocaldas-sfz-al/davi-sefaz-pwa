@@ -4910,6 +4910,777 @@
         display: none;
       }
     }
+
+    /* =========================================================================
+       PAINEL EDITAL (DISCIPLINA → TÓPICO → SUBTÓPICO) & PROVA REAL 160Q
+       ========================================================================= */
+    .nav-tabs {
+      flex-wrap: wrap;
+    }
+
+    .sync-pill.painel-quick-pill {
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 700;
+      color: var(--primary);
+      border-color: var(--logo-border);
+      background: var(--primary-soft);
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .sync-pill.painel-quick-pill:hover,
+    .sync-pill.painel-quick-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-fg);
+    }
+
+    .pn-shell {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .pn-header-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pn-title-wrap h2 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    .pn-title-wrap p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .pn-header-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pn-seg-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .pn-seg-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.81rem;
+      font-weight: 650;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .pn-seg-btn:hover {
+      color: var(--text-main);
+      background: var(--bg-elevated);
+    }
+
+    .pn-seg-btn.active {
+      background: var(--primary);
+      color: var(--primary-fg);
+    }
+
+    .pn-kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .pn-kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      min-width: 0;
+    }
+
+    .pn-kpi-lbl {
+      font-size: 0.73rem;
+      font-weight: 650;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .pn-kpi-val {
+      font-size: 1.34rem;
+      font-weight: 750;
+      color: var(--text-main);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      margin-top: 3px;
+      line-height: 1.2;
+    }
+
+    .pn-kpi-sub {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .pn-toolbar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .pn-toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .pn-search-input {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.81rem;
+      padding: 6px 10px;
+      min-width: 210px;
+      flex: 1 1 210px;
+    }
+
+    .pn-search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .pn-chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 650;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .pn-chip:hover {
+      border-color: var(--border-strong);
+      color: var(--text-main);
+    }
+
+    .pn-chip.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pn-select {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 9px;
+      max-width: 100%;
+    }
+
+    /* Árvore Limpa Disciplina → Tópico → Subtópico */
+    .pn-disc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pn-disc-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .pn-disc-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.7fr) minmax(90px, 0.7fr) auto;
+      align-items: center;
+      gap: 12px;
+      padding: 11px 14px;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.14s ease;
+    }
+
+    .pn-disc-head:hover {
+      background: var(--bg-subtle);
+    }
+
+    .pn-disc-title-col {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .pn-chev {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      width: 14px;
+      flex-shrink: 0;
+      text-align: center;
+      transition: transform 0.15s ease;
+    }
+
+    .pn-chev.open {
+      transform: rotate(90deg);
+      color: var(--primary);
+    }
+
+    .pn-bloco-pill {
+      font-size: 0.69rem;
+      font-weight: 750;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pn-bloco-pill.is-p2 {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--logo-border);
+    }
+
+    .pn-bloco-pill.is-p1 {
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .pn-disc-name-wrap {
+      min-width: 0;
+    }
+
+    .pn-disc-name {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-main);
+      overflow-wrap: anywhere;
+    }
+
+    .pn-disc-meta {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 1px;
+    }
+
+    .pn-bar-col {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .pn-dual-track {
+      position: relative;
+      height: 7px;
+      background: var(--bg-elevated);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .pn-bar-gross {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: var(--text-muted);
+      opacity: 0.28;
+      border-radius: 999px;
+    }
+
+    .pn-bar-net {
+      position: absolute;
+      inset: 0 auto 0 0;
+      border-radius: 999px;
+    }
+
+    .pn-bar-legend {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pn-metrics-col {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-variant-numeric: tabular-nums;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .pn-ceb-group {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .pn-score-pair {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pn-metric-box {
+      text-align: right;
+      min-width: 68px;
+    }
+
+    .pn-metric-lbl {
+      font-size: 0.65rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .pn-metric-num {
+      font-size: 0.85rem;
+      font-weight: 750;
+      line-height: 1.2;
+    }
+
+    .pn-disc-body {
+      border-top: 1px solid var(--border);
+      background: var(--bg-subtle);
+    }
+
+    .pn-topic-block {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pn-topic-block:last-child {
+      border-bottom: none;
+    }
+
+    .pn-topic-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.8fr) minmax(76px, 0.55fr) auto;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px 9px 22px;
+      cursor: pointer;
+      transition: background 0.12s ease;
+    }
+
+    .pn-topic-row:hover {
+      background: var(--bg-elevated);
+    }
+
+    .pn-node-title {
+      font-size: 0.82rem;
+      font-weight: 650;
+      color: var(--text-main);
+      line-height: 1.35;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .pn-node-code {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--primary);
+      font-weight: 700;
+      margin-right: 5px;
+    }
+
+    .pn-sub-list {
+      border-top: 1px dashed var(--border);
+      background: var(--bg-card);
+    }
+
+    .pn-sub-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.8fr) minmax(70px, 0.55fr) auto;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px 8px 40px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.79rem;
+    }
+
+    .pn-sub-row:last-child {
+      border-bottom: none;
+    }
+
+    .pn-sub-row .pn-node-title {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .pn-mini-btn {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.71rem;
+      font-weight: 650;
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+    }
+
+    .pn-mini-btn:hover {
+      border-color: var(--primary);
+      color: var(--text-main);
+    }
+
+    .pn-mini-btn.is-err {
+      color: var(--danger);
+      background: var(--danger-bg);
+      border-color: transparent;
+    }
+
+    .pn-mini-btn.is-err:hover {
+      border-color: var(--danger);
+    }
+
+    /* Aba 2: Simulador Prova Real — 160 Questões Resolvidas */
+    .pn-ruler-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+
+    .pn-ruler-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .pn-verdict-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pn-ruler-track-wrap {
+      position: relative;
+      padding: 6px 0 26px;
+    }
+
+    .pn-ruler-track {
+      position: relative;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      overflow: hidden;
+    }
+
+    .pn-ruler-fill-gross {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: var(--text-muted);
+      opacity: 0.26;
+    }
+
+    .pn-ruler-fill-net {
+      position: absolute;
+      inset: 0 auto 0 0;
+      background: var(--primary);
+    }
+
+    .pn-ruler-tick {
+      position: absolute;
+      top: 20px;
+      transform: translateX(-50%);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      text-align: center;
+      line-height: 1.1;
+    }
+
+    .pn-ruler-tick::before {
+      content: "";
+      display: block;
+      width: 2px;
+      height: 14px;
+      background: var(--border-strong);
+      margin: -16px auto 4px;
+    }
+
+    .pn-ruler-mobile-legend {
+      display: none;
+    }
+
+    @media (max-width: 640px) {
+      .pn-ruler-track-wrap {
+        padding: 6px 0 10px;
+      }
+      .pn-ruler-tick span {
+        display: none;
+      }
+      .pn-ruler-mobile-legend {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 6px 10px;
+        font-size: 0.7rem;
+        color: var(--text-muted);
+        font-variant-numeric: tabular-nums;
+        margin-bottom: 4px;
+      }
+    }
+
+    .pn-insights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .pn-insight-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.77rem;
+      color: var(--text-secondary);
+      line-height: 1.42;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pn-insight-box strong {
+      color: var(--text-main);
+    }
+
+    .pn-160-grid-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+
+    .pn-slot-grid {
+      display: grid;
+      grid-template-columns: repeat(20, minmax(0, 1fr));
+      gap: 4px;
+      margin-top: 8px;
+    }
+
+    .pn-slot-cell {
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border-radius: 4px;
+      font-size: 0.67rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      padding: 4px 0;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.1s ease, border-color 0.12s ease;
+    }
+
+    .pn-slot-cell:hover {
+      border-color: var(--text-main);
+      transform: translateY(-1px);
+    }
+
+    .pn-slot-cell.is-hit {
+      background: var(--success-bg);
+      color: var(--success);
+      border-color: transparent;
+    }
+
+    .pn-slot-cell.is-miss {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+
+    .pn-slot-cell.is-blank {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border-color: transparent;
+    }
+
+    .pn-q160-list {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+      overflow: hidden;
+    }
+
+    .pn-q160-row {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pn-q160-row:last-child {
+      border-bottom: none;
+    }
+
+    .pn-q160-main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pn-q160-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+      flex: 1 1 260px;
+    }
+
+    .pn-slot-num {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 750;
+      color: var(--text-main);
+      background: var(--bg-elevated);
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .pn-q160-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pn-q160-preview {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 9px 11px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    @media (max-width: 900px) {
+      .pn-kpi-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .pn-insights-grid {
+        grid-template-columns: 1fr;
+      }
+      .pn-disc-head,
+      .pn-topic-row,
+      .pn-sub-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .pn-metrics-col {
+        justify-content: space-between;
+      }
+      .pn-slot-grid {
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .pn-header-card {
+        padding: 11px 12px;
+      }
+      .pn-seg-tabs {
+        width: 100%;
+      }
+      .pn-seg-btn {
+        flex: 1 1 auto;
+        text-align: center;
+        font-size: 0.74rem;
+        padding: 6px 8px;
+      }
+      .pn-kpi-card {
+        padding: 10px;
+      }
+      .pn-kpi-val {
+        font-size: 1.12rem;
+      }
+      .pn-topic-row {
+        padding-left: 14px;
+      }
+      .pn-sub-row {
+        padding-left: 22px;
+      }
+      .pn-slot-grid {
+        grid-template-columns: repeat(8, minmax(0, 1fr));
+      }
+    }
   </style>
   <!-- Carrega banco local fallback caso aberto sem servidor HTTP (workspace ou direto da pasta Google Drive/Dropbox) -->
   <script src="dados_sync/questoes_db.js"></script>
@@ -4924,7 +5695,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T14:42:02.977775+00:00",
+  "gerado_em": "2026-12-17T14:59:58.447660+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -297622,7 +298393,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <span class="sync-pill" id="pillDropbox">⏳ Dropbox: verificando...</span>
         <span class="sync-pill" id="pillMobileCloud" onclick="configureCloudGasUrl()" style="cursor:pointer; white-space:nowrap;" title="Configurar URL do Google Apps Script para sincronia 4G/5G no Poco X6 Pro">📱 Poco X6 4G: Configurar</span>
         <span class="sync-pill ok" id="pillOfflineInterior" onclick="openOfflineModal()" style="cursor:pointer; white-space:nowrap;" title="Abrir Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 PWA Offline</span>
-        <button type="button" class="sync-pill nav-toggle-pill" id="btnToggleNavBar" onclick="toggleHeaderNavBar()" aria-expanded="false" title="Mostrar ou ocultar abas (Questões, Estatísticas, Flashcards) e ferramentas">☰ Menu ▾</button>
+        <button type="button" class="sync-pill nav-toggle-pill" id="btnToggleNavBar" onclick="toggleHeaderNavBar()" aria-expanded="false" title="Mostrar ou ocultar abas (Questões, Painel &amp; 160, Estatísticas, Flashcards) e ferramentas">☰ Menu ▾</button>
+        <button type="button" class="sync-pill painel-quick-pill" id="pillPainelProva" onclick="togglePainelQuickPill()" title="Abrir Painel por Disciplina/Tópico/Subtópico (Bruta &amp; Líquida) e Estimativa Prova Real (160 Resolvidas)">📈 Painel &amp; 160</button>
         <span class="sync-pill metric" id="pillTotalProgress" onclick="filterUnsolvedFromPill()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para filtrar questões Não Resolvidas">📊 Resolvidas: 0/0 (0,0%)</span>
         <span class="sync-pill metric-today" id="pillTodayProgress" onclick="openDailyGoalPrompt()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para ver o resumo do dia ou ajustar sua Meta Diária">🔥 Hoje: 0</span>
         <a class="sync-pill ok" id="pillRadar10d" href="./painel_reta_final_10d.html" target="_blank" rel="noopener noreferrer" style="cursor:pointer; text-decoration:none; white-space:nowrap;" title="Abrir Painel / Radar Tático da Reta Final 10 Dias (QC 2026 | TEC 2026 | PWA)">🎯 Radar 10D ↗</a>
@@ -297633,6 +298405,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     <div class="nav-bar nav-collapsed" id="headerNavBar">
       <div class="nav-tabs">
         <button class="tab-btn active" onclick="switchTab('resolver')" id="tabBtnResolver">📝 Questões</button>
+        <button class="tab-btn" onclick="switchTab('painel')" id="tabBtnPainel">📈 Painel &amp; 160</button>
         <button class="tab-btn" onclick="switchTab('estatisticas')" id="tabBtnStats">📊 Estatísticas</button>
         <button class="tab-btn" onclick="switchTab('flashcards')" id="tabBtnFlashcards">💊 Flashcards</button>
       </div>
@@ -297830,6 +298603,76 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       <div class="mobile-thumb-bar" id="mobileThumbBar"></div>
     </section>
 
+    <!-- ==================== PAINEL: EDITAL (TÓPICO/SUBTÓPICO) & PROVA REAL 160 ==================== -->
+    <section id="viewPainel" class="hidden">
+      <div class="pn-shell">
+        <div class="pn-header-card">
+          <div class="pn-title-wrap">
+            <h2>📈 Painel de Desempenho &amp; Estimativa de Prova Real</h2>
+            <p>Notas brutas e líquidas (NL = C − E) por disciplina, tópico e subtópico • Simulador SEFAZ/AL 2026 (P1 60 + P2 100 = 160 pts)</p>
+          </div>
+          <div class="pn-header-controls">
+            <div class="pn-seg-tabs" role="tablist" aria-label="Abas do Painel de Desempenho">
+              <button type="button" class="pn-seg-btn active" id="pnTabBtnEdital" role="tab" aria-selected="true" onclick="switchPainelSubTab('edital')">📚 Disciplinas, Tópicos &amp; Subtópicos</button>
+              <button type="button" class="pn-seg-btn" id="pnTabBtnProva160" role="tab" aria-selected="false" onclick="switchPainelSubTab('prova160')">🎯 Prova Real (160 Resolvidas)</button>
+            </div>
+            <button type="button" class="btn-sm" onclick="switchTab('resolver')" title="Voltar para a resolução de questões">← Questões</button>
+          </div>
+        </div>
+
+        <!-- SUB-ABA 1: DESEMPENHO POR DISCIPLINA, TÓPICO E SUBTÓPICO -->
+        <div id="pnPaneEdital">
+          <div class="pn-kpi-strip" id="pnEditalKpiStrip" style="margin-bottom: 12px;"></div>
+
+          <div class="pn-toolbar" style="margin-bottom: 12px;">
+            <div class="pn-toolbar-group" style="flex: 1 1 240px;">
+              <input type="search" id="pnEditalSearch" class="pn-search-input" placeholder="🔍 Filtrar disciplina, tópico ou subtópico..." oninput="onPainelEditalFilterInput()" />
+            </div>
+            <div class="pn-toolbar-group">
+              <button type="button" class="pn-chip active" id="pnChipBlocoALL" onclick="setPainelBlocoFilter('ALL')">Todas (16)</button>
+              <button type="button" class="pn-chip" id="pnChipBlocoP2" onclick="setPainelBlocoFilter('P2')">P2 • 100 pts (8)</button>
+              <button type="button" class="pn-chip" id="pnChipBlocoP1" onclick="setPainelBlocoFilter('P1')">P1 • 60 pts (8)</button>
+            </div>
+            <div class="pn-toolbar-group">
+              <select id="pnEditalSort" class="pn-select" onchange="renderPainelEditalPane()" aria-label="Ordenação das disciplinas">
+                <option value="PESO">Ordem: Peso Edital (P2 → P1)</option>
+                <option value="NET_ASC">Ordem: Menor % Líquida (Foco)</option>
+                <option value="NET_DESC">Ordem: Maior % Líquida</option>
+                <option value="AZ">Ordem: A–Z</option>
+              </select>
+              <button type="button" class="pn-chip" id="pnBtnOnlySolved" onclick="togglePainelOnlySolved()">Todo o Edital</button>
+              <button type="button" class="pn-chip" id="pnBtnExpandAll" onclick="togglePainelExpandAll()">▾ Expandir tudo</button>
+            </div>
+          </div>
+
+          <div class="pn-disc-list" id="pnEditalTreeContainer"></div>
+        </div>
+
+        <!-- SUB-ABA 2: GRUPO DE 160 QUESTÕES RESOLVIDAS (ESTIMATIVA DE PROVA REAL) -->
+        <div id="pnPaneProva160" class="hidden">
+          <div class="pn-toolbar" style="margin-bottom: 12px;">
+            <div class="pn-toolbar-group" style="flex: 1 1 280px;">
+              <label for="pnProvaCohortSelect" style="font-size:0.77rem; font-weight:700; color:var(--text-secondary); white-space:nowrap;">Grupo de 160:</label>
+              <select id="pnProvaCohortSelect" class="pn-select" style="flex: 1 1 240px;" onchange="onPainelCohortModeChange()"></select>
+            </div>
+            <div id="pnProvaCohortMeta" style="font-size:0.76rem; color:var(--text-muted); font-variant-numeric:tabular-nums;"></div>
+          </div>
+
+          <div class="pn-kpi-strip" id="pnProvaKpiStrip" style="margin-bottom: 12px;"></div>
+
+          <div id="pnProvaRulerContainer" style="margin-bottom: 12px;"></div>
+
+          <div id="pnProvaDiscContainer" style="margin-bottom: 12px;"></div>
+
+          <div id="pnProvaMapContainer" style="margin-bottom: 12px;"></div>
+
+          <div id="pnProvaItemsToolbar" class="pn-toolbar" style="margin-bottom: 10px;"></div>
+
+          <div class="pn-q160-list" id="pnProvaItemsList"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== ABA 2: ESTATÍSTICAS ==================== -->
     <section id="viewEstatisticas" class="hidden">
       <div class="stats-grid" id="statsTopCards"></div>
@@ -297843,7 +298686,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       <!-- Painel Fontes de Origem & Marcadores Mapas da Lulu -->
       <div id="statsFontePanel"></div>
 
-      <h3 style="margin-bottom: 12px;">📌 Desempenho por Disciplina &amp; Regra Anti-Ruído Amostral ($n$)</h3>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+        <h3 style="margin-bottom:0;">📌 Desempenho por Disciplina &amp; Regra Anti-Ruído Amostral ($n$)</h3>
+        <button type="button" class="btn-sm" onclick="openPainelView('edital')" style="border-color:var(--primary); color:var(--primary);">📈 Ver por Tópico/Subtópico &amp; Prova 160 →</button>
+      </div>
       <table class="data-table">
         <thead>
           <tr>
@@ -299545,12 +300391,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       if (!sel) return null;
 
+      const curPersistedBefore = extractBestTop160WaveFromProgObj(progress);
       const prevRemaining = countRemainingTop160Questions();
-      const prevTop160Set = new Set(
-        (db && Array.isArray(db.questoes))
-          ? db.questoes.filter(q => normalizeQuestionProbKey(q) === "PROVA_20_12").map(q => q.id_unico)
-          : []
-      );
+      const prevOrderedTop160 = (curPersistedBefore && curPersistedBefore.slots.length === 160)
+        ? [...curPersistedBefore.slots]
+        : ((db && Array.isArray(db.questoes))
+            ? db.questoes
+                .filter(q => normalizeQuestionProbKey(q) === "PROVA_20_12")
+                .sort((a, b) => (Number(a.prova_20_12_slot) || 999) - (Number(b.prova_20_12_slot) || 999))
+                .map(q => q.id_unico)
+            : []);
+      const prevTop160Set = new Set(prevOrderedTop160);
       let addedCount = 0;
       for (const qid of sel.slotQids) {
         if (!prevTop160Set.has(qid)) addedCount++;
@@ -299559,7 +300410,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const applied = applyTop160WaveSlotsToDb(sel.slotQids);
       if (!applied) return null;
 
-      const curPersisted = extractBestTop160WaveFromProgObj(progress);
+      const curPersisted = curPersistedBefore;
       const sameAsPersisted = Boolean(
         curPersisted &&
         curPersisted.slots.length === 160 &&
@@ -299568,10 +300419,25 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
       let waveNum = curPersisted ? (Number(curPersisted.wave_num) || 1) : 1;
       if (!sameAsPersisted && (addedCount > 0 || !curPersisted)) {
+        const nowIso = new Date().toISOString();
+        const prevWaveNum = waveNum;
+        if (prevRemaining === 0 && prevOrderedTop160.length === 160) {
+          if (!Array.isArray(progress.simulados_finalizados)) progress.simulados_finalizados = [];
+          const histId = `__top160_completed_wave_${prevWaveNum}__`;
+          if (!progress.simulados_finalizados.some(s => s && s.id === histId)) {
+            progress.simulados_finalizados.push({
+              id: histId,
+              wave_num: prevWaveNum,
+              finished_at: nowIso,
+              updated_at: nowIso,
+              reason: "completed_160",
+              slots: prevOrderedTop160
+            });
+          }
+        }
         if (prevRemaining === 0 || addedCount >= 160) {
           waveNum = curPersisted ? (waveNum + 1) : 2;
         }
-        const nowIso = new Date().toISOString();
         writePersistedTop160WaveOnProgress({
           wave_num: waveNum,
           updated_at: nowIso,
@@ -301657,6 +302523,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           pillToday.textContent = `🔥 Hoje: ${st.hojeUnicas} (${nlHojeStr} líq.)`;
         }
         pillToday.title = `Hoje (${st.todayKey}): ${st.hojeUnicas} questões únicas (${st.tentativasHoje} tentativas) — ${st.certasHoje}C • ${st.erradasHoje}E • ${st.brancoHoje}B | Acerto Bruto: ${pbHoje} | Saldo Líquido Hoje: ${nlHojeStr} pts | Clique p/ resumo ou ajustar Meta Diária`;
+      }
+
+      const pillPainel = document.getElementById("pillPainelProva");
+      if (pillPainel) {
+        pillPainel.title = `Abrir Painel por Disciplina/Tópico/Subtópico (Bruta & Líquida) e Simulador Prova Real 160q • Saldo Líquido Global: ${nlGlobStr} pts (${st.resolvidasAtivas} resolvidas)`;
+      }
+      const viewPainelEl = document.getElementById("viewPainel");
+      if (viewPainelEl && !viewPainelEl.classList.contains("hidden") && typeof renderPainelView === "function") {
+        renderPainelView();
       }
     }
 
@@ -308282,17 +309157,1293 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     // =========================================================================
+    // PAINEL DE DESEMPENHO (DISCIPLINA → TÓPICO → SUBTÓPICO) & PROVA REAL 160Q
+    // =========================================================================
+    let painelActiveSubTab = "edital"; // "edital" | "prova160"
+    let painelBlocoFilter = "ALL"; // "ALL" | "P2" | "P1"
+    let painelOnlySolved = false;
+    let painelExpandAll = false;
+    const painelOpenDiscs = new Set();
+    const painelCollapsedTopics = new Set();
+    let painelCohortMode = "exam_1to1_recent";
+    let painelProvaItemFilter = "ALL"; // "ALL" | "MISS" | "HYPER" | "DOUBT_MISS" | "BLANK" | "LUCKY" | "HIT"
+    let painelProvaDiscFilter = "ALL";
+    const painelExpandedPreviewSlots = new Set();
+
+    function foldAccentsPainel(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase();
+    }
+
+    function fmtPctPainel(val, digits = 1) {
+      if (val === null || val === undefined || !Number.isFinite(val)) return "—";
+      return val.toFixed(digits).replace(".", ",") + "%";
+    }
+
+    function fmtPtsPainel(val, signed = false, digits = 0) {
+      if (val === null || val === undefined || !Number.isFinite(val)) return "—";
+      const fixed = digits > 0 ? val.toFixed(digits).replace(".", ",") : String(Math.round(val));
+      if (signed && val > 0) return "+" + fixed;
+      return fixed;
+    }
+
+    function calcPainelNodeMetrics(c, e, b, total) {
+      const res = c + e + b;
+      const marked = c + e;
+      const grossPts = c;
+      const netPts = c - e;
+      const grossPct = res > 0 ? (c / res) * 100 : null;
+      const netPct = res > 0 ? ((c - e) / res) * 100 : null;
+      const markedPct = marked > 0 ? (c / marked) * 100 : null;
+      let netColor = "var(--text-muted)";
+      if (netPct !== null) {
+        if (netPct >= 70) netColor = "var(--success)";
+        else if (netPct >= 50) netColor = "var(--warning)";
+        else netColor = "var(--danger)";
+      }
+      const grossBarW = grossPct === null ? 0 : Math.max(0, Math.min(100, grossPct));
+      const netBarW = netPct === null ? 0 : Math.max(0, Math.min(100, netPct));
+      return {
+        total: total || 0,
+        c,
+        e,
+        b,
+        res,
+        marked,
+        grossPts,
+        netPts,
+        grossPct,
+        netPct,
+        markedPct,
+        netColor,
+        grossBarW,
+        netBarW
+      };
+    }
+
+    function formatPainelConfShort(nMarked) {
+      if (nMarked >= 50) return { label: "ALTA", color: "var(--success)" };
+      if (nMarked >= 15) return { label: "MÉDIA", color: "var(--primary)" };
+      if (nMarked >= 1) return { label: "RUÍDO", color: "var(--warning)" };
+      return { label: "CEGO", color: "var(--text-muted)" };
+    }
+
+    function openPainelView(subTab) {
+      if (subTab === "edital" || subTab === "prova160") {
+        painelActiveSubTab = subTab;
+      }
+      switchTab("painel");
+    }
+
+    function togglePainelQuickPill() {
+      const vp = document.getElementById("viewPainel");
+      if (vp && !vp.classList.contains("hidden")) {
+        switchTab("resolver");
+      } else {
+        switchTab("painel");
+      }
+    }
+
+    function switchPainelSubTab(subTab) {
+      painelActiveSubTab = subTab === "prova160" ? "prova160" : "edital";
+      const btnEd = document.getElementById("pnTabBtnEdital");
+      const btnPr = document.getElementById("pnTabBtnProva160");
+      const paneEd = document.getElementById("pnPaneEdital");
+      const panePr = document.getElementById("pnPaneProva160");
+      if (btnEd) {
+        btnEd.classList.toggle("active", painelActiveSubTab === "edital");
+        btnEd.setAttribute("aria-selected", painelActiveSubTab === "edital" ? "true" : "false");
+      }
+      if (btnPr) {
+        btnPr.classList.toggle("active", painelActiveSubTab === "prova160");
+        btnPr.setAttribute("aria-selected", painelActiveSubTab === "prova160" ? "true" : "false");
+      }
+      if (paneEd) paneEd.classList.toggle("hidden", painelActiveSubTab !== "edital");
+      if (panePr) panePr.classList.toggle("hidden", painelActiveSubTab !== "prova160");
+      renderPainelView();
+    }
+
+    function renderPainelView() {
+      if (!db || !Array.isArray(db.questoes)) return;
+      if (painelActiveSubTab === "prova160") {
+        renderPainelProva160Pane();
+      } else {
+        renderPainelEditalPane();
+      }
+    }
+
+    function setPainelBlocoFilter(bloco) {
+      painelBlocoFilter = (bloco === "P1" || bloco === "P2") ? bloco : "ALL";
+      for (const k of ["ALL", "P2", "P1"]) {
+        const el = document.getElementById("pnChipBloco" + k);
+        if (el) el.classList.toggle("active", painelBlocoFilter === k);
+      }
+      renderPainelEditalPane();
+    }
+
+    function togglePainelOnlySolved() {
+      painelOnlySolved = !painelOnlySolved;
+      const btn = document.getElementById("pnBtnOnlySolved");
+      if (btn) {
+        btn.classList.toggle("active", painelOnlySolved);
+        btn.textContent = painelOnlySolved ? "✓ Só c/ resolvidas" : "Todo o Edital";
+      }
+      renderPainelEditalPane();
+    }
+
+    function togglePainelExpandAll() {
+      painelExpandAll = !painelExpandAll;
+      painelOpenDiscs.clear();
+      painelCollapsedTopics.clear();
+      if (painelExpandAll) {
+        for (const d of EDITAL_SEFAZ_AL_2026_CATALOG) {
+          painelOpenDiscs.add(d.id);
+        }
+      }
+      const btn = document.getElementById("pnBtnExpandAll");
+      if (btn) {
+        btn.classList.toggle("active", painelExpandAll);
+        btn.textContent = painelExpandAll ? "▴ Recolher tudo" : "▾ Expandir tudo";
+      }
+      renderPainelEditalPane();
+    }
+
+    function togglePainelDiscAccordion(discId) {
+      if (painelOpenDiscs.has(discId)) {
+        painelOpenDiscs.delete(discId);
+      } else {
+        painelOpenDiscs.add(discId);
+      }
+      renderPainelEditalPane();
+    }
+
+    function togglePainelTopicAccordion(topKey, ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      if (painelCollapsedTopics.has(topKey)) {
+        painelCollapsedTopics.delete(topKey);
+      } else {
+        painelCollapsedTopics.add(topKey);
+      }
+      renderPainelEditalPane();
+    }
+
+    function onPainelEditalFilterInput() {
+      renderPainelEditalPane();
+    }
+
+    function jumpFromPainelToResolver(discId, topKey, subKey, mode, ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      userManuallyChangedProbFilter = true;
+      prevStateBeforeQuickFsrs = null;
+
+      const resetIds = ["fltBateria", "fltVizQuality", "fltNivel", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
+      for (const id of resetIds) {
+        const el = document.getElementById(id);
+        if (el) el.value = "ALL";
+      }
+
+      let targetDiscVal = "ALL";
+      const dObj = EDITAL_SEFAZ_AL_2026_INDEX.discById[discId];
+      if (discId === "ECON") {
+        if (topKey === "ECON:3" || (subKey && subKey.startsWith("ECON:3."))) {
+          targetDiscVal = "Macroeconomia";
+        } else if (topKey === "ECON:1" || topKey === "ECON:2" || (subKey && (subKey.startsWith("ECON:1.") || subKey.startsWith("ECON:2.")))) {
+          targetDiscVal = "Microeconomia";
+        } else {
+          targetDiscVal = "Microeconomia";
+        }
+      } else if (dObj) {
+        targetDiscVal = (dObj.pwa_aliases && dObj.pwa_aliases[0]) || dObj.nome;
+      }
+
+      const selDisc = document.getElementById("fltDisciplina");
+      if (selDisc) {
+        if (targetDiscVal !== "ALL" && [...selDisc.options].some(o => o.value === targetDiscVal)) {
+          selDisc.value = targetDiscVal;
+        } else {
+          selDisc.value = "ALL";
+        }
+      }
+
+      const effDisc = selDisc ? selDisc.value : "ALL";
+      populateTopicosDropdown(effDisc, topKey || "ALL");
+      const selTop = document.getElementById("fltTopicoEdital");
+      if (selTop) selTop.value = (topKey && [...selTop.options].some(o => o.value === topKey)) ? topKey : "ALL";
+
+      const effTop = selTop ? selTop.value : "ALL";
+      populateSubtopicosDropdown(effDisc, effTop, subKey || "ALL");
+      const selSub = document.getElementById("fltSubtopicoEdital");
+      if (selSub) selSub.value = (subKey && [...selSub.options].some(o => o.value === subKey)) ? subKey : "ALL";
+
+      let targetStatus = mode === "ERRORS" ? "ERRORS" : "UNSOLVED";
+      const selSt = document.getElementById("fltStatus");
+      lockedStatusFilter = targetStatus;
+      tempStatusFilterOverride = "";
+      if (selSt) selSt.value = targetStatus;
+
+      applyFilters();
+      if (filteredQuestions.length === 0 && targetStatus === "UNSOLVED") {
+        if (discId === "ECON" && !topKey && !subKey && selDisc && [...selDisc.options].some(o => o.value === "Macroeconomia")) {
+          selDisc.value = "Macroeconomia";
+          populateTopicosDropdown("Macroeconomia", "ALL");
+          populateSubtopicosDropdown("Macroeconomia", "ALL", "ALL");
+          applyFilters();
+        }
+        if (filteredQuestions.length === 0) {
+          lockedStatusFilter = "ALL";
+          if (selSt) selSt.value = "ALL";
+          applyFilters();
+        }
+      }
+      switchTab("resolver");
+    }
+
+    function buildEditalHierarchyAggregation() {
+      const discAgg = {};
+      const topAgg = {};
+      const subAgg = {};
+
+      for (const d of EDITAL_SEFAZ_AL_2026_CATALOG) {
+        discAgg[d.id] = { total: 0, c: 0, e: 0, b: 0 };
+        for (const t of (d.topics || [])) {
+          const tKey = `${d.id}:${t.code}`;
+          topAgg[tKey] = { total: 0, c: 0, e: 0, b: 0 };
+          for (const st of (t.subtopics || [])) {
+            const sKey = `${d.id}:${st.code}`;
+            subAgg[sKey] = { total: 0, c: 0, e: 0, b: 0 };
+          }
+        }
+      }
+
+      let globTotal = 0, globC = 0, globE = 0, globB = 0;
+      let p1C = 0, p1E = 0, p1B = 0;
+      let p2C = 0, p2E = 0, p2B = 0;
+
+      for (const q of db.questoes) {
+        if (!q) continue;
+        const r = progress.respostas[q.id_unico];
+        if (r && r.eliminada) continue;
+
+        const tax = resolveQuestionEditalTaxonomy(q);
+        const dBucket = discAgg[tax.discId];
+        const tBucket = topAgg[tax.topKey];
+        const sBucket = subAgg[tax.subKey];
+
+        globTotal++;
+        if (dBucket) dBucket.total++;
+        if (tBucket) tBucket.total++;
+        if (sBucket) sBucket.total++;
+
+        if (r && r.escolha) {
+          const isBlank = r.escolha === "BRANCO";
+          const isHit = !isBlank && r.escolha === q.gabarito;
+          const isMiss = !isBlank && r.escolha !== q.gabarito;
+          const dMeta = OFFICIAL_160_META_BY_DISC[tax.discId];
+          const isP2 = !dMeta || dMeta.bloco === "P2";
+
+          if (isHit) {
+            globC++;
+            if (isP2) p2C++; else p1C++;
+            if (dBucket) dBucket.c++;
+            if (tBucket) tBucket.c++;
+            if (sBucket) sBucket.c++;
+          } else if (isMiss) {
+            globE++;
+            if (isP2) p2E++; else p1E++;
+            if (dBucket) dBucket.e++;
+            if (tBucket) tBucket.e++;
+            if (sBucket) sBucket.e++;
+          } else {
+            globB++;
+            if (isP2) p2B++; else p1B++;
+            if (dBucket) dBucket.b++;
+            if (tBucket) tBucket.b++;
+            if (sBucket) sBucket.b++;
+          }
+        }
+      }
+
+      const globM = calcPainelNodeMetrics(globC, globE, globB, globTotal);
+      const p1Res = p1C + p1E + p1B;
+      const p2Res = p2C + p2E + p2B;
+      const globNetRate = globM.res > 0 ? (globC - globE) / globM.res : 0;
+      const globGrossRate = globM.res > 0 ? globC / globM.res : 0;
+      const p1FallbackNet = p1Res > 0 ? (p1C - p1E) / p1Res : globNetRate;
+      const p2FallbackNet = p2Res > 0 ? (p2C - p2E) / p2Res : globNetRate;
+      const p1FallbackGross = p1Res > 0 ? p1C / p1Res : globGrossRate;
+      const p2FallbackGross = p2Res > 0 ? p2C / p2Res : globGrossRate;
+
+      let projP1Net = 0, projP2Net = 0, projP1Gross = 0, projP2Gross = 0, empDiscs = 0;
+      for (const dMeta of OFFICIAL_EXAM_160_BLUEPRINT_CLIENT) {
+        const dbk = discAgg[dMeta.id] || { c: 0, e: 0, b: 0 };
+        const dRes = dbk.c + dbk.e + dbk.b;
+        let nRate, gRate;
+        if (dRes > 0) {
+          empDiscs++;
+          nRate = (dbk.c - dbk.e) / dRes;
+          gRate = dbk.c / dRes;
+        } else {
+          nRate = dMeta.bloco === "P2" ? p2FallbackNet : p1FallbackNet;
+          gRate = dMeta.bloco === "P2" ? p2FallbackGross : p1FallbackGross;
+        }
+        if (dMeta.bloco === "P2") {
+          projP2Net += dMeta.peso * nRate;
+          projP2Gross += dMeta.peso * gRate;
+        } else {
+          projP1Net += dMeta.peso * nRate;
+          projP1Gross += dMeta.peso * gRate;
+        }
+      }
+
+      return {
+        discAgg,
+        topAgg,
+        subAgg,
+        globM,
+        projP1Net,
+        projP2Net,
+        projTotalNet: projP1Net + projP2Net,
+        projTotalGross: projP1Gross + projP2Gross,
+        empDiscs
+      };
+    }
+
+    function renderPainelEditalPane() {
+      const kpiEl = document.getElementById("pnEditalKpiStrip");
+      const treeEl = document.getElementById("pnEditalTreeContainer");
+      if (!kpiEl || !treeEl) return;
+
+      const agg = buildEditalHierarchyAggregation();
+      const gm = agg.globM;
+      const hasAnySolved = gm.res > 0;
+
+      kpiEl.innerHTML = `
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">Resolvidas no Banco</div>
+          <div class="pn-kpi-val">${gm.res} <span style="font-size:0.86rem; font-weight:600; color:var(--text-muted);">/ ${gm.total}</span></div>
+          <div class="pn-kpi-sub"><span style="color:var(--success); font-weight:700;">${gm.c}C</span> · <span style="color:var(--danger); font-weight:700;">${gm.e}E</span> · <span style="color:var(--warning); font-weight:700;">${gm.b}B</span> (${agg.empDiscs}/16 disc.)</div>
+        </div>
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">Nota Bruta Geral</div>
+          <div class="pn-kpi-val">${fmtPctPainel(gm.grossPct)}</div>
+          <div class="pn-kpi-sub">${gm.c} acertos${gm.b > 0 && gm.markedPct !== null ? ` · precisão C/(C+E): ${fmtPctPainel(gm.markedPct)}` : ` em ${gm.res} itens`}</div>
+        </div>
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">Nota Líquida (NL = C − E)</div>
+          <div class="pn-kpi-val" style="color:${gm.netColor};">${fmtPctPainel(gm.netPct)}</div>
+          <div class="pn-kpi-sub">Saldo <strong style="color:${gm.netColor};">${fmtPtsPainel(gm.netPts, true)} pts</strong> (${gm.e > 0 ? `−${gm.e} penalidade` : "0 penalidade"})</div>
+        </div>
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">Projeção Ponderada (160 pts)</div>
+          <div class="pn-kpi-val" style="color:var(--primary);">${hasAnySolved ? fmtPtsPainel(agg.projTotalNet, false, 1) : "—"} <span style="font-size:0.84rem; font-weight:600; color:var(--text-muted);">/ 160</span></div>
+          <div class="pn-kpi-sub">${hasAnySolved ? `P1: ${fmtPtsPainel(agg.projP1Net, false, 1)}/60 · P2: ${fmtPtsPainel(agg.projP2Net, false, 1)}/100 (Bruta ${fmtPtsPainel(agg.projTotalGross, false, 1)})` : "Resolva itens p/ projetar P1+P2"}</div>
+        </div>
+      `;
+
+      const searchRaw = (document.getElementById("pnEditalSearch") || {}).value || "";
+      const qFold = foldAccentsPainel(searchRaw.trim());
+      const sortMode = (document.getElementById("pnEditalSort") || {}).value || "PESO";
+
+      const discEntries = [];
+      EDITAL_SEFAZ_AL_2026_CATALOG.forEach((d, catIdx) => {
+        const meta = OFFICIAL_160_META_BY_DISC[d.id] || { bloco: d.bloco || "P2", peso: 10, quota: 10 };
+        if (painelBlocoFilter !== "ALL" && meta.bloco !== painelBlocoFilter) return;
+
+        const dm = calcPainelNodeMetrics(
+          agg.discAgg[d.id].c,
+          agg.discAgg[d.id].e,
+          agg.discAgg[d.id].b,
+          agg.discAgg[d.id].total
+        );
+        if (painelOnlySolved && dm.res === 0) return;
+
+        const discFold = foldAccentsPainel(`${d.id} ${d.nome}`);
+        const discMatchesSearch = !qFold || discFold.includes(qFold);
+
+        const matchedTopics = [];
+        for (const t of (d.topics || [])) {
+          const tKey = `${d.id}:${t.code}`;
+          const tm = calcPainelNodeMetrics(
+            agg.topAgg[tKey].c,
+            agg.topAgg[tKey].e,
+            agg.topAgg[tKey].b,
+            agg.topAgg[tKey].total
+          );
+          if (painelOnlySolved && tm.res === 0) continue;
+
+          const topFold = foldAccentsPainel(`${t.code} ${t.title}`);
+          const topMatchesSearch = discMatchesSearch || topFold.includes(qFold);
+
+          const matchedSubs = [];
+          for (const st of (t.subtopics || [])) {
+            const sKey = `${d.id}:${st.code}`;
+            const sm = calcPainelNodeMetrics(
+              agg.subAgg[sKey].c,
+              agg.subAgg[sKey].e,
+              agg.subAgg[sKey].b,
+              agg.subAgg[sKey].total
+            );
+            if (painelOnlySolved && sm.res === 0) continue;
+            const subFold = foldAccentsPainel(`${st.code} ${st.title}`);
+            if (!qFold || topMatchesSearch || subFold.includes(qFold)) {
+              matchedSubs.push({ st, sKey, sm });
+            }
+          }
+
+          if (!qFold || topMatchesSearch || matchedSubs.length > 0) {
+            matchedTopics.push({ t, tKey, tm, subs: matchedSubs });
+          }
+        }
+
+        if (qFold && !discMatchesSearch && matchedTopics.length === 0) return;
+        if (painelOnlySolved && matchedTopics.length === 0 && dm.res === 0) return;
+
+        discEntries.push({ d, meta, dm, topics: matchedTopics, catIdx });
+      });
+
+      discEntries.sort((a, b) => {
+        if (sortMode === "AZ") {
+          return a.d.nome.localeCompare(b.d.nome, "pt-BR", { sensitivity: "base" });
+        }
+        if (sortMode === "NET_ASC") {
+          const aHas = a.dm.res > 0 ? 0 : 1;
+          const bHas = b.dm.res > 0 ? 0 : 1;
+          if (aHas !== bHas) return aHas - bHas;
+          const av = a.dm.netPct === null ? 999 : a.dm.netPct;
+          const bv = b.dm.netPct === null ? 999 : b.dm.netPct;
+          return (av - bv) || (b.meta.peso - a.meta.peso) || (a.catIdx - b.catIdx);
+        }
+        if (sortMode === "NET_DESC") {
+          const av = a.dm.netPct === null ? -999 : a.dm.netPct;
+          const bv = b.dm.netPct === null ? -999 : b.dm.netPct;
+          return (bv - av) || (b.meta.peso - a.meta.peso) || (a.catIdx - b.catIdx);
+        }
+        const blkA = a.meta.bloco === "P2" ? 0 : 1;
+        const blkB = b.meta.bloco === "P2" ? 0 : 1;
+        return (blkA - blkB) || (b.meta.peso - a.meta.peso) || (a.catIdx - b.catIdx);
+      });
+
+      if (discEntries.length === 0) {
+        treeEl.innerHTML = `
+          <div class="pn-disc-card" style="padding:20px; text-align:center; color:var(--text-muted); font-size:0.85rem;">
+            Nenhum tópico ou subtópico encontrado para o filtro atual.
+          </div>`;
+        return;
+      }
+
+      const renderNodeMetricsRight = (m, discId, topKey, subKey, isCompact) => {
+        const errBtn = m.e > 0
+          ? `<button type="button" class="pn-mini-btn is-err" onclick="jumpFromPainelToResolver('${escapeHtmlAttr(discId)}','${escapeHtmlAttr(topKey)}','${escapeHtmlAttr(subKey)}','ERRORS',event)" title="Revisar ${m.e} erro(s) neste item">Erros (${m.e})</button>`
+          : "";
+        const trainBtn = `<button type="button" class="pn-mini-btn" onclick="jumpFromPainelToResolver('${escapeHtmlAttr(discId)}','${escapeHtmlAttr(topKey)}','${escapeHtmlAttr(subKey)}','UNSOLVED',event)" title="Treinar questões deste recorte no resolvedor">Treinar →</button>`;
+        return `
+          <div class="pn-bar-col">
+            <div class="pn-dual-track" title="Bruta: ${fmtPctPainel(m.grossPct)} | Líquida: ${fmtPctPainel(m.netPct)}">
+              <div class="pn-bar-gross" style="width:${m.grossBarW.toFixed(1)}%;"></div>
+              <div class="pn-bar-net" style="width:${m.netBarW.toFixed(1)}%; background:${m.netColor};"></div>
+            </div>
+            <div class="pn-bar-legend">
+              <span>${m.res}/${m.total} res.</span>
+              <span>${m.c}C·${m.e}E·${m.b}B</span>
+            </div>
+          </div>
+          <div class="pn-metrics-col">
+            <div class="pn-score-pair">
+              <div class="pn-metric-box">
+                <div class="pn-metric-lbl">Bruta</div>
+                <div class="pn-metric-num">${m.res > 0 ? `${m.grossPts} <span style="font-weight:600; font-size:0.75rem; color:var(--text-secondary);">(${fmtPctPainel(m.grossPct)})</span>` : "—"}</div>
+              </div>
+              <div class="pn-metric-box">
+                <div class="pn-metric-lbl">Líquida</div>
+                <div class="pn-metric-num" style="color:${m.netColor};">${m.res > 0 ? `${fmtPtsPainel(m.netPts, true)} <span style="font-weight:600; font-size:0.75rem;">(${fmtPctPainel(m.netPct)})</span>` : "—"}</div>
+              </div>
+            </div>
+            <div style="display:flex; gap:5px; align-items:center;">
+              ${errBtn}
+              ${trainBtn}
+            </div>
+          </div>
+        `;
+      };
+
+      treeEl.innerHTML = discEntries.map(({ d, meta, dm, topics }) => {
+        const isOpen = Boolean(qFold) || painelOpenDiscs.has(d.id);
+        const conf = formatPainelConfShort(dm.marked);
+        const eqPtsStr = dm.res > 0
+          ? `≈ ${fmtPtsPainel(meta.peso * ((dm.c - dm.e) / dm.res), false, 1)} / ${meta.peso} pts na prova`
+          : `Peso prova: ${meta.peso} pts`;
+
+        let bodyHtml = "";
+        if (isOpen) {
+          const topicsHtml = topics.map(({ t, tKey, tm, subs }) => {
+            const topicOpen = Boolean(qFold) || !painelCollapsedTopics.has(tKey);
+            const subsHtml = (topicOpen && subs.length > 0)
+              ? `<div class="pn-sub-list">${subs.map(({ st, sKey, sm }) => `
+                  <div class="pn-sub-row" data-sub-key="${escapeHtmlAttr(sKey)}">
+                    <div class="pn-node-title"><span class="pn-node-code">${escapeHtmlViz(st.code)}</span>${escapeHtmlViz(st.title)}</div>
+                    ${renderNodeMetricsRight(sm, d.id, tKey, sKey, true)}
+                  </div>
+                `).join("")}</div>`
+              : "";
+            return `
+              <div class="pn-topic-block" data-top-key="${escapeHtmlAttr(tKey)}">
+                <div class="pn-topic-row" onclick="togglePainelTopicAccordion('${escapeHtmlAttr(tKey)}', event)">
+                  <div style="display:flex; align-items:center; gap:7px; min-width:0;">
+                    <span class="pn-chev ${topicOpen ? "open" : ""}">▸</span>
+                    <div class="pn-node-title"><span class="pn-node-code">${escapeHtmlViz(t.code)}.</span>${escapeHtmlViz(t.title)} <span style="font-size:0.71rem; color:var(--text-muted); font-weight:500;">(${subs.length} sub.)</span></div>
+                  </div>
+                  ${renderNodeMetricsRight(tm, d.id, tKey, "", false)}
+                </div>
+                ${subsHtml}
+              </div>
+            `;
+          }).join("");
+          bodyHtml = `<div class="pn-disc-body">${topicsHtml}</div>`;
+        }
+
+        return `
+          <div class="pn-disc-card" data-disc-id="${escapeHtmlAttr(d.id)}">
+            <div class="pn-disc-head" onclick="togglePainelDiscAccordion('${escapeHtmlAttr(d.id)}')">
+              <div class="pn-disc-title-col">
+                <span class="pn-chev ${isOpen ? "open" : ""}">▸</span>
+                <span class="pn-bloco-pill ${meta.bloco === "P2" ? "is-p2" : "is-p1"}">${meta.bloco} · ${meta.peso} pts</span>
+                <div class="pn-disc-name-wrap">
+                  <div class="pn-disc-name">${escapeHtmlViz(d.nome)}</div>
+                  <div class="pn-disc-meta">
+                    <span>${topics.length} tópicos</span>
+                    <span>•</span>
+                    <span style="color:${conf.color}; font-weight:700;">Amostra ${conf.label} (n=${dm.marked})</span>
+                    <span>•</span>
+                    <span>${eqPtsStr}</span>
+                  </div>
+                </div>
+              </div>
+              ${renderNodeMetricsRight(dm, d.id, "", "", false)}
+            </div>
+            ${bodyHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    // -------------------------------------------------------------------------
+    // SUB-ABA 2: SIMULADOR PROVA REAL — GRUPO DE 160 QUESTÕES RESOLVIDAS
+    // -------------------------------------------------------------------------
+    function buildPainelProva160Cohorts() {
+      const qById = new Map();
+      const solvedAll = [];
+      const solvedByDisc = {};
+      for (const d of OFFICIAL_EXAM_160_BLUEPRINT_CLIENT) solvedByDisc[d.id] = [];
+
+      for (const q of db.questoes) {
+        if (!q || !q.id_unico) continue;
+        qById.set(q.id_unico, q);
+        const r = progress.respostas[q.id_unico];
+        if (!r || r.eliminada || !r.escolha) continue;
+        const tax = resolveQuestionEditalTaxonomy(q);
+        const ts = String(r.updated_at || (Array.isArray(r.historico) && r.historico.length > 0 ? r.historico[r.historico.length - 1].timestamp : "") || "");
+        const rec = {
+          q,
+          r,
+          qid: q.id_unico,
+          discId: tax.discId,
+          topCode: tax.topCode,
+          subCode: tax.subCode,
+          topKey: tax.topKey,
+          subKey: tax.subKey,
+          subTuple: parseSubtopicSortTupleClient(tax.subCode || "1.1"),
+          ts,
+          probScore: Number(q.prob_raw_score) || Number(q.prob_score) || 0
+        };
+        solvedAll.push(rec);
+        if (solvedByDisc[tax.discId]) {
+          solvedByDisc[tax.discId].push(rec);
+        }
+      }
+
+      const cohorts = [];
+
+      // 1) Coorte Padrão: Simulação 1:1 da Prova Real (160 Resolvidas pelas 16 cotas do Edital)
+      const blueprintSlots = [];
+      let slotCounter = 0;
+      let filledBlueprintCount = 0;
+      for (const d of OFFICIAL_EXAM_160_BLUEPRINT_CLIENT) {
+        const cands = solvedByDisc[d.id]
+          .slice()
+          .sort((a, b) => b.ts.localeCompare(a.ts) || (b.probScore - a.probScore) || a.qid.localeCompare(b.qid));
+        const picked = cands.slice(0, d.quota);
+        picked.sort((a, b) =>
+          compareSubtopicTuplesClient(a.subTuple, b.subTuple) ||
+          b.ts.localeCompare(a.ts) ||
+          a.qid.localeCompare(b.qid)
+        );
+        for (let i = 0; i < d.quota; i++) {
+          slotCounter++;
+          if (i < picked.length) {
+            filledBlueprintCount++;
+            blueprintSlots.push({
+              slot: slotCounter,
+              bloco: d.bloco,
+              discId: d.id,
+              q: picked[i].q,
+              r: picked[i].r,
+              tax: picked[i],
+              pending: false
+            });
+          } else {
+            blueprintSlots.push({
+              slot: slotCounter,
+              bloco: d.bloco,
+              discId: d.id,
+              q: null,
+              r: null,
+              tax: null,
+              pending: true
+            });
+          }
+        }
+      }
+      cohorts.push({
+        id: "exam_1to1_recent",
+        label: `🏛️ Simulação Prova Real 1:1 — Cotas Oficiais Edital (${filledBlueprintCount}/160 resolvidas)`,
+        description: "Recorte estratificado das suas resoluções mais recentes na proporção exata da prova objetiva SEFAZ/AL (60 P1 + 100 P2).",
+        isOfficialBlueprint: true,
+        slots: blueprintSlots
+      });
+
+      // 2) Ciclos Top 160 Concluídos Arquivados (160/160)
+      if (Array.isArray(progress.simulados_finalizados)) {
+        const completedWaves = progress.simulados_finalizados
+          .filter(s => s && typeof s.id === "string" && s.id.startsWith("__top160_completed_wave_") && isValidTop160WaveObj(s))
+          .sort((a, b) => (Number(b.wave_num) || 0) - (Number(a.wave_num) || 0));
+        for (const w of completedWaves) {
+          const wNum = Number(w.wave_num) || 1;
+          const wSlots = [];
+          let wSolved = 0;
+          for (let i = 0; i < w.slots.length; i++) {
+            const qObj = qById.get(w.slots[i]) || null;
+            const rObj = qObj ? progress.respostas[qObj.id_unico] : null;
+            const validAns = Boolean(rObj && !rObj.eliminada && rObj.escolha);
+            if (validAns) wSolved++;
+            const tax = qObj ? resolveQuestionEditalTaxonomy(qObj) : { discId: "CD", topCode: "1", subCode: "1.1", topKey: "CD:1", subKey: "CD:1.1" };
+            const dMeta = OFFICIAL_160_META_BY_DISC[tax.discId] || { bloco: i < 60 ? "P1" : "P2" };
+            wSlots.push({
+              slot: i + 1,
+              bloco: dMeta.bloco,
+              discId: tax.discId,
+              q: qObj,
+              r: validAns ? rObj : null,
+              tax,
+              pending: !validAns
+            });
+          }
+          cohorts.push({
+            id: `top160_hist_${wNum}`,
+            label: `🏁 Ciclo Top 160 Concluído #${wNum} (${wSolved}/160 resolvidas)`,
+            description: `Boletim arquivado do Ciclo #${wNum} do Radar 🚨 Top 160 — Prova 20/12 (proporção 1:1 do Edital).`,
+            isOfficialBlueprint: true,
+            slots: wSlots
+          });
+        }
+      }
+
+      // 3) Ciclo Top 160 Ativo (Prova 20/12)
+      const persistedActive = extractBestTop160WaveFromProgObj(progress);
+      const activeIds = (persistedActive && persistedActive.slots.length === 160)
+        ? persistedActive.slots
+        : db.questoes
+            .filter(q => normalizeQuestionProbKey(q) === "PROVA_20_12")
+            .sort((a, b) => (Number(a.prova_20_12_slot) || 999) - (Number(b.prova_20_12_slot) || 999))
+            .map(q => q.id_unico);
+      if (activeIds.length > 0) {
+        const actWaveNum = persistedActive ? (Number(persistedActive.wave_num) || 1) : 1;
+        const actSlots = [];
+        let actSolved = 0;
+        for (let i = 0; i < activeIds.length; i++) {
+          const qObj = qById.get(activeIds[i]) || null;
+          const rObj = qObj ? progress.respostas[qObj.id_unico] : null;
+          const validAns = Boolean(rObj && !rObj.eliminada && rObj.escolha);
+          if (validAns) actSolved++;
+          const tax = qObj ? resolveQuestionEditalTaxonomy(qObj) : { discId: "CD", topCode: "1", subCode: "1.1", topKey: "CD:1", subKey: "CD:1.1" };
+          const dMeta = OFFICIAL_160_META_BY_DISC[tax.discId] || { bloco: i < 60 ? "P1" : "P2" };
+          actSlots.push({
+            slot: i + 1,
+            bloco: dMeta.bloco,
+            discId: tax.discId,
+            q: qObj,
+            r: validAns ? rObj : null,
+            tax,
+            pending: !validAns
+          });
+        }
+        cohorts.push({
+          id: "top160_active",
+          label: `🚨 Ciclo Top 160 Ativo #${actWaveNum} — Prova 20/12 (${actSolved}/${activeIds.length} resolvidas)`,
+          description: `Acompanhamento em tempo real do Ciclo #${actWaveNum} do filtro 🚨 Top 160 — Prova 20/12.`,
+          isOfficialBlueprint: true,
+          slots: actSlots
+        });
+      }
+
+      // 4) Lotes Cronológicos Puros de 160 Questões Resolvidas
+      if (solvedAll.length > 0) {
+        const chronoSorted = solvedAll
+          .slice()
+          .sort((a, b) => b.ts.localeCompare(a.ts) || a.qid.localeCompare(b.qid));
+        const numBatches = Math.min(8, Math.ceil(chronoSorted.length / 160));
+        for (let bIdx = 0; bIdx < numBatches; bIdx++) {
+          const slice = chronoSorted.slice(bIdx * 160, (bIdx + 1) * 160);
+          const startOrd = bIdx * 160 + 1;
+          const endOrd = bIdx * 160 + slice.length;
+          const cSlots = slice.map((rec, idx) => {
+            const dMeta = OFFICIAL_160_META_BY_DISC[rec.discId] || { bloco: "P2" };
+            return {
+              slot: idx + 1,
+              bloco: dMeta.bloco,
+              discId: rec.discId,
+              q: rec.q,
+              r: rec.r,
+              tax: rec,
+              pending: false
+            };
+          });
+          cohorts.push({
+            id: `chrono_${bIdx}`,
+            label: bIdx === 0
+              ? `⏱️ Últimas ${slice.length} Resolvidas — Lote Cronológico #1`
+              : `⏱️ Lote Cronológico #${bIdx + 1} (${startOrd}ª–${endOrd}ª mais recentes • ${slice.length}q)`,
+            description: `Grupo sequencial puro de ${slice.length} questões resolvidas ordenadas da mais recente para a mais antiga.`,
+            isOfficialBlueprint: false,
+            slots: cSlots
+          });
+        }
+      }
+
+      return cohorts;
+    }
+
+    function onPainelCohortModeChange() {
+      const sel = document.getElementById("pnProvaCohortSelect");
+      if (sel && sel.value) {
+        painelCohortMode = sel.value;
+      }
+      painelProvaDiscFilter = "ALL";
+      painelExpandedPreviewSlots.clear();
+      renderPainelProva160Pane();
+    }
+
+    function setPainelProvaItemFilter(flt) {
+      painelProvaItemFilter = flt || "ALL";
+      renderPainelProva160Pane();
+    }
+
+    function setPainelProvaDiscFilter(discId) {
+      painelProvaDiscFilter = discId || "ALL";
+      renderPainelProva160Pane();
+    }
+
+    function togglePainelSlotPreview(slotNum, scrollIntoRow) {
+      if (painelExpandedPreviewSlots.has(slotNum)) {
+        if (!scrollIntoRow) painelExpandedPreviewSlots.delete(slotNum);
+      } else {
+        painelExpandedPreviewSlots.add(slotNum);
+      }
+      if (scrollIntoRow) {
+        painelProvaItemFilter = "ALL";
+        painelProvaDiscFilter = "ALL";
+      }
+      renderPainelProva160Pane();
+      if (scrollIntoRow) {
+        const rowEl = document.getElementById(`pnQ160Row_${slotNum}`);
+        if (rowEl && typeof rowEl.scrollIntoView === "function") {
+          rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }
+    }
+
+    function classifyExam160Verdict(estNet160, estP1, estP2, hasSolved) {
+      if (!hasSolved) {
+        return {
+          badge: "⏳ Aguardando resoluções",
+          color: "var(--text-muted)",
+          bg: "var(--bg-elevated)",
+          detail: "Resolva questões para estimar sua nota e faixa de classificação na prova objetiva da SEFAZ/AL."
+        };
+      }
+      const failP1 = estP1 < 12;
+      const failP2 = estP2 < 30;
+      const failTot = estNet160 < 48;
+      if (failP1 || failP2 || failTot) {
+        const reasons = [];
+        if (failP1) reasons.push(`P1 < 12 (${fmtPtsPainel(estP1, false, 1)})`);
+        if (failP2) reasons.push(`P2 < 30 (${fmtPtsPainel(estP2, false, 1)})`);
+        if (failTot) reasons.push(`Total < 48 (${fmtPtsPainel(estNet160, false, 1)})`);
+        return {
+          badge: "⚠️ Abaixo do Mínimo Eliminatório",
+          color: "var(--danger)",
+          bg: "var(--danger-bg)",
+          detail: `Atenção aos pisos do Edital nº 1/2026: ${reasons.join(" · ")}. Priorize eliminar chutes negativos (-1 pt).`
+        };
+      }
+      if (estNet160 >= 120) {
+        return {
+          badge: "🏆 Zona de Vagas Imediatas (Top 40 AFTE)",
+          color: "var(--success)",
+          bg: "var(--success-bg)",
+          detail: "Desempenho líquido ≥ 75,0% (120+ pts): patamar histórico de aprovação direta nas vagas imediatas de Fiscos Cebraspe."
+        };
+      }
+      if (estNet160 >= 108) {
+        return {
+          badge: "🔥 Zona Competitiva Vagas / CR (Top 100 AFTE)",
+          color: "var(--success)",
+          bg: "var(--success-bg)",
+          detail: `Desempenho forte (67,5%–74,9%): dentro da disputa direta pelas 100 vagas (40 imediatas + 60 CR). Faltam +${fmtPtsPainel(120 - estNet160, false, 1)} pts líquidos p/ Top 40.`
+        };
+      }
+      if (estNet160 >= 92) {
+        return {
+          badge: "✅ Habilitado p/ Discursiva P3 (Top 375 AC)",
+          color: "var(--primary)",
+          bg: "var(--primary-soft)",
+          detail: `Acima da linha estimada de corte para correção da P3 (item 8.11.6 • ~92 pts). Faltam +${fmtPtsPainel(108 - estNet160, false, 1)} pts líquidos para a zona Top 100.`
+        };
+      }
+      return {
+        badge: "📈 Mínimos Atingidos — Rumo ao Corte da P3",
+        color: "var(--warning)",
+        bg: "var(--warning-bg)",
+        detail: `Mínimos do edital superados (P1≥12, P2≥30, Total≥48). Faltam +${fmtPtsPainel(92 - estNet160, false, 1)} pts líquidos para alcançar a faixa estimada da Discursiva (~92 pts).`
+      };
+    }
+
+    function renderPainelProva160Pane() {
+      const selEl = document.getElementById("pnProvaCohortSelect");
+      const metaEl = document.getElementById("pnProvaCohortMeta");
+      const kpiEl = document.getElementById("pnProvaKpiStrip");
+      const rulerEl = document.getElementById("pnProvaRulerContainer");
+      const discEl = document.getElementById("pnProvaDiscContainer");
+      const mapEl = document.getElementById("pnProvaMapContainer");
+      const toolsEl = document.getElementById("pnProvaItemsToolbar");
+      const listEl = document.getElementById("pnProvaItemsList");
+      if (!selEl || !kpiEl || !rulerEl || !discEl || !mapEl || !toolsEl || !listEl) return;
+
+      const cohorts = buildPainelProva160Cohorts();
+      if (!cohorts.some(c => c.id === painelCohortMode)) {
+        painelCohortMode = cohorts[0].id;
+      }
+
+      selEl.innerHTML = cohorts.map(c =>
+        `<option value="${escapeHtmlAttr(c.id)}" ${c.id === painelCohortMode ? "selected" : ""}>${escapeHtmlViz(c.label)}</option>`
+      ).join("");
+
+      const activeCohort = cohorts.find(c => c.id === painelCohortMode) || cohorts[0];
+      const slots = activeCohort.slots;
+      const totalSlots = slots.length || 160;
+
+      let p1Solved = 0, p1C = 0, p1E = 0, p1B = 0, p1Slots = 0;
+      let p2Solved = 0, p2C = 0, p2E = 0, p2B = 0, p2Slots = 0;
+      let missDoubt = 0, missCert = 0, hitDoubt = 0, timedCnt = 0, timedSumMs = 0;
+
+      const byDisc = {};
+      for (const d of OFFICIAL_EXAM_160_BLUEPRINT_CLIENT) {
+        byDisc[d.id] = { quota: activeCohort.isOfficialBlueprint ? d.quota : 0, solved: 0, c: 0, e: 0, b: 0 };
+      }
+
+      for (const s of slots) {
+        const isP2 = s.bloco === "P2";
+        if (isP2) p2Slots++; else p1Slots++;
+        if (!activeCohort.isOfficialBlueprint && byDisc[s.discId]) {
+          byDisc[s.discId].quota++;
+        }
+        if (s.pending || !s.q || !s.r || !s.r.escolha) continue;
+
+        const r = s.r;
+        const q = s.q;
+        const isBlank = r.escolha === "BRANCO";
+        const isHit = !isBlank && r.escolha === q.gabarito;
+        const isMiss = !isBlank && r.escolha !== q.gabarito;
+        const isDoubt = !isBlank && Boolean(r.acerto_inseguro || String(r.confianca || "").toUpperCase() === "DUVIDA");
+
+        if (isP2) {
+          p2Solved++;
+          if (isHit) p2C++; else if (isMiss) p2E++; else p2B++;
+        } else {
+          p1Solved++;
+          if (isHit) p1C++; else if (isMiss) p1E++; else p1B++;
+        }
+
+        if (byDisc[s.discId]) {
+          byDisc[s.discId].solved++;
+          if (isHit) byDisc[s.discId].c++;
+          else if (isMiss) byDisc[s.discId].e++;
+          else byDisc[s.discId].b++;
+        }
+
+        if (isMiss) {
+          if (isDoubt) missDoubt++; else missCert++;
+        } else if (isHit && isDoubt) {
+          hitDoubt++;
+        }
+
+        const tMs = Number(r.tempo_ms || 0);
+        if (tMs > 0 && tMs < 1800000) {
+          timedCnt++;
+          timedSumMs += tMs;
+        }
+      }
+
+      const totSolved = p1Solved + p2Solved;
+      const totC = p1C + p2C;
+      const totE = p1E + p2E;
+      const totB = p1B + p2B;
+      const netP1 = p1C - p1E;
+      const netP2 = p2C - p2E;
+      const netTot = totC - totE;
+      const grossTot = totC;
+
+      const isComplete160 = totSolved === 160 && totalSlots === 160;
+      const globalNetRate = totSolved > 0 ? netTot / totSolved : 0;
+      const globalGrossRate = totSolved > 0 ? grossTot / totSolved : 0;
+      const estP1 = isComplete160
+        ? netP1
+        : (p1Solved > 0 ? 60 * (netP1 / p1Solved) : 60 * globalNetRate);
+      const estP2 = isComplete160
+        ? netP2
+        : (p2Solved > 0 ? 100 * (netP2 / p2Solved) : 100 * globalNetRate);
+      const estNet160 = isComplete160 ? netTot : (estP1 + estP2);
+      const estGross160 = isComplete160
+        ? grossTot
+        : ((p1Solved > 0 ? 60 * (p1C / p1Solved) : 60 * globalGrossRate) +
+           (p2Solved > 0 ? 100 * (p2C / p2Solved) : 100 * globalGrossRate));
+
+      if (metaEl) {
+        metaEl.textContent = `${activeCohort.description} (${totSolved}/${totalSlots} resolvidas)`;
+      }
+
+      const netPctSolved = totSolved > 0 ? (netTot / totSolved) * 100 : null;
+      const grossPctSolved = totSolved > 0 ? (grossTot / totSolved) * 100 : null;
+      const netColorMain = netPctSolved === null
+        ? "var(--text-muted)"
+        : (netPctSolved >= 67.5 ? "var(--success)" : (netPctSolved >= 55 ? "var(--primary)" : (netPctSolved >= 30 ? "var(--warning)" : "var(--danger)")));
+
+      kpiEl.innerHTML = `
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">${isComplete160 ? "Nota Líquida na Prova (160q)" : "Nota Líquida Estimada (/160)"}</div>
+          <div class="pn-kpi-val" style="color:${netColorMain};">${totSolved > 0 ? fmtPtsPainel(estNet160, false, isComplete160 ? 0 : 1) : "—"} <span style="font-size:0.85rem; font-weight:600; color:var(--text-muted);">/ 160</span></div>
+          <div class="pn-kpi-sub">${totSolved > 0 ? `${fmtPctPainel((estNet160 / 160) * 100)} líq.${!isComplete160 ? ` · Atual: ${fmtPtsPainel(netTot, true)} (${totSolved}/${totalSlots})` : ` · Saldo ${fmtPtsPainel(netTot, true)} pts`}` : "0/160 resolvidas"}</div>
+        </div>
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">Nota Bruta (Acertos)</div>
+          <div class="pn-kpi-val">${totSolved > 0 ? fmtPtsPainel(estGross160, false, isComplete160 ? 0 : 1) : "—"} <span style="font-size:0.85rem; font-weight:600; color:var(--text-muted);">/ 160</span></div>
+          <div class="pn-kpi-sub">${totSolved > 0 ? `${fmtPctPainel(grossPctSolved)} bruta · <span style="color:var(--success); font-weight:700;">${totC}C</span> · <span style="color:var(--danger); font-weight:700;">${totE}E (−${totE})</span> · <span style="color:var(--warning); font-weight:700;">${totB}B</span>` : "Sem marcações ainda"}</div>
+        </div>
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">P1 • Conhec. Básicos (60 pts)</div>
+          <div class="pn-kpi-val">${p1Solved > 0 ? fmtPtsPainel(isComplete160 ? netP1 : estP1, false, isComplete160 ? 0 : 1) : "—"} <span style="font-size:0.85rem; font-weight:600; color:var(--text-muted);">/ 60</span></div>
+          <div class="pn-kpi-sub">${p1Solved > 0 ? `Bruta ${p1C}/${p1Solved} (${fmtPctPainel((p1C / p1Solved) * 100)}) · Mín. ≥ 12: <strong style="color:${estP1 >= 12 ? "var(--success)" : "var(--danger)"};">${estP1 >= 12 ? "OK" : "Atenção"}</strong>` : "Mínimo Edital: 12,0 pts (20%)"}</div>
+        </div>
+        <div class="pn-kpi-card">
+          <div class="pn-kpi-lbl">P2 • Específicas (100 pts • 12.1)</div>
+          <div class="pn-kpi-val" style="color:var(--primary);">${p2Solved > 0 ? fmtPtsPainel(isComplete160 ? netP2 : estP2, false, isComplete160 ? 0 : 1) : "—"} <span style="font-size:0.85rem; font-weight:600; color:var(--text-muted);">/ 100</span></div>
+          <div class="pn-kpi-sub">${p2Solved > 0 ? `Bruta ${p2C}/${p2Solved} (${fmtPctPainel((p2C / p2Solved) * 100)}) · Mín. ≥ 30: <strong style="color:${estP2 >= 30 ? "var(--success)" : "var(--danger)"};">${estP2 >= 30 ? "OK" : "Atenção"}</strong>` : "Mínimo Edital: 30,0 pts (30%)"}</div>
+        </div>
+      `;
+
+      const verdict = classifyExam160Verdict(estNet160, estP1, estP2, totSolved > 0);
+      const rulerGrossPct = totSolved > 0 ? Math.max(0, Math.min(100, (estGross160 / 160) * 100)) : 0;
+      const rulerNetPct = totSolved > 0 ? Math.max(0, Math.min(100, (estNet160 / 160) * 100)) : 0;
+
+      const avgSec = timedCnt > 0 ? Math.round(timedSumMs / timedCnt / 1000) : null;
+      const projExamMin = avgSec !== null ? Math.round((avgSec * 160) / 60) : null;
+      const doubtEv = hitDoubt - missDoubt;
+
+      const p2Gaps = OFFICIAL_EXAM_160_BLUEPRINT_CLIENT
+        .filter(d => d.bloco === "P2")
+        .map(d => {
+          const st = byDisc[d.id];
+          const netD = st.c - st.e;
+          const lost = st.quota - netD;
+          return { id: d.id, nome: (EDITAL_SEFAZ_AL_2026_INDEX.discById[d.id] || {}).nome || d.id, lost, e: st.e, b: st.b, solved: st.solved, quota: st.quota };
+        })
+        .filter(x => x.solved > 0 && x.lost > 0)
+        .sort((a, b) => b.lost - a.lost)
+        .slice(0, 3);
+
+      rulerEl.innerHTML = `
+        <div class="pn-ruler-card">
+          <div class="pn-ruler-head">
+            <div>
+              <strong style="font-size:0.9rem; color:var(--text-main);">🎯 Termômetro de Classificação — Prova Real SEFAZ/AL (160,00 pts)</strong>
+              <p style="font-size:0.76rem; color:var(--text-muted); margin-top:2px;">${escapeHtmlViz(verdict.detail)}</p>
+            </div>
+            <span class="pn-verdict-badge" style="color:${verdict.color}; background:${verdict.bg};">${escapeHtmlViz(verdict.badge)}</span>
+          </div>
+
+          <div class="pn-ruler-track-wrap">
+            <div class="pn-ruler-track">
+              <div class="pn-ruler-fill-gross" style="width:${rulerGrossPct.toFixed(1)}%;"></div>
+              <div class="pn-ruler-fill-net" style="width:${rulerNetPct.toFixed(1)}%; background:${verdict.color};"></div>
+            </div>
+            <div class="pn-ruler-tick" style="left:30%;"><span>48 · Mínimo</span></div>
+            <div class="pn-ruler-tick" style="left:57.5%;"><span>92 · Corte P3</span></div>
+            <div class="pn-ruler-tick" style="left:67.5%;"><span>108 · Top 100</span></div>
+            <div class="pn-ruler-tick" style="left:75%;"><span>120 · Vagas</span></div>
+          </div>
+          <div class="pn-ruler-mobile-legend">
+            <span><strong>48</strong> Mínimo</span>
+            <span><strong>92</strong> Corte P3</span>
+            <span><strong>108</strong> Top 100</span>
+            <span><strong>120+</strong> Vagas</span>
+          </div>
+
+          <div class="pn-insights-grid">
+            <div class="pn-insight-box">
+              <strong>🛑 Simulação Freio de Mão (Branco):</strong><br/>
+              ${totSolved > 0
+                ? (missDoubt > 0
+                    ? `Você teve <strong>${missDoubt} erro(s) na 🤔 Dúvida</strong>. Em Branco, sua Nota Líquida subiria para <strong>${fmtPtsPainel(netTot + missDoubt, true)} pts</strong> (saldo das dúvidas: ${fmtPtsPainel(doubtEv, true)} pt).`
+                    : `Excelente disciplina tática: <strong>0 erros marcados na dúvida</strong> (${totB} brancos protegeram sua nota líquida).`)
+                : "Sem questões resolvidas neste grupo ainda."}
+            </div>
+            <div class="pn-insight-box">
+              <strong>💥 Hipercorreções &amp; Alvos P2 (Item 12.1):</strong><br/>
+              ${totSolved > 0
+                ? `<strong>${missCert} erro(s) c/ 🎯 Certeza</strong>.${p2Gaps.length > 0 ? ` Maiores margens de ganho em P2: ${p2Gaps.map(g => `<strong>${escapeHtmlViz(g.id)}</strong> (−${g.lost} pts)`).join(", ")}.` : ""}`
+                : "Os pontos cegos de P2 aparecerão aqui."}
+            </div>
+            <div class="pn-insight-box">
+              <strong>⏱️ Ritmo vs. Prova Real (4h30min = 270 min):</strong><br/>
+              ${avgSec !== null
+                ? `Média de <strong>${avgSec}s/item</strong> (${timedCnt} cronometradas) → <strong>~${projExamMin} min</strong> p/ 160 itens (${projExamMin <= 235 ? `sobram ~${270 - projExamMin} min p/ cartão-resposta` : "atenção ao teto de 270 min"}).`
+                : "Resolva questões no cronômetro do app para estimar seu tempo total de prova."}
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Boletim das 16 Disciplinas no Grupo de 160
+      const discRowsHtml = OFFICIAL_EXAM_160_BLUEPRINT_CLIENT.map(d => {
+        const st = byDisc[d.id];
+        if (!activeCohort.isOfficialBlueprint && st.quota === 0) return "";
+        const dObj = EDITAL_SEFAZ_AL_2026_INDEX.discById[d.id] || { nome: d.id };
+        const m = calcPainelNodeMetrics(st.c, st.e, st.b, st.quota);
+        const isSelected = painelProvaDiscFilter === d.id;
+        return `
+          <tr style="cursor:pointer; ${isSelected ? "background:var(--primary-soft);" : ""}" onclick="setPainelProvaDiscFilter('${isSelected ? "ALL" : d.id}')" title="Clique para filtrar os itens de ${escapeHtmlAttr(dObj.nome)} na lista abaixo">
+            <td><span class="pn-bloco-pill ${d.bloco === "P2" ? "is-p2" : "is-p1"}">${d.bloco}</span> <strong>${escapeHtmlViz(dObj.nome)}</strong></td>
+            <td style="font-variant-numeric:tabular-nums;">${st.solved}/${st.quota}</td>
+            <td style="color:var(--success); font-weight:700; font-variant-numeric:tabular-nums;">${st.c}</td>
+            <td style="color:var(--danger); font-weight:700; font-variant-numeric:tabular-nums;">${st.e}</td>
+            <td style="color:var(--warning); font-weight:700; font-variant-numeric:tabular-nums;">${st.b}</td>
+            <td style="font-variant-numeric:tabular-nums;"><strong>${st.solved > 0 ? `${st.c} (${fmtPctPainel(m.grossPct)})` : "—"}</strong></td>
+            <td style="color:${m.netColor}; font-weight:750; font-variant-numeric:tabular-nums;">${st.solved > 0 ? `${fmtPtsPainel(m.netPts, true)} (${fmtPctPainel(m.netPct)})` : "—"}</td>
+          </tr>
+        `;
+      }).join("");
+
+      discEl.innerHTML = `
+        <div class="pn-160-grid-card" style="padding:0; overflow:hidden;">
+          <div style="padding:12px 14px; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+            <strong style="font-size:0.88rem;">📋 Desempenho por Disciplina nas 160 Questões</strong>
+            <span style="font-size:0.74rem; color:var(--text-muted);">Clique em uma disciplina para filtrar os itens abaixo${painelProvaDiscFilter !== "ALL" ? ` • <a href="javascript:void(0)" onclick="setPainelProvaDiscFilter('ALL')" style="color:var(--primary); font-weight:700;">Limpar filtro (${escapeHtmlViz(painelProvaDiscFilter)})</a>` : ""}</span>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="data-table" style="margin-bottom:0; border:none; border-radius:0;">
+              <thead>
+                <tr>
+                  <th>Disciplina</th>
+                  <th>Itens</th>
+                  <th>C</th>
+                  <th>E</th>
+                  <th>B</th>
+                  <th>Nota Bruta</th>
+                  <th>Nota Líquida (C − E)</th>
+                </tr>
+              </thead>
+              <tbody>${discRowsHtml}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+
+      // Cartão-Resposta Visual 1..160
+      const cellsHtml = slots.map(s => {
+        let cls = "";
+        let tip = `#${String(s.slot).padStart(3, "0")} (${s.bloco} • ${s.discId}) — Pendente`;
+        if (!s.pending && s.q && s.r && s.r.escolha) {
+          const isBlank = s.r.escolha === "BRANCO";
+          const isHit = !isBlank && s.r.escolha === s.q.gabarito;
+          cls = isBlank ? "is-blank" : (isHit ? "is-hit" : "is-miss");
+          const outLbl = isBlank ? "Branco (0 pt)" : (isHit ? `Acertou (+1 pt • ${s.r.escolha})` : `Errou (-1 pt • Marcou ${s.r.escolha}, Gab ${s.q.gabarito})`);
+          tip = `#${String(s.slot).padStart(3, "0")} • ${s.discId} ${s.tax ? s.tax.subCode : ""} — ${outLbl}`;
+        }
+        return `<button type="button" class="pn-slot-cell ${cls}" onclick="togglePainelSlotPreview(${s.slot}, true)" title="${escapeHtmlAttr(tip)}">${String(s.slot).padStart(2, "0")}</button>`;
+      }).join("");
+
+      mapEl.innerHTML = `
+        <div class="pn-160-grid-card">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+            <strong style="font-size:0.86rem;">🗂️ Cartão-Resposta Simulado (#001 a #${String(totalSlots).padStart(3, "0")})</strong>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; font-size:0.73rem; color:var(--text-muted); font-variant-numeric:tabular-nums;">
+              <span><b style="color:var(--success);">■</b> Certa +1 (${totC})</span>
+              <span><b style="color:var(--danger);">■</b> Errada −1 (${totE})</span>
+              <span><b style="color:var(--warning);">■</b> Branco 0 (${totB})</span>
+              ${totSolved < totalSlots ? `<span><b>□</b> Pendente (${totalSlots - totSolved})</span>` : ""}
+            </div>
+          </div>
+          <div class="pn-slot-grid">${cellsHtml}</div>
+        </div>
+      `;
+
+      // Filtros e Lista Detalhada das 160 Questões
+      const filterDefs = [
+        { id: "ALL", label: `Todas (${slots.length})` },
+        { id: "MISS", label: `❌ Erradas (${totE})` },
+        { id: "HYPER", label: `💥 Erros c/ Certeza (${missCert})` },
+        { id: "DOUBT_MISS", label: `🎲 Erros na Dúvida (${missDoubt})` },
+        { id: "BLANK", label: `⚪ Em Branco (${totB})` },
+        { id: "LUCKY", label: `⚠️ Acertos Dúvida (${hitDoubt})` },
+        { id: "HIT", label: `✅ Certas (${totC})` }
+      ];
+
+      const discFilterOpts = `<option value="ALL">Todas as Disciplinas</option>` +
+        OFFICIAL_EXAM_160_BLUEPRINT_CLIENT.map(d => {
+          const dObj = EDITAL_SEFAZ_AL_2026_INDEX.discById[d.id] || { nome: d.id };
+          return `<option value="${d.id}" ${painelProvaDiscFilter === d.id ? "selected" : ""}>${d.bloco} • ${escapeHtmlViz(dObj.nome)} (${byDisc[d.id].solved}/${byDisc[d.id].quota})</option>`;
+        }).join("");
+
+      toolsEl.innerHTML = `
+        <div class="pn-toolbar-group">
+          ${filterDefs.map(f => `<button type="button" class="pn-chip ${painelProvaItemFilter === f.id ? "active" : ""}" onclick="setPainelProvaItemFilter('${f.id}')">${f.label}</button>`).join("")}
+        </div>
+        <div class="pn-toolbar-group">
+          <select class="pn-select" id="pnProvaDiscFilterSelect" onchange="setPainelProvaDiscFilter(this.value)" aria-label="Filtrar questões do grupo de 160 por disciplina">${discFilterOpts}</select>
+        </div>
+      `;
+
+      const filteredSlots = slots.filter(s => {
+        if (painelProvaDiscFilter !== "ALL" && s.discId !== painelProvaDiscFilter) return false;
+        if (painelProvaItemFilter === "ALL") return true;
+        if (s.pending || !s.q || !s.r || !s.r.escolha) return false;
+        const isBlank = s.r.escolha === "BRANCO";
+        const isHit = !isBlank && s.r.escolha === s.q.gabarito;
+        const isMiss = !isBlank && s.r.escolha !== s.q.gabarito;
+        const isDoubt = !isBlank && Boolean(s.r.acerto_inseguro || String(s.r.confianca || "").toUpperCase() === "DUVIDA");
+        if (painelProvaItemFilter === "MISS") return isMiss;
+        if (painelProvaItemFilter === "HYPER") return isMiss && !isDoubt;
+        if (painelProvaItemFilter === "DOUBT_MISS") return isMiss && isDoubt;
+        if (painelProvaItemFilter === "BLANK") return isBlank;
+        if (painelProvaItemFilter === "LUCKY") return isHit && isDoubt;
+        if (painelProvaItemFilter === "HIT") return isHit;
+        return true;
+      });
+
+      if (filteredSlots.length === 0) {
+        listEl.innerHTML = `
+          <div style="padding:18px; text-align:center; color:var(--text-muted); font-size:0.84rem;">
+            Nenhum item deste grupo de 160 corresponde ao filtro selecionado.
+          </div>`;
+        return;
+      }
+
+      listEl.innerHTML = filteredSlots.map(s => {
+        const dObj = EDITAL_SEFAZ_AL_2026_INDEX.discById[s.discId] || { nome: s.discId };
+        if (s.pending || !s.q) {
+          const openBtn = s.q
+            ? `<button type="button" class="pn-mini-btn" onclick="jumpToQuestionById('${escapeHtmlAttr(s.q.id_unico)}')">Resolver →</button>`
+            : `<button type="button" class="pn-mini-btn" onclick="jumpFromPainelToResolver('${escapeHtmlAttr(s.discId)}','','','UNSOLVED',event)">Resolver ${escapeHtmlViz(s.discId)} →</button>`;
+          return `
+            <div class="pn-q160-row" id="pnQ160Row_${s.slot}">
+              <div class="pn-q160-main">
+                <div class="pn-q160-left">
+                  <span class="pn-slot-num">#${String(s.slot).padStart(3, "0")}</span>
+                  <span class="pn-bloco-pill ${s.bloco === "P2" ? "is-p2" : "is-p1"}">${s.bloco}</span>
+                  <strong style="font-size:0.82rem;">${escapeHtmlViz(dObj.nome)}</strong>
+                  <span style="font-size:0.78rem; color:var(--text-muted);">${s.q ? escapeHtmlViz(s.q.tema_subitem || "") : "Vaga da cota oficial aguardando resolução"}</span>
+                </div>
+                <div class="pn-q160-right">
+                  <span class="tag">⏳ Pendente</span>
+                  ${openBtn}
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        const q = s.q;
+        const r = s.r || {};
+        const tax = resolveQuestionEditalTaxonomy(q);
+        const subEntry = EDITAL_SEFAZ_AL_2026_INDEX.subByKey[tax.subKey];
+        const subTitle = subEntry ? `${subEntry.subtopic.code} ${subEntry.subtopic.title}` : (q.tema_subitem || "");
+        const isBlank = r.escolha === "BRANCO";
+        const isHit = !isBlank && r.escolha === q.gabarito;
+        const isDoubt = !isBlank && Boolean(r.acerto_inseguro || String(r.confianca || "").toUpperCase() === "DUVIDA");
+        const tSec = Number(r.tempo_ms || 0) > 0 ? `${Math.max(1, Math.round(Number(r.tempo_ms) / 1000))}s` : "";
+
+        let scorePill = "";
+        if (isBlank) {
+          scorePill = `<span class="tag nivel-mid">⚪ 0 pt (Branco • Gab ${escapeHtmlViz(q.gabarito)})</span>`;
+        } else if (isHit) {
+          scorePill = `<span class="tag nivel-low">✅ +1 pt (${escapeHtmlViz(r.escolha)}${isDoubt ? " • 🤔 Dúvida" : " • 🎯 Certeza"})</span>`;
+        } else {
+          scorePill = `<span class="tag nivel-high">❌ −1 pt (Marcou ${escapeHtmlViz(r.escolha)} / Gab ${escapeHtmlViz(q.gabarito)}${isDoubt ? " • 🤔 Dúvida" : " • 💥 Certeza"})</span>`;
+        }
+
+        const isPreviewOpen = painelExpandedPreviewSlots.has(s.slot);
+        const plainEnun = String(q.enunciado || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        const plainPilula = String(q.pilula_flashcard || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        const previewHtml = isPreviewOpen
+          ? `<div class="pn-q160-preview">
+              <div style="margin-bottom:6px;"><strong>Enunciado:</strong> ${escapeHtmlViz(plainEnun)}</div>
+              ${plainPilula ? `<div style="color:var(--primary);"><strong>💊 Pílula:</strong> ${escapeHtmlViz(plainPilula)}</div>` : ""}
+            </div>`
+          : "";
+
+        return `
+          <div class="pn-q160-row" id="pnQ160Row_${s.slot}">
+            <div class="pn-q160-main">
+              <div class="pn-q160-left">
+                <span class="pn-slot-num">#${String(s.slot).padStart(3, "0")}</span>
+                <span class="pn-bloco-pill ${s.bloco === "P2" ? "is-p2" : "is-p1"}">${s.bloco}</span>
+                <strong style="font-size:0.81rem;">${escapeHtmlViz(dObj.nome)}</strong>
+                <span style="font-size:0.77rem; color:var(--text-secondary); overflow-wrap:anywhere;">— ${escapeHtmlViz(subTitle)}</span>
+                <span class="tag ${getNivelTagClass(q)}" style="font-size:0.69rem;">${escapeHtmlViz(getQuestionNivelLabel(q))}</span>
+              </div>
+              <div class="pn-q160-right">
+                ${tSec ? `<span style="font-size:0.73rem; color:var(--text-muted);">⏱️ ${tSec}</span>` : ""}
+                ${scorePill}
+                <button type="button" class="pn-mini-btn" onclick="togglePainelSlotPreview(${s.slot}, false)">${isPreviewOpen ? "▴ Ocultar" : "▾ Item"}</button>
+                <button type="button" class="pn-mini-btn" onclick="jumpToQuestionById('${escapeHtmlAttr(q.id_unico)}')">Abrir →</button>
+              </div>
+            </div>
+            ${previewHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
     // NAVEGAÇÃO DE ABAS, ATALHOS DE TECLADO E EXPORTAÇÃO/IMPORTAÇÃO
     // =========================================================================
     function switchTab(tab) {
       document.getElementById("viewResolver").classList.toggle("hidden", tab !== "resolver");
+      const vp = document.getElementById("viewPainel");
+      if (vp) vp.classList.toggle("hidden", tab !== "painel");
       document.getElementById("viewEstatisticas").classList.toggle("hidden", tab !== "estatisticas");
       document.getElementById("viewFlashcards").classList.toggle("hidden", tab !== "flashcards");
 
       document.getElementById("tabBtnResolver").classList.toggle("active", tab === "resolver");
+      const tbp = document.getElementById("tabBtnPainel");
+      if (tbp) tbp.classList.toggle("active", tab === "painel");
+      const qpp = document.getElementById("pillPainelProva");
+      if (qpp) qpp.classList.toggle("active", tab === "painel");
       document.getElementById("tabBtnStats").classList.toggle("active", tab === "estatisticas");
       document.getElementById("tabBtnFlashcards").classList.toggle("active", tab === "flashcards");
 
+      if (tab === "painel") renderPainelView();
       if (tab === "estatisticas") renderStatsView();
       if (tab === "flashcards") renderFlashcardsView();
     }
