@@ -4,7 +4,7 @@ window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v3.0",
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
-  "gerado_em": "2026-12-17T12:43:46.069064+00:00",
+  "gerado_em": "2026-12-17T12:53:49.765763+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -182734,4 +182734,4 @@ window.DAVI_QUESTOES_DB = {
     }
   ]
 };
-window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recalibracoes_nivel": {}, "historico_nivel": [], "simulados_finalizados": [], "nbm_links": {}, "nbm_links_updated_at": ""};
+window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recalibracoes_nivel": {}, "historico_nivel": [], "historico_eliminacoes": [], "simulados_finalizados": [], "nbm_links": {}, "nbm_links_updated_at": ""};
