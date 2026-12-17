@@ -6,7 +6,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T14:59:58.447660+00:00",
+  "gerado_em": "2026-12-17T17:06:06.065899+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [

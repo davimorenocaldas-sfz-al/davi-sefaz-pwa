@@ -2088,6 +2088,466 @@
       opacity: 0.86;
     }
 
+    /* =======================================================================
+       QUADRO-MESTRE DAS 4 ZONAS DO GIT (PAINEL INTERATIVO 6 FRAMES · 8 SETAS)
+       ======================================================================= */
+    .git-qm-card {
+      border-left: 3px solid #38bdf8;
+      overflow: hidden;
+    }
+    body.light-mode .git-qm-card {
+      border-left-color: #2563eb;
+    }
+    .neuro-viz-type-pill.is-git-qm-pill {
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      color: #7dd3fc;
+    }
+    body.light-mode .neuro-viz-type-pill.is-git-qm-pill {
+      background: #dbeafe;
+      border-color: #93c5fd;
+      color: #1d4ed8;
+    }
+    .git-qm-widget {
+      --gqm-canvas-bg: #101521;
+      --gqm-surface-bright: #161d2c;
+      --gqm-surface-dim: #0b0f18;
+      --gqm-surface-container: #1d2638;
+      --gqm-surface-high: #273249;
+      --gqm-on-surface: #e8ecf4;
+      --gqm-on-surface-variant: #9aa3b5;
+      --gqm-stroke: #2e384d;
+      --gqm-outline: #4c5975;
+      --gqm-primary: #5893ff;
+      --gqm-accent-container: rgba(88, 147, 255, 0.2);
+      --gqm-error: #f87171;
+      --gqm-error-container: rgba(239, 68, 68, 0.2);
+      --gqm-positive: #34d399;
+      --gqm-positive-container: rgba(42, 199, 105, 0.18);
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      background: var(--gqm-canvas-bg);
+      color: var(--gqm-on-surface);
+      padding: 16px 14px;
+      border-top: 1px solid var(--gqm-stroke);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-x: hidden;
+    }
+    .git-qm-widget.is-zoom {
+      border-top: none;
+      border-radius: 14px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    body.light-mode .git-qm-widget:not(.is-gqm-force-dark),
+    .git-qm-widget.is-gqm-force-light {
+      --gqm-canvas-bg: #f8f9fa;
+      --gqm-surface-bright: #ffffff;
+      --gqm-surface-dim: #f1f3f6;
+      --gqm-surface-container: #f3f4f6;
+      --gqm-surface-high: #e5e7eb;
+      --gqm-on-surface: #1f2937;
+      --gqm-on-surface-variant: #6b7280;
+      --gqm-stroke: #d1d5db;
+      --gqm-outline: #9ca3af;
+      --gqm-primary: #2563eb;
+      --gqm-accent-container: #dbeafe;
+      --gqm-error: #dc2626;
+      --gqm-error-container: #fee2e2;
+      --gqm-positive: #16a34a;
+      --gqm-positive-container: #dcfce7;
+    }
+    .git-qm-header-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .git-qm-header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .git-qm-main-title {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--gqm-on-surface);
+      line-height: 1.3;
+    }
+    .git-qm-branch-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      max-width: 100%;
+    }
+    .git-qm-branch-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--gqm-surface-dim);
+      border: 1px solid var(--gqm-stroke);
+      color: var(--gqm-on-surface-variant);
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 0.75rem;
+      line-height: 1.25;
+      transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, opacity 200ms ease;
+    }
+    .git-qm-branch-badge.is-active {
+      background: var(--gqm-accent-container);
+      color: var(--gqm-on-surface);
+      border-color: var(--gqm-primary);
+      font-weight: 700;
+    }
+    .git-qm-branch-badge.is-hidden {
+      opacity: 0.36;
+    }
+    .git-qm-branch-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--gqm-on-surface-variant);
+      flex-shrink: 0;
+    }
+    .git-qm-branch-badge.is-active .git-qm-branch-dot {
+      background: var(--gqm-primary);
+    }
+    .git-qm-subtitle {
+      margin: 0;
+      font-size: 0.84rem;
+      line-height: 1.48;
+      color: var(--gqm-on-surface-variant);
+      overflow-wrap: anywhere;
+    }
+    .git-qm-frame-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+    .git-qm-frame-chip {
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--gqm-surface-dim);
+      border: 1px solid var(--gqm-stroke);
+      color: var(--gqm-on-surface);
+      transition: all 180ms ease;
+      max-width: 100%;
+    }
+    .git-qm-frame-chip:hover {
+      border-color: var(--gqm-outline);
+      background: var(--gqm-surface-high);
+    }
+    .git-qm-frame-chip.is-active {
+      background: var(--gqm-accent-container);
+      border-color: var(--gqm-primary);
+      color: var(--gqm-on-surface);
+      font-weight: 800;
+    }
+    .git-qm-diagram-card {
+      background: var(--gqm-surface-bright);
+      border: 1px solid var(--gqm-stroke);
+      border-radius: 22px;
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 100%;
+      overflow: hidden;
+    }
+    .git-qm-svg-outer {
+      width: 100%;
+      overflow: hidden;
+    }
+    .git-qm-svg {
+      width: 100%;
+      max-width: 660px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .git-qm-svg text {
+      stroke: none;
+      paint-order: fill;
+      user-select: none;
+    }
+    .git-qm-zone-box {
+      fill: var(--gqm-surface-container);
+      stroke: var(--gqm-stroke);
+      stroke-width: 1.3;
+      transition: fill 220ms ease, stroke 220ms ease, stroke-width 220ms ease;
+    }
+    .git-qm-zone-group.is-source .git-qm-zone-box,
+    .git-qm-zone-group.is-target .git-qm-zone-box {
+      fill: var(--gqm-accent-container);
+      stroke: var(--gqm-primary);
+      stroke-width: 1.8;
+    }
+    .git-qm-zone-title {
+      font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+      font-size: 15px;
+      font-weight: 700;
+      fill: var(--gqm-on-surface);
+    }
+    .git-qm-zone-sub {
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 12.5px;
+      font-style: italic;
+      fill: var(--gqm-on-surface-variant);
+    }
+    .git-qm-zone-lifeline {
+      stroke: var(--gqm-stroke);
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-dasharray: 0 5;
+    }
+    .git-qm-zone-group.is-source .git-qm-zone-lifeline,
+    .git-qm-zone-group.is-target .git-qm-zone-lifeline {
+      stroke: var(--gqm-primary);
+    }
+    .git-qm-edge-group {
+      cursor: pointer;
+      transition: opacity 200ms ease;
+    }
+    .git-qm-edge-group.is-dimmed {
+      opacity: 0.26;
+    }
+    .git-qm-edge-group:focus {
+      outline: none;
+    }
+    .git-qm-cmd-line {
+      fill: none;
+      stroke: var(--gqm-on-surface);
+      stroke-width: 1.3;
+      stroke-linecap: round;
+      stroke-dasharray: 0 4;
+      pointer-events: none;
+      transition: stroke 180ms ease, stroke-width 180ms ease;
+    }
+    .git-qm-edge-group.is-highlighted .git-qm-cmd-line {
+      stroke: var(--gqm-primary);
+      stroke-width: 2;
+      stroke-dasharray: 6 6;
+      animation: gitQmFlowDash 0.9s linear infinite;
+    }
+    @keyframes gitQmFlowDash {
+      from { stroke-dashoffset: 12; }
+      to { stroke-dashoffset: 0; }
+    }
+    .git-qm-cmd-pill-bg {
+      fill: var(--gqm-surface-dim);
+      stroke: var(--gqm-stroke);
+      stroke-width: 1;
+      transition: fill 180ms ease, stroke 180ms ease;
+    }
+    .git-qm-edge-group:hover .git-qm-cmd-pill-bg,
+    .git-qm-edge-group:focus-visible .git-qm-cmd-pill-bg {
+      fill: var(--gqm-surface-high);
+      stroke: var(--gqm-outline);
+    }
+    .git-qm-edge-group.is-highlighted .git-qm-cmd-pill-bg {
+      fill: var(--gqm-accent-container);
+      stroke: var(--gqm-primary);
+      stroke-width: 1.5;
+    }
+    .git-qm-cmd-pill-txt {
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 12.5px;
+      font-style: italic;
+      fill: var(--gqm-on-surface);
+    }
+    .git-qm-edge-group.is-highlighted .git-qm-cmd-pill-txt {
+      font-weight: 700;
+    }
+    .git-qm-file-chip {
+      transition: opacity 200ms ease;
+    }
+    .git-qm-file-chip.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .git-qm-file-chip-bg {
+      fill: var(--gqm-surface-bright);
+      stroke: var(--gqm-outline);
+      stroke-width: 1;
+    }
+    .git-qm-file-chip.state-untracked .git-qm-file-chip-bg {
+      fill: var(--gqm-error-container);
+      stroke: var(--gqm-error);
+    }
+    .git-qm-file-chip.state-staged .git-qm-file-chip-bg {
+      fill: var(--gqm-accent-container);
+      stroke: var(--gqm-primary);
+    }
+    .git-qm-file-chip.state-committed .git-qm-file-chip-bg,
+    .git-qm-file-chip.state-Clean .git-qm-file-chip-bg {
+      fill: var(--gqm-positive-container);
+      stroke: var(--gqm-positive);
+    }
+    .git-qm-file-chip-txt {
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 11.5px;
+      fill: var(--gqm-on-surface);
+    }
+    .git-qm-empty-txt {
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 12px;
+      font-style: italic;
+      fill: var(--gqm-on-surface-variant);
+    }
+    .git-qm-cmd-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 2px 0;
+    }
+    .git-qm-cmd-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--gqm-on-surface-variant);
+      margin-right: 2px;
+    }
+    .git-qm-cmd-btn {
+      cursor: pointer;
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--gqm-surface-dim);
+      border: 1px solid var(--gqm-stroke);
+      color: var(--gqm-on-surface);
+      transition: all 160ms ease;
+    }
+    .git-qm-cmd-btn:hover {
+      border-color: var(--gqm-outline);
+      background: var(--gqm-surface-high);
+    }
+    .git-qm-cmd-btn.is-selected {
+      background: var(--gqm-accent-container);
+      border-color: var(--gqm-primary);
+      color: var(--gqm-on-surface);
+      font-weight: 800;
+    }
+    .git-qm-inspector-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+      gap: 12px;
+    }
+    .git-qm-terminal-panel {
+      background: var(--gqm-surface-dim);
+      border: 1px solid var(--gqm-stroke);
+      border-radius: 18px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+    .git-qm-cebraspe-panel {
+      background: var(--gqm-surface-bright);
+      border: 1px solid var(--gqm-stroke);
+      border-radius: 18px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+    .git-qm-panel-eyebrow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .git-qm-eyebrow-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--gqm-on-surface);
+    }
+    .git-qm-tag-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--gqm-surface-bright);
+      border: 1px solid var(--gqm-stroke);
+      color: var(--gqm-on-surface-variant);
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 0.71rem;
+      line-height: 1.35;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .git-qm-cebraspe-panel .git-qm-tag-pill {
+      background: var(--gqm-surface-dim);
+    }
+    .git-qm-terminal-pre {
+      margin: 0;
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 0.77rem;
+      line-height: 1.48;
+      color: var(--gqm-on-surface);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .git-qm-route-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--gqm-surface-dim);
+      border: 1px solid var(--gqm-stroke);
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--gqm-on-surface);
+      width: fit-content;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .git-qm-trap-body {
+      margin: 0;
+      font-size: 0.84rem;
+      line-height: 1.54;
+      color: var(--gqm-on-surface);
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 640px) {
+      .git-qm-widget {
+        padding: 12px 10px;
+        gap: 11px;
+      }
+      .git-qm-diagram-card {
+        padding: 10px 7px;
+        border-radius: 16px;
+      }
+      .git-qm-inspector-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .git-qm-frame-chip {
+        font-size: 0.73rem;
+        padding: 5px 10px;
+      }
+      .git-qm-main-title {
+        font-size: 0.98rem;
+      }
+    }
+
     .notion-gatilho-card {
       background: rgba(255, 255, 255, 0.026);
       border: 1px solid rgba(148, 163, 184, 0.22);
@@ -5695,7 +6155,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T14:59:58.447660+00:00",
+  "gerado_em": "2026-12-17T17:06:06.065899+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -307333,6 +307793,762 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       return `<div class="pdf-comm-block"><b>${isJur ? "🏛️ Doutrina de Referência (Recursos de Banca):" : "📚 Autores & Guias de Referência (Recursos de Banca):"}</b>${parts}</div>`;
     }
 
+    // =========================================================================
+    // PAINEL INTERATIVO — QUADRO-MESTRE DAS 4 ZONAS DO GIT (6 FRAMES · 8 SETAS)
+    // =========================================================================
+    const GIT_PANEL_KEYWORDS_RE = /\b(git|github|gitlab|gitflow|gitops)\b/i;
+    let gitQmUidCounter = 0;
+    let gitQmBoardTheme = "auto"; // "auto" | "light" | "dark"
+    const uiGitQmStateByQid = {};
+    let uiGitQmPreSolveExpandedQid = "";
+    const uiGitQmPostSolveCollapsedByQid = {};
+    const uiGitQmFlashcardExpandedByQid = {};
+
+    const GIT_QM_FRAME_TABS = [
+      { id: "f1", label: "1. Visão 8 Setas" },
+      { id: "f2", label: "2. git init (01:23)" },
+      { id: "f3", label: "3. Staging (03:42)" },
+      { id: "f4", label: "4. Commit (04:30)" },
+      { id: "f5", label: "5. Sync Remota (05:01)" },
+      { id: "f6", label: "6. Merge main (06:54)" }
+    ];
+
+    const GIT_QM_CMD_ORDER = ["add", "commit", "push", "fetch", "checkout", "merge", "pull", "clone"];
+
+    const GIT_QM_ZONES_DEF = [
+      { key: "dir", cx: 92, rx: 20, title: "Diretório Local", sub: "working dir", slotX: 24 },
+      { key: "stage", cx: 250, rx: 178, title: "Staging", sub: "index / stage", slotX: 182 },
+      { key: "repo", cx: 410, rx: 338, title: "Repo Local", sub: "pasta .git", slotX: 342 },
+      { key: "remote", cx: 568, rx: 496, title: "Repo Remoto", sub: "GitHub / GitLab", slotX: 500 }
+    ];
+
+    const GIT_QM_SVG_EDGES = [
+      { cmd: "add", label: "git add", y: 108, x1a: 100, x2a: 137, x1b: 205, x2b: 242, px: 137, py: 98, pw: 68, tx: 171, ty: 112 },
+      { cmd: "commit", label: "git commit", y: 136, x1a: 258, x2a: 286, x1b: 374, x2b: 402, px: 286, py: 126, pw: 88, tx: 330, ty: 140 },
+      { cmd: "push", label: "git push", y: 164, x1a: 418, x2a: 451, x1b: 527, x2b: 560, px: 451, py: 154, pw: 76, tx: 489, ty: 168 },
+      { cmd: "fetch", label: "git fetch", y: 196, x1a: 560, x2a: 530, x1b: 448, x2b: 418, px: 448, py: 186, pw: 82, tx: 489, ty: 200 },
+      { cmd: "checkout", label: "git checkout", y: 224, x1a: 402, x2a: 303, x1b: 199, x2b: 100, px: 199, py: 214, pw: 104, tx: 251, ty: 228 },
+      { cmd: "merge", label: "git merge", y: 252, x1a: 402, x2a: 292, x1b: 210, x2b: 100, px: 210, py: 242, pw: 82, tx: 251, ty: 256 },
+      { cmd: "pull", label: "git pull", y: 280, x1a: 560, x2a: 368, x1b: 292, x2b: 100, px: 292, py: 270, pw: 76, tx: 330, ty: 284 },
+      { cmd: "clone", label: "git clone", y: 308, x1a: 560, x2a: 371, x1b: 289, x2b: 100, px: 289, py: 298, pw: 82, tx: 330, ty: 312 }
+    ];
+
+    const GIT_QM_FRAMES = {
+      f1: {
+        subtitle: "Frame 1 — Visão Geral das 8 Setas: arquitetura completa das 4 zonas e transições de referência (commit hash 54hjk43).",
+        activeBranch: "main",
+        visibleBranches: ["main", "feature-a", "feature-b"],
+        activeEdges: ["add", "commit", "push", "fetch", "checkout", "merge", "pull", "clone"],
+        sourceZones: [],
+        targetZones: [],
+        slots: {
+          dir: [{ label: "codigo.txt", state: "Clean" }],
+          stage: [{ label: "codigo.txt [staged]", state: "staged" }],
+          repo: [{ label: "commit 54hjk43", state: "committed" }],
+          remote: [{ label: "origin 54hjk43", state: "committed" }]
+        },
+        emptyText: { dir: "vazio", stage: "staging limpo", repo: "sem commits", remote: "desconectado" },
+        terminalTag: "Quadro-Mestre · 8 Comandos",
+        terminal: "# Fluxo de Ida (Local -> Remoto)\ngit add      : Diretório Local -> Staging\ngit commit   : Staging -> Repo Local (54hjk43)\ngit push     : Repo Local -> Repo Remoto\n\n# Fluxo de Volta (Remoto/Repo -> Local)\ngit fetch    : Repo Remoto -> Repo Local\ngit pull     : Repo Remoto -> Diretório Local\ngit clone    : Repo Remoto -> Repo Local + Dir",
+        routeBadge: "4 Zonas · 8 Transições Mapeadas",
+        trapHeading: "Blindagem Cebraspe · Visão Geral",
+        trapTag: "Arquitetura de 4 Zonas",
+        trapBody: "Bancas adoram afirmar que git commit envia arquivos direto do Diretório Local ao GitHub. Errado: commit grava apenas da Área de Staging para o Repositório Local (.git); quem envia ao Remoto é git push."
+      },
+      f2: {
+        subtitle: "Frame 2 (00:01:23) — git init + touch codigo.txt: branch ativa main, codigo.txt em dir como untracked e demais zonas vazias.",
+        activeBranch: "main",
+        visibleBranches: ["main"],
+        activeEdges: [],
+        sourceZones: ["dir"],
+        targetZones: [],
+        slots: {
+          dir: [{ label: "codigo.txt [untracked]", state: "untracked" }],
+          stage: [],
+          repo: [],
+          remote: []
+        },
+        emptyText: { dir: "vazio", stage: "staging vazio", repo: "sem commits", remote: "desconectado" },
+        terminalTag: "00:01:23 · main",
+        terminal: "$ git init\nInitialized empty Git repository in .git/\n$ touch codigo.txt\n$ git status\nOn branch main\nNo commits yet\nUntracked files:\n  codigo.txt",
+        routeBadge: "Diretório Local (untracked)",
+        trapHeading: "Blindagem Cebraspe · Frame 2",
+        trapTag: "Estado Inicial",
+        trapBody: "Criar um arquivo dentro de uma pasta com git init NÃO o coloca em Staging nem sob rastreamento automático: codigo.txt permanece untracked no Diretório Local até a execução explícita de git add."
+      },
+      f3: {
+        subtitle: "Frame 3 (00:03:42) — git checkout -b feature-a, git add codigo.txt e touch arquivo.txt: seletividade da Área de Staging.",
+        activeBranch: "feature-a",
+        visibleBranches: ["main", "feature-a"],
+        activeEdges: ["add"],
+        sourceZones: ["dir"],
+        targetZones: ["stage"],
+        slots: {
+          dir: [
+            { label: "codigo.txt", state: "Clean" },
+            { label: "arquivo.txt [untracked]", state: "untracked" }
+          ],
+          stage: [{ label: "codigo.txt [staged]", state: "staged" }],
+          repo: [],
+          remote: []
+        },
+        emptyText: { dir: "vazio", stage: "staging vazio", repo: "sem commits", remote: "desconectado" },
+        terminalTag: "00:03:42 · feature-a",
+        terminal: "$ git checkout -b feature-a\n$ git add codigo.txt\n$ touch arquivo.txt\n$ git status\nOn branch feature-a\nChanges to be committed:\n  new file: codigo.txt\nUntracked files:\n  arquivo.txt",
+        routeBadge: "Diretório Local -> Área de Staging",
+        trapHeading: "Blindagem Cebraspe · Frame 3",
+        trapTag: "Filtro de Staging",
+        trapBody: "O comando git add codigo.txt promove apenas o arquivo especificado para Staging. O arquivo.txt criado logo depois fica retido no Diretório Local como untracked e NÃO entrará no próximo commit."
+      },
+      f4: {
+        subtitle: "Frame 4 (00:04:30) — git commit -m \"feat\": snapshot hash 043cac7 gravado no Repositório Local contendo apenas codigo.txt.",
+        activeBranch: "feature-a",
+        visibleBranches: ["main", "feature-a"],
+        activeEdges: ["commit"],
+        sourceZones: ["stage"],
+        targetZones: ["repo"],
+        slots: {
+          dir: [
+            { label: "codigo.txt", state: "Clean" },
+            { label: "arquivo.txt [untracked]", state: "untracked" }
+          ],
+          stage: [],
+          repo: [
+            { label: "commit 043cac7", state: "committed" },
+            { label: "└ codigo.txt", state: "committed" }
+          ],
+          remote: []
+        },
+        emptyText: { dir: "vazio", stage: "staging limpo", repo: "sem commits", remote: "desconectado" },
+        terminalTag: "00:04:30 · hash 043cac7",
+        terminal: "$ git commit -m \"feat\"\n[feature-a (root-commit) 043cac7] feat\n 1 file changed, 0 insertions(+)\n create mode 100644 codigo.txt\n$ git status\nUntracked files:\n  arquivo.txt",
+        routeBadge: "Área de Staging -> Repositório Local (.git)",
+        trapHeading: "Blindagem Cebraspe · Frame 4",
+        trapTag: "Isolamento do Snapshot",
+        trapBody: "O snapshot 043cac7 no Repositório Local registra unicamente o que estava na Área de Staging (codigo.txt). Arquivos untracked no Diretório Local (arquivo.txt) são ignorados pelo git commit."
+      },
+      f5: {
+        subtitle: "Sincronização Remota (00:05:01 e 00:05:31) — git remote add origin + git push, e contraste crucial entre git fetch e git pull.",
+        activeBranch: "feature-a",
+        visibleBranches: ["main", "feature-a"],
+        activeEdges: ["push", "fetch", "pull"],
+        sourceZones: ["repo", "remote"],
+        targetZones: ["remote", "dir"],
+        slots: {
+          dir: [
+            { label: "codigo.txt", state: "Clean" },
+            { label: "arquivo.txt [untracked]", state: "untracked" }
+          ],
+          stage: [],
+          repo: [{ label: "043cac7 (origin)", state: "committed" }],
+          remote: [
+            { label: "origin/feature-a", state: "committed" },
+            { label: "└ commit 043cac7", state: "committed" }
+          ]
+        },
+        emptyText: { dir: "vazio", stage: "staging limpo", repo: "sem commits", remote: "desconectado" },
+        terminalTag: "00:05:01–05:31 · origin",
+        terminal: "$ git remote add origin https://github.com/dev/repo.git\n$ git push -u origin feature-a\n * [new branch] feature-a -> feature-a (043cac7)\n\n# Contraste de descida:\n$ git fetch  # para em .git (Repo Local)\n$ git pull   # fetch + merge até Working Dir",
+        routeBadge: "push (-> Remoto) | fetch (-> .git) vs pull (-> dir)",
+        trapHeading: "Blindagem Cebraspe · Fetch vs Pull",
+        trapTag: "Pegadinha Campeã",
+        trapBody: "git fetch baixa objetos e referências do Remoto mas PARA no Repositório Local (.git), sem alterar seus arquivos abertos em dir. Já git pull executa fetch + merge, atualizando até o Diretório Local."
+      },
+      f6: {
+        subtitle: "Frame 5 (00:06:54) — git merge feature-b na main: fusão fast-forward 043cac7..51d1564 integrando os 3 arquivos na main.",
+        activeBranch: "main",
+        visibleBranches: ["main", "feature-a", "feature-b"],
+        activeEdges: ["merge"],
+        sourceZones: ["repo"],
+        targetZones: ["dir"],
+        slots: {
+          dir: [
+            { label: "codigo.txt", state: "Clean" },
+            { label: "arquivo.txt", state: "Clean" },
+            { label: "codigob.txt", state: "Clean" }
+          ],
+          stage: [],
+          repo: [
+            { label: "main @ 51d1564", state: "committed" },
+            { label: "ff 043cac7..51d1564", state: "committed" }
+          ],
+          remote: [
+            { label: "origin/main 51d1564", state: "committed" }
+          ]
+        },
+        emptyText: { dir: "vazio", stage: "working tree clean", repo: "sem commits", remote: "sincronizado" },
+        terminalTag: "00:06:54 · main (51d1564)",
+        terminal: "$ git checkout main\n$ git merge feature-b\nUpdating 043cac7..51d1564\nFast-forward\n arquivo.txt | 0\n codigob.txt | 0\n$ ls\narquivo.txt  codigo.txt  codigob.txt",
+        routeBadge: "Repo Local (feature-b 51d1564) -> main + Diretório Local",
+        trapHeading: "Blindagem Cebraspe · Fast-Forward",
+        trapTag: "Fusão sem Commit Extra",
+        trapBody: "Quando a main (043cac7) é ancestral direta de feature-b (51d1564), git merge faz Fast-Forward: apenas avança o ponteiro da main e materializa codigo.txt, arquivo.txt e codigob.txt em dir, sem criar commit de merge extra."
+      }
+    };
+
+    const GIT_QM_COMMANDS = {
+      add: {
+        sourceZones: ["dir"],
+        targetZones: ["stage"],
+        routeBadge: "Diretório Local -> Área de Staging",
+        trapHeading: "Comando: git add <arquivo>",
+        trapTag: "Indexação / Stage",
+        trapBody: "Promove alterações do Diretório Local para a Área de Staging (index). Não cria commit no histórico .git; prepara seletivamente o que entrará no próximo snapshot.",
+        terminalSuffix: "\n\n# Inspeção de seta: git add\n$ git add codigo.txt  # move de Untracked/Modified para Staged"
+      },
+      commit: {
+        sourceZones: ["stage"],
+        targetZones: ["repo"],
+        routeBadge: "Área de Staging -> Repositório Local (.git)",
+        trapHeading: "Comando: git commit -m \"msg\"",
+        trapTag: "Snapshot Local",
+        trapBody: "Grava permanentemente o conteúdo da Área de Staging como um commit identificado por hash SHA-1 (ex.: 043cac7 ou 54hjk43) no Repositório Local (.git). Operação 100% offline.",
+        terminalSuffix: "\n\n# Inspeção de seta: git commit\n$ git commit -m \"feat\"  # gera snapshot imutável em .git"
+      },
+      push: {
+        sourceZones: ["repo"],
+        targetZones: ["remote"],
+        routeBadge: "Repositório Local (.git) -> Repositório Remoto",
+        trapHeading: "Comando: git push",
+        trapTag: "Publicação Remota",
+        trapBody: "Transfere apenas commits já gravados no Repositório Local (.git) para o Repositório Remoto (GitHub/GitLab). Arquivos em dir ou apenas em Staging NUNCA são enviados pelo push.",
+        terminalSuffix: "\n\n# Inspeção de seta: git push\n$ git push origin feature-a  # envia commits locais ao servidor"
+      },
+      fetch: {
+        sourceZones: ["remote"],
+        targetZones: ["repo"],
+        routeBadge: "Repositório Remoto -> Repositório Local (.git)",
+        trapHeading: "Comando: git fetch",
+        trapTag: "Download Seguro",
+        trapBody: "Busca novos commits e branches do Repositório Remoto e atualiza apenas as referências remotas (origin/*) dentro de .git, deixando o Diretório Local intacto.",
+        terminalSuffix: "\n\n# Inspeção de seta: git fetch\n$ git fetch origin  # atualiza .git sem tocar no working dir"
+      },
+      checkout: {
+        sourceZones: ["repo"],
+        targetZones: ["dir"],
+        routeBadge: "Repositório Local (.git) -> Diretório Local",
+        trapHeading: "Comando: git checkout (ou git switch)",
+        trapTag: "Troca de Ponteiro HEAD",
+        trapBody: "Move o ponteiro HEAD para outra branch ou commit do Repositório Local e reconstrói os arquivos correspondentes no Diretório Local (com -b, cria e já alterna para a nova branch).",
+        terminalSuffix: "\n\n# Inspeção de seta: git checkout\n$ git checkout -b feature-a  # alterna HEAD e atualiza working dir"
+      },
+      merge: {
+        sourceZones: ["repo"],
+        targetZones: ["dir"],
+        routeBadge: "Repositório Local (.git) -> Diretório Local",
+        trapHeading: "Comando: git merge <branch>",
+        trapTag: "Integração de Histórico",
+        trapBody: "Integra os commits da branch informada na branch atual (HEAD) e atualiza os arquivos do Diretório Local. Se linear (043cac7..51d1564), realiza avanço Fast-Forward do ponteiro.",
+        terminalSuffix: "\n\n# Inspeção de seta: git merge\n$ git merge feature-b  # integra commits na branch ativa e em dir"
+      },
+      pull: {
+        sourceZones: ["remote"],
+        targetZones: ["dir", "repo"],
+        routeBadge: "Repositório Remoto -> Repo Local + Diretório Local",
+        trapHeading: "Comando: git pull",
+        trapTag: "Fetch + Merge / Rebase",
+        trapBody: "Atalho que combina duas etapas: primeiro faz git fetch (Remoto -> .git) e em seguida integra automaticamente no Diretório Local via git merge (ou rebase, se configurado).",
+        terminalSuffix: "\n\n# Inspeção de seta: git pull\n$ git pull origin main  # equivale a git fetch + git merge"
+      },
+      clone: {
+        sourceZones: ["remote"],
+        targetZones: ["repo", "dir"],
+        routeBadge: "Repositório Remoto -> Repo Local (.git) + Diretório Local",
+        trapHeading: "Comando: git clone <url>",
+        trapTag: "Cópia Completa Inicial",
+        trapBody: "Copia todo o histórico do Repositório Remoto criando a pasta .git local, configura automaticamente o apelido remoto \"origin\" e faz checkout da branch padrão no Diretório Local. Não exige git init prévio.",
+        terminalSuffix: "\n\n# Inspeção de seta: git clone\n$ git clone <url>  # cria .git, configura origin e popula working dir"
+      }
+    };
+
+    function isGitInteractivePanelQuestion(q) {
+      if (!q || typeof q !== "object") return false;
+      if (String(q.edital_subtopico_key || "").trim().toUpperCase() === "DEV:8.1") return true;
+      const probe = `${q.enunciado || ""} ${q.tema_subitem || ""} ${q.topico || ""}`;
+      return GIT_PANEL_KEYWORDS_RE.test(probe);
+    }
+
+    function getInitialGitQmState(q) {
+      const txt = `${(q && q.enunciado) || ""} ${(q && q.tema_subitem) || ""}`;
+      if (/\bgit\s+(fetch|pull)\b/i.test(txt)) {
+        return { frameId: "f5", selectedCmd: "" };
+      }
+      if (/\b(gitlab|push\s+direto|git\s+push)\b/i.test(txt) && !/\bgit\s+(revert|reset)\b/i.test(txt)) {
+        return { frameId: "f5", selectedCmd: "push" };
+      }
+      if (/\b(git\s+(merge|rebase)|fast-forward)\b/i.test(txt)) {
+        return { frameId: "f6", selectedCmd: "" };
+      }
+      if (/\b(git\s+add|staging)\b/i.test(txt)) {
+        return { frameId: "f3", selectedCmd: "" };
+      }
+      if (/\b(git\s+init|untracked)\b/i.test(txt)) {
+        return { frameId: "f2", selectedCmd: "" };
+      }
+      if (/\bgit\s+clone\b/i.test(txt)) {
+        return { frameId: "f1", selectedCmd: "clone" };
+      }
+      if (/\bgit\s+(checkout|switch)\b/i.test(txt)) {
+        return { frameId: "f3", selectedCmd: "checkout" };
+      }
+      return { frameId: "f1", selectedCmd: "" };
+    }
+
+    function getGitQmStateForQuestion(q) {
+      const qid = (q && q.id_unico) ? String(q.id_unico) : "__default__";
+      if (!uiGitQmStateByQid[qid]) {
+        uiGitQmStateByQid[qid] = getInitialGitQmState(q);
+      }
+      return uiGitQmStateByQid[qid];
+    }
+
+    function getGitQmEffectiveTheme() {
+      if (gitQmBoardTheme === "light" || gitQmBoardTheme === "dark") return gitQmBoardTheme;
+      const isAppLight = Boolean(typeof document !== "undefined" && document.body && document.body.classList && document.body.classList.contains("light-mode"));
+      return isAppLight ? "light" : "dark";
+    }
+
+    function getGitQmThemeClass() {
+      if (gitQmBoardTheme === "light") return "is-gqm-force-light";
+      if (gitQmBoardTheme === "dark") return "is-gqm-force-dark";
+      return "";
+    }
+
+    function isGitQmCollapsed(q, context) {
+      if (!q || !q.id_unico) return true;
+      const qid = q.id_unico;
+      if (context === "gabarito") {
+        return Boolean(uiGitQmPostSolveCollapsedByQid[qid]);
+      }
+      if (context === "flashcard") {
+        return !Boolean(uiGitQmFlashcardExpandedByQid[qid]);
+      }
+      return uiGitQmPreSolveExpandedQid !== qid;
+    }
+
+    function renderGitQuadroMestreInnerHtml(q, isZoom = false) {
+      if (!q) return "";
+      const safeQid = escapeHtmlViz(q.id_unico || "");
+      const instId = `gqm_${++gitQmUidCounter}`;
+      const st = getGitQmStateForQuestion(q);
+      const frame = GIT_QM_FRAMES[st.frameId] || GIT_QM_FRAMES.f1;
+      const cmdOverride = st.selectedCmd ? GIT_QM_COMMANDS[st.selectedCmd] : null;
+      const activeEdges = st.selectedCmd ? [st.selectedCmd] : frame.activeEdges;
+      const sourceZones = cmdOverride ? cmdOverride.sourceZones : frame.sourceZones;
+      const targetZones = cmdOverride ? cmdOverride.targetZones : frame.targetZones;
+      const hasSpecificHighlight = Boolean(st.selectedCmd) || (st.frameId !== "f1" && activeEdges.length > 0);
+
+      const branchesHtml = ["main", "feature-a", "feature-b"].map((br) => {
+        const isActive = frame.activeBranch === br;
+        const isVisible = frame.visibleBranches.includes(br);
+        const cls = [
+          "git-qm-branch-badge",
+          isActive ? "is-active" : "",
+          !isVisible ? "is-hidden" : ""
+        ].filter(Boolean).join(" ");
+        const label = isActive ? `HEAD \u2192 ${br}` : br;
+        return `<span class="${cls}" data-gqm-branch="${br}"><span class="git-qm-branch-dot"></span><span class="git-qm-branch-txt">${escapeHtmlViz(label)}</span></span>`;
+      }).join("");
+
+      const framesBarHtml = GIT_QM_FRAME_TABS.map((ft, idx) => {
+        const isAct = ft.id === st.frameId;
+        return `<button type="button" class="git-qm-frame-chip${isAct ? " is-active" : ""}" role="tab" data-frame="${ft.id}" aria-selected="${isAct ? "true" : "false"}" aria-pressed="${isAct ? "true" : "false"}" tabindex="${isAct ? "0" : "-1"}" onclick="selectGitQmFrame('${safeQid}', '${ft.id}')" onkeydown="onGitQmFrameKeydown(event, '${safeQid}', ${idx})">${escapeHtmlViz(ft.label)}</button>`;
+      }).join("");
+
+      const zonesSvgHtml = GIT_QM_ZONES_DEF.map((z) => {
+        const zCls = [
+          "git-qm-zone-group",
+          sourceZones.includes(z.key) ? "is-source" : "",
+          targetZones.includes(z.key) ? "is-target" : ""
+        ].filter(Boolean).join(" ");
+        return `
+          <g class="${zCls}" data-gqm-zone="${z.key}">
+            <line class="git-qm-zone-lifeline" x1="${z.cx}" y1="88" x2="${z.cx}" y2="332"/>
+            <rect class="git-qm-zone-box" x="${z.rx}" y="12" width="144" height="72" rx="36"/>
+            <text x="${z.cx}" y="44" text-anchor="middle" class="git-qm-zone-title">${escapeHtmlViz(z.title)}</text>
+            <text x="${z.cx}" y="64" text-anchor="middle" class="git-qm-zone-sub">${escapeHtmlViz(z.sub)}</text>
+          </g>
+        `;
+      }).join("");
+
+      const edgesSvgHtml = GIT_QM_SVG_EDGES.map((ed) => {
+        const isHighlighted = activeEdges.includes(ed.cmd) && (st.frameId !== "f1" || Boolean(st.selectedCmd));
+        const isDimmed = hasSpecificHighlight && !activeEdges.includes(ed.cmd);
+        const eCls = [
+          "git-qm-edge-group",
+          isHighlighted ? "is-highlighted" : "",
+          isDimmed ? "is-dimmed" : ""
+        ].filter(Boolean).join(" ");
+        const markerUrl = isHighlighted ? `url(#gqm-caret-active-${instId})` : `url(#gqm-caret-${instId})`;
+        return `
+          <g class="${eCls}" data-cmd="${ed.cmd}" tabindex="0" role="button" aria-label="Inspecionar comando ${escapeHtmlViz(ed.label)}" onclick="toggleGitQmCommand('${safeQid}', '${ed.cmd}')" onkeydown="onGitQmEdgeKeydown(event, '${safeQid}', '${ed.cmd}')">
+            <line class="git-qm-cmd-line" x1="${ed.x1a}" y1="${ed.y}" x2="${ed.x2a}" y2="${ed.y}"/>
+            <line class="git-qm-cmd-line git-qm-cmd-arrow" x1="${ed.x1b}" y1="${ed.y}" x2="${ed.x2b}" y2="${ed.y}" marker-end="${markerUrl}"/>
+            <rect class="git-qm-cmd-pill-bg" x="${ed.px}" y="${ed.py}" width="${ed.pw}" height="20" rx="10"/>
+            <text x="${ed.tx}" y="${ed.ty}" text-anchor="middle" class="git-qm-cmd-pill-txt">${escapeHtmlViz(ed.label)}</text>
+          </g>
+        `;
+      }).join("");
+
+      const slotsSvgHtml = GIT_QM_ZONES_DEF.map((z) => {
+        const items = frame.slots[z.key] || [];
+        const emptyLabel = (frame.emptyText && frame.emptyText[z.key]) ? frame.emptyText[z.key] : "vazio";
+        const slotGroups = [0, 1, 2].map((i) => {
+          const item = items[i];
+          const yPos = 348 + i * 30;
+          const sCls = [
+            "git-qm-file-chip",
+            item ? `state-${item.state}` : "is-hidden"
+          ].join(" ");
+          return `
+            <g class="${sCls}" data-gqm-slot="${z.key}-${i}" transform="translate(${z.slotX}, ${yPos})">
+              <rect class="git-qm-file-chip-bg" x="0" y="0" width="136" height="24" rx="12"/>
+              <text class="git-qm-file-chip-txt" x="68" y="16" text-anchor="middle">${escapeHtmlViz(item ? item.label : "")}</text>
+            </g>
+          `;
+        }).join("");
+        const emptyDisp = items.length === 0 ? "block" : "none";
+        return `
+          ${slotGroups}
+          <text class="git-qm-empty-txt" data-gqm-empty="${z.key}" x="${z.cx}" y="366" text-anchor="middle" style="display:${emptyDisp};">${escapeHtmlViz(emptyLabel)}</text>
+        `;
+      }).join("");
+
+      const cmdBtnsHtml = GIT_QM_CMD_ORDER.map((cmd, idx) => {
+        const isSel = st.selectedCmd === cmd;
+        return `<button type="button" class="git-qm-cmd-btn${isSel ? " is-selected" : ""}" data-cmd="${cmd}" aria-pressed="${isSel ? "true" : "false"}" onclick="toggleGitQmCommand('${safeQid}', '${cmd}')" onkeydown="onGitQmCmdKeydown(event, '${safeQid}', ${idx})">${cmd}</button>`;
+      }).join("");
+
+      const termTagText = cmdOverride ? `${frame.terminalTag} · git ${st.selectedCmd}` : frame.terminalTag;
+      const termBodyText = cmdOverride ? `${frame.terminal}${cmdOverride.terminalSuffix}` : frame.terminal;
+      const routeBadgeText = cmdOverride ? cmdOverride.routeBadge : frame.routeBadge;
+      const trapHeadingText = cmdOverride ? cmdOverride.trapHeading : frame.trapHeading;
+      const trapTagText = cmdOverride ? cmdOverride.trapTag : frame.trapTag;
+      const trapBodyText = cmdOverride ? cmdOverride.trapBody : frame.trapBody;
+
+      return `
+        <div class="git-qm-widget ${getGitQmThemeClass()}${isZoom ? " is-zoom" : ""}" data-gqm-qid="${safeQid}" data-gqm-inst="${instId}" data-gqm-frame="${st.frameId}" data-gqm-cmd="${st.selectedCmd}">
+          <div class="git-qm-header-row">
+            <div class="git-qm-header-top">
+              <h4 class="git-qm-main-title">Quadro-Mestre das 4 Zonas do Git</h4>
+              <div class="git-qm-branch-strip" aria-label="Estado das branches">
+                ${branchesHtml}
+              </div>
+            </div>
+            <p class="git-qm-subtitle" data-gqm-role="subtitle">${escapeHtmlViz(frame.subtitle)}</p>
+          </div>
+
+          <div class="git-qm-frame-bar" role="tablist" aria-label="Estágios do vídeo Fundamentos de Git">
+            ${framesBarHtml}
+          </div>
+
+          <div class="git-qm-diagram-card">
+            <div class="git-qm-svg-outer">
+              <svg class="git-qm-svg" viewBox="0 0 660 448" role="img" aria-label="Diagrama de estados e transições entre Diretório Local, Área de Staging, Repositório Local e Repositório Remoto">
+                <defs>
+                  <marker id="gqm-caret-${instId}" viewBox="0 0 10 10" refX="7.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto">
+                    <path d="M 3 1.2 L 7.5 5 L 3 8.8" fill="none" stroke="var(--gqm-on-surface)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                  </marker>
+                  <marker id="gqm-caret-active-${instId}" viewBox="0 0 10 10" refX="7.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto">
+                    <path d="M 3 1.2 L 7.5 5 L 3 8.8" fill="none" stroke="var(--gqm-primary)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </marker>
+                </defs>
+                ${zonesSvgHtml}
+                ${edgesSvgHtml}
+                <line x1="20" y1="336" x2="640" y2="336" stroke="var(--gqm-stroke)" stroke-width="1"/>
+                ${slotsSvgHtml}
+              </svg>
+            </div>
+
+            <div class="git-qm-cmd-strip" role="toolbar" aria-label="Inspecionar comando individual">
+              <span class="git-qm-cmd-label">Comandos:</span>
+              ${cmdBtnsHtml}
+            </div>
+          </div>
+
+          <div class="git-qm-inspector-grid">
+            <div class="git-qm-terminal-panel">
+              <div class="git-qm-panel-eyebrow">
+                <span class="git-qm-eyebrow-title">Saída do Terminal</span>
+                <span class="git-qm-tag-pill" data-gqm-role="term-tag">${escapeHtmlViz(termTagText)}</span>
+              </div>
+              <pre class="git-qm-terminal-pre" data-gqm-role="term-out">${escapeHtmlViz(termBodyText)}</pre>
+            </div>
+
+            <div class="git-qm-cebraspe-panel">
+              <div class="git-qm-panel-eyebrow">
+                <span class="git-qm-eyebrow-title" data-gqm-role="trap-heading">${escapeHtmlViz(trapHeadingText)}</span>
+                <span class="git-qm-tag-pill" data-gqm-role="trap-tag">${escapeHtmlViz(trapTagText)}</span>
+              </div>
+              <div class="git-qm-route-badge" data-gqm-role="route-badge">${escapeHtmlViz(routeBadgeText)}</div>
+              <p class="git-qm-trap-body" data-gqm-role="trap-body">${escapeHtmlViz(trapBodyText)}</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function syncGitQuadroMestreDom(qid) {
+      if (!qid || typeof document === "undefined") return;
+      const st = uiGitQmStateByQid[qid];
+      if (!st) return;
+      const frame = GIT_QM_FRAMES[st.frameId] || GIT_QM_FRAMES.f1;
+      const cmdOverride = st.selectedCmd ? GIT_QM_COMMANDS[st.selectedCmd] : null;
+      const activeEdges = st.selectedCmd ? [st.selectedCmd] : frame.activeEdges;
+      const sourceZones = cmdOverride ? cmdOverride.sourceZones : frame.sourceZones;
+      const targetZones = cmdOverride ? cmdOverride.targetZones : frame.targetZones;
+      const hasSpecificHighlight = Boolean(st.selectedCmd) || (st.frameId !== "f1" && activeEdges.length > 0);
+
+      const widgets = document.querySelectorAll(".git-qm-widget");
+      widgets.forEach((w) => {
+        if (w.getAttribute("data-gqm-qid") !== qid) return;
+        const instId = w.getAttribute("data-gqm-inst") || "";
+        w.setAttribute("data-gqm-frame", st.frameId);
+        w.setAttribute("data-gqm-cmd", st.selectedCmd);
+
+        const subEl = w.querySelector('[data-gqm-role="subtitle"]');
+        if (subEl) subEl.textContent = frame.subtitle;
+
+        ["main", "feature-a", "feature-b"].forEach((br) => {
+          const badge = w.querySelector(`[data-gqm-branch="${br}"]`);
+          if (!badge) return;
+          const isActive = frame.activeBranch === br;
+          const isVisible = frame.visibleBranches.includes(br);
+          badge.classList.toggle("is-active", isActive);
+          badge.classList.toggle("is-hidden", !isVisible);
+          const txtEl = badge.querySelector(".git-qm-branch-txt");
+          if (txtEl) txtEl.textContent = isActive ? `HEAD \u2192 ${br}` : br;
+        });
+
+        w.querySelectorAll(".git-qm-frame-chip").forEach((chip) => {
+          const isAct = chip.getAttribute("data-frame") === st.frameId;
+          chip.classList.toggle("is-active", isAct);
+          chip.setAttribute("aria-selected", isAct ? "true" : "false");
+          chip.setAttribute("aria-pressed", isAct ? "true" : "false");
+          chip.setAttribute("tabindex", isAct ? "0" : "-1");
+        });
+
+        w.querySelectorAll(".git-qm-cmd-btn").forEach((btn) => {
+          const isSel = btn.getAttribute("data-cmd") === st.selectedCmd;
+          btn.classList.toggle("is-selected", isSel);
+          btn.setAttribute("aria-pressed", isSel ? "true" : "false");
+        });
+
+        GIT_QM_ZONES_DEF.forEach((z) => {
+          const zoneEl = w.querySelector(`[data-gqm-zone="${z.key}"]`);
+          if (zoneEl) {
+            zoneEl.classList.toggle("is-source", sourceZones.includes(z.key));
+            zoneEl.classList.toggle("is-target", targetZones.includes(z.key));
+          }
+          const items = frame.slots[z.key] || [];
+          const emptyEl = w.querySelector(`[data-gqm-empty="${z.key}"]`);
+          if (emptyEl) {
+            emptyEl.textContent = (frame.emptyText && frame.emptyText[z.key]) ? frame.emptyText[z.key] : "vazio";
+            emptyEl.style.display = items.length === 0 ? "block" : "none";
+          }
+          for (let i = 0; i < 3; i++) {
+            const slotEl = w.querySelector(`[data-gqm-slot="${z.key}-${i}"]`);
+            if (!slotEl) continue;
+            const item = items[i];
+            slotEl.classList.remove("state-untracked", "state-staged", "state-committed", "state-Clean");
+            if (!item) {
+              slotEl.classList.add("is-hidden");
+              const tEl = slotEl.querySelector(".git-qm-file-chip-txt");
+              if (tEl) tEl.textContent = "";
+            } else {
+              slotEl.classList.remove("is-hidden");
+              slotEl.classList.add(`state-${item.state}`);
+              const tEl = slotEl.querySelector(".git-qm-file-chip-txt");
+              if (tEl) tEl.textContent = item.label;
+            }
+          }
+        });
+
+        w.querySelectorAll(".git-qm-edge-group").forEach((edgeEl) => {
+          const cmd = edgeEl.getAttribute("data-cmd") || "";
+          const isHighlighted = activeEdges.includes(cmd) && (st.frameId !== "f1" || Boolean(st.selectedCmd));
+          const isDimmed = hasSpecificHighlight && !activeEdges.includes(cmd);
+          edgeEl.classList.toggle("is-highlighted", isHighlighted);
+          edgeEl.classList.toggle("is-dimmed", isDimmed);
+          const arrowLine = edgeEl.querySelector(".git-qm-cmd-arrow");
+          if (arrowLine && instId) {
+            arrowLine.setAttribute("marker-end", isHighlighted ? `url(#gqm-caret-active-${instId})` : `url(#gqm-caret-${instId})`);
+          }
+        });
+
+        const termTagEl = w.querySelector('[data-gqm-role="term-tag"]');
+        const termOutEl = w.querySelector('[data-gqm-role="term-out"]');
+        const routeBadgeEl = w.querySelector('[data-gqm-role="route-badge"]');
+        const trapHeadingEl = w.querySelector('[data-gqm-role="trap-heading"]');
+        const trapTagEl = w.querySelector('[data-gqm-role="trap-tag"]');
+        const trapBodyEl = w.querySelector('[data-gqm-role="trap-body"]');
+
+        if (termTagEl) termTagEl.textContent = cmdOverride ? `${frame.terminalTag} · git ${st.selectedCmd}` : frame.terminalTag;
+        if (termOutEl) termOutEl.textContent = cmdOverride ? `${frame.terminal}${cmdOverride.terminalSuffix}` : frame.terminal;
+        if (routeBadgeEl) routeBadgeEl.textContent = cmdOverride ? cmdOverride.routeBadge : frame.routeBadge;
+        if (trapHeadingEl) trapHeadingEl.textContent = cmdOverride ? cmdOverride.trapHeading : frame.trapHeading;
+        if (trapTagEl) trapTagEl.textContent = cmdOverride ? cmdOverride.trapTag : frame.trapTag;
+        if (trapBodyEl) trapBodyEl.textContent = cmdOverride ? cmdOverride.trapBody : frame.trapBody;
+      });
+    }
+
+    function selectGitQmFrame(qid, frameId) {
+      if (!qid || !GIT_QM_FRAMES[frameId]) return;
+      uiGitQmStateByQid[qid] = { frameId, selectedCmd: "" };
+      syncGitQuadroMestreDom(qid);
+    }
+
+    function toggleGitQmCommand(qid, cmd) {
+      if (!qid || !GIT_QM_COMMANDS[cmd]) return;
+      const list = (db && Array.isArray(db.questoes)) ? db.questoes : [];
+      const qObj = list.find(item => item && item.id_unico === qid) || { id_unico: qid };
+      const cur = getGitQmStateForQuestion(qObj);
+      uiGitQmStateByQid[qid] = {
+        frameId: cur.frameId,
+        selectedCmd: cur.selectedCmd === cmd ? "" : cmd
+      };
+      syncGitQuadroMestreDom(qid);
+    }
+
+    function onGitQmFrameKeydown(ev, qid, idx) {
+      if (!ev || !["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"].includes(ev.key)) return;
+      ev.preventDefault();
+      const total = GIT_QM_FRAME_TABS.length;
+      const step = (ev.key === "ArrowRight" || ev.key === "ArrowDown") ? 1 : total - 1;
+      const nextIdx = (idx + step) % total;
+      const nextFrameId = GIT_QM_FRAME_TABS[nextIdx].id;
+      selectGitQmFrame(qid, nextFrameId);
+      const rootWidget = ev.target && ev.target.closest ? ev.target.closest(".git-qm-widget") : null;
+      if (rootWidget) {
+        const nextBtn = rootWidget.querySelector(`.git-qm-frame-chip[data-frame="${nextFrameId}"]`);
+        if (nextBtn && typeof nextBtn.focus === "function") nextBtn.focus();
+      }
+    }
+
+    function onGitQmEdgeKeydown(ev, qid, cmd) {
+      if (!ev) return;
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        toggleGitQmCommand(qid, cmd);
+      }
+    }
+
+    function onGitQmCmdKeydown(ev, qid, idx) {
+      if (!ev || !["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"].includes(ev.key)) return;
+      ev.preventDefault();
+      const total = GIT_QM_CMD_ORDER.length;
+      const step = (ev.key === "ArrowRight" || ev.key === "ArrowDown") ? 1 : total - 1;
+      const nextCmd = GIT_QM_CMD_ORDER[(idx + step) % total];
+      const rootWidget = ev.target && ev.target.closest ? ev.target.closest(".git-qm-widget") : null;
+      if (rootWidget) {
+        const nextBtn = rootWidget.querySelector(`.git-qm-cmd-btn[data-cmd="${nextCmd}"]`);
+        if (nextBtn && typeof nextBtn.focus === "function") nextBtn.focus();
+      }
+    }
+
+    function toggleGitQmBoardTheme() {
+      const curEff = getGitQmEffectiveTheme();
+      gitQmBoardTheme = curEff === "light" ? "dark" : "light";
+      const nextEff = getGitQmEffectiveTheme();
+      if (typeof document !== "undefined") {
+        document.querySelectorAll(".git-qm-card, .git-qm-widget").forEach((el) => {
+          el.classList.toggle("is-gqm-force-light", gitQmBoardTheme === "light");
+          el.classList.toggle("is-gqm-force-dark", gitQmBoardTheme === "dark");
+        });
+        document.querySelectorAll(".git-qm-theme-btn").forEach((btn) => {
+          btn.textContent = nextEff === "light" ? "☀️ Claro" : "🌙 OLED";
+        });
+      }
+    }
+
+    function toggleGitQmCollapse(qid, context) {
+      if (modoOperacao === "simulado" && !blindSimuladoRevealed) return;
+      const curQ = filteredQuestions[currentIndex] || null;
+      const targetQid = qid || (curQ ? curQ.id_unico : "");
+      if (!targetQid) return;
+      const rec = progress && progress.respostas ? progress.respostas[targetQid] : null;
+      const resolvedCtx = context || ((showCommentary && rec && rec.escolha) ? "gabarito" : "inspector");
+
+      if (resolvedCtx === "gabarito") {
+        if (uiGitQmPostSolveCollapsedByQid[targetQid]) {
+          delete uiGitQmPostSolveCollapsedByQid[targetQid];
+        } else {
+          uiGitQmPostSolveCollapsedByQid[targetQid] = true;
+        }
+      } else if (resolvedCtx === "flashcard") {
+        if (uiGitQmFlashcardExpandedByQid[targetQid]) {
+          delete uiGitQmFlashcardExpandedByQid[targetQid];
+        } else {
+          uiGitQmFlashcardExpandedByQid[targetQid] = true;
+        }
+      } else {
+        uiGitQmPreSolveExpandedQid = (uiGitQmPreSolveExpandedQid === targetQid) ? "" : targetQid;
+      }
+
+      const vRes = document.getElementById("viewResolver");
+      const vFc = document.getElementById("viewFlashcards");
+      if (vRes && !vRes.classList.contains("hidden")) renderCurrentQuestion();
+      if (vFc && !vFc.classList.contains("hidden")) renderFlashcardsView();
+    }
+
+    function openGitQuadroMestreZoom(qid) {
+      if (modoOperacao === "simulado" && !blindSimuladoRevealed) return;
+      const modal = document.getElementById("neuroVizZoomModal");
+      const bodyEl = document.getElementById("neuroVizZoomBody");
+      const titleEl = document.getElementById("neuroVizZoomTitle");
+      if (!modal || !bodyEl) return;
+      const list = (db && Array.isArray(db.questoes)) ? db.questoes : [];
+      const q = list.find(item => item && item.id_unico === qid);
+      if (!q || !isGitInteractivePanelQuestion(q)) return;
+      if (titleEl) {
+        titleEl.textContent = "🌿 Painel Interativo — Quadro-Mestre das 4 Zonas do Git";
+      }
+      bodyEl.innerHTML = renderGitQuadroMestreInnerHtml(q, true);
+      modal.classList.remove("hidden");
+    }
+
+    function renderGitQuadroMestreBlock(q, context) {
+      if (!isGitInteractivePanelQuestion(q)) return "";
+      if (context === "gabarito") {
+        if (!showCommentary) return "";
+        if (modoOperacao === "simulado" && !blindSimuladoRevealed) return "";
+      } else if (context === "inspector") {
+        if (modoOperacao === "simulado" && !blindSimuladoRevealed) return "";
+      }
+      const collapsed = isGitQmCollapsed(q, context);
+      const safeQid = escapeHtmlViz(q.id_unico);
+      const safeCtx = escapeHtmlViz(context || "inspector");
+      const collapseAction = `toggleGitQmCollapse('${safeQid}', '${safeCtx}')`;
+      const effTheme = getGitQmEffectiveTheme();
+      const themeCls = getGitQmThemeClass();
+      const themeBtnHtml = !collapsed
+        ? `<button type="button" class="neuro-viz-btn git-qm-theme-btn" onclick="toggleGitQmBoardTheme()" title="Alternar quadro interativo Git entre Claro Editorial e Escuro OLED">${effTheme === "light" ? "☀️ Claro" : "🌙 OLED"}</button>`
+        : "";
+      const zoomBtnHtml = !collapsed
+        ? `<button type="button" class="neuro-viz-btn" onclick="openGitQuadroMestreZoom('${safeQid}')" title="Ampliar Quadro-Mestre das 4 Zonas do Git em tela cheia">🔍 Ampliar</button>`
+        : "";
+      const collapseBtnHtml = `<button type="button" class="neuro-viz-btn git-qm-toggle-btn" aria-expanded="${collapsed ? "false" : "true"}" onclick="${collapseAction}" title="Expandir ou recolher o painel interativo de Git">${collapsed ? "👁️ Expandir" : "👁️ Recolher"}</button>`;
+
+      const innerHtml = collapsed ? "" : renderGitQuadroMestreInnerHtml(q, false);
+
+      return `
+        <div class="neuro-viz-card git-qm-card ${themeCls} ${collapsed ? "is-collapsed" : ""}" data-git-qm-qid="${safeQid}" data-git-qm-ctx="${safeCtx}" data-collapsed="${collapsed ? "1" : "0"}">
+          <div class="neuro-viz-header">
+            <div class="neuro-viz-header-title" onclick="${collapseAction}" style="cursor:pointer;" title="${collapsed ? "Toque para abrir o simulador interativo das 4 Zonas do Git" : "Toque para recolher o simulador interativo de Git"}">
+              <span>🌿 Painel Interativo — Quadro-Mestre das 4 Zonas do Git</span>
+              <span class="neuro-viz-type-pill is-git-qm-pill">6 FRAMES · 8 SETAS · TERMINAL</span>
+            </div>
+            <div class="neuro-viz-actions">
+              ${themeBtnHtml}
+              ${zoomBtnHtml}
+              ${collapseBtnHtml}
+            </div>
+          </div>
+          ${innerHtml}
+        </div>
+      `;
+    }
+
     function renderCurrentQuestion() {
       const container = document.getElementById("questionContainer");
       if (filteredQuestions.length === 0) {
@@ -307646,6 +308862,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             </div>
 
             ${renderNeuroVizBlock(q, "gabarito")}
+            ${renderGitQuadroMestreBlock(q, "gabarito")}
             ${renderSpeedLearningAnchorsBar(q)}
             ${renderNotionGatilhosBlock(q)}
 
@@ -307679,6 +308896,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const alreadyShowingCommentaryViz = Boolean(showCommentary && r.escolha);
       const questionSpecificVizHtml = (canInspectVizNow && !alreadyShowingCommentaryViz)
         ? renderNeuroVizBlock(q, "inspector")
+        : "";
+      const gitSpecificVizHtml = (canInspectVizNow && !alreadyShowingCommentaryViz)
+        ? renderGitQuadroMestreBlock(q, "inspector")
         : "";
 
       container.innerHTML = `
@@ -307749,6 +308969,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           </div>
 
           ${questionSpecificVizHtml}
+          ${gitSpecificVizHtml}
           ${commentaryHtml}
         </div>
       `;
@@ -309142,6 +310363,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
                 <strong>🪤 Pegadinha:</strong> ${formatCommentaryScanHtml(q.anatomia_pegadinha)}
               </div>
               ${renderNeuroVizBlock(q, "flashcard")}
+              ${renderGitQuadroMestreBlock(q, "flashcard")}
             </div>
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; padding-top:10px; border-top:1px solid var(--border);">
               <div>${formatDiagBadgesHtml(r, q)}</div>
