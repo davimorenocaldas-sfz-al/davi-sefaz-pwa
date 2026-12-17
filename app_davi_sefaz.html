@@ -383,6 +383,122 @@
       font-weight: 600;
     }
 
+    .edital-select-row {
+      display: flex;
+      align-items: stretch;
+      gap: 6px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .edital-select-row .form-control {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .edital-search-toggle-btn {
+      flex: 0 0 34px;
+      width: 34px;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      font-size: 0.84rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .edital-search-toggle-btn:hover,
+    .edital-search-toggle-btn.is-open {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--text-main);
+    }
+
+    .edital-mini-search {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--primary);
+      box-shadow: 0 0 0 1px var(--primary-soft);
+      border-radius: 6px;
+      padding: 4px 8px;
+      margin-bottom: 5px;
+    }
+
+    .edital-mini-search.hidden {
+      display: none !important;
+    }
+
+    .edital-mini-search-icon {
+      font-size: 0.75rem;
+      line-height: 1;
+      flex-shrink: 0;
+      opacity: 0.85;
+    }
+
+    .edital-mini-search-input {
+      flex: 1 1 auto;
+      min-width: 0;
+      width: 100%;
+      background: transparent;
+      color: var(--text-main);
+      border: none;
+      outline: none;
+      font-family: inherit;
+      font-size: 0.81rem;
+      line-height: 1.25;
+      padding: 1px 0;
+    }
+
+    .edital-mini-search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .edital-mini-search-count {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .edital-mini-search-count.is-zero {
+      color: var(--danger);
+    }
+
+    .edital-mini-search-clear {
+      flex: 0 0 20px;
+      width: 20px;
+      height: 20px;
+      padding: 0;
+      border: none;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: color 0.14s ease, background 0.14s ease;
+    }
+
+    .edital-mini-search-clear:hover {
+      color: var(--text-main);
+      background: var(--bg-elevated);
+    }
+
     /* Quick Score & Mode Strip */
     .score-strip {
       display: flex;
@@ -6155,7 +6271,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T17:06:06.065899+00:00",
+  "gerado_em": "2026-12-17T17:34:49.227020+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -298950,15 +299066,49 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           </div>
           <div class="form-group">
             <label>Tópico do Edital</label>
-            <select id="fltTopicoEdital" class="form-control" onchange="onTopicoEditalChange()">
-              <option value="ALL">📌 Todos os Tópicos do Edital (100%)</option>
-            </select>
+            <div id="editalSearchBoxTopico" class="edital-mini-search hidden">
+              <span class="edital-mini-search-icon" aria-hidden="true">🔍</span>
+              <input type="text" inputmode="search" id="inpSearchTopicoEdital" class="edital-mini-search-input"
+                placeholder="Pesquisar tópico (ex.: split, 8)..." autocomplete="off" spellcheck="false"
+                aria-label="Pesquisar Tópico do Edital"
+                oninput="onEditalFilterSearchInput('topico', this.value)"
+                onkeydown="onEditalFilterSearchKeydown(event, 'topico')" />
+              <span id="cntSearchTopicoEdital" class="edital-mini-search-count">111/111</span>
+              <button type="button" id="btnClearSearchTopicoEdital" class="edital-mini-search-clear"
+                onclick="clearOrCloseEditalFilterSearch('topico')" title="Limpar ou fechar pesquisa"
+                aria-label="Limpar ou fechar pesquisa de tópico">✕</button>
+            </div>
+            <div class="edital-select-row">
+              <select id="fltTopicoEdital" class="form-control" onchange="onTopicoEditalChange()">
+                <option value="ALL">📌 Todos os Tópicos do Edital (100%)</option>
+              </select>
+              <button type="button" id="btnToggleSearchTopicoEdital" class="edital-search-toggle-btn"
+                onclick="toggleEditalFilterSearch('topico')" title="Clicar para pesquisar tópico do edital"
+                aria-label="Pesquisar tópico do edital" aria-expanded="false">🔍</button>
+            </div>
           </div>
           <div class="form-group">
             <label>Subtópico do Edital</label>
-            <select id="fltSubtopicoEdital" class="form-control" onchange="applyFilters()">
-              <option value="ALL">📎 Todos os Subtópicos do Edital (100%)</option>
-            </select>
+            <div id="editalSearchBoxSubtopico" class="edital-mini-search hidden">
+              <span class="edital-mini-search-icon" aria-hidden="true">🔍</span>
+              <input type="text" inputmode="search" id="inpSearchSubtopicoEdital" class="edital-mini-search-input"
+                placeholder="Pesquisar subtópico (ex.: ciap, 8.1)..." autocomplete="off" spellcheck="false"
+                aria-label="Pesquisar Subtópico do Edital"
+                oninput="onEditalFilterSearchInput('subtopico', this.value)"
+                onkeydown="onEditalFilterSearchKeydown(event, 'subtopico')" />
+              <span id="cntSearchSubtopicoEdital" class="edital-mini-search-count">163/163</span>
+              <button type="button" id="btnClearSearchSubtopicoEdital" class="edital-mini-search-clear"
+                onclick="clearOrCloseEditalFilterSearch('subtopico')" title="Limpar ou fechar pesquisa"
+                aria-label="Limpar ou fechar pesquisa de subtópico">✕</button>
+            </div>
+            <div class="edital-select-row">
+              <select id="fltSubtopicoEdital" class="form-control" onchange="onSubtopicoEditalChange()">
+                <option value="ALL">📎 Todos os Subtópicos do Edital (100%)</option>
+              </select>
+              <button type="button" id="btnToggleSearchSubtopicoEdital" class="edital-search-toggle-btn"
+                onclick="toggleEditalFilterSearch('subtopico')" title="Clicar para pesquisar subtópico do edital"
+                aria-label="Pesquisar subtópico do edital" aria-expanded="false">🔍</button>
+            </div>
           </div>
           <div class="form-group">
             <label>Fontes</label>
@@ -303868,21 +304018,61 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       if (selTop) {
+        const topQueryTrim = String(editalFilterSearchState.topico.query || "").trim();
+        const hasTopTokens = parseEditalSearchTokens(topQueryTrim).length > 0;
+        let filteredTopItemsSum = 0;
+        if (hasTopTokens) {
+          for (const opt of selTop.options) {
+            if (opt.value !== "ALL") filteredTopItemsSum += (topCounts[opt.value] || 0);
+          }
+        }
         for (const opt of selTop.options) {
           const base = getStaticOptionBaseLabel(opt);
-          const lbl = opt.value === "ALL"
-            ? `📌 Todos os Tópicos do Edital (${topTotal} itens)`
-            : `${base} (${topCounts[opt.value] || 0})`;
+          let lbl;
+          if (opt.value === "ALL") {
+            if (hasTopTokens) {
+              const qShort = topQueryTrim.length > 18 ? `${topQueryTrim.slice(0, 18)}…` : topQueryTrim;
+              const mCnt = editalFilterSearchState.topico.matchedCount;
+              const tCnt = editalFilterSearchState.topico.totalCount;
+              lbl = mCnt === 0
+                ? `🔍 Nenhum tópico p/ "${qShort}" (0 itens)`
+                : `🔍 ${mCnt}/${tCnt} tópicos p/ "${qShort}" (${filteredTopItemsSum} itens)`;
+            } else {
+              lbl = `📌 Todos os Tópicos do Edital (${topTotal} itens)`;
+            }
+          } else {
+            lbl = `${base} (${topCounts[opt.value] || 0})`;
+          }
           setOptionTextIfChanged(opt, lbl);
         }
       }
 
       if (selSub) {
+        const subQueryTrim = String(editalFilterSearchState.subtopico.query || "").trim();
+        const hasSubTokens = parseEditalSearchTokens(subQueryTrim).length > 0;
+        let filteredSubItemsSum = 0;
+        if (hasSubTokens) {
+          for (const opt of selSub.options) {
+            if (opt.value !== "ALL") filteredSubItemsSum += (subCounts[opt.value] || 0);
+          }
+        }
         for (const opt of selSub.options) {
           const base = getStaticOptionBaseLabel(opt);
-          const lbl = opt.value === "ALL"
-            ? `📎 Todos os Subtópicos do Edital (${subTotal} itens)`
-            : `${base} (${subCounts[opt.value] || 0})`;
+          let lbl;
+          if (opt.value === "ALL") {
+            if (hasSubTokens) {
+              const qShort = subQueryTrim.length > 18 ? `${subQueryTrim.slice(0, 18)}…` : subQueryTrim;
+              const mCnt = editalFilterSearchState.subtopico.matchedCount;
+              const tCnt = editalFilterSearchState.subtopico.totalCount;
+              lbl = mCnt === 0
+                ? `🔍 Nenhum subtópico p/ "${qShort}" (0 itens)`
+                : `🔍 ${mCnt}/${tCnt} subtópicos p/ "${qShort}" (${filteredSubItemsSum} itens)`;
+            } else {
+              lbl = `📎 Todos os Subtópicos do Edital (${subTotal} itens)`;
+            }
+          } else {
+            lbl = `${base} (${subCounts[opt.value] || 0})`;
+          }
           setOptionTextIfChanged(opt, lbl);
         }
       }
@@ -304149,9 +304339,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       const curDisc = selDisc ? selDisc.value : "ALL";
-      populateTopicosDropdown(curDisc, prevTop);
+      const keepEditalSearch = Boolean(preserveSelection);
+      populateTopicosDropdown(curDisc, prevTop, keepEditalSearch);
       const curTop = selTop ? selTop.value : "ALL";
-      populateSubtopicosDropdown(curDisc, curTop, prevSub);
+      populateSubtopicosDropdown(curDisc, curTop, prevSub, keepEditalSearch);
 
       updateCumulativeFilterCounts();
     }
@@ -304168,44 +304359,297 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       applyFilters();
     }
 
-    function populateTopicosDropdown(selectedDisc, preserveTopValue) {
+    const editalFilterSearchState = {
+      topico: { isOpen: false, query: "", autoSelected: false, matchedCount: 0, totalCount: 0 },
+      subtopico: { isOpen: false, query: "", autoSelected: false, matchedCount: 0, totalCount: 0 }
+    };
+
+    function normalizeEditalSearchFold(raw) {
+      return String(raw || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    function compactEditalSearchTokenVariant(folded) {
+      return String(folded || "")
+        .replace(/(\d)\.(\d{3})\b/g, "$1$2")
+        .replace(/([a-z0-9])-([a-z0-9])/g, "$1$2");
+    }
+
+    function parseEditalSearchTokens(rawQuery) {
+      const folded = normalizeEditalSearchFold(rawQuery);
+      if (!folded) return [];
+      return folded.split(/\s+/).filter(Boolean);
+    }
+
+    function buildEditalSearchHaystack(parts) {
+      const folded = normalizeEditalSearchFold((parts || []).filter(Boolean).join(" "));
+      if (!folded) return "";
+      const compact = compactEditalSearchTokenVariant(folded);
+      return compact !== folded ? `${folded} ${compact}` : folded;
+    }
+
+    function matchesEditalSearchTokens(haystack, tokens) {
+      if (!tokens || tokens.length === 0) return true;
+      for (const tok of tokens) {
+        const tokCompact = compactEditalSearchTokenVariant(tok);
+        if (!haystack.includes(tok) && (!tokCompact || !haystack.includes(tokCompact))) {
+          return false;
+        }
+      }
+      return true;
+    }
+
+    function syncEditalFilterSearchUI(kind) {
+      const isTop = kind === "topico";
+      const st = editalFilterSearchState[isTop ? "topico" : "subtopico"];
+      const box = document.getElementById(isTop ? "editalSearchBoxTopico" : "editalSearchBoxSubtopico");
+      const inp = document.getElementById(isTop ? "inpSearchTopicoEdital" : "inpSearchSubtopicoEdital");
+      const cnt = document.getElementById(isTop ? "cntSearchTopicoEdital" : "cntSearchSubtopicoEdital");
+      const btn = document.getElementById(isTop ? "btnToggleSearchTopicoEdital" : "btnToggleSearchSubtopicoEdital");
+
+      if (box) box.classList.toggle("hidden", !st.isOpen);
+      if (btn) {
+        btn.classList.toggle("is-open", Boolean(st.isOpen));
+        btn.setAttribute("aria-expanded", st.isOpen ? "true" : "false");
+      }
+      if (inp && inp.value !== st.query) {
+        inp.value = st.query;
+      }
+      if (cnt) {
+        cnt.textContent = `${st.matchedCount}/${st.totalCount}`;
+        const hasTokens = parseEditalSearchTokens(st.query).length > 0;
+        cnt.classList.toggle("is-zero", hasTokens && st.matchedCount === 0);
+      }
+    }
+
+    function toggleEditalFilterSearch(kind) {
+      const key = kind === "topico" ? "topico" : "subtopico";
+      const st = editalFilterSearchState[key];
+      const curDisc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+      const selTop = document.getElementById("fltTopicoEdital");
+      const selSub = document.getElementById("fltSubtopicoEdital");
+
+      if (!st.isOpen) {
+        st.isOpen = true;
+        syncEditalFilterSearchUI(key);
+        const inp = document.getElementById(key === "topico" ? "inpSearchTopicoEdital" : "inpSearchSubtopicoEdital");
+        if (inp && typeof inp.focus === "function") inp.focus();
+      } else {
+        const hadQuery = st.query.length > 0;
+        st.isOpen = false;
+        st.query = "";
+        st.autoSelected = false;
+        if (hadQuery) {
+          if (key === "topico") {
+            const keepTop = selTop ? (selTop.value || "ALL") : "ALL";
+            populateTopicosDropdown(curDisc, keepTop, true);
+          } else {
+            const curTop = selTop ? (selTop.value || "ALL") : "ALL";
+            const keepSub = selSub ? (selSub.value || "ALL") : "ALL";
+            populateSubtopicosDropdown(curDisc, curTop, keepSub, true);
+          }
+          updateCumulativeFilterCounts();
+        }
+        syncEditalFilterSearchUI(key);
+      }
+    }
+
+    function clearOrCloseEditalFilterSearch(kind) {
+      const key = kind === "topico" ? "topico" : "subtopico";
+      const st = editalFilterSearchState[key];
+      const curDisc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+      const selTop = document.getElementById("fltTopicoEdital");
+      const selSub = document.getElementById("fltSubtopicoEdital");
+
+      if (st.query && st.query.length > 0) {
+        st.query = "";
+        st.autoSelected = false;
+        if (key === "topico") {
+          const keepTop = selTop ? (selTop.value || "ALL") : "ALL";
+          populateTopicosDropdown(curDisc, keepTop, true);
+        } else {
+          const curTop = selTop ? (selTop.value || "ALL") : "ALL";
+          const keepSub = selSub ? (selSub.value || "ALL") : "ALL";
+          populateSubtopicosDropdown(curDisc, curTop, keepSub, true);
+        }
+        updateCumulativeFilterCounts();
+        const inp = document.getElementById(key === "topico" ? "inpSearchTopicoEdital" : "inpSearchSubtopicoEdital");
+        if (inp && typeof inp.focus === "function") inp.focus();
+      } else {
+        st.isOpen = false;
+        st.autoSelected = false;
+        syncEditalFilterSearchUI(key);
+        const btn = document.getElementById(key === "topico" ? "btnToggleSearchTopicoEdital" : "btnToggleSearchSubtopicoEdital");
+        if (btn && typeof btn.focus === "function") btn.focus();
+      }
+    }
+
+    function onEditalFilterSearchInput(kind, rawValue) {
+      const key = kind === "topico" ? "topico" : "subtopico";
+      const st = editalFilterSearchState[key];
+      st.isOpen = true;
+      st.query = String(rawValue || "");
+
+      const curDisc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+      const selTop = document.getElementById("fltTopicoEdital");
+      const selSub = document.getElementById("fltSubtopicoEdital");
+
+      if (key === "topico") {
+        const prevTop = selTop ? (selTop.value || "ALL") : "ALL";
+        const prevSub = selSub ? (selSub.value || "ALL") : "ALL";
+        const preserveTarget = st.autoSelected ? "ALL" : prevTop;
+        populateTopicosDropdown(curDisc, preserveTarget, true);
+        const nextTop = selTop ? (selTop.value || "ALL") : "ALL";
+        if (nextTop !== prevTop) {
+          populateSubtopicosDropdown(curDisc, nextTop, prevSub, false);
+          applyFilters();
+        } else {
+          updateCumulativeFilterCounts();
+        }
+      } else {
+        const curTop = selTop ? (selTop.value || "ALL") : "ALL";
+        const prevSub = selSub ? (selSub.value || "ALL") : "ALL";
+        const preserveTarget = st.autoSelected ? "ALL" : prevSub;
+        populateSubtopicosDropdown(curDisc, curTop, preserveTarget, true);
+        const nextSub = selSub ? (selSub.value || "ALL") : "ALL";
+        if (nextSub !== prevSub) {
+          applyFilters();
+        } else {
+          updateCumulativeFilterCounts();
+        }
+      }
+    }
+
+    function onEditalFilterSearchKeydown(ev, kind) {
+      if (!ev) return;
+      const key = kind === "topico" ? "topico" : "subtopico";
+      const sel = document.getElementById(key === "topico" ? "fltTopicoEdital" : "fltSubtopicoEdital");
+      if (ev.key === "Escape") {
+        ev.preventDefault();
+        if (typeof ev.stopPropagation === "function") ev.stopPropagation();
+        clearOrCloseEditalFilterSearch(key);
+        return;
+      }
+      if (ev.key === "ArrowDown") {
+        if (sel && typeof sel.focus === "function") {
+          ev.preventDefault();
+          sel.focus();
+        }
+        return;
+      }
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        if (!sel) return;
+        const firstMatchOpt = [...sel.options].find(o => o.value !== "ALL");
+        if (!firstMatchOpt) return;
+        editalFilterSearchState[key].autoSelected = false;
+        if (sel.value !== firstMatchOpt.value) {
+          sel.value = firstMatchOpt.value;
+          if (key === "topico") {
+            onTopicoEditalChange();
+          } else {
+            onSubtopicoEditalChange();
+          }
+        }
+      }
+    }
+
+    function populateTopicosDropdown(selectedDisc, preserveTopValue, keepSearch) {
       const selTop = document.getElementById("fltTopicoEdital");
       if (!selTop) return;
+      const st = editalFilterSearchState.topico;
+      if (!keepSearch) {
+        st.query = "";
+        st.isOpen = false;
+        st.autoSelected = false;
+      }
+      const tokens = parseEditalSearchTokens(st.query);
+      const hasQuery = tokens.length > 0;
       const discVal = selectedDisc || "ALL";
       const groups = getAllowedEditalHierarchyForDiscFilter(discVal);
       const isMultiDisc = groups.length > 1;
       const htmlParts = [`<option value="ALL" data-base-label="📌 Todos os Tópicos do Edital">📌 Todos os Tópicos do Edital</option>`];
-      for (const g of groups) {
-        const d = g.disc;
-        const optHtml = (g.topics || []).map(t => {
-          const val = `${d.id}:${t.code}`;
-          const base = isMultiDisc ? `[${d.id} ${t.code}] ${t.title}` : `${t.code}. ${t.title}`;
-          const escBase = escapeHtmlAttr(base);
-          return `<option value="${escapeHtmlAttr(val)}" data-base-label="${escBase}">${escBase}</option>`;
-        }).join("");
-        if (!optHtml) continue;
-        if (isMultiDisc) {
-          htmlParts.push(`<optgroup label="${escapeHtmlAttr(`${d.bloco} • ${d.nome}`)}">${optHtml}</optgroup>`);
-        } else {
-          htmlParts.push(optHtml);
+
+      let totalCount = 0;
+      const matchedValues = [];
+
+      const collectTopicPass = (includeSubtopics, countTotal) => {
+        const passParts = [];
+        for (const g of groups) {
+          const d = g.disc;
+          const optList = [];
+          for (const t of (g.topics || [])) {
+            if (countTotal) totalCount++;
+            const val = `${d.id}:${t.code}`;
+            const base = isMultiDisc ? `[${d.id} ${t.code}] ${t.title}` : `${t.code}. ${t.title}`;
+            if (hasQuery) {
+              const subText = includeSubtopics
+                ? (t.subtopics || []).map(s => `${s.code} ${s.title} ${(s.kw || []).join(" ")}`).join(" ")
+                : "";
+              const hay = buildEditalSearchHaystack([
+                val, base, d.id, d.nome, (d.sigla_aliases || []).join(" "),
+                t.code, t.title, (t.kw || []).join(" "), subText
+              ]);
+              if (!matchesEditalSearchTokens(hay, tokens)) continue;
+            }
+            matchedValues.push(val);
+            const escBase = escapeHtmlAttr(base);
+            optList.push(`<option value="${escapeHtmlAttr(val)}" data-base-label="${escBase}">${escBase}</option>`);
+          }
+          if (optList.length === 0) continue;
+          if (isMultiDisc) {
+            passParts.push(`<optgroup label="${escapeHtmlAttr(`${d.bloco} • ${d.nome}`)}">${optList.join("")}</optgroup>`);
+          } else {
+            passParts.push(optList.join(""));
+          }
         }
+        return passParts;
+      };
+
+      let bodyParts = collectTopicPass(false, true);
+      if (hasQuery && matchedValues.length === 0) {
+        bodyParts = collectTopicPass(true, false);
       }
+      htmlParts.push(...bodyParts);
+
+      st.totalCount = totalCount;
+      st.matchedCount = matchedValues.length;
+
       selTop.innerHTML = htmlParts.join("");
-      if (preserveTopValue && preserveTopValue !== "ALL" && [...selTop.options].some(o => o.value === preserveTopValue)) {
+      if (hasQuery && matchedValues.length === 1) {
+        selTop.value = matchedValues[0];
+        st.autoSelected = true;
+      } else if (preserveTopValue && preserveTopValue !== "ALL" && matchedValues.includes(preserveTopValue)) {
         selTop.value = preserveTopValue;
       } else {
         selTop.value = "ALL";
+        st.autoSelected = false;
       }
+      syncEditalFilterSearchUI("topico");
     }
 
-    function populateSubtopicosDropdown(selectedDisc, selectedTopKey, preserveSubValue) {
+    function populateSubtopicosDropdown(selectedDisc, selectedTopKey, preserveSubValue, keepSearch) {
       const selSub = document.getElementById("fltSubtopicoEdital");
       if (!selSub) return;
+      const stState = editalFilterSearchState.subtopico;
+      if (!keepSearch) {
+        stState.query = "";
+        stState.isOpen = false;
+        stState.autoSelected = false;
+      }
+      const tokens = parseEditalSearchTokens(stState.query);
+      const hasQuery = tokens.length > 0;
       const discVal = selectedDisc || "ALL";
       const topVal = selectedTopKey || "ALL";
       const groups = getAllowedEditalHierarchyForDiscFilter(discVal);
       const isMultiDisc = groups.length > 1;
       const htmlParts = [`<option value="ALL" data-base-label="📎 Todos os Subtópicos do Edital">📎 Todos os Subtópicos do Edital</option>`];
+
+      let totalCount = 0;
+      const matchedValues = [];
 
       if (topVal !== "ALL") {
         const tEntry = EDITAL_SEFAZ_AL_2026_INDEX.topByKey[topVal];
@@ -304213,8 +304657,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           const d = tEntry.disc;
           const t = tEntry.topic;
           for (const st of (t.subtopics || [])) {
+            totalCount++;
             const val = `${d.id}:${st.code}`;
             const base = `${st.code} — ${st.title}`;
+            if (hasQuery) {
+              const hay = buildEditalSearchHaystack([
+                val, base, d.id, d.nome, (d.sigla_aliases || []).join(" "),
+                t.code, t.title, st.code, st.title, (st.kw || []).join(" ")
+              ]);
+              if (!matchesEditalSearchTokens(hay, tokens)) continue;
+            }
+            matchedValues.push(val);
             const escBase = escapeHtmlAttr(base);
             htmlParts.push(`<option value="${escapeHtmlAttr(val)}" data-base-label="${escBase}">${escBase}</option>`);
           }
@@ -304226,8 +304679,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             const optHtml = [];
             for (const t of (g.topics || [])) {
               for (const st of (t.subtopics || [])) {
+                totalCount++;
                 const val = `${d.id}:${st.code}`;
                 const base = `[${d.id} ${st.code}] ${st.title}`;
+                if (hasQuery) {
+                  const hay = buildEditalSearchHaystack([
+                    val, base, d.id, d.nome, (d.sigla_aliases || []).join(" "),
+                    t.code, t.title, st.code, st.title, (st.kw || []).join(" ")
+                  ]);
+                  if (!matchesEditalSearchTokens(hay, tokens)) continue;
+                }
+                matchedValues.push(val);
                 const escBase = escapeHtmlAttr(base);
                 optHtml.push(`<option value="${escapeHtmlAttr(val)}" data-base-label="${escBase}">${escBase}</option>`);
               }
@@ -304237,43 +304699,67 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             }
           } else {
             for (const t of (g.topics || [])) {
-              const optHtml = (t.subtopics || []).map(st => {
+              const optList = [];
+              for (const st of (t.subtopics || [])) {
+                totalCount++;
                 const val = `${d.id}:${st.code}`;
                 const base = `${st.code} — ${st.title}`;
+                if (hasQuery) {
+                  const hay = buildEditalSearchHaystack([
+                    val, base, d.id, d.nome, (d.sigla_aliases || []).join(" "),
+                    t.code, t.title, st.code, st.title, (st.kw || []).join(" ")
+                  ]);
+                  if (!matchesEditalSearchTokens(hay, tokens)) continue;
+                }
+                matchedValues.push(val);
                 const escBase = escapeHtmlAttr(base);
-                return `<option value="${escapeHtmlAttr(val)}" data-base-label="${escBase}">${escBase}</option>`;
-              }).join("");
-              if (optHtml) {
-                htmlParts.push(`<optgroup label="${escapeHtmlAttr(`Tópico ${t.code} • ${t.title}`)}">${optHtml}</optgroup>`);
+                optList.push(`<option value="${escapeHtmlAttr(val)}" data-base-label="${escBase}">${escBase}</option>`);
+              }
+              if (optList.length > 0) {
+                htmlParts.push(`<optgroup label="${escapeHtmlAttr(`Tópico ${t.code} • ${t.title}`)}">${optList.join("")}</optgroup>`);
               }
             }
           }
         }
       }
 
+      stState.totalCount = totalCount;
+      stState.matchedCount = matchedValues.length;
+
       selSub.innerHTML = htmlParts.join("");
-      if (preserveSubValue && preserveSubValue !== "ALL" && [...selSub.options].some(o => o.value === preserveSubValue)) {
+      if (hasQuery && matchedValues.length === 1) {
+        selSub.value = matchedValues[0];
+        stState.autoSelected = true;
+      } else if (preserveSubValue && preserveSubValue !== "ALL" && matchedValues.includes(preserveSubValue)) {
         selSub.value = preserveSubValue;
       } else {
         selSub.value = "ALL";
+        stState.autoSelected = false;
       }
+      syncEditalFilterSearchUI("subtopico");
     }
 
     function onDisciplinaChange() {
       const disc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
       const prevTop = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
       const prevSub = (document.getElementById("fltSubtopicoEdital") || {}).value || "ALL";
-      populateTopicosDropdown(disc, prevTop);
+      populateTopicosDropdown(disc, prevTop, false);
       const nextTop = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
-      populateSubtopicosDropdown(disc, nextTop, prevSub);
+      populateSubtopicosDropdown(disc, nextTop, prevSub, false);
       applyFilters();
     }
 
     function onTopicoEditalChange() {
+      editalFilterSearchState.topico.autoSelected = false;
       const disc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
       const topKey = (document.getElementById("fltTopicoEdital") || {}).value || "ALL";
       const prevSub = (document.getElementById("fltSubtopicoEdital") || {}).value || "ALL";
-      populateSubtopicosDropdown(disc, topKey, prevSub);
+      populateSubtopicosDropdown(disc, topKey, prevSub, false);
+      applyFilters();
+    }
+
+    function onSubtopicoEditalChange() {
+      editalFilterSearchState.subtopico.autoSelected = false;
       applyFilters();
     }
 
