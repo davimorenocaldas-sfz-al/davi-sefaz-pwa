@@ -894,6 +894,355 @@
       border-radius: 3px;
     }
 
+    /* ==================== DAVI-MATH v2.0 — TIPOGRAFIA MATEMÁTICA & FRAÇÕES EMPILHADAS ==================== */
+    davi-math.davi-math {
+      display: inline;
+      font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "Times New Roman", "Liberation Serif", Georgia, serif;
+      font-size: 1.06em;
+      font-weight: 450;
+      font-style: normal;
+      line-height: 1.35;
+      color: inherit;
+      letter-spacing: 0.008em;
+      font-variant-numeric: lining-nums proportional-nums;
+    }
+
+    .flashcard-box davi-math.davi-math,
+    .notion-neuro-row davi-math.davi-math {
+      font-size: 1.11em;
+    }
+
+    davi-math.davi-math-display {
+      display: block;
+      text-align: center;
+      font-size: 1.13em;
+      margin: 12px 0;
+      padding: 10px 14px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      background: rgba(148, 163, 184, 0.055);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    body.light-mode davi-math.davi-math-display,
+    [data-theme="kindle"] davi-math.davi-math-display {
+      background: rgba(15, 23, 42, 0.03);
+    }
+
+    .dm-var {
+      font-style: italic;
+      font-family: inherit;
+      padding-right: 0.025em;
+    }
+
+    .dm-num-lit,
+    .dm-fn,
+    .dm-ord,
+    .dm-delim,
+    .dm-slash {
+      font-style: normal;
+    }
+
+    .dm-fn {
+      padding-right: 0.06em;
+    }
+
+    .dm-text {
+      font-family: var(--font-sans);
+      font-style: normal;
+      font-size: 0.91em;
+    }
+
+    .dm-text.dm-rm {
+      font-family: "STIX Two Math", "Cambria Math", "Times New Roman", "Liberation Serif", Georgia, serif;
+      font-size: 0.97em;
+    }
+
+    .dm-text.dm-it {
+      font-style: italic;
+    }
+
+    .dm-bf,
+    .dm-bf .dm-var,
+    .dm-bf .dm-num-lit {
+      font-weight: 700;
+    }
+
+    .dm-op {
+      font-style: normal;
+      padding: 0 0.18em;
+    }
+
+    .dm-op-unary {
+      font-style: normal;
+      padding-right: 0.04em;
+    }
+
+    .dm-rel {
+      font-style: normal;
+      padding: 0 0.24em;
+    }
+
+    .dm-punct {
+      font-style: normal;
+      padding-right: 0.18em;
+    }
+
+    .dm-prime {
+      font-style: normal;
+      margin-left: 0.02em;
+    }
+
+    /* Frações Verticais Empilhadas (estilo TeX / KaTeX) */
+    .dm-frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: stretch;
+      vertical-align: middle;
+      text-align: center;
+      margin: 0.16em 0.15em;
+      font-size: 0.95em;
+      line-height: 1.14;
+      white-space: nowrap;
+      position: relative;
+      top: -0.07em;
+    }
+
+    davi-math.davi-math-display .dm-frac {
+      font-size: 1.02em;
+      margin: 0.2em 0.18em;
+    }
+
+    .dm-frac .dm-frac {
+      font-size: 0.85em;
+      margin: 0.1em 0.09em;
+    }
+
+    .dm-fnum {
+      display: block;
+      padding: 0 0.26em 0.13em;
+      text-align: center;
+    }
+
+    .dm-fbar {
+      display: block;
+      width: 100%;
+      height: 0;
+      border-top: 1.35px solid currentColor;
+      opacity: 0.94;
+    }
+
+    .dm-fden {
+      display: block;
+      padding: 0.15em 0.26em 0.02em;
+      text-align: center;
+    }
+
+    .dm-binom {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      vertical-align: middle;
+      font-size: 0.9em;
+      line-height: 1.12;
+      padding: 0.05em 0.12em;
+    }
+
+    /* Radicais (\sqrt) com barra superior conectada */
+    .dm-sqrt {
+      display: inline-flex;
+      align-items: stretch;
+      vertical-align: middle;
+      margin: 0.08em 0.05em;
+      white-space: nowrap;
+    }
+
+    .dm-sqrt-deg {
+      font-size: 0.62em;
+      line-height: 1;
+      align-self: flex-start;
+      margin-right: -0.22em;
+      margin-top: 0.1em;
+    }
+
+    .dm-sqrt-sign {
+      display: inline-flex;
+      width: 0.62em;
+      flex-shrink: 0;
+    }
+
+    .dm-sqrt-sign svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+
+    .dm-sqrt-body {
+      display: inline-block;
+      border-top: 1.35px solid currentColor;
+      padding: 0.1em 0.18em 0.02em 0.08em;
+      line-height: 1.16;
+    }
+
+    /* Delimitadores elásticos (\left ... \right) */
+    .dm-lr {
+      display: inline-flex;
+      align-items: stretch;
+      vertical-align: middle;
+      margin: 0.08em 0.03em;
+    }
+
+    .dm-lr-body {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.04em 0.03em;
+    }
+
+    .dm-stretchy {
+      display: inline-flex;
+      width: 0.38em;
+      flex-shrink: 0;
+    }
+
+    .dm-stretchy svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+
+    .dm-stretchy-brk-l {
+      width: 0.24em;
+      border-left: 1.35px solid currentColor;
+      border-top: 1.35px solid currentColor;
+      border-bottom: 1.35px solid currentColor;
+      margin-right: 0.04em;
+    }
+
+    .dm-stretchy-brk-r {
+      width: 0.24em;
+      border-right: 1.35px solid currentColor;
+      border-top: 1.35px solid currentColor;
+      border-bottom: 1.35px solid currentColor;
+      margin-left: 0.04em;
+    }
+
+    /* Subscritos, Sobrescritos e Pilha Simultânea */
+    .dm-sub,
+    .dm-sup {
+      font-size: 0.72em;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline;
+    }
+
+    .dm-sub {
+      bottom: -0.24em;
+      margin-left: 0.02em;
+      margin-right: 0.04em;
+    }
+
+    .dm-sup {
+      top: -0.44em;
+      margin-left: 0.02em;
+      margin-right: 0.04em;
+    }
+
+    .dm-subsup {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      vertical-align: middle;
+      font-size: 0.7em;
+      line-height: 1.06;
+      margin-left: 0.03em;
+      margin-right: 0.05em;
+      text-align: left;
+      position: relative;
+      top: -0.06em;
+    }
+
+    .dm-ss-sup,
+    .dm-ss-sub {
+      display: block;
+      white-space: nowrap;
+    }
+
+    /* Grandes operadores (\sum, \prod, \lim) com limites empilhados */
+    .dm-bigop-inline {
+      font-size: 1.2em;
+      line-height: 1;
+      vertical-align: -0.06em;
+      font-style: normal;
+      padding: 0 0.04em;
+    }
+
+    .dm-op-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      vertical-align: middle;
+      margin: 0.1em 0.16em;
+      line-height: 1.05;
+      position: relative;
+      top: -0.04em;
+    }
+
+    .dm-bigop-sym {
+      font-size: 1.42em;
+      line-height: 1;
+      font-style: normal;
+    }
+
+    .dm-lim-sym {
+      font-size: 0.96em;
+      line-height: 1.05;
+      font-style: normal;
+    }
+
+    .dm-op-over,
+    .dm-op-under {
+      font-size: 0.68em;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    /* Acentos matemáticos (\bar, \hat, \tilde, \vec) */
+    .dm-acc-bar {
+      display: inline-block;
+      border-top: 1.25px solid currentColor;
+      padding-top: 0.03em;
+      line-height: 1.02;
+    }
+
+    .dm-acc-wrap {
+      display: inline-block;
+      position: relative;
+      vertical-align: baseline;
+      line-height: 1;
+    }
+
+    .dm-acc-mark {
+      position: absolute;
+      left: 54%;
+      top: -0.34em;
+      transform: translateX(-50%);
+      font-size: 0.8em;
+      line-height: 1;
+      font-style: normal;
+      pointer-events: none;
+    }
+
+    .dm-acc-base {
+      display: inline;
+    }
+
+
     /* Cebraspe Options */
     .cebraspe-options {
       display: grid;
@@ -3057,7 +3406,7 @@
     /* FORMULA */
     .neuro-viz-steps {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
       gap: 8px;
     }
 
@@ -3066,6 +3415,10 @@
       border-radius: 8px;
       padding: 8px 10px;
       background: var(--bg-card);
+    }
+
+    .neuro-viz-step-card.has-wide-math {
+      grid-column: 1 / -1;
     }
 
     .neuro-viz-step-card.is-ok {
@@ -3077,13 +3430,14 @@
       font-size: 0.71rem;
       font-weight: 700;
       color: var(--text-muted);
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
 
     .neuro-viz-step-v {
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      font-weight: 700;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.55;
       color: var(--text-main);
       word-break: break-word;
     }
@@ -3095,8 +3449,9 @@
       border: 1px solid var(--danger);
       background: var(--danger-bg);
       color: var(--text-main);
-      font-size: 0.79rem;
-      font-weight: 700;
+      font-size: 0.81rem;
+      line-height: 1.5;
+      font-weight: 650;
     }
 
     /* FLOW */
@@ -4157,7 +4512,7 @@ window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v3.0",
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
-  "gerado_em": "2026-12-17T12:03:50.174842+00:00",
+  "gerado_em": "2026-12-17T12:43:46.069064+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -191995,14 +192350,651 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     // =========================================================================
-    // FORMATAÇÃO RICA DE ENUNCIADOS (CÓDIGO, FÓRMULAS E GRIFOS/RISCADOS)
+    // DAVI-MATH v2.0 & FORMATAÇÃO RICA (FRAÇÕES EMPILHADAS, LATEX AST & CÓDIGO)
     // =========================================================================
+    const DM_GREEK_LOWER = {
+      alpha: "α", beta: "β", gamma: "γ", delta: "δ", epsilon: "ϵ", varepsilon: "ε",
+      zeta: "ζ", eta: "η", theta: "θ", vartheta: "ϑ", iota: "ι", kappa: "κ",
+      lambda: "λ", mu: "μ", nu: "ν", xi: "ξ", pi: "π", rho: "ρ", varrho: "ϱ",
+      sigma: "σ", varsigma: "ς", tau: "τ", upsilon: "υ", phi: "ϕ", varphi: "φ",
+      chi: "χ", psi: "ψ", omega: "ω"
+    };
+    const DM_GREEK_UPPER = {
+      Gamma: "Γ", Delta: "Δ", Theta: "Θ", Lambda: "Λ", Xi: "Ξ", Pi: "Π",
+      Sigma: "Σ", Upsilon: "Υ", Phi: "Φ", Psi: "Ψ", Omega: "Ω"
+    };
+    const DM_SYMBOLS = {
+      ge: { ch: "≥", kind: "rel" }, geq: { ch: "≥", kind: "rel" },
+      le: { ch: "≤", kind: "rel" }, leq: { ch: "≤", kind: "rel" },
+      neq: { ch: "≠", kind: "rel" }, ne: { ch: "≠", kind: "rel" },
+      approx: { ch: "≈", kind: "rel" }, equiv: { ch: "≡", kind: "rel" },
+      sim: { ch: "∼", kind: "rel" }, simeq: { ch: "≃", kind: "rel" },
+      cong: { ch: "≅", kind: "rel" }, propto: { ch: "∝", kind: "rel" },
+      ll: { ch: "≪", kind: "rel" }, gg: { ch: "≫", kind: "rel" },
+      in: { ch: "∈", kind: "rel" }, notin: { ch: "∉", kind: "rel" },
+      subset: { ch: "⊂", kind: "rel" }, subseteq: { ch: "⊆", kind: "rel" },
+      supset: { ch: "⊃", kind: "rel" }, supseteq: { ch: "⊇", kind: "rel" },
+      rightarrow: { ch: "→", kind: "rel" }, to: { ch: "→", kind: "rel" },
+      leftarrow: { ch: "←", kind: "rel" }, gets: { ch: "←", kind: "rel" },
+      Rightarrow: { ch: "⇒", kind: "rel" }, implies: { ch: "⇒", kind: "rel" },
+      Leftarrow: { ch: "⇐", kind: "rel" },
+      leftrightarrow: { ch: "↔", kind: "rel" },
+      Leftrightarrow: { ch: "⇔", kind: "rel" }, iff: { ch: "⇔", kind: "rel" },
+      mapsto: { ch: "↦", kind: "rel" },
+      mid: { ch: "|", kind: "rel" }, parallel: { ch: "∥", kind: "rel" }, perp: { ch: "⊥", kind: "rel" },
+      times: { ch: "×", kind: "op" }, cdot: { ch: "·", kind: "op" },
+      div: { ch: "÷", kind: "op" }, pm: { ch: "±", kind: "op" }, mp: { ch: "∓", kind: "op" },
+      cap: { ch: "∩", kind: "op" }, cup: { ch: "∪", kind: "op" },
+      circ: { ch: "∘", kind: "op" }, bullet: { ch: "•", kind: "op" },
+      oplus: { ch: "⊕", kind: "op" }, otimes: { ch: "⊗", kind: "op" },
+      setminus: { ch: "∖", kind: "op" },
+      infty: { ch: "∞", kind: "ord" }, partial: { ch: "∂", kind: "ord" }, nabla: { ch: "∇", kind: "ord" },
+      emptyset: { ch: "∅", kind: "ord" }, varnothing: { ch: "∅", kind: "ord" },
+      forall: { ch: "∀", kind: "ord" }, exists: { ch: "∃", kind: "ord" }, neg: { ch: "¬", kind: "ord" },
+      star: { ch: "⋆", kind: "ord" }, ast: { ch: "∗", kind: "ord" },
+      uparrow: { ch: "↑", kind: "ord" }, downarrow: { ch: "↓", kind: "ord" },
+      lfloor: { ch: "⌊", kind: "open" }, rfloor: { ch: "⌋", kind: "close" },
+      lceil: { ch: "⌈", kind: "open" }, rceil: { ch: "⌉", kind: "close" },
+      langle: { ch: "⟨", kind: "open" }, rangle: { ch: "⟩", kind: "close" },
+      dots: { ch: "…", kind: "ord" }, ldots: { ch: "…", kind: "ord" }, cdots: { ch: "⋯", kind: "ord" },
+      quad: { ch: "\u2003", kind: "space" }, qquad: { ch: "\u2003\u2003", kind: "space" }
+    };
+    const DM_BIG_OPS = {
+      sum: { ch: "∑", underInDisplay: true },
+      prod: { ch: "∏", underInDisplay: true },
+      int: { ch: "∫", underInDisplay: false },
+      bigcup: { ch: "⋃", underInDisplay: true },
+      bigcap: { ch: "⋂", underInDisplay: true }
+    };
+    const DM_FUNC_NAMES = new Set([
+      "min", "max", "sup", "inf", "lim", "log", "ln", "lg", "exp",
+      "sin", "cos", "tan", "cot", "sec", "csc", "arcsin", "arccos", "arctan",
+      "det", "dim", "gcd", "Pr", "arg", "deg", "hom", "ker", "mod", "Var", "Cov", "softmax"
+    ]);
+    const DM_SQRT_SVG = `<svg viewBox="0 0 12 24" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path d="M0.9 14.2 L3.8 12.6 L7.2 22.5 L12.3 0.6" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+    function dmEscapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function dmUnescapeBasicHtml(str) {
+      return String(str || "")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"')
+        .replace(/&amp;/g, "&");
+    }
+
+    function dmStripOuterParensAst(slice) {
+      if (slice.length >= 3 && slice[0].type === "open" && (slice[0].val === "(" || slice[0].val === "[") &&
+          slice[slice.length - 1].type === "close" && !slice[slice.length - 1].sub && !slice[slice.length - 1].sup) {
+        const expectedClose = slice[0].val === "(" ? ")" : "]";
+        if (slice[slice.length - 1].val !== expectedClose) return slice;
+        let depth = 0;
+        for (let k = 0; k < slice.length; k++) {
+          if (slice[k].type === "open") depth++;
+          else if (slice[k].type === "close") depth--;
+          if (depth === 0 && k < slice.length - 1) return slice;
+        }
+        return slice.slice(1, slice.length - 1);
+      }
+      return slice;
+    }
+
+    function dmPromoteInlineSlashes(nodes, suppressPromotion = false) {
+      if (!Array.isArray(nodes) || nodes.length === 0) return nodes;
+      for (const nd of nodes) {
+        if (nd.body) nd.body = dmPromoteInlineSlashes(nd.body, suppressPromotion);
+        if (nd.num) nd.num = dmPromoteInlineSlashes(nd.num, true);
+        if (nd.den) nd.den = dmPromoteInlineSlashes(nd.den, true);
+        if (nd.rad) nd.rad = dmPromoteInlineSlashes(nd.rad, suppressPromotion);
+        if (nd.deg) nd.deg = dmPromoteInlineSlashes(nd.deg, true);
+        if (nd.top) nd.top = dmPromoteInlineSlashes(nd.top, true);
+        if (nd.bot) nd.bot = dmPromoteInlineSlashes(nd.bot, true);
+        if (nd.sub) nd.sub = dmPromoteInlineSlashes(nd.sub, true);
+        if (nd.sup) nd.sup = dmPromoteInlineSlashes(nd.sup, true);
+      }
+      if (suppressPromotion) return nodes;
+
+      const isBoundary = (nd) => !nd || nd.type === "rel" || nd.type === "op" || nd.type === "punct" || nd.type === "space" || nd.type === "newline";
+      const out = [...nodes];
+      let idx = 0;
+      while (idx < out.length) {
+        if (out[idx].type !== "slash") { idx++; continue; }
+        const lEnd = idx - 1;
+        if (lEnd < 0 || isBoundary(out[lEnd]) || out[lEnd].type === "open") { idx++; continue; }
+        let lStart = lEnd;
+        if (out[lEnd].type === "close") {
+          let depth = 1, k = lEnd - 1;
+          while (k >= 0 && depth > 0) {
+            if (out[k].type === "close") depth++;
+            else if (out[k].type === "open") depth--;
+            k--;
+          }
+          lStart = k + 1;
+          while (lStart > 0 && (out[lStart - 1].type === "var" || out[lStart - 1].type === "fn")) lStart--;
+        } else {
+          while (lStart > 0 && !isBoundary(out[lStart - 1]) && out[lStart - 1].type !== "open" && out[lStart - 1].type !== "slash") lStart--;
+        }
+
+        const rStart = idx + 1;
+        if (rStart >= out.length || isBoundary(out[rStart]) || out[rStart].type === "close") { idx++; continue; }
+        let rEnd = rStart;
+        if (out[rStart].type === "open") {
+          let depth = 1, k = rStart + 1;
+          while (k < out.length && depth > 0) {
+            if (out[k].type === "open") depth++;
+            else if (out[k].type === "close") depth--;
+            k++;
+          }
+          rEnd = Math.min(out.length - 1, k - 1);
+        } else {
+          while (rEnd + 1 < out.length && !isBoundary(out[rEnd + 1]) && out[rEnd + 1].type !== "close" && out[rEnd + 1].type !== "slash") {
+            if (out[rEnd + 1].type === "open") {
+              let depth = 1, k = rEnd + 2;
+              while (k < out.length && depth > 0) {
+                if (out[k].type === "open") depth++;
+                else if (out[k].type === "close") depth--;
+                k++;
+              }
+              rEnd = Math.min(out.length - 1, k - 1);
+              break;
+            }
+            rEnd++;
+          }
+        }
+
+        let numSlice = out.slice(lStart, idx);
+        let denSlice = out.slice(rStart, rEnd + 1);
+        const numIsUnit = (numSlice.length === 1 && numSlice[0].type === "text" && /R\$|US\$/.test(numSlice[0].val)) || (numSlice[numSlice.length - 1] && numSlice[numSlice.length - 1].val === "%");
+        const denIsUnit = (denSlice.length === 1 && denSlice[0].type === "text" && /R\$|US\$/.test(denSlice[0].val)) || (denSlice[denSlice.length - 1] && denSlice[denSlice.length - 1].val === "%");
+        if (numIsUnit && denIsUnit) { idx++; continue; }
+
+        numSlice = dmStripOuterParensAst(numSlice);
+        denSlice = dmStripOuterParensAst(denSlice);
+        out.splice(lStart, rEnd - lStart + 1, { type: "frac", num: numSlice, den: denSlice, mode: "frac" });
+        idx = lStart + 1;
+      }
+      return out;
+    }
+
+    function dmParseLatexNodes(src, startPos = 0, stopCmd = null, isRoot = true) {
+      const nodes = [];
+      let i = startPos;
+      const n = src.length;
+      const skipWs = () => { while (i < n && /\s/.test(src[i])) i++; };
+
+      function readBracedRaw() {
+        skipWs();
+        if (i < n && src[i] === "{") {
+          let depth = 1;
+          i++;
+          const start = i;
+          while (i < n && depth > 0) {
+            if (src[i] === "\\" && i + 1 < n) { i += 2; continue; }
+            if (src[i] === "{") depth++;
+            else if (src[i] === "}") depth--;
+            i++;
+          }
+          return src.slice(start, depth === 0 ? i - 1 : i);
+        }
+        return i < n ? src[i++] : "";
+      }
+
+      function readArgAst() {
+        skipWs();
+        if (i >= n) return [];
+        if (src[i] === "{") return dmParseLatexNodes(readBracedRaw(), 0, null, false).nodes;
+        const single = readSingleAtom();
+        return single ? [single] : [];
+      }
+
+      function readBracketOptAst() {
+        skipWs();
+        if (i < n && src[i] === "[") {
+          let depth = 1;
+          i++;
+          const start = i;
+          while (i < n && depth > 0) {
+            if (src[i] === "[") depth++;
+            else if (src[i] === "]") depth--;
+            i++;
+          }
+          return dmParseLatexNodes(src.slice(start, depth === 0 ? i - 1 : i), 0, null, false).nodes;
+        }
+        return null;
+      }
+
+      function readDelimToken() {
+        skipWs();
+        if (i >= n) return ".";
+        if (src[i] === "\\") {
+          if (src.startsWith("\\{", i) || src.startsWith("\\}", i) || src.startsWith("\\|", i)) {
+            const ch = src[i + 1];
+            i += 2;
+            return ch === "|" ? "‖" : ch;
+          }
+          let j = i + 1;
+          while (j < n && /[A-Za-z]/.test(src[j])) j++;
+          const cmd = src.slice(i + 1, j);
+          i = j;
+          if (cmd === "lfloor") return "⌊";
+          if (cmd === "rfloor") return "⌋";
+          if (cmd === "lceil") return "⌈";
+          if (cmd === "rceil") return "⌉";
+          if (cmd === "langle") return "⟨";
+          if (cmd === "rangle") return "⟩";
+          if (cmd === "vert" || cmd === "mid") return "|";
+          if (cmd === "Vert") return "‖";
+          return ".";
+        }
+        return src[i++];
+      }
+
+      function readSingleAtom() {
+        skipWs();
+        if (i >= n) return null;
+        const ch = src[i];
+        if (ch === "{") return { type: "group", body: dmParseLatexNodes(readBracedRaw(), 0, null, false).nodes };
+        if (ch === "\\") {
+          if (i + 1 >= n) { i++; return null; }
+          const next = src[i + 1];
+          if (!/[A-Za-z]/.test(next)) {
+            i += 2;
+            if (next === "%" || next === "$" || next === "#" || next === "&" || next === "_") return { type: "ord", val: next };
+            if (next === "{") return { type: "open", val: "{" };
+            if (next === "}") return { type: "close", val: "}" };
+            if (next === "," || next === ";" || next === ":") return { type: "space", val: "\u2009" };
+            if (next === " ") return { type: "space", val: "\u00A0" };
+            if (next === "!") return { type: "space", val: "" };
+            if (next === "|") return { type: "ord", val: "‖" };
+            if (next === "\\") return { type: "newline" };
+            return { type: "ord", val: next };
+          }
+          let j = i + 1;
+          while (j < n && /[A-Za-z]/.test(src[j])) j++;
+          const cmd = src.slice(i + 1, j);
+          if (stopCmd && cmd === stopCmd) return { type: "__STOP__", endIdx: j };
+          i = j;
+          if (cmd === "frac" || cmd === "dfrac" || cmd === "tfrac") return { type: "frac", num: readArgAst(), den: readArgAst(), mode: cmd };
+          if (cmd === "binom") return { type: "binom", top: readArgAst(), bot: readArgAst() };
+          if (cmd === "sqrt") return { type: "sqrt", deg: readBracketOptAst(), rad: readArgAst() };
+          if (cmd === "text" || cmd === "textrm" || cmd === "textit" || cmd === "textbf" || cmd === "mathrm" || cmd === "operatorname") {
+            const raw = readBracedRaw().replace(/\\\$/g, "$").replace(/\\%/g, "%").replace(/\\_/g, "_").replace(/\\&/g, "&").replace(/\\\{/g, "{").replace(/\\\}/g, "}");
+            return { type: "text", val: raw, bold: cmd === "textbf", italic: cmd === "textit", serif: cmd === "mathrm" || cmd === "operatorname" };
+          }
+          if (cmd === "mathbf" || cmd === "boldsymbol" || cmd === "bm") return { type: "bold", body: readArgAst() };
+          if (cmd === "mathit") return { type: "group", body: readArgAst() };
+          if (cmd === "bar" || cmd === "overline") return { type: "accent", kind: "bar", body: readArgAst() };
+          if (cmd === "hat" || cmd === "widehat") return { type: "accent", kind: "hat", body: readArgAst() };
+          if (cmd === "tilde" || cmd === "widetilde") return { type: "accent", kind: "tilde", body: readArgAst() };
+          if (cmd === "vec" || cmd === "overrightarrow") return { type: "accent", kind: "vec", body: readArgAst() };
+          if (cmd === "left") {
+            const leftDelim = readDelimToken();
+            const inner = dmParseLatexNodes(src, i, "right", false);
+            i = inner.nextPos;
+            const rightDelim = inner.stopped ? readDelimToken() : ")";
+            return { type: "leftright", left: leftDelim, right: rightDelim, body: inner.nodes };
+          }
+          if (/^(?:big|Big|bigg|Bigg)[lr]?$|^displaystyle$|^textstyle$/.test(cmd)) return { type: "space", val: "" };
+          if (cmd === "lim") return { type: "bigop", ch: "lim", isLim: true, underInDisplay: true };
+          if (Object.prototype.hasOwnProperty.call(DM_BIG_OPS, cmd)) return { type: "bigop", ch: DM_BIG_OPS[cmd].ch, isLim: false, underInDisplay: DM_BIG_OPS[cmd].underInDisplay };
+          if (DM_FUNC_NAMES.has(cmd)) return { type: "fn", val: cmd, underInDisplay: cmd === "min" || cmd === "max" || cmd === "sup" || cmd === "inf" };
+          if (Object.prototype.hasOwnProperty.call(DM_GREEK_LOWER, cmd)) return { type: "var", val: DM_GREEK_LOWER[cmd], greek: true };
+          if (Object.prototype.hasOwnProperty.call(DM_GREEK_UPPER, cmd)) return { type: "ord", val: DM_GREEK_UPPER[cmd] };
+          if (Object.prototype.hasOwnProperty.call(DM_SYMBOLS, cmd)) return { type: DM_SYMBOLS[cmd].kind, val: DM_SYMBOLS[cmd].ch };
+          return { type: "fn", val: cmd };
+        }
+        if (/[0-9]/.test(ch)) {
+          let j = i + 1;
+          while (j < n) {
+            if (/[0-9]/.test(src[j])) j++;
+            else if ((src[j] === "," || src[j] === ".") && j + 1 < n && /[0-9]/.test(src[j + 1])) j += 2;
+            else if (src[j] === "{" && src.slice(j, j + 3) === "{,}" && j + 3 < n && /[0-9]/.test(src[j + 3])) j += 3;
+            else break;
+          }
+          const rawNum = src.slice(i, j).replace(/\{,\}/g, ",");
+          i = j;
+          return { type: "num", val: rawNum };
+        }
+        if (/[A-Za-z]/.test(ch)) { i++; return { type: "var", val: ch }; }
+        if (/[αβγδεϵζηθϑικλμνξπρςστυφϕχψω]/.test(ch)) { i++; return { type: "var", val: ch, greek: true }; }
+        if (/[ΓΔΘΛΞΠΣΥΦΨΩ]/.test(ch)) { i++; return { type: "ord", val: ch }; }
+        i++;
+        if (ch === "+" || ch === "-" || ch === "−") return { type: "op", val: (ch === "-" || ch === "−") ? "−" : "+" };
+        if (ch === "*" || ch === "·") return { type: "op", val: "·" };
+        if (ch === "×" || ch === "÷" || ch === "±" || ch === "∩" || ch === "∪") return { type: "op", val: ch };
+        if (ch === "=" || ch === "<" || ch === ">" || ch === "≤" || ch === "≥" || ch === "≠" || ch === "≈" || ch === "→" || ch === "⇒" || ch === "⇔") return { type: "rel", val: ch };
+        if (ch === "/") return { type: "slash", val: "/" };
+        if (ch === "(" || ch === "[") return { type: "open", val: ch };
+        if (ch === ")" || ch === "]") return { type: "close", val: ch };
+        if (ch === "|") return { type: "vert", val: "|" };
+        if (ch === "," || ch === ";" || ch === ":") return { type: "punct", val: ch };
+        if (ch === "'" || ch === "′") return { type: "prime", val: "′" };
+        return { type: "ord", val: ch };
+      }
+
+      while (i < n) {
+        skipWs();
+        if (i >= n) break;
+        if (src[i] === "^" || src[i] === "_") {
+          const kind = src[i++];
+          const arg = readArgAst();
+          const prev = nodes.length > 0 ? nodes[nodes.length - 1] : null;
+          if (prev && prev.type !== "rel" && prev.type !== "op" && prev.type !== "open" && prev.type !== "punct") {
+            if (kind === "_") prev.sub = arg; else prev.sup = arg;
+          } else {
+            const dummy = { type: "ord", val: "" };
+            if (kind === "_") dummy.sub = arg; else dummy.sup = arg;
+            nodes.push(dummy);
+          }
+          continue;
+        }
+        const atom = readSingleAtom();
+        if (!atom) break;
+        if (atom.type === "__STOP__") {
+          return { nodes: isRoot ? dmPromoteInlineSlashes(nodes, false) : nodes, nextPos: atom.endIdx, stopped: true };
+        }
+        while (i < n) {
+          skipWs();
+          if (i < n && src[i] === "'") {
+            i++;
+            atom.prime = (atom.prime || "") + "′";
+          } else if (i < n && (src[i] === "_" || src[i] === "^")) {
+            const kind = src[i++];
+            const arg = readArgAst();
+            if (kind === "_") atom.sub = arg; else atom.sup = arg;
+          } else break;
+        }
+        nodes.push(atom);
+      }
+      return { nodes: isRoot ? dmPromoteInlineSlashes(nodes, false) : nodes, nextPos: i, stopped: false };
+    }
+
+    function dmRenderStretchDelimHtml(delim) {
+      if (!delim || delim === ".") return "";
+      if (delim === "(") return `<span class="dm-stretchy dm-stretchy-l" aria-hidden="true"><svg viewBox="0 0 8 32" preserveAspectRatio="none"><path d="M6.8 1 C1.8 7.5 1.8 24.5 6.8 31" fill="none" stroke="currentColor" stroke-width="1.45" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></span>`;
+      if (delim === ")") return `<span class="dm-stretchy dm-stretchy-r" aria-hidden="true"><svg viewBox="0 0 8 32" preserveAspectRatio="none"><path d="M1.2 1 C6.2 7.5 6.2 24.5 1.2 31" fill="none" stroke="currentColor" stroke-width="1.45" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg></span>`;
+      if (delim === "[") return `<span class="dm-stretchy dm-stretchy-brk-l" aria-hidden="true"></span>`;
+      if (delim === "]") return `<span class="dm-stretchy dm-stretchy-brk-r" aria-hidden="true"></span>`;
+      return `<span class="dm-delim">${dmEscapeHtml(delim)}</span>`;
+    }
+
+    function dmRenderLatexAstToHtml(nodes, isDisplay = false) {
+      if (!Array.isArray(nodes) || nodes.length === 0) return "";
+      const parts = [];
+      for (let idx = 0; idx < nodes.length; idx++) {
+        const nd = nodes[idx];
+        const prev = idx > 0 ? nodes[idx - 1] : null;
+        let core = "";
+        if (nd.type === "frac") {
+          core = `<span class="dm-frac"><span class="dm-fnum">${dmRenderLatexAstToHtml(nd.num, false)}</span><span class="dm-fbar" aria-hidden="true"></span><span class="dm-fden">${dmRenderLatexAstToHtml(nd.den, false)}</span></span>`;
+        } else if (nd.type === "binom") {
+          core = `<span class="dm-lr">${dmRenderStretchDelimHtml("(")}<span class="dm-binom"><span class="dm-fnum">${dmRenderLatexAstToHtml(nd.top, false)}</span><span class="dm-fden">${dmRenderLatexAstToHtml(nd.bot, false)}</span></span>${dmRenderStretchDelimHtml(")")}</span>`;
+        } else if (nd.type === "sqrt") {
+          const degHtml = nd.deg ? `<sup class="dm-sqrt-deg">${dmRenderLatexAstToHtml(nd.deg, false)}</sup>` : "";
+          core = `<span class="dm-sqrt">${degHtml}<span class="dm-sqrt-sign" aria-hidden="true">${DM_SQRT_SVG}</span><span class="dm-sqrt-body">${dmRenderLatexAstToHtml(nd.rad, false)}</span></span>`;
+        } else if (nd.type === "leftright") {
+          core = `<span class="dm-lr">${dmRenderStretchDelimHtml(nd.left)}<span class="dm-lr-body">${dmRenderLatexAstToHtml(nd.body, isDisplay)}</span>${dmRenderStretchDelimHtml(nd.right)}</span>`;
+        } else if (nd.type === "accent") {
+          const baseHtml = dmRenderLatexAstToHtml(nd.body, false);
+          if (nd.kind === "bar") core = `<span class="dm-acc-bar">${baseHtml}</span>`;
+          else {
+            const mark = nd.kind === "hat" ? "ˆ" : (nd.kind === "tilde" ? "˜" : "→");
+            core = `<span class="dm-acc-wrap"><span class="dm-acc-mark" aria-hidden="true">${mark}</span><span class="dm-acc-base">${baseHtml}</span></span>`;
+          }
+        } else if (nd.type === "bold") {
+          core = `<strong class="dm-bf">${dmRenderLatexAstToHtml(nd.body, isDisplay)}</strong>`;
+        } else if (nd.type === "group") {
+          core = `<span class="dm-grp">${dmRenderLatexAstToHtml(nd.body, isDisplay)}</span>`;
+        } else if (nd.type === "text") {
+          const cls = ["dm-text"];
+          if (nd.serif) cls.push("dm-rm");
+          if (nd.bold) cls.push("dm-bf");
+          if (nd.italic) cls.push("dm-it");
+          core = `<span class="${cls.join(" ")}">${dmEscapeHtml(nd.val).replace(/^ +| +$/g, (m) => "\u00A0".repeat(m.length))}</span>`;
+        } else if (nd.type === "bigop") {
+          const useStack = nd.isLim || (isDisplay && nd.underInDisplay && (nd.sub || nd.sup));
+          if (useStack && (nd.sub || nd.sup)) {
+            const supHtml = nd.sup ? `<span class="dm-op-over">${dmRenderLatexAstToHtml(nd.sup, false)}</span>` : "";
+            const subHtml = nd.sub ? `<span class="dm-op-under">${dmRenderLatexAstToHtml(nd.sub, false)}</span>` : "";
+            parts.push(`<span class="dm-op-stack">${supHtml}<span class="${nd.isLim ? "dm-lim-sym" : "dm-bigop-sym"}">${dmEscapeHtml(nd.ch)}</span>${subHtml}</span>`);
+            continue;
+          }
+          core = `<span class="${nd.isLim ? "dm-fn" : "dm-bigop-inline"}">${dmEscapeHtml(nd.ch)}</span>`;
+        } else if (nd.type === "fn") {
+          if (nd.underInDisplay && nd.sub && !nd.sup) {
+            parts.push(`<span class="dm-op-stack"><span class="dm-lim-sym">${dmEscapeHtml(nd.val)}</span><span class="dm-op-under">${dmRenderLatexAstToHtml(nd.sub, false)}</span></span>`);
+            continue;
+          }
+          core = `<span class="dm-fn">${dmEscapeHtml(nd.val)}</span>`;
+        } else if (nd.type === "var") {
+          core = `<var class="dm-var">${dmEscapeHtml(nd.val)}</var>`;
+        } else if (nd.type === "num") {
+          core = `<span class="dm-num-lit">${dmEscapeHtml(nd.val)}</span>`;
+        } else if (nd.type === "op") {
+          const isUnary = (nd.val === "−" || nd.val === "+") && (!prev || prev.type === "rel" || prev.type === "op" || prev.type === "open" || prev.type === "punct" || prev.type === "slash");
+          core = `<span class="${isUnary ? "dm-op-unary" : "dm-op"}">${dmEscapeHtml(nd.val)}</span>`;
+        } else if (nd.type === "rel") {
+          core = `<span class="dm-rel">${dmEscapeHtml(nd.val)}</span>`;
+        } else if (nd.type === "punct") {
+          core = `<span class="dm-punct">${dmEscapeHtml(nd.val)}</span>`;
+        } else if (nd.type === "open" || nd.type === "close" || nd.type === "vert") {
+          core = `<span class="dm-delim">${dmEscapeHtml(nd.val)}</span>`;
+        } else if (nd.type === "slash") {
+          core = `<span class="dm-slash">/</span>`;
+        } else if (nd.type === "space") {
+          core = nd.val ? `<span class="dm-sp">${nd.val}</span>` : "";
+        } else if (nd.type === "newline") {
+          core = `<br>`;
+        } else {
+          core = `<span class="dm-ord">${dmEscapeHtml(nd.val)}</span>`;
+        }
+        if (nd.prime) core += `<span class="dm-prime">${nd.prime}</span>`;
+        if (nd.sub && nd.sup) {
+          core += `<span class="dm-subsup"><span class="dm-ss-sup">${dmRenderLatexAstToHtml(nd.sup, false)}</span><span class="dm-ss-sub">${dmRenderLatexAstToHtml(nd.sub, false)}</span></span>`;
+        } else if (nd.sub) {
+          core += `<sub class="dm-sub">${dmRenderLatexAstToHtml(nd.sub, false)}</sub>`;
+        } else if (nd.sup) {
+          core += `<sup class="dm-sup">${dmRenderLatexAstToHtml(nd.sup, false)}</sup>`;
+        }
+        parts.push(core);
+      }
+      return parts.join("");
+    }
+
+    function dmRenderLatexAstToCopyText(nodes) {
+      if (!Array.isArray(nodes) || nodes.length === 0) return "";
+      return nodes.map((nd) => {
+        let s = "";
+        if (nd.type === "frac") {
+          const a = dmRenderLatexAstToCopyText(nd.num).trim();
+          const b = dmRenderLatexAstToCopyText(nd.den).trim();
+          const aw = /[+\-−= ]/.test(a) ? `(${a})` : a;
+          const bw = /[+\-−= ·×]/.test(b) ? `(${b})` : b;
+          s = `${aw}/${bw}`;
+        } else if (nd.type === "binom") {
+          s = `C(${dmRenderLatexAstToCopyText(nd.top)}, ${dmRenderLatexAstToCopyText(nd.bot)})`;
+        } else if (nd.type === "sqrt") {
+          s = `√(${dmRenderLatexAstToCopyText(nd.rad)})`;
+        } else if (nd.type === "leftright") {
+          s = `${nd.left === "." ? "" : nd.left}${dmRenderLatexAstToCopyText(nd.body)}${nd.right === "." ? "" : nd.right}`;
+        } else if (nd.type === "accent") {
+          const b = dmRenderLatexAstToCopyText(nd.body);
+          s = nd.kind === "bar" ? `${b}\u0304` : (nd.kind === "hat" ? `${b}\u0302` : b);
+        } else if (nd.type === "bold" || nd.type === "group") {
+          s = dmRenderLatexAstToCopyText(nd.body);
+        } else if (nd.type === "op" || nd.type === "rel") {
+          s = ` ${nd.val} `;
+        } else if (nd.type === "punct") {
+          s = `${nd.val} `;
+        } else if (nd.type === "bigop") {
+          s = nd.ch;
+        } else {
+          s = nd.val || "";
+        }
+        if (nd.prime) s += nd.prime;
+        if (nd.sub) s += `_${dmRenderLatexAstToCopyText(nd.sub)}`;
+        if (nd.sup) {
+          const supStr = dmRenderLatexAstToCopyText(nd.sup);
+          s += supStr.length > 1 ? `^(${supStr})` : `^${supStr}`;
+        }
+        return s;
+      }).join("").replace(/\s{2,}/g, " ").trim();
+    }
+
+    function renderDaviMathHtml(rawLatex, isDisplay = false) {
+      const cleanTex = dmUnescapeBasicHtml(rawLatex).trim();
+      const parsed = dmParseLatexNodes(cleanTex, 0, null, true);
+      const innerHtml = dmRenderLatexAstToHtml(parsed.nodes, isDisplay);
+      const copyStr = dmRenderLatexAstToCopyText(parsed.nodes);
+      const cls = isDisplay ? "davi-math davi-math-display" : "davi-math";
+      return `<davi-math class="${cls}" data-copy="${dmEscapeHtml(copyStr)}">${innerHtml}</davi-math>`;
+    }
+
+    function dmPlainMathAtomToLatex(rawAtom) {
+      let s = dmUnescapeBasicHtml(rawAtom).trim();
+      if ((s.startsWith("(") && s.endsWith(")")) || (s.startsWith("[") && s.endsWith("]"))) {
+        const openCh = s[0], closeCh = s[s.length - 1];
+        let depth = 0, ok = true;
+        for (let k = 0; k < s.length; k++) {
+          if (s[k] === openCh) depth++;
+          else if (s[k] === closeCh) depth--;
+          if (depth === 0 && k < s.length - 1) { ok = false; break; }
+        }
+        if (ok) s = s.slice(1, -1).trim();
+      }
+      s = s.replace(/\{/g, "@@LBRC@@").replace(/\}/g, "@@RBRC@@");
+      s = s.replace(/([A-Za-z])_barra\b/g, "\\bar{$1}");
+      s = s.replace(/([A-Za-z])\u0304/g, "\\bar{$1}");
+      s = s.replace(/\bsqrt\(([^()]+)\)/g, "\\sqrt{$1}");
+      s = s.replace(/√([A-Za-z0-9_₀-₉ᵢⱼₖ]+)/g, "\\sqrt{$1}");
+      s = s.replace(/[A-Za-zÀ-ÿ]{2,}/g, (w) => {
+        if (w === "bar" || w === "sqrt" || w === "LBRC" || w === "RBRC") return w;
+        if (DM_FUNC_NAMES.has(w)) return `\\${w}`;
+        return `\\mathrm{${w}}`;
+      });
+      const subMap = { "₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9","ᵢ":"i","ⱼ":"j","ₖ":"k" };
+      const supMap = { "⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9","ⁿ":"n","⁺":"+","⁻":"-","ᶜ":"c" };
+      s = s.replace(/[₀₁₂₃₄₅₆₇₈₉ᵢⱼₖ]+/g, (m) => `_{${[...m].map((c) => subMap[c] || c).join("")}}`);
+      s = s.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻ᶜ]+/g, (m) => `^{${[...m].map((c) => supMap[c] || c).join("")}}`);
+      s = s.replace(/_(\\mathrm\{[^}]+\}|[A-Za-z0-9]+)/g, "_{$1}");
+      s = s.replace(/\^\(([^()]+)\)/g, "^{$1}");
+      s = s.replace(/\^([+\-−]?[A-Za-z0-9,]+)/g, "^{$1}");
+      s = s.replace(/@@LBRC@@/g, "\\{").replace(/@@RBRC@@/g, "\\}");
+      return s;
+    }
+
+    const DM_SUP_TAIL = `(?:[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+|\\^(?:\\([^()\\n]{1,15}\\)|[A-Za-z0-9+\\-−]+))?`;
+    const DM_NESTED_PAR = `\\((?:[^()\\n]|\\([^()\\n]*\\)){1,60}\\)`;
+    const DM_NESTED_BRK = `\\[(?:[^\\[\\]\\n]|\\[[^\\[\\]\\n]*\\]){1,60}\\]`;
+    const DM_MATH_OP_IN_GROUP = /[+\-−*×·^∩∪]|sqrt\b/;
+    const DM_LAW_BEFORE_RE = /(?:Lei|LC|EC|Dec(?:reto)?|Res(?:olução|\.)?|Portaria|IN|Ajustes?|SINIEF|Convênio|CGIBS|Súmula|Súm\.?|Tema|RE|ADI|ADPF|Acórdão|Art\.?|arts?\.?|n[º°o]\.?|AL|Estadual|Federal|Complementar|Nível|Escala|Nota|Score|Radar|Slot|Item|Questão|CFOP|CST|CSOSN|Registro|Bloco|Código|inventário(?:\s+de)?|data(?:\s+de)?|encerramento(?:\s+em)?|http|https)\s*$/i;
+    const DM_KNOWN_MATH_SYMS = new Set(["1", "2", "R", "s", "DP", "D", "i", "n", "N", "k", "c", "d", "e", "r", "t", "m", "P", "Q", "Y", "K", "L", "M1", "M2", "DV", "PMPP", "PMgS", "PMgC", "Média", "média", "VP", "VN", "FP", "FN", "TP", "TN", "FCt"]);
+    const DM_ALLOWED_GROUP_WORDS = new Set(["Prestação", "Valor", "Lucro", "Receita", "Custo", "Total", "Juros", "Amort", "Saldo", "SAC", "Price", "SAM", "PMgC", "PMgS", "PMPP", "Média", "média", "sqrt", "var", "Var", "Cov", "log", "exp", "min", "max", "sup", "barra"]);
+    const DM_ALLOWED_FN_WORDS = new Set(["sqrt", "softmax", "Attention", "log", "exp", "barra"]);
+
+    const DM_PLAIN_FRAC_RE = new RegExp(
+      `(?<![A-Za-zÀ-ÿ0-9_.,%/:@])` +
+      `((?:${DM_NESTED_PAR}|${DM_NESTED_BRK})${DM_SUP_TAIL}` +
+      `|(?:(?:Δ%|%Δ)\\s*[A-Za-z0-9_₀-₉ᵢⱼₖ]+)` +
+      `|(?:(?:[0-9]{1,3}(?:\\.[0-9]{3})+(?:,[0-9]+)?|[0-9]+(?:,[0-9]+)?)[kK]?(?:\\s*[·×*]\\s*[A-Za-z0-9_₀-₉ᵢⱼₖⁿ²³]+)+)` +
+      `|(?:(?:[0-9]{1,3}(?:\\.[0-9]{3})+(?:,[0-9]+)?|[0-9]+(?:,[0-9]+)?)[kK]?)${DM_SUP_TAIL}` +
+      `|(?:(?:Σ|∑)\\s*(?:\\([^()\\n]{1,25}\\)|[A-Za-z0-9_₀-₉ᵢⱼₖx\u0304]+))${DM_SUP_TAIL}` +
+      `|(?:[A-Za-zσμλπεΔx][A-Za-z0-9_₀-₉ᵢⱼₖ²³\u0304]{0,6}\\([^()\\n]{1,22}\\))${DM_SUP_TAIL}` +
+      `|(?:[A-Za-zσμλπεΔ][A-Za-z0-9_₀-₉ᵢⱼₖ²³]{0,6})${DM_SUP_TAIL})` +
+      `(\\s*)([/÷])(\\s*)` +
+      `((?:${DM_NESTED_PAR}|${DM_NESTED_BRK})${DM_SUP_TAIL}` +
+      `|(?:(?:max|min)\\{[^{}\\n]{1,28}\\})` +
+      `|(?:(?:Δ%|%Δ)\\s*[A-Za-z0-9_₀-₉ᵢⱼₖ]+)` +
+      `|(?:sqrt\\([^()\\n]{1,15}\\))` +
+      `|(?:√[A-Za-z0-9_₀-₉ᵢⱼₖ]+)` +
+      `|(?:[A-Za-zσμλπεΔ][A-Za-z0-9_₀-₉ᵢⱼₖ²³]{0,6}\\([^()\\n]{1,22}\\))${DM_SUP_TAIL}` +
+      `|(?:(?:[0-9]{1,3}(?:\\.[0-9]{3})+(?:,[0-9]+)?|[0-9]+(?:,[0-9]+)?)[kK]?)${DM_SUP_TAIL}` +
+      `|(?:(?:PMgS|PMgC|PMPP|Média|média|[A-Za-zσμλπεΔ][A-Za-z0-9_₀-₉ᵢⱼₖ²³]{0,6})${DM_SUP_TAIL}\\b))` +
+      `(?![A-Za-zÀ-ÿ0-9_%⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ/@])`,
+      "g"
+    );
+
+    function dmUpgradePlainAlgebraicFractions(escapedText, pushMathBlock) {
+      let out = escapedText.replace(DM_PLAIN_FRAC_RE, (full, rawNum, sp1, op, sp2, rawDen, offset, str) => {
+        const num = rawNum.trim();
+        const den = rawDen.trim();
+        const before = str.slice(Math.max(0, offset - 32), offset);
+        const after = str.slice(offset + full.length, Math.min(str.length, offset + full.length + 26));
+
+        if (DM_LAW_BEFORE_RE.test(before)) return full;
+        if (after.startsWith("/") || before.endsWith("/")) return full;
+        if (/^\s*=\s*[A-Za-zÀ-ÿ]{3,}/.test(after)) return full;
+        if (/^(?:0?[1-9]|[12]\d|3[01])$/.test(num) && /^(?:0?[1-9]|1[0-2])$/.test(den)) {
+          if (["31","30","29","28","25","20"].includes(num) && ["12","08","06","01"].includes(den)) {
+            if (!/[=+−×·]\s*$/.test(before)) return full;
+          }
+        }
+        if ((num === "c" || num === "s" || num === "p" || num === "C" || num === "S" || num === "P") && op === "/" && !/=\s*$/.test(before)) {
+          return full;
+        }
+
+        const numIsNum = /^[\d.,]+[kK]?$/.test(num);
+        const denIsNum = /^[\d.,]+[kK]?$/.test(den);
+        if (numIsNum && denIsNum) {
+          const hasSpaces = (sp1.length > 0 && sp2.length > 0) || op === "÷";
+          const adjBefore = /[=+−×·÷-]\s*$/.test(before) || /=\s*(?:R\$|US\$)\s*$/.test(before);
+          const adjAfter = /^\s*(?:=\s*[-+−]?[\d(R]|(?:[+−-])\s*\d)/.test(after);
+          if (!hasSpaces) {
+            if (num.includes(".") && /^(?:19\d\d|20\d\d|\d\d)$/.test(den)) return full;
+            if (!(adjBefore || adjAfter)) return full;
+          } else if (!(adjBefore || adjAfter)) {
+            return full;
+          }
+        }
+
+        const hasGroup = num[0] === "(" || num[0] === "[" || den[0] === "(" || den[0] === "[";
+        const hasFunc = (num.includes("(") && num[0] !== "(" && num[0] !== "[") || (den.includes("(") && den[0] !== "(" && den[0] !== "[") || den.includes("{");
+        const hasGreekSup = /[σμλπεΔΣ∑√²³⁰-⁹ⁿ₀-₉ᵢ]|sqrt\(|\^|Δ%|%Δ/.test(full);
+        const hasProdNum = /[·×*]/.test(num);
+
+        if (hasGroup) {
+          const gNum = (num[0] === "(" || num[0] === "[") ? num : "";
+          const gDen = (den[0] === "(" || den[0] === "[") ? den : "";
+          const innerOps = DM_MATH_OP_IN_GROUP.test(gNum) || DM_MATH_OP_IN_GROUP.test(gDen);
+          if (!innerOps && !(before.slice(-16).includes("=") || after.slice(0, 16).includes("=") || op === "÷")) return full;
+          const words = full.match(/[A-Za-zÀ-ÿ]{3,}/g) || [];
+          if (words.some((w) => !DM_ALLOWED_GROUP_WORDS.has(w))) return full;
+        } else if (numIsNum && denIsNum) {
+          // validated numeric division in equation
+        } else if (!(hasFunc || hasGreekSup || hasProdNum)) {
+          const lhsEq = /\b[A-Za-zσμλπεΔ][A-Za-z0-9_₀-₉]{0,4}\s*=\s*$/.test(before) || /=\s*$/.test(before) || offset === 0;
+          if (!(lhsEq && (DM_KNOWN_MATH_SYMS.has(num) || numIsNum) && (DM_KNOWN_MATH_SYMS.has(den) || denIsNum))) return full;
+        }
+
+        if (hasFunc) {
+          const fnWords = full.match(/[A-Za-zÀ-ÿ]{4,}/g) || [];
+          if (fnWords.some((w) => !DM_ALLOWED_FN_WORDS.has(w))) return full;
+        }
+
+        const tex = `\\frac{${dmPlainMathAtomToLatex(num)}}{${dmPlainMathAtomToLatex(den)}}`;
+        return pushMathBlock(renderDaviMathHtml(tex, false));
+      });
+
+      out = out.replace(/(?<![A-Za-zÀ-ÿ0-9_@])([A-Za-z0-9]+)\^\(([^()\n]{1,20})\)/g, (_, base, exp) => {
+        const tex = `${dmPlainMathAtomToLatex(base)}^{${dmPlainMathAtomToLatex(exp)}}`;
+        return pushMathBlock(renderDaviMathHtml(tex, false));
+      });
+
+      return out;
+    }
+
     function formatRichText(rawText, strikedList = []) {
       if (!rawText) return "";
 
       // Extrair blocos de código ```lang ... ```
       const codeBlocks = [];
-      let text = rawText.replace(/```(\w*)\n([\s\S]*?)```/g, (_, lang, code) => {
+      let text = String(rawText).replace(/```(\w*)\n([\s\S]*?)```/g, (_, _lang, code) => {
         const token = `@@CODEBLOCK_${codeBlocks.length}@@`;
         const escaped = code.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
         codeBlocks.push(`<pre><code>${escaped}</code></pre>`);
@@ -192012,90 +193004,111 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       // Escape HTML básico fora dos blocos
       text = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-      // Proteger código inline `...`, cifrão escapado \$ e referências absolutas de planilha ($A$1) antes do LaTeX
+      const mathBlocks = [];
+      const pushMathBlock = (html) => {
+        const tok = `@@MATHBLOCK_${mathBlocks.length}@@`;
+        mathBlocks.push(html);
+        return tok;
+      };
+
+      // Proteger código inline `...` (promovendo frações algébricas puras em backticks)
       const inlineCodes = [];
-      text = text.replace(/`([^`]+)`/g, (_, c) => {
+      text = text.replace(/`([^`\n]+)`/g, (_, c) => {
+        if (!/\b(?:SELECT|FROM|WHERE|JOIN|http|https|\/[a-z0-9_-]+\/)\b/i.test(c) && /[/^]/.test(c)) {
+          const upgraded = dmUpgradePlainAlgebraicFractions(c, pushMathBlock);
+          if (upgraded !== c) {
+            const strippedCheck = upgraded.replace(/@@MATHBLOCK_\d+@@/g, "");
+            if (!/[A-Za-zÀ-ÿ]{4,}/.test(strippedCheck)) {
+              return upgraded;
+            }
+            const tok = `@@INLINECODE_${inlineCodes.length}@@`;
+            inlineCodes.push(`<code>${upgraded}</code>`);
+            return tok;
+          }
+        }
         const token = `@@INLINECODE_${inlineCodes.length}@@`;
         inlineCodes.push(`<code>${c}</code>`);
         return token;
       });
-      text = text
-        .replace(/\\\$/g, "@@ESCAPED_DOLLAR@@")
-        .replace(/\$([A-Z]{1,3})\$([0-9]+)\b/g, "@@ESCAPED_DOLLAR@@$1@@ESCAPED_DOLLAR@@$2");
 
-      // Converter LaTeX inline simples ($...$) para notação legível elegante
-      text = text.replace(/\$([^$]+)\$/g, (_, math) => {
-        let m = math
-          .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, "($1)/($2)")
-          .replace(/\\binom\{([^}]+)\}\{([^}]+)\}/g, "C($1,$2)")
-          .replace(/\\sqrt\{([^}]+)\}/g, "√($1)")
-          .replace(/\\mathbf\{([^}]+)\}/g, "$1")
-          .replace(/\\bar\{([^}]+)\}/g, "$1̄")
-          .replace(/\\hat\{([^}]+)\}/g, "$1̂")
-          .replace(/\\text\{([^}]+)\}/g, "$1")
-          .replace(/\\ge/g, "≥")
-          .replace(/\\le/g, "≤")
-          .replace(/\\neq|\\ne/g, "≠")
-          .replace(/\\approx/g, "≈")
-          .replace(/\\sim/g, "∼")
-          .replace(/\\propto/g, "∝")
-          .replace(/\\gg/g, "≫")
-          .replace(/\\rightarrow|\\to/g, "→")
-          .replace(/\\Rightarrow|\\implies/g, "⇒")
-          .replace(/\\iff|\\leftrightarrow/g, "⇔")
-          .replace(/\\cap/g, "∩")
-          .replace(/\\cup/g, "∪")
-          .replace(/\\supset/g, "⊃")
-          .replace(/\\in/g, "∈")
-          .replace(/\\emptyset|\\varnothing/g, "∅")
-          .replace(/\\times/g, "×")
-          .replace(/\\cdot/g, "·")
-          .replace(/\\div/g, "÷")
-          .replace(/\\circ/g, "∘")
-          .replace(/\\star/g, "⋆")
-          .replace(/\\sum/g, "∑")
-          .replace(/\\Delta/g, "Δ")
-          .replace(/\\Omega/g, "Ω")
-          .replace(/\\alpha/g, "α")
-          .replace(/\\beta/g, "β")
-          .replace(/\\gamma/g, "γ")
-          .replace(/\\varepsilon/g, "ε")
-          .replace(/\\lambda/g, "λ")
-          .replace(/\\mu/g, "μ")
-          .replace(/\\pi/g, "π")
-          .replace(/\\psi/g, "ψ")
-          .replace(/\\sigma/g, "σ")
-          .replace(/\\lfloor/g, "⌊")
-          .replace(/\\rfloor/g, "⌋")
-          .replace(/\\dots/g, "…")
-          .replace(/\\(min|max|log|exp)\b/g, "$1")
-          .replace(/\\mid/g, "|")
-          .replace(/\\left\(/g, "(")
-          .replace(/\\right\)/g, ")")
-          .replace(/\\left\[/g, "[")
-          .replace(/\\right\]/g, "]")
-          .replace(/\\%/g, "%")
-          .replace(/\\quad/g, "  ")
-          .replace(/\\,/g, " ")
-          .replace(/\\ /g, " ");
-        return `<code style="color:var(--primary); font-weight:600;">${m}</code>`;
-      });
+      // Scanner léxico esquerda->direita p/ $$...$$ e $...$ (imune a R$, US$, $A$1, $A1, A$1 e \$)
+      let scanned = "";
+      let i = 0;
+      const n = text.length;
+      while (i < n) {
+        if (text[i] === "\\" && i + 1 < n && text[i + 1] === "$") {
+          scanned += "$";
+          i += 2;
+          continue;
+        }
+        if (text.slice(i, i + 2) === "R$" && (i === 0 || !/[A-Za-z0-9_$]/.test(text[i - 1]))) {
+          scanned += "R$";
+          i += 2;
+          continue;
+        }
+        if (text.slice(i, i + 3) === "US$" && (i === 0 || !/[A-Za-z0-9_$]/.test(text[i - 1]))) {
+          scanned += "US$";
+          i += 3;
+          continue;
+        }
+        if (text[i] === "$") {
+          const mXl = text.slice(i).match(/^\$[A-Z]{1,3}\$?[0-9]+\b/);
+          if (mXl && (i === 0 || !/[A-Za-z0-9_$]/.test(text[i - 1]))) {
+            const endXl = i + mXl[0].length;
+            if (endXl >= n || text[endXl] !== "$") {
+              scanned += mXl[0];
+              i = endXl;
+              continue;
+            }
+          }
+          if (text.slice(i, i + 2) === "$$") {
+            const j = text.indexOf("$$", i + 2);
+            if (j !== -1) {
+              scanned += pushMathBlock(renderDaviMathHtml(text.slice(i + 2, j), true));
+              i = j + 2;
+              continue;
+            }
+          }
+          let j = i + 1;
+          let found = -1;
+          while (j < n && text[j] !== "\n") {
+            if (text[j] === "\\" && j + 1 < n && text[j + 1] === "$") { j += 2; continue; }
+            if (text[j] === "$") { found = j; break; }
+            j++;
+          }
+          if (found !== -1 && found > i + 1) {
+            scanned += pushMathBlock(renderDaviMathHtml(text.slice(i + 1, found), false));
+            i = found + 1;
+            continue;
+          }
+        }
+        if (i + 1 < n && /[A-Za-z]/.test(text[i]) && text[i + 1] === "$") {
+          const mXl2 = text.slice(i).match(/^[A-Z]{1,3}\$[0-9]+\b/);
+          if (mXl2) {
+            scanned += mXl2[0];
+            i += mXl2[0].length;
+            continue;
+          }
+        }
+        scanned += text[i++];
+      }
+      text = scanned.replace(/\\%/g, "%");
 
-      // Limpeza de escapes do markdown / LaTeX fora dos blocos matemáticos
-      text = text.replace(/\\%/g, "%").replace(/@@ESCAPED_DOLLAR@@/g, "$");
+      // Promover frações algébricas não-LaTeX inequívocas e expoentes base^(exp)
+      text = dmUpgradePlainAlgebraicFractions(text, pushMathBlock);
 
-      // Markdown inline: **bold**, *italic*
+      // Markdown inline: ***bold italic***, **bold**, *italic*
       text = text
         .replace(/\*\*\*([^*]+)\*\*\*/g, "<strong><em>$1</em></strong>")
         .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
         .replace(/\*([^*]+)\*/g, "<em>$1</em>");
 
-      // Restaurar código inline `...` antes ou depois de grifos
+      // Restaurar código inline `...`
       inlineCodes.forEach((codeHtml, idx) => {
         text = text.replace(`@@INLINECODE_${idx}@@`, codeHtml);
       });
 
-      // Aplicar trechos riscados pelo aluno
+      // Aplicar trechos riscados pelo aluno antes de injetar DOM matemático
       if (Array.isArray(strikedList)) {
         for (const phrase of strikedList) {
           if (phrase && phrase.length >= 3) {
@@ -192104,6 +193117,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           }
         }
       }
+
+      // Restaurar blocos matemáticos DAVI-MATH v2.0
+      mathBlocks.forEach((mathHtml, idx) => {
+        text = text.split(`@@MATHBLOCK_${idx}@@`).join(mathHtml);
+      });
 
       // Quebras de linha
       text = text.replace(/\n\n/g, "<br><br>").replace(/\n/g, "<br>");
@@ -192885,16 +193903,26 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function renderNeuroVizFormula(v) {
       const steps = Array.isArray(v.steps) ? v.steps : [];
+      const cleanTrap = v.trap ? String(v.trap).replace(/^\s*🪤\s*/, "") : "";
       return `
         <div class="neuro-viz-steps">
-          ${steps.map((s, idx) => `
-            <div class="neuro-viz-step-card ${s && s.ok ? "is-ok" : ""}">
-              <div class="neuro-viz-step-k">${idx + 1}. ${escapeHtmlViz(s && s.k)}</div>
-              <div class="neuro-viz-step-v">${s && s.ok ? "✅ " : ""}${escapeHtmlViz(s && s.v)}</div>
+          ${steps.map((s, idx) => {
+            const rawK = String((s && s.k) || "").trim();
+            const hasPrefix = /^(?:\d+[.)]|⚡|✅|🪤|📌|💡)/.test(rawK);
+            const kLabel = hasPrefix ? escapeHtmlViz(rawK) : `${idx + 1}. ${escapeHtmlViz(rawK)}`;
+            const rawV = String((s && s.v) || "");
+            const vHtml = formatRichText(rawV);
+            const isWideMath = rawV.length > 32 && vHtml.includes("dm-frac");
+            const cls = [s && s.ok ? "is-ok" : "", isWideMath ? "has-wide-math" : ""].filter(Boolean).join(" ");
+            return `
+            <div class="neuro-viz-step-card ${cls}">
+              <div class="neuro-viz-step-k">${kLabel}</div>
+              <div class="neuro-viz-step-v">${s && s.ok ? "✅ " : ""}${vHtml}</div>
             </div>
-          `).join("")}
+          `;
+          }).join("")}
         </div>
-        ${v.trap ? `<div class="neuro-viz-trap">🪤 ${escapeHtmlViz(v.trap)}</div>` : ""}
+        ${cleanTrap ? `<div class="neuro-viz-trap">🪤 ${formatRichText(cleanTrap)}</div>` : ""}
       `;
     }
 
@@ -193152,7 +194180,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       else return "";
 
       const titleHtml = v.title && !isZoom ? `<div class="neuro-viz-title">${escapeHtmlViz(v.title)}</div>` : "";
-      const takeawayHtml = v.takeaway ? `<div class="neuro-viz-takeaway">💡 ${escapeHtmlViz(v.takeaway)}</div>` : "";
+      const rawTakeaway = v.takeaway ? String(v.takeaway).replace(/^\s*💡\s*/, "") : "";
+      const takeawayBody = rawTakeaway
+        ? (vt === "FORMULA" ? formatRichText(rawTakeaway) : escapeHtmlViz(rawTakeaway))
+        : "";
+      const takeawayHtml = takeawayBody ? `<div class="neuro-viz-takeaway">💡 ${takeawayBody}</div>` : "";
 
       if (isPdf) {
         return `
@@ -193347,12 +194379,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
         let footerRows = "";
         if (g.regra_limpa) {
-          footerRows += `<div class="notion-neuro-row"><span class="notion-neuro-lbl">💡 Regra Limpa:</span>${formatRichText(escapeHtmlViz(g.regra_limpa))}</div>`;
+          footerRows += `<div class="notion-neuro-row"><span class="notion-neuro-lbl">💡 Regra Limpa:</span>${formatRichText(g.regra_limpa)}</div>`;
         }
         if (g.diff_cognitivo && (g.diff_cognitivo.card_core || g.diff_cognitivo.exam_twist)) {
           const dc = g.diff_cognitivo;
           const sepLabel = dc.is_trap ? "🆚 Pegadinha:" : "✓ No Item:";
-          footerRows += `<div class="notion-neuro-row"><span class="notion-neuro-lbl">🎯 Diff Cognitivo:</span><strong>Seu Card:</strong> ${formatRichText(escapeHtmlViz(dc.card_core || ""))} <span style="opacity:0.75;font-weight:700;margin:0 4px;">${sepLabel}</span> ${formatRichText(escapeHtmlViz(dc.exam_twist || ""))}</div>`;
+          footerRows += `<div class="notion-neuro-row"><span class="notion-neuro-lbl">🎯 Diff Cognitivo:</span><strong>Seu Card:</strong> ${formatRichText(dc.card_core || "")} <span style="opacity:0.75;font-weight:700;margin:0 4px;">${sepLabel}</span> ${formatRichText(dc.exam_twist || "")}</div>`;
         }
         const footerHtml = (idx === 0 && footerRows)
           ? `<div class="notion-neuro-footer">${footerRows}</div>`
@@ -193410,7 +194442,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function formatCommentaryScanHtml(rawText) {
       const baseHtml = formatRichText(rawText);
       if (!baseHtml || !smartScanHighlight) return baseHtml;
-      const parts = baseHtml.split(/(<code[\s\S]*?<\/code>|<pre[\s\S]*?<\/pre>|<[^>]+>)/g);
+      const parts = baseHtml.split(/(<davi-math[\s\S]*?<\/davi-math>|<code[\s\S]*?<\/code>|<pre[\s\S]*?<\/pre>|<[^>]+>)/g);
       for (let i = 0; i < parts.length; i += 2) {
         let seg = parts[i];
         if (!seg) continue;
@@ -195615,6 +196647,47 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         .neuro-viz-card.is-pdf .is-ok { background: #dcfce7; border-color: #16a34a; }
         .neuro-viz-card.is-pdf .neuro-viz-trap { border: 1px solid #dc2626; border-radius: 4px; padding: 4px 6px; margin-top: 5px; font-size: 8.2pt; font-weight: 700; }
         .neuro-viz-card.is-pdf .neuro-viz-takeaway { padding: 4px 8px; border-top: 1px solid #cbd5e1; background: #fef3c7; font-size: 8.2pt; font-weight: 700; }
+        davi-math.davi-math { display: inline; font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "Times New Roman", Georgia, serif; font-size: 1.05em; line-height: 1.35; color: inherit; }
+        davi-math.davi-math-display { display: block; text-align: center; font-size: 1.1em; margin: 8px 0; padding: 6px 10px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; }
+        .dm-var { font-style: italic; padding-right: 0.025em; }
+        .dm-num-lit, .dm-fn, .dm-ord, .dm-delim, .dm-slash { font-style: normal; }
+        .dm-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-style: normal; font-size: 0.91em; }
+        .dm-text.dm-rm { font-family: "Times New Roman", Georgia, serif; font-size: 0.97em; }
+        .dm-bf, .dm-bf .dm-var, .dm-bf .dm-num-lit { font-weight: 700; }
+        .dm-op { font-style: normal; padding: 0 0.17em; }
+        .dm-op-unary { font-style: normal; padding-right: 0.04em; }
+        .dm-rel { font-style: normal; padding: 0 0.22em; }
+        .dm-punct { font-style: normal; padding-right: 0.16em; }
+        .dm-frac { display: inline-flex; flex-direction: column; align-items: stretch; vertical-align: middle; text-align: center; margin: 0.14em 0.14em; font-size: 0.94em; line-height: 1.13; white-space: nowrap; position: relative; top: -0.06em; }
+        .dm-frac .dm-frac { font-size: 0.85em; }
+        .dm-fnum { display: block; padding: 0 0.24em 0.12em; text-align: center; }
+        .dm-fbar { display: block; width: 100%; height: 0; border-top: 1.2px solid currentColor; }
+        .dm-fden { display: block; padding: 0.14em 0.24em 0.02em; text-align: center; }
+        .dm-binom { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-size: 0.9em; line-height: 1.12; padding: 0.04em 0.12em; }
+        .dm-sqrt { display: inline-flex; align-items: stretch; vertical-align: middle; margin: 0.06em 0.04em; white-space: nowrap; }
+        .dm-sqrt-deg { font-size: 0.62em; line-height: 1; align-self: flex-start; margin-right: -0.2em; margin-top: 0.1em; }
+        .dm-sqrt-sign { display: inline-flex; width: 0.6em; flex-shrink: 0; }
+        .dm-sqrt-sign svg { width: 100%; height: 100%; display: block; overflow: visible; }
+        .dm-sqrt-body { display: inline-block; border-top: 1.2px solid currentColor; padding: 0.1em 0.16em 0.02em 0.08em; line-height: 1.15; }
+        .dm-lr { display: inline-flex; align-items: stretch; vertical-align: middle; margin: 0.06em 0.03em; }
+        .dm-lr-body { display: inline-flex; align-items: center; padding: 0.03em 0.03em; }
+        .dm-stretchy { display: inline-flex; width: 0.36em; flex-shrink: 0; }
+        .dm-stretchy svg { width: 100%; height: 100%; display: block; overflow: visible; }
+        .dm-stretchy-brk-l { width: 0.22em; border-left: 1.2px solid currentColor; border-top: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; margin-right: 0.04em; }
+        .dm-stretchy-brk-r { width: 0.22em; border-right: 1.2px solid currentColor; border-top: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; margin-left: 0.04em; }
+        .dm-sub, .dm-sup { font-size: 0.72em; line-height: 0; position: relative; vertical-align: baseline; }
+        .dm-sub { bottom: -0.24em; margin-left: 0.02em; margin-right: 0.04em; }
+        .dm-sup { top: -0.44em; margin-left: 0.02em; margin-right: 0.04em; }
+        .dm-subsup { display: inline-flex; flex-direction: column; justify-content: center; vertical-align: middle; font-size: 0.7em; line-height: 1.06; margin-left: 0.03em; margin-right: 0.05em; text-align: left; position: relative; top: -0.06em; }
+        .dm-bigop-inline { font-size: 1.18em; line-height: 1; vertical-align: -0.06em; font-style: normal; padding: 0 0.04em; }
+        .dm-op-stack { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; vertical-align: middle; margin: 0.08em 0.14em; line-height: 1.05; }
+        .dm-bigop-sym { font-size: 1.36em; line-height: 1; font-style: normal; }
+        .dm-lim-sym { font-size: 0.95em; line-height: 1.05; font-style: normal; }
+        .dm-op-over, .dm-op-under { font-size: 0.68em; line-height: 1.1; white-space: nowrap; }
+        .dm-acc-bar { display: inline-block; border-top: 1.15px solid currentColor; padding-top: 0.03em; line-height: 1.02; }
+        .dm-acc-wrap { display: inline-block; position: relative; vertical-align: baseline; line-height: 1; }
+        .dm-acc-mark { position: absolute; left: 54%; top: -0.34em; transform: translateX(-50%); font-size: 0.8em; line-height: 1; font-style: normal; pointer-events: none; }
+        .dm-acc-base { display: inline; }
         @page { size: A4; margin: 14mm 14mm; }
         @media print {
           body { padding: 0; }
@@ -195692,6 +196765,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function stripHtmlForPrompt(s) {
       if (!s) return "";
       const str = String(s)
+        .replace(/<davi-math\b[^>]*\bdata-copy="([^"]*)"[^>]*>[\s\S]*?<\/davi-math>/gi, (_, cp) => {
+          const isDisp = /davi-math-display/i.test(_);
+          return isDisp ? `\n${cp}\n` : cp;
+        })
         .replace(/<br\s*\/?>/gi, "\n")
         .replace(/<\/(p|div|li|tr|h[1-6])>/gi, "\n");
       const tmp = document.createElement("div");

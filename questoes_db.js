@@ -4,7 +4,7 @@ window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v3.0",
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
-  "gerado_em": "2026-12-17T12:03:50.174842+00:00",
+  "gerado_em": "2026-12-17T12:43:46.069064+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
