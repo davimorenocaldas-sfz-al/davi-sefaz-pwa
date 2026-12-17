@@ -4,8 +4,9 @@ window.DAVI_QUESTOES_DB = {
   "regua_version": "omega-v3.1",
   "prob_index_version": "omega-incidencia-cebraspe-v3.0",
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
-  "lei_integral_version": "dispositivos-legais-v1.0",
-  "gerado_em": "2026-12-17T14:08:28.812798+00:00",
+  "lei_integral_version": "dispositivos-legais-v2.0",
+  "doutrina_version": "doutrina-referencias-v1.0",
+  "gerado_em": "2026-12-17T14:42:02.977775+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2495,
   "baterias": [
@@ -62308,6 +62309,117 @@ window.DAVI_QUESTOES_DB = {
         }
       ]
     },
+    "MANIFESTO_AGIL__PRINCIPIOS": {
+      "id": "MANIFESTO_AGIL__PRINCIPIOS",
+      "kind": "guia_oficial",
+      "diploma": "Manifesto para Desenvolvimento Ágil de Software (2001 — Edição Oficial PT-BR • Beck, Schwaber, Sutherland, Fowler, Martin et al.)",
+      "dispositivo": "Os 12 Princípios por trás do Manifesto Ágil",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "Nós seguimos estes princípios:"
+        },
+        {
+          "k": "inc",
+          "tag": "1.",
+          "txt": "Nossa maior prioridade é satisfazer o cliente através da entrega contínua e adiantada de software com valor agregado."
+        },
+        {
+          "k": "inc",
+          "tag": "2.",
+          "txt": "Mudanças nos requisitos são bem-vindas, mesmo tardiamente no desenvolvimento. Processos ágeis tiram vantagem das mudanças visando vantagem competitiva para o cliente."
+        },
+        {
+          "k": "inc",
+          "tag": "3.",
+          "txt": "Entregar frequentemente software funcionando, de poucas semanas a poucos meses, com preferência à menor escala de tempo."
+        },
+        {
+          "k": "inc",
+          "tag": "4.",
+          "txt": "Pessoas de negócio e desenvolvedores devem trabalhar diariamente em conjunto por todo o projeto."
+        },
+        {
+          "k": "inc",
+          "tag": "5.",
+          "txt": "Construa projetos em torno de indivíduos motivados. Dê a eles o ambiente e o suporte necessário e confie neles para fazer o trabalho."
+        },
+        {
+          "k": "inc",
+          "tag": "6.",
+          "txt": "O método mais eficiente e eficaz de transmitir informações para e entre uma equipe de desenvolvimento é através de conversa face a face."
+        },
+        {
+          "k": "inc",
+          "tag": "7.",
+          "txt": "Software funcionando é a medida primária de progresso."
+        },
+        {
+          "k": "inc",
+          "tag": "8.",
+          "txt": "Os processos ágeis promovem desenvolvimento sustentável. Os patrocinadores, desenvolvedores e usuários devem ser capazes de manter um ritmo constante indefinidamente."
+        },
+        {
+          "k": "inc",
+          "tag": "9.",
+          "txt": "Contínua atenção à excelência técnica e bom design aumenta a agilidade."
+        },
+        {
+          "k": "inc",
+          "tag": "10.",
+          "txt": "Simplicidade — a arte de maximizar a quantidade de trabalho não realizado — é essencial."
+        },
+        {
+          "k": "inc",
+          "tag": "11.",
+          "txt": "As melhores arquiteturas, requisitos e designs emergem de equipes auto-organizáveis."
+        },
+        {
+          "k": "inc",
+          "tag": "12.",
+          "txt": "Em intervalos regulares, a equipe reflete sobre como se tornar mais eficaz e então refina e ajusta seu comportamento de acordo."
+        }
+      ]
+    },
+    "MANIFESTO_AGIL__VALORES": {
+      "id": "MANIFESTO_AGIL__VALORES",
+      "kind": "guia_oficial",
+      "diploma": "Manifesto para Desenvolvimento Ágil de Software (2001 — Edição Oficial PT-BR • Beck, Schwaber, Sutherland, Fowler, Martin et al.)",
+      "dispositivo": "Os 4 Valores Fundamentais do Manifesto Ágil",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "Estamos descobrindo maneiras melhores de desenvolver software, fazendo-o nós mesmos e ajudando outros a fazerem o mesmo. Através deste trabalho, passamos a valorizar:"
+        },
+        {
+          "k": "inc",
+          "tag": "I",
+          "txt": "Indivíduos e interações mais que processos e ferramentas"
+        },
+        {
+          "k": "inc",
+          "tag": "II",
+          "txt": "Software em funcionamento mais que documentação abrangente"
+        },
+        {
+          "k": "inc",
+          "tag": "III",
+          "txt": "Colaboração com o cliente mais que negociação de contratos"
+        },
+        {
+          "k": "inc",
+          "tag": "IV",
+          "txt": "Responder a mudanças mais que seguir um plano"
+        },
+        {
+          "k": "par",
+          "tag": "Parágrafo final",
+          "txt": "Ou seja, mesmo havendo valor nos itens à direita, valorizamos mais os itens à esquerda."
+        }
+      ]
+    },
     "RES_SF_13_12__ART_1": {
       "diploma": "Resolução do Senado Federal nº 13/2012 (ICMS 4% sobre Importados)",
       "dispositivo": "Art. 1º",
@@ -62368,6 +62480,365 @@ window.DAVI_QUESTOES_DB = {
           "par": "4",
           "inc": "II",
           "txt": "aos bens produzidos em conformidade com os processos produtivos básicos de que tratam o Decreto-Lei nº 288, de 28 de fevereiro de 1967, e as Leis nºs 8.248, de 23 de outubro de 1991, 8.387, de 30 de dezembro de 1991, 10.176, de 11 de janeiro de 2001, e 11.484, de 31 de maio de 2007."
+        }
+      ]
+    },
+    "SCRUM2020__ARTEFATOS": {
+      "id": "SCRUM2020__ARTEFATOS",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Artefatos do Scrum (Scrum Artifacts)",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "Os artefatos do Scrum representam trabalho ou valor. Eles são projetados para maximizar a transparência das principais informações. Assim, todos os que os inspecionam têm a mesma base para adaptação."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Cada artefato contém um compromisso para garantir que ele forneça informações que aumentem a transparência e o foco contra o qual o progresso pode ser medido:"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Para o Product Backlog, é a Meta do produto."
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Para o Sprint Backlog, é a Meta da Sprint."
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Para o incremento, é a Definição de Pronto."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Esses compromissos existem para reforçar o empirismo e os valores Scrum para o Scrum Team, e seus stakeholders."
+        }
+      ]
+    },
+    "SCRUM2020__DEFINICAO": {
+      "id": "SCRUM2020__DEFINICAO",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Definição do Scrum",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "Scrum é um framework leve que ajuda pessoas, times e organizações a gerar valor por meio de soluções adaptativas para problemas complexos."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Em suma, Scrum requer um Scrum Master para promover um ambiente onde:"
+        },
+        {
+          "k": "inc",
+          "tag": "1.",
+          "txt": "Um Product Owner ordena o trabalho para um problema complexo em um Product Backlog."
+        },
+        {
+          "k": "inc",
+          "tag": "2.",
+          "txt": "O Scrum Team transforma uma seleção do trabalho em um incremento de valor durante uma Sprint."
+        },
+        {
+          "k": "inc",
+          "tag": "3.",
+          "txt": "O Scrum Team e seus stakeholders inspecionam os resultados e se ajustam para a próxima Sprint."
+        },
+        {
+          "k": "inc",
+          "tag": "4.",
+          "txt": "Repita"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Scrum é simples. Experimente como está e determine se sua filosofia, teoria e estrutura ajudam a atingir objetivos e criar valor. O framework Scrum é propositalmente incompleto, apenas definindo as partes necessárias para implementar a teoria Scrum. O Scrum é construído sobre a inteligência coletiva das pessoas que o utilizam. Em vez de fornecer às pessoas instruções detalhadas, as regras do Guia do Scrum orientam seus relacionamentos e interações."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Vários processos, técnicas e métodos podem ser empregados com o framework. Scrum se acopla as práticas existentes ou as torna desnecessárias. Scrum torna visível a eficácia relativa da gestão atual, meio ambiente e técnicas de trabalho, para que melhorias possam ser feitas."
+        }
+      ]
+    },
+    "SCRUM2020__DEVELOPERS": {
+      "id": "SCRUM2020__DEVELOPERS",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Scrum Team — Developers",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "Developers são as pessoas do Scrum Team que estão comprometidas em criar qualquer aspecto de um Incremento utilizável a cada Sprint."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "As habilidades específicas necessárias pelos Developers geralmente são amplas e variam de acordo com o domínio de trabalho. No entanto, os Developers são sempre responsáveis por:"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Criar um plano para a Sprint, o Sprint Backlog;"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Introduzir gradualmente qualidade aderindo a uma Definição de Pronto;"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Adaptar seu plano a cada dia em direção à meta da Sprint; e,"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Responsabilizar-se mutuamente como profissionais."
+        }
+      ]
+    },
+    "SCRUM2020__PRODUCT_BACKLOG": {
+      "id": "SCRUM2020__PRODUCT_BACKLOG",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Artefato: Product Backlog & Compromisso: Meta do Produto",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "O Product Backlog é uma lista ordenada e emergente do que é necessário para melhorar o produto. É a única fonte de trabalho realizado pelo Scrum Team."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Os itens do Product Backlog que podem ser realizados pelo Scrum Team em uma Sprint são considerados preparados para seleção no evento Sprint Planning. Eles geralmente adquirem esse grau de transparência após as atividades de refinamento. O Product Backlog refinement é o ato de quebrar e incluir definição adicional aos itens do Product Backlog para ter itens menores e mais precisos. Esta é uma atividade contínua para adicionar detalhes, como descrição, ordem e tamanho. Os atributos geralmente variam de acordo com o domínio de trabalho."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Os Developers que farão o trabalho são responsáveis pelo dimensionamento. O Product Owner pode influenciar os Developers, ajudando-os a entender e selecionar trade-offs (trocas de itens)."
+        },
+        {
+          "k": "par",
+          "tag": "▸",
+          "txt": "Compromisso: Meta do Produto"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Meta do Produto descreve um estado futuro do produto que pode servir como um alvo para o Scrum Team planejar. A Meta do produto está no Product Backlog. O restante do Product Backlog emerge para definir “o que” cumprirá a Meta do Produto."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Um produto é um veículo para entregar valor. Tem um limite claro, stakeholders conhecidos, usuários ou clientes bem definidos. Um produto pode ser um serviço, um produto físico ou algo mais abstrato."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Meta do Produto é o objetivo de longo prazo para o Scrum Team. Eles devem cumprir (ou abandonar) um objetivo antes de assumir o próximo."
+        }
+      ]
+    },
+    "SCRUM2020__PRODUCT_OWNER": {
+      "id": "SCRUM2020__PRODUCT_OWNER",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Scrum Team — Product Owner",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "O Product Owner é responsável por maximizar o valor do produto resultante do trabalho do Scrum Team. A forma como isso é feito pode variar amplamente entre organizações, Scrum Teams e indivíduos."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Product Owner também é responsável pelo gerenciamento eficaz do Product Backlog , que inclui:"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Desenvolver e comunicar explicitamente a meta do produto;"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Criar e comunicar claramente os itens do Product Backlog;"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Ordenar os itens do Product Backlog; e,"
+        },
+        {
+          "k": "inc",
+          "tag": "•",
+          "txt": "Garantir que o Product Backlog seja transparente, visível e compreensível."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Product Owner pode fazer o trabalho acima ou pode delegar a responsabilidade a outros. Independentemente disso, o Product Owner ainda é o responsável."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Para que os Product Owners tenham sucesso, toda a organização deve respeitar suas decisões. Essas decisões são visíveis no conteúdo e na ordem do Product Backlog e por meio do incremento inspecionável na revisão da sprint."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Product Owner é uma pessoa, não um comitê. O Product Owner pode representar as necessidades de muitos stakeholders no Product Backlog. Aqueles que desejam alterar o Product Backlog podem fazê-lo tentando convencer o Product Owner."
+        }
+      ]
+    },
+    "SCRUM2020__SCRUM_TEAM": {
+      "id": "SCRUM2020__SCRUM_TEAM",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Scrum Team (Time Scrum)",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "A unidade fundamental do Scrum é um pequeno time de pessoas, um Scrum Team. O Scrum Team consiste em um Scrum Master, um Product owner e Developers. Dentro de um Scrum Team, não há sub-times ou hierarquias. É uma unidade coesa de profissionais focados em um objetivo de cada vez, a Meta do Produto."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Os Scrum Teams são multifuncionais, o que significa que os membros possuem todas as habilidades necessárias para criar valor a cada Sprint. Eles também são autogerenciáveis, o que significa que decidem internamente quem faz o quê, quando e como."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Scrum Team é pequeno o suficiente para permanecer ágil e grande o suficiente para concluir um trabalho significativo dentro de uma Sprint, normalmente 10 ou menos pessoas. Em geral, descobrimos que times menores se comunicam melhor e são mais produtivos. Se os Scrum Teams se tornarem muito grandes, eles devem considerar a reorganização em vários Scrum Teams coesos, cada um focado no mesmo produto. Portanto, eles devem compartilhar o mesma meta do produto, Product Backlog e Product Owner."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Scrum Team é responsável por todas as atividades relacionadas ao produto, desde a colaboração com stakeholder, verificação, manutenção, operação, experimentação, pesquisa e desenvolvimento, e qualquer outra coisa que possa ser necessária. Eles são estruturados e empoderados pela organização para gerenciar seu próprio trabalho. Trabalhar em Sprints em um ritmo sustentável melhora o foco e a consistência do Scrum Team."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Todo o Scrum Team é responsável por criar um Incremento valioso e útil a cada Sprint. Scrum define três responsabilidades específicas dentro do Scrum Team: os Developers, o Product Owner e o Scrum Master."
+        }
+      ]
+    },
+    "SCRUM2020__SPRINT_BACKLOG": {
+      "id": "SCRUM2020__SPRINT_BACKLOG",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Artefato: Sprint Backlog & Compromisso: Meta da Sprint",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "O Sprint Backlog é composto pela Meta da Sprint (por que), o conjunto de itens do Product Backlog selecionados para a Sprint (o que), bem como um plano de ação para entregar o Incremento (como)."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Sprint Backlog é um plano feito por e para os Developers. É uma imagem altamente visível, em tempo real do trabalho que os Developers planejam realizar durante a Sprint para atingir a Meta da Sprint. Consequentemente, o Sprint Backlog é atualizado ao longo da Sprint conforme"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "mais é aprendido. Deve ter detalhes suficientes para que eles possam inspecionar seu progresso na Daily Scrum."
+        },
+        {
+          "k": "par",
+          "tag": "▸",
+          "txt": "Compromisso: Meta da Sprint"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Meta da Sprint é o único objetivo da Sprint. Embora a Meta da Sprint seja um compromisso dos Developers, esta fornece flexibilidade em termos do trabalho exato necessário para alcançá-la. A Meta da Sprint também cria coerência e foco, encorajando o Scrum Team a trabalhar junto ao invés de iniciativas separadas."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Meta da Sprint é criada durante o evento Sprint Planning e então adicionada ao Sprint Backlog. Conforme os Developers trabalham durante a Sprint, eles mantêm a Meta da Sprint em mente. Se o trabalho acabar sendo diferente do que eles esperavam, eles colaboram com o Product Owner para negociar o escopo do Sprint Backlog dentro da Sprint sem afetar a Meta da Sprint."
+        }
+      ]
+    },
+    "SCRUM2020__SPRINT_PLANNING": {
+      "id": "SCRUM2020__SPRINT_PLANNING",
+      "kind": "guia_oficial",
+      "diploma": "Guia do Scrum (Edição Oficial PT-BR — Novembro de 2020 • Ken Schwaber & Jeff Sutherland)",
+      "dispositivo": "Eventos Scrum — Sprint Planning",
+      "linhas": [
+        {
+          "k": "caput",
+          "tag": "",
+          "txt": "A Sprint Planning inicia a Sprint ao definir o trabalho a ser realizado na Sprint. Este plano resultante é criado pelo trabalho colaborativo de todo o Scrum Team."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Product Owner garante que os participantes estejam preparados para discutir os itens mais importantes do Product Backlog e como eles são mapeados para a Meta do Produto. O Scrum Team também pode convidar outras pessoas para participar da Sprint Planning para fornecer conselhos."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Sprint Planning aborda os seguintes tópicos:"
+        },
+        {
+          "k": "par",
+          "tag": "▸",
+          "txt": "Tópico um: Por que esta Sprint é valiosa?"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "O Product Owner propõe como o produto pode aumentar seu valor e utilidade na Sprint atual. Todo o Scrum Team então colabora para definir uma Meta da Sprint que comunica porque a Sprint é valiosa para os stakeholders. A meta da Sprint deve ser finalizada antes do final da Sprint Planning."
+        },
+        {
+          "k": "par",
+          "tag": "▸",
+          "txt": "Tópico dois: O que pode ser feito nesta Sprint?"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Por meio de discussão com o Product Owner, os Developers selecionam itens do Product Backlog para incluir na Sprint atual. O Scrum Team pode refinar esses itens durante este processo, o que aumenta a compreensão e a confiança."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Selecionar o quanto pode ser concluído em uma Sprint pode ser um desafio. No entanto, quanto mais os Developers sabem sobre seu desempenho anterior, sua capacidade futura e sua Definição de Pronto, mais confiantes eles estarão em suas previsões quanto a Sprint."
+        },
+        {
+          "k": "par",
+          "tag": "▸",
+          "txt": "Tópico três: Como o trabalho escolhido será realizado?"
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "Para cada item do Product Backlog selecionado, os Developers planejam o trabalho necessário para criar um Incremento que atenda à Definição de Pronto. Isso geralmente é feito decompondo itens do Product Backlog em itens de trabalho menores de um dia ou menos. A forma como isso é feito fica a critério exclusivo dos Developers . Ninguém mais diz a eles como transformar itens do Product Backlog em incrementos de valor."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Meta da Sprint, os itens do Product Backlog selecionados para a Sprint, mais o plano para entregá-los são chamados juntos de Sprint Backlog."
+        },
+        {
+          "k": "txt",
+          "tag": "",
+          "txt": "A Sprint Planning tem um Timebox definido com duração máxima de oito horas para uma Sprint de um mês. Para Sprints mais curtas, o evento geralmente é mais curto."
         }
       ]
     },
@@ -66643,6 +67114,872 @@ window.DAVI_QUESTOES_DB = {
       ]
     }
   },
+  "catalogo_doutrina_referencias": {
+    "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES": {
+      "id": "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Presunções Legais de Omissão de Receitas, Auditoria Contábil-Fiscal de Caixa/Passivo e Levantamento Quantitativo de Estoques",
+      "uso_banca": "Doutrina probatória tributária e contábil citada pelo Cebraspe em itens de saldo credor de caixa, passivo fictício e equação de estoques",
+      "trechos": [
+        {
+          "autor": "Maria Rita Ferragut • Hugo de Brito Machado",
+          "obra": "Presunções no Direito Tributário / Curso de Direito Tributário",
+          "texto": "As hipóteses legais de omissão de receitas — saldo credor na conta Caixa, suprimento de caixa sem comprovação da origem e da efetiva entrega, manutenção no passivo de obrigações já pagas ou inexistentes (passivo fictício) e ocultação de compras/ativos — configuram presunções legais relativas (juris tantum): demonstrado pelo Auditor Fiscal o fato-base indiciário previsto em lei, inverte-se legitimamente o ônus da prova para o sujeito passivo, sem admitir presunção absoluta que vede o contraditório."
+        },
+        {
+          "autor": "Gelbcke, Santos, Iudícibus & Martins (FIPECAFI)",
+          "obra": "Manual de Contabilidade Societária (Equação Fundamental dos Estoques e Conciliação)",
+          "texto": "No levantamento quantitativo por espécie de mercadorias em exercício fechado ou aberto (EI + Compras = Saídas + EF), quando as saídas documentadas + estoque final superam a disponibilidade (EI + Compras), evidencia-se omissão de entradas (compras desacobertadas, normalmente pagas com receitas anteriormente omitidas); inversamente, quando a disponibilidade supera as saídas documentadas + estoque final físico, comprova-se omissão de saídas tributáveis."
+        }
+      ]
+    },
+    "DOUT__AUD_SPED_DFE_EFD": {
+      "id": "DOUT__AUD_SPED_DFE_EFD",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Fiscalização Tributária Digital, SPED, Documentos Fiscais Eletrônicos (NF-e/NFC-e, CT-e, MDF-e) e EFD ICMS/IPI v3.2.2",
+      "uso_banca": "Doutrina dos Arts. 194–200 do CTN e manuais técnicos CONFAZ/ENCAT citados diretamente nas justificativas oficiais do Cebraspe (SEEC/DF e SEFAZ/AL)",
+      "trechos": [
+        {
+          "autor": "Paulo de Barros Carvalho • Leandro Paulsen",
+          "obra": "Curso de Direito Tributário (Deveres Instrumentais) / Comentários aos Arts. 194–196 do CTN",
+          "texto": "A escrituração fiscal digital (EFD/SPED — Decreto 6.022/2007 e Ajuste SINIEF 02/2009) e os documentos fiscais eletrônicos materializam deveres instrumentais autônomos (obrigações acessórias do art. 113, § 2º, do CTN): sua validade jurídica repousa na assinatura digital ICP-Brasil do emitente somada à Autorização de Uso prévia da administração tributária, sendo inaplicáveis ao exame fiscal de livros e arquivos digitais quaisquer disposições excludentes ou limitativas previstas na legislação comercial (art. 195 do CTN)."
+        },
+        {
+          "autor": "CONFAZ / ENCAT — Doutrina Técnica Oficial SPED",
+          "obra": "Guia Prático da EFD ICMS/IPI v3.2.2 e Manuais de Orientação do Contribuinte (MOC NF-e v7.0, CT-e v4.0 e MDF-e v3.0b)",
+          "texto": "Na auditoria eletrônica cruzada DF-e × EFD, prevalece a escrituração sob a ótica do informante declarante (conversão de unidades pelo Registro 0220, enfoque do destinatário no C100/C190 de entradas, conciliação analítico-sintética com E110/E111/C197, controle 1/48 do Bloco G e saldos de produção/inventário nos Blocos K e H), constituindo inconsistências entre XMLs autorizados e registros EFD malha fiscal objetiva de omissão de entradas ou saídas."
+        }
+      ]
+    },
+    "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34": {
+      "id": "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Sistema de Custos no Setor Público: Regime de Competência, Objetos de Custo, Métodos de Custeio e Governança (NBC TSP 34 e LRF Art. 50, § 3º)",
+      "uso_banca": "CFC NBC TSP 34 (Custos no Setor Público) e Nelson Machado / Victor Branco de Holanda — referência direta das justificativas do Cebraspe (SEEC/DF)",
+      "trechos": [
+        {
+          "autor": "Conselho Federal de Contabilidade (CFC) • Secretaria do Tesouro Nacional",
+          "obra": "NBC TSP 34 — Custos no Setor Público e MCASP",
+          "texto": "Nos termos da NBC TSP 34 (que consolidou o Sistema de Custos no Setor Público em atendimento ao art. 50, § 3º, da LRF e ao art. 79 do Decreto-Lei 200/1967), a informação de custos apoia a avaliação de eficiência, economicidade e desempenho governamental, extraindo seus dados primariamente das variações patrimoniais diminutivas (VPDs) reconhecidas sob o regime patrimonial de competência (e não pelo simples empenho ou desembolso financeiro, exigindo ajustes de exclusão de perdas anormais/inservíveis e inclusão da depreciação/amortização de ativos consumidos)."
+        },
+        {
+          "autor": "Nelson Machado • Victor Branco de Holanda • Eliseu Martins",
+          "obra": "Sistema de Informação de Custos no Setor Público / Contabilidade de Custos (Atlas)",
+          "texto": "Diferentemente da contabilidade societária privada (onde o método de custeio para fins de balanço é restrito ao Custeio por Absorção), a NBC TSP 34 faculta à entidade pública adotar o método de custeio (direto, variável, por absorção plena/parcial ou baseado em atividades — ABC) mais aderente à decisão gerencial e às características do objeto de custo (programa, ação, unidade organizacional ou serviço público entregue), vedada a alteração arbitrária que comprometa a comparabilidade sem nota explicativa."
+        }
+      ]
+    },
+    "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP": {
+      "id": "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Contabilidade Aplicada ao Setor Público: MCASP 11ª Edição, Estrutura Conceitual NBC TSP, PCASP (8 Classes) e DCASP",
+      "uso_banca": "STN (MCASP 11ª ed.), CFC (NBC TSP) e João Eudes Bezerra Filho / Heilio Kohama — referências oficiais das justificativas do Cebraspe",
+      "trechos": [
+        {
+          "autor": "Secretaria do Tesouro Nacional (STN) • Conselho Federal de Contabilidade (CFC)",
+          "obra": "MCASP (11ª Edição) e NBC TSP Estrutura Conceitual / NBC TSP 01 a 23",
+          "texto": "Na convergência aos padrões internacionais (IPSAS), a Contabilidade Aplicada ao Setor Público separa estritamente o regime orçamentário misto do art. 35 da Lei 4.320/1964 (caixa para arrecadação da receita orçamentária e empenho para despesa legalmente empenhada) do regime patrimonial de competência integral (reconhecimento de Variações Patrimoniais Aumentativas — VPA e Diminutivas — VPD pelo fato gerador, independentemente da execução orçamentária), estruturando o PCASP em três naturezas de informação horizontalmente isoladas (Patrimonial: classes 1 a 4; Orçamentária: classes 5 e 6; Controle: classes 7 e 8 — vedados lançamentos cruzados entre naturezas distintas)."
+        },
+        {
+          "autor": "João Eudes Bezerra Filho • Heilio Kohama",
+          "obra": "Contabilidade Aplicada ao Setor Público (Atlas) / Contabilidade Pública",
+          "texto": "Nas Demonstrações Contábeis Aplicadas ao Setor Público (DCASP — Parte V do MCASP), o Balanço Orçamentário evidencia receitas e despesas previstas em confronto com as realizadas, o Balanço Financeiro concilia ingressos e dispêndios orçamentários e extraorçamentários (onde os Restos a Pagar inscritos no exercício ingressam na coluna de receita extraorçamentária para compensar sua inclusão na despesa orçamentária empenhada), a DVP apura o resultado patrimonial (VPA - VPD) e o Balanço Patrimonial segrega Quadro Principal, Ativos/Passivos Financeiros e Permanentes (Lei 4.320/64) e Contas de Compensação."
+        }
+      ]
+    },
+    "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS": {
+      "id": "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "CRISP-DM 1.0, Pré-Processamento, Aprendizado de Máquina, Trade-off Viés-Variância, Métricas (F1/ROC-AUC) e Detecção de Anomalias Fiscais",
+      "uso_banca": "Chapman et al. (CRISP-DM 1.0), Hastie/Tibshirani/Friedman, Aurélien Géron e Tan/Steinbach/Kumar — bibliografia de recursos do Cebraspe em Ciência de Dados",
+      "trechos": [
+        {
+          "autor": "Pete Chapman et al. • Pang-Ning Tan, Michael Steinbach & Vipin Kumar",
+          "obra": "CRISP-DM 1.0: Step-by-Step Data Mining Guide (2000) / Introduction to Data Mining (Pearson)",
+          "texto": "O modelo padrão CRISP-DM 1.0 organiza projetos de ciência e mineração de dados em seis fases iterativas não rígidas: (1) Entendimento do Negócio, (2) Entendimento dos Dados, (3) Preparação dos Dados (limpeza, imputação, normalização/padronização, One-Hot Encoding sem vazamento/data leakage entre treino e teste), (4) Modelagem, (5) Avaliação (frente aos critérios de negócio definidos na Fase 1) e (6) Implantação (Deployment)."
+        },
+        {
+          "autor": "Hastie, Tibshirani & Friedman • Aurélien Géron • Chandola, Banerjee & Kumar",
+          "obra": "The Elements of Statistical Learning (Springer) / Mãos à Obra: Aprendizado de Máquina / Anomaly Detection: A Survey",
+          "texto": "No dilema viés-variância (Hastie et al.), modelos excessivamente complexos sofrem overfitting (baixo viés no treino e alta variância em dados novos, mitigado por regularização L1/Lasso, L2/Ridge, poda e validação cruzada), enquanto em bases fiscais altamente desbalanceadas (fraude/sonegação rara) a acurácia global é enganosa, exigindo Precisão, Revocação (Recall), F1-Score (média harmônica) e PR-AUC/ROC-AUC, além de algoritmos não supervisionados baseados em densidade/isolamento como DBSCAN ( robusto a ruído e formatos arbitrários sem fixar k prévio) e Isolation Forest (particionamento aleatório curto para anomalias)."
+        }
+      ]
+    },
+    "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL": {
+      "id": "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Arquitetura de SGBD (ANSI/SPARC), Modelagem Relacional/Normalização, SQL, ETL/ELT, Data Warehouse (Kimball vs. Inmon) e OLAP",
+      "uso_banca": "Elmasri & Navathe, Silberschatz/Korth/Sudarshan, Ralph Kimball & Margy Ross e W. H. Inmon — citados em 95% dos recursos de Dados do Cebraspe",
+      "trechos": [
+        {
+          "autor": "Ramez Elmasri & Shamkant B. Navathe • Silberschatz, Korth & Sudarshan",
+          "obra": "Sistemas de Banco de Dados (7ª ed., Pearson) / Sistema de Bancos de Dados (GEN/LTC)",
+          "texto": "Na arquitetura de três esquemas ANSI/SPARC (Elmasri & Navathe), a independência lógica isola visões externas de mudanças no esquema conceitual, e a independência física isola o esquema conceitual de mudanças no armazenamento interno/índices; na linguagem SQL padrão ANSI, separam-se estritamente DDL (CREATE, ALTER, DROP, TRUNCATE), DML (SELECT/DQL, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE) e DTL/TCL (COMMIT, ROLLBACK, SAVEPOINT), observando-se nas formas normais (1FN, 2FN, 3FN, BCNF) a eliminação de dependências parciais e transitivas em sistemas OLTP."
+        },
+        {
+          "autor": "Ralph Kimball & Margy Ross • W. H. Inmon",
+          "obra": "The Data Warehouse Toolkit (3ª ed., Wiley) / Building the Data Warehouse",
+          "texto": "Confrontam-se na literatura clássica de Data Warehouse (definido por Inmon como repositório orientado a assuntos, integrado, variante no tempo e não volátil) a abordagem Top-Down corporativa normalizada (3FN no EDW alimentando Data Marts dependentes — Inmon) e a abordagem Bottom-Up dimensional (Data Marts integrados por dimensões conformadas em Esquema Estrela desnormalizado ou Floco de Neve normalizado — Kimball), sobre os quais operam as manobras OLAP: Roll-up (agregação), Drill-down (detalhamento), Slice, Dice e Pivot."
+        }
+      ]
+    },
+    "DOUT__CTBG_CPC_FIPECAFI": {
+      "id": "DOUT__CTBG_CPC_FIPECAFI",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Contabilidade Geral: Estrutura Conceitual (CPC 00 R2), Escrituração, Estoques (CPC 16), Ativo Imobilizado/Intangível, Balanço Patrimonial e DRE",
+      "uso_banca": "Pronunciamentos Técnicos CPC / NBC TG e Manual de Contabilidade Societária (FIPECAFI) — citados em 100% dos recursos contábeis do Cebraspe",
+      "trechos": [
+        {
+          "autor": "Comitê de Pronunciamentos Contábeis (CPC) • CFC",
+          "obra": "CPC 00 (R2) — Estrutura Conceitual, CPC 16 (R1) — Estoques, CPC 26 (R1) e CPC 27",
+          "texto": "Segundo o CPC 00 (R2), Ativo é um recurso econômico presente controlado pela entidade como resultado de eventos passados (com potencial de produzir benefícios econômicos), Passivo é uma obrigação presente de transferir recurso econômico como resultado de eventos passados, e Patrimônio Líquido é a participação residual (configurando passivo a descoberto quando Passivo Exigível > Ativo); no CPC 16 (Estoques), o custo compreende preço de compra, tributos não recuperáveis, frete sobre compras e custos diretamente atribuíveis (excluídos tributos recuperáveis como ICMS normal, perdas anormais, armazenagem de produtos acabados e despesas administrativas/vendas), mensurados pelo menor valor entre o custo e o valor realizável líquido."
+        },
+        {
+          "autor": "Gelbcke, Santos, Iudícibus & Martins (FIPECAFI)",
+          "obra": "Manual de Contabilidade Societária (3ª/4ª ed., Atlas / GEN)",
+          "texto": "Conforme o Manual da FIPECAFI, pelo regime de competência as despesas pagas antecipadamente (prêmios de seguro a vencer, assinaturas) constituem direitos no Ativo Circulante/Não Circulante apropriados pro rata tempore ao resultado; na Demonstração do Resultado do Exercício (DRE), devoluções de vendas, abatimentos incondicionais e tributos incidentes sobre vendas figuram como deduções da receita bruta (ajustes redutores para apurar a receita líquida), não se confundindo tecnicamente com despesas operacionais."
+        }
+      ]
+    },
+    "DOUT__DADM_ATOS_PODERES_ORG": {
+      "id": "DOUT__DADM_ATOS_PODERES_ORG",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Regime Jurídico-Administrativo, Atos, Poderes e Organização Administrativa (Di Pietro, Meirelles e Bandeira de Mello)",
+      "uso_banca": "Tríade doutrinária citada em mais de 90% das respostas de recursos do Cebraspe em Direito Administrativo",
+      "trechos": [
+        {
+          "autor": "Celso Antônio Bandeira de Mello • Maria Sylvia Zanella Di Pietro",
+          "obra": "Curso de Direito Administrativo / Direito Administrativo",
+          "texto": "Todo o regime jurídico-administrativo estrutura-se sobre duas pedras de toque: a supremacia do interesse público sobre o privado (prerrogativas, como os atributos de presunção de legitimidade/veracidade, autoexecutoriedade, tipicidade e imperatividade) e a indisponibilidade do interesse público pela Administração (sujeições e dever-poder vinculado à finalidade legal)."
+        },
+        {
+          "autor": "Hely Lopes Meirelles • José dos Santos Carvalho Filho",
+          "obra": "Direito Administrativo Brasileiro / Manual de Direito Administrativo",
+          "texto": "Pelo princípio da autotutela (Súmula 473/STF e art. 53 da Lei 9.784/1999), a Administração anula seus atos ilegais (efeitos ex tunc, resguardados terceiros de boa-fé e o prazo decadencial quinquenal do art. 54) e revoga atos válidos por motivo de conveniência e oportunidade (efeitos ex nunc, respeitados direitos adquiridos e vedada a revogação de atos vinculados, consumados ou integrantes de procedimento)."
+        }
+      ]
+    },
+    "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES": {
+      "id": "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Improbidade Administrativa pós-Lei 14.230/2021, Agentes Públicos e Crimes contra a Administração",
+      "uso_banca": "Doutrina atualizada e STF Tema 1.199 citados pelo Cebraspe em recursos da nova Lei de Improbidade (Lei 8.429/1992)",
+      "trechos": [
+        {
+          "autor": "Rafael Carvalho Rezende Oliveira • José dos Santos Carvalho Filho",
+          "obra": "Curso de Direito Administrativo / Manual de Direito Administrativo",
+          "texto": "Com a reforma da Lei 8.429/1992 pela Lei 14.230/2021, extinguiu-se integralmente a improbidade administrativa na modalidade culposa, passando todos os tipos dos arts. 9º, 10 e 11 (este agora de rol taxativo) a exigir dolo específico (vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade do agente — art. 1º, §§ 1º e 2º, e STF Tema 1.199), além de limitar-se a obrigação sucessória dos herdeiros exclusivamente à reparação do dano patrimonial até as forças da herança, sendo intransmissível a multa civil."
+        },
+        {
+          "autor": "Maria Sylvia Zanella Di Pietro • Cezar Roberto Bitencourt",
+          "obra": "Direito Administrativo / Tratado de Direito Penal (Crimes Funcionais)",
+          "texto": "Nos crimes praticados por funcionário público contra a Administração (arts. 312 a 327 do CP), distingue-se a concussão (art. 316, caput — verbo 'exigir' vantagem indevida), o excesso de exação (art. 316, § 1º — exigir tributo ou contribuição social que sabe ou deveria saber indevido, ou empregar meio vexatório/gravoso, qualificado no § 2º pelo desvio em proveito próprio ou alheio) e a corrupção passiva (art. 317 — 'solicitar' ou 'receber')."
+        }
+      ]
+    },
+    "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA": {
+      "id": "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Nova Lei de Licitações e Contratos (Lei 14.133/2021), SRP (Decreto 11.462/2023), Matriz de Riscos e SLAs/IMR",
+      "uso_banca": "Marçal Justen Filho — referência nº 1 invocada pelo Cebraspe e pelo TCU em recursos de licitações e contratos administrativos",
+      "trechos": [
+        {
+          "autor": "Marçal Justen Filho",
+          "obra": "Comentários à Lei de Licitações e Contratações Administrativas (Lei 14.133/2021)",
+          "texto": "A Lei 14.133/2021 institui governança contratual orientada a resultados e gestão objetiva de riscos: a matriz de alocação de riscos estabiliza a equação econômico-financeira original (sendo obrigatória em contratações de grande vulto e nos regimes integrado e semi-integrado — art. 22, § 3º), enquanto a remuneração variável e o Instrumento de Medição de Resultado (SLA/IMR) vinculam o pagamento ao desempenho efetivamente aferido, constituindo a glosa por nível de serviço mero ajuste remuneratório contratual, sem natureza de sanção punitiva."
+        },
+        {
+          "autor": "Ronny Charles Lopes de Torres • Maria Sylvia Zanella Di Pietro",
+          "obra": "Leis de Licitações Públicas Comentadas / Direito Administrativo",
+          "texto": "No Sistema de Registro de Preços regulamentado pela Lei 14.133/2021 (arts. 82 a 86) e pelo Decreto Federal 11.462/2023, a ata de registro de preços possui vigência de 1 ano prorrogável por igual período (desde que comprovado preço vantajoso), vinculando o fornecedor sem obrigar a Administração a contratar, e submetendo a adesão tardia ('carona') aos tetos rigorosos de 50% por órgão não participante e do dobro do quantitativo registrado na totalidade das adesões."
+        }
+      ]
+    },
+    "DOUT__DADM_PROCESSO_SEGURANCA_RESP": {
+      "id": "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Processo Administrativo, Segurança Jurídica (LINDB Arts. 20–30) e Responsabilidade Civil do Estado (CF Art. 37, § 6º)",
+      "uso_banca": "Doutrina invocada pelo Cebraspe em recursos sobre teoria do risco administrativo, atos omissivos e Lei 9.784/1999",
+      "trechos": [
+        {
+          "autor": "Maria Sylvia Zanella Di Pietro • Sérgio Cavalieri Filho",
+          "obra": "Direito Administrativo / Programa de Responsabilidade Civil",
+          "texto": "O art. 37, § 6º, da CF/88 consagra para as pessoas jurídicas de direito público e as privadas prestadoras de serviços públicos a responsabilidade civil objetiva sob a modalidade do risco administrativo (e não do risco integral, salvo exceções constitucionais estritas como dano nuclear), admitindo exclusão ou atenuação do nexo causal por culpa exclusiva ou concorrente da vítima, caso fortuito externo ou força maior, e assegurando ação regressiva subjetiva (dolo ou culpa) contra o agente."
+        },
+        {
+          "autor": "José dos Santos Carvalho Filho • Carlos Ari Sundfeld",
+          "obra": "Manual de Direito Administrativo / Direito Administrativo para Céticos (LINDB)",
+          "texto": "Os arts. 20 a 30 da LINDB (Lei 13.655/2018) e o art. 2º, parágrafo único, XIII, da Lei 9.784/1999 positivam o consequencialismo jurídico-administrativo e a proteção da confiança legítima: é vedada a aplicação retroativa de nova interpretação administrativa e exige-se regime de transição proporcional quando nova orientação impuser dever ou condicionamento inédito."
+        }
+      ]
+    },
+    "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE": {
+      "id": "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Controle de Constitucionalidade Concentrado e Difuso, Modulação e Súmula Vinculante (CF Arts. 97, 102, 103 e 103-A)",
+      "uso_banca": "Bibliografia nº 1 de recursos do Cebraspe em Controle de Constitucionalidade (Barroso e Gilmar Mendes)",
+      "trechos": [
+        {
+          "autor": "Luís Roberto Barroso",
+          "obra": "O Controle de Constitucionalidade no Direito Brasileiro",
+          "texto": "O sistema brasileiro combina a matriz difusa-incidental (exercida por qualquer juiz ou tribunal no caso concreto, observada a cláusula de reserva de plenário do art. 97 da CF e Súmula Vinculante 10) com a matriz concentrada-abstrata perante o STF (ADI, ADC, ADO e ADPF) e os TJs estaduais (representação de inconstitucionalidade em face da Constituição Estadual, tendo como parâmetro obrigatório de reprodução as normas centrais da CF/88)."
+        },
+        {
+          "autor": "Gilmar Ferreira Mendes",
+          "obra": "Jurisdição Constitucional / Curso de Direito Constitucional",
+          "texto": "As decisões definitivas de mérito em ADI e ADC produzem eficácia contra todos (erga omnes), efeito vinculante relativamente aos demais órgãos do Judiciário e à Administração Pública (excluído o Poder Legislativo em sua função típica legiferante, para evitar fossilização constitucional) e efeitos retroativos (ex tunc), salvo modulação por dois terços dos membros do STF por segurança jurídica ou excepcional interesse social (art. 27 da Lei 9.868/1999)."
+        }
+      ]
+    },
+    "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS": {
+      "id": "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Aplicabilidade das Normas Constitucionais e Teoria Geral dos Direitos Fundamentais (CF Arts. 1º–17)",
+      "uso_banca": "Classificação tripartite de José Afonso da Silva e dogmática de Gilmar Mendes — citadas literalmente nas justificativas do Cebraspe",
+      "trechos": [
+        {
+          "autor": "José Afonso da Silva",
+          "obra": "Aplicabilidade das Normas Constitucionais / Curso de Direito Constitucional Positivo",
+          "texto": "Classificam-se as normas constitucionais quanto à eficácia e aplicabilidade em: (i) eficácia plena (aplicabilidade direta, imediata e integral); (ii) eficácia contida ou prospectiva (aplicabilidade direta e imediata, mas sujeita a restrição ulterior pela lei ou por conceitos ético-jurídicos); e (iii) eficácia limitada, subdivididas em normas de princípio institutivo e de princípio programático (aplicabilidade mediata e reduzida, embora dotadas de eficácia negativa revogatória e paralisante)."
+        },
+        {
+          "autor": "Gilmar Ferreira Mendes • Paulo Gustavo Gonet Branco",
+          "obra": "Curso de Direito Constitucional (Série IDP / Saraiva)",
+          "texto": "Os direitos fundamentais ostentam dupla dimensão — subjetiva (faculdade exigível pelo indivíduo) e objetiva (sistema de valores que irradia eficácia horizontal também sobre relações privadas) —, caracterizando-se pela relatividade (inexistência de direitos absolutos em sentido estrito), imprescritibilidade, inalienabilidade e aplicabilidade imediata (art. 5º, § 1º, da CF/88)."
+        }
+      ]
+    },
+    "DOUT__DCON_ORGANIZACAO_ESTADO_ADM": {
+      "id": "DOUT__DCON_ORGANIZACAO_ESTADO_ADM",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Organização Político-Administrativa, Repartição de Competências e Servidores na CF/88 (Arts. 18–41)",
+      "uso_banca": "Referência padrão de recursos do Cebraspe sobre federalismo de cooperação, competência concorrente (art. 24) e regime constitucional dos servidores",
+      "trechos": [
+        {
+          "autor": "José Afonso da Silva • Pedro Lenza",
+          "obra": "Curso de Direito Constitucional Positivo / Direito Constitucional",
+          "texto": "Na repartição constitucional de competências, a União detém competências enumeradas (exclusivas no art. 21, indelegáveis; privativas no art. 22, delegáveis por lei complementar em questões específicas), os Municípios exercem o interesse local (art. 30) e os Estados titularizam a competência remanescente ou residual (art. 25, § 1º), operando na competência concorrente (art. 24) o condomínio legislativo entre normas gerais federais e suplementação estadual."
+        },
+        {
+          "autor": "Gilmar Ferreira Mendes • Alexandre de Moraes",
+          "obra": "Curso de Direito Constitucional / Direito Constitucional",
+          "texto": "Os Territórios Federais, caso criados por lei complementar, integram a União como meras descentralizações administrativo-territoriais desprovidas de autonomia federativa (art. 18, § 2º); já no regime constitucional dos agentes públicos (arts. 37 a 41), a estabilidade trienal restringe-se aos titulares de cargo efetivo providos por concurso e aprovados em avaliação especial de desempenho."
+        }
+      ]
+    },
+    "DOUT__DCON_PROCESSO_LEGISLATIVO": {
+      "id": "DOUT__DCON_PROCESSO_LEGISLATIVO",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Processo Legislativo Constitucional, Medidas Provisórias e Iniciativa em Matéria Tributária (CF Arts. 59–69)",
+      "uso_banca": "Doutrina e entendimento vinculante do STF (Tema 682) citados pelo Cebraspe em questões sobre iniciativa parlamentar de leis tributárias",
+      "trechos": [
+        {
+          "autor": "Gilmar Ferreira Mendes • Paulo Gustavo Gonet Branco",
+          "obra": "Curso de Direito Constitucional (Processo Legislativo)",
+          "texto": "A reserva de iniciativa privativa do Presidente da República em matéria tributária prevista no art. 61, § 1º, II, 'b', da CF/88 circunscreve-se estritamente aos Territórios Federais; consequentemente, a iniciativa de leis tributárias nos Estados, no DF, nos Municípios e na própria União é concorrente (comum), podendo parlamentar iniciar projeto de lei que conceda benefício fiscal, ainda que acarrete redução de receita (STF ARE 743.480, Tema 682)."
+        },
+        {
+          "autor": "Alexandre de Moraes • Pedro Lenza",
+          "obra": "Direito Constitucional",
+          "texto": "Medidas provisórias podem instituir ou majorar impostos, mas, por força do art. 62, § 2º, da CF/88, só produzem efeitos no exercício financeiro seguinte se houverem sido convertidas em lei até o último dia daquele em que foram editadas — ressalvados os impostos extrafiscais e extraordinários listados nos arts. 153, I, II, IV, V, e 154, II."
+        }
+      ]
+    },
+    "DOUT__DEV_BPMN_ENG_SW_CI_CD": {
+      "id": "DOUT__DEV_BPMN_ENG_SW_CI_CD",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Modelagem de Processos BPMN 2.0 (AS-IS / TO-BE, Gateways, Eventos e Pools/Lanes), Engenharia de Software e Pipelines CI/CD",
+      "uso_banca": "Especificação OMG BPMN 2.0.2, ABPMP BPM CBOK v4.0, Sommerville, Pressman e Humble & Farley — citados em recursos do Cebraspe",
+      "trechos": [
+        {
+          "autor": "Object Management Group (OMG) • ABPMP Internacional",
+          "obra": "BPMN Version 2.0.2 Official Specification / Guia BPM CBOK v4.0",
+          "texto": "Na norma oficial OMG BPMN 2.0.2, Pools (piscinas) representam participantes/organizações autônomas que se comunicam exclusivamente por Fluxos de Mensagem (linha tracejada), jamais por Fluxo de Sequência (linha contínua, restrita ao interior da mesma Pool, podendo cruzar Lanes/raias internas); quanto aos Gateways: o Exclusivo (XOR — losango vazio ou com 'X') ativa exatamente um caminho na divergência, o Paralelo (AND — '+') divide e sincroniza todas as ramificações sem avaliar condição, e o Inclusivo (OR — 'O') ativa um ou múltiplos caminhos verdadeiros e sincroniza na convergência apenas os tokens efetivamente disparados."
+        },
+        {
+          "autor": "Ian Sommerville • Jez Humble & David Farley",
+          "obra": "Engenharia de Software (10ª ed.) / Continuous Delivery (Addison-Wesley)",
+          "texto": "Na engenharia de entrega moderna (Humble & Farley), a Integração Contínua (CI) valida automaticamente cada commit no tronco compartilhado via build e suíte de testes automatizados; o Continuous Delivery garante que o artefato esteja permanentemente apto a ir à produção (podendo a liberação final exigir aprovação humana de negócio), ao passo que o Continuous Deployment automatiza até o deploy em produção sem intervenção manual."
+        }
+      ]
+    },
+    "DOUT__DEV_DDD_MICROSSERVICOS_ARQ": {
+      "id": "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Domain-Driven Design (DDD), Arquitetura Limpa/Hexagonal e Microsserviços (Saga, API Gateway, Circuit Breaker e Eventos)",
+      "uso_banca": "Eric Evans, Martin Fowler, Sam Newman e Robert C. Martin — referências absolutas citadas pelo Cebraspe em Arquitetura de Software",
+      "trechos": [
+        {
+          "autor": "Eric Evans • Vaughn Vernon",
+          "obra": "Domain-Driven Design: Tackling Complexity in the Heart of Software / Implementing DDD (Addison-Wesley)",
+          "texto": "No DDD de Eric Evans, o design estratégico particiona domínios complexos em Contextos Delimitados (Bounded Contexts) dotados de Linguagem Ubíqua própria e mapeados via Context Map (como Anti-Corruption Layer — ACL); no design tático, Entidades possuem identidade contínua mutável ao longo do tempo, Objetos de Valor (Value Objects) são imutáveis e definidos exclusivamente por seus atributos, e Agregados (Aggregates) impõem fronteiras transacionais consistentes acessadas unicamente por sua Raiz de Agregado (Aggregate Root)."
+        },
+        {
+          "autor": "Martin Fowler & James Lewis • Sam Newman • Robert C. Martin",
+          "obra": "Microservices & Patterns of Enterprise Application Architecture / Building Microservices (O'Reilly) / Clean Architecture",
+          "texto": "Na arquitetura de microsserviços (Fowler & Lewis; Sam Newman), cada serviço é autônomo, implantável independentemente e dono exclusivo de seu banco de dados (Database per Service, evitando acoplamento por banco compartilhado), coordenando transações distribuídas sem 2PC bloqueante por meio do padrão Saga (coreografado por eventos ou orquestrado) com ações compensatórias; paralelamente, na Clean Architecture (Uncle Bob), a Regra de Dependência aponta sempre de fora para dentro, isolando o domínio de frameworks e infraestrutura."
+        }
+      ]
+    },
+    "DOUT__DEV_KANBAN_XP_TDD": {
+      "id": "DOUT__DEV_KANBAN_XP_TDD",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Métodos Ágeis e Práticas de Engenharia: Extreme Programming (XP), Kanban (Limites de WIP e Lei de Little) e TDD (Red-Green-Refactor)",
+      "uso_banca": "Kent Beck, David J. Anderson e Martin Fowler — autores fundadores citados diretamente pelo Cebraspe em recursos de XP, Kanban e Testes/TDD",
+      "trechos": [
+        {
+          "autor": "Kent Beck • Martin Fowler",
+          "obra": "Test-Driven Development: By Example & Extreme Programming Explained / Refactoring (Addison-Wesley)",
+          "texto": "No Test-Driven Development (TDD) e no Extreme Programming (XP) de Kent Beck, o desenvolvimento é guiado pelo microciclo Red → Green → Refactor: (1) escreve-se antes da implementação um teste automatizado que falha (Red); (2) codifica-se a solução mais simples suficiente para o teste passar (Green); e (3) refatora-se continuamente a estrutura interna do código mantendo o comportamento externo preservado (Refactor), combinando integração contínua, programação em pares, releases curtos e propriedade coletiva do código."
+        },
+        {
+          "autor": "David J. Anderson • Mike Cohn",
+          "obra": "Kanban: Successful Evolutionary Change for Your Technology Business / Succeeding with Agile (Test Pyramid)",
+          "texto": "No método Kanban sistematizado por David J. Anderson, a visualização do fluxo e a limitação explícita do trabalho em progresso (WIP — Work in Progress) em cada estágio expõem gargalos e reduzem o Lead Time médio conforme a Lei de Little (Lead Time = WIP / Throughput); complementarmente, na Pirâmide de Testes de Mike Cohn, concentram-se testes unitários rápidos e isolados na base (auxiliados por Test Doubles: Stubs para estado e Mocks para verificação de comportamento, conforme Martin Fowler) e poucos testes E2E no topo."
+        }
+      ]
+    },
+    "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN": {
+      "id": "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Framework Scrum: Papéis (Accountabilities), Eventos Timeboxed, Artefatos e Compromissos na Literatura Clássica de Engenharia de Software",
+      "uso_banca": "Ken Schwaber & Jeff Sutherland, Ian Sommerville, Pressman & Maxim e Mike Cohn — bibliografia oficial citada pelo Cebraspe em recursos de Scrum",
+      "trechos": [
+        {
+          "autor": "Ken Schwaber & Jeff Sutherland • Mike Cohn",
+          "obra": "O Guia do Scrum (2020) / Succeeding with Agile: Software Development Using Scrum (Addison-Wesley)",
+          "texto": "A reforma de 2020 do Scrum consolidou um único Scrum Team autogerenciável e multifuncional (<= 10 pessoas, sem subequipes nem hierarquia entre Product Owner, Scrum Master e Developers), eliminou a obrigatoriedade das três perguntas fixas na Daily Scrum e atrelou formalmente cada um dos três artefatos a um compromisso de transparência: Product Backlog → Meta do Produto; Sprint Backlog → Meta da Sprint; Incremento → Definição de Pronto."
+        },
+        {
+          "autor": "Ian Sommerville • Roger S. Pressman & Bruce R. Maxim",
+          "obra": "Engenharia de Software (10ª ed., Pearson) / Engenharia de Software: Uma Abordagem Profissional (9ª ed., AMGH)",
+          "texto": "Na literatura universitária adotada pelas bancas examinadoras, o Scrum opera como framework empírico de gestão e entrega iterativo-incremental em ciclos curtos de duração fixa (Sprints), protegendo a equipe contra volatilidade descontrolada de escopo durante a Sprint: apenas o Product Owner ordena o Product Backlog e detém poder para cancelar uma Sprint, enquanto o Sprint Backlog pertence exclusivamente aos Developers."
+        }
+      ]
+    },
+    "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS": {
+      "id": "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Sistemas Distribuídos (Teorema CAP, REST e Mensageria), Segurança de Aplicações (OWASP Top 10, OAuth 2.0 e JWT) e Linguagens Java / JavaScript / Git",
+      "uso_banca": "RFCs IETF 6749/7519, OWASP Top 10 (2021), Brewer/Gilbert & Lynch, Roy Fielding, Joshua Bloch e ECMA-262 — citados pelo Cebraspe em recursos",
+      "trechos": [
+        {
+          "autor": "Eric Brewer • Seth Gilbert & Nancy Lynch • Roy T. Fielding",
+          "obra": "Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services / REST Dissertation",
+          "texto": "Pelo Teorema CAP (formulado por Eric Brewer e provado formalmente por Gilbert & Lynch), na presença inevitável de partições de rede (P) em um sistema distribuído, o projetista deve escolher entre Consistência linearizável imediata (CP — recusando ou bloqueando requisições no lado particionado) e Disponibilidade contínua (AP — respondendo com dados eventualmente consistentes); já o estilo arquitetural REST (Roy Fielding) impõe comunicação cliente-servidor stateless, interface uniforme, cacheabilidade e manipulação de recursos via representações."
+        },
+        {
+          "autor": "OWASP Foundation • IETF RFC 6749 & RFC 7519 • Joshua Bloch / ECMA-262",
+          "obra": "OWASP Top 10 (2021) / OAuth 2.0 & JSON Web Token Specs / Effective Java & ECMAScript Spec",
+          "texto": "No OWASP Top 10 (2021), Broken Access Control ocupa a posição A01 e Injection (mitigada por Prepared Statements / consultas parametrizadas) ocupa A03; na delegação de autorização OAuth 2.0 (RFC 6749) combinada ao OpenID Connect e ao JWT (RFC 7519 — Header.Payload.Signature codificados em Base64Url), o payload é legível por qualquer detentor (não criptografado no JWS padrão), garantindo a assinatura integridade e autenticidade; em Java (Bloch) e ECMAScript (let/const em escopo de bloco, closures e Event Loop assíncrono), a semântica estrita da especificação governa o julgamento da banca."
+        }
+      ]
+    },
+    "DOUT__DTRIB_CONCEITO_TRIBUTO": {
+      "id": "DOUT__DTRIB_CONCEITO_TRIBUTO",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Conceito Legal de Tributo, Compulsoriedade e Atividade Vinculada (Arts. 3º a 5º e 7º do CTN)",
+      "uso_banca": "Doutrina matriz invocada pelo Cebraspe em recursos sobre conceito de tributo, espécies tributárias e competência indelegável",
+      "trechos": [
+        {
+          "autor": "Paulo de Barros Carvalho",
+          "obra": "Curso de Direito Tributário (Cap. II — Tributo e Espécies)",
+          "texto": "O vocábulo tributo experimenta no art. 3º do CTN a definição estrita de prestação pecuniária compulsória, diversa de sanção de ato ilícito: a ilicitude jamais integra o núcleo conotativo da sanção tributária, ainda que os frutos econômicos de atividade ilícita sofram incidência regular pelo princípio pecunia non olet (art. 118 do CTN)."
+        },
+        {
+          "autor": "Hugo de Brito Machado • Ricardo Alexandre",
+          "obra": "Curso de Direito Tributário / Direito Tributário Esquematizado",
+          "texto": "A competência tributária (poder legiferante de instituir o tributo) é constitucionalmente indelegável, intransferível e irrenunciável, não se confundindo com a capacidade tributária ativa (funções administrativas de arrecadar, fiscalizar e executar leis), que admite delegação a outra pessoa jurídica de direito público (art. 7º do CTN)."
+        }
+      ]
+    },
+    "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA": {
+      "id": "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Crimes contra a Ordem Tributária: Tipos Materiais, Formais e Funcionais (Lei nº 8.137/1990)",
+      "uso_banca": "Doutrina penal-tributária citada em recursos do Cebraspe sobre Súmula Vinculante 24/STF e distinção entre art. 1º, art. 2º e art. 3º, II",
+      "trechos": [
+        {
+          "autor": "Cezar Roberto Bitencourt • Andreas Eisele",
+          "obra": "Tratado de Direito Penal Econômico / Crimes contra a Ordem Tributária",
+          "texto": "Os delitos previstos no art. 1º, incisos I a IV, da Lei 8.137/1990 possuem natureza material (de resultado naturalístico de supressão ou redução de tributo), razão pela qual não se tipificam antes da constituição definitiva do crédito tributário na esfera administrativa (Súmula Vinculante 24/STF), diversamente dos crimes formais do art. 2º e do parágrafo único do art. 1º, que independem de exaurimento administrativo."
+        },
+        {
+          "autor": "Leandro Paulsen • Rogério Greco",
+          "obra": "Crimes Federais e Tributários / Código Penal Comentado",
+          "texto": "O crime funcional especial do art. 3º, II, da Lei 8.137/1990 absorve, pelo princípio da especialidade, a figura geral da concussão (art. 316 do CP) quando o servidor fazendário exige, solicita ou recebe vantagem indevida especificamente para deixar de lançar ou cobrar tributo ou contribuição social."
+        }
+      ]
+    },
+    "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO": {
+      "id": "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Hipótese de Incidência, Fato Gerador, Vigência e Interpretação Tributária (Arts. 96–120 do CTN)",
+      "uso_banca": "Referência obrigatória em justificativas de banca sobre fato gerador abstrato vs. concreto, art. 111 e norma antielisiva (art. 116, p.ú.)",
+      "trechos": [
+        {
+          "autor": "Geraldo Ataliba • Paulo de Barros Carvalho",
+          "obra": "Hipótese de Incidência Tributária / Curso de Direito Tributário",
+          "texto": "Distingue-se rigorosamente a hipótese de incidência (descrição legislativa abstrata e hipotética de um fato) do fato imponível ou fato jurídico tributário (ocorrência concreta no mundo fenomênico que, subsumindo-se integralmente à norma, faz nascer o vínculo obrigacional tributário)."
+        },
+        {
+          "autor": "Luciano Amaro • Leandro Paulsen",
+          "obra": "Direito Tributário Brasileiro / Curso de Direito Tributário Completo",
+          "texto": "A interpretação literal exigida pelo art. 111 do CTN para suspensão, exclusão do crédito, outorga de isenção e dispensa de obrigações acessórias veda a ampliação extensiva ou analógica de favores legais, sem impedir a compreensão lógico-sistemática do texto normativo; já o art. 112 (in dubio pro contribuinte) restringe-se exclusivamente à matéria de infrações e penalidades."
+        }
+      ]
+    },
+    "DOUT__DTRIB_GARANTIAS_SIGILO_ADM": {
+      "id": "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Garantias, Fraude à Execução Fiscal, Dívida Ativa, Certidões e Sigilo Fiscal/Bancário (Arts. 183–208 do CTN e LC 105/2001)",
+      "uso_banca": "Referência invocada pelo Cebraspe sobre o marco da inscrição em dívida ativa (art. 185 pós-LC 118/05) e requisição bancária direta (STF Tema 225)",
+      "trechos": [
+        {
+          "autor": "Leandro Paulsen • Mauro Luís Rocha Lopes",
+          "obra": "Curso de Direito Tributário Completo / Processo Judicial Tributário",
+          "texto": "Com a redação dada pela LC 118/2005 ao art. 185 do CTN, a presunção absoluta (jure et de jure) de fraude à execução fiscal antecipa-se para a alienação ou oneração de bens por sujeito passivo em débito regularmente inscrito em dívida ativa — dispensada a prévia citação judicial e inaplicável a Súmula 375/STJ às execuções fiscais (STJ Tema 290), ressalvada apenas a reserva de bens suficientes."
+        },
+        {
+          "autor": "Ricardo Alexandre • Heleno Taveira Torres",
+          "obra": "Direito Tributário / Direito Constitucional Tributário e Sigilo",
+          "texto": "O acesso direto das administrações tributárias estaduais, distrital, municipais e federal a dados de movimentação financeira nos termos do art. 6º da LC 105/2001 (havendo processo administrativo instaurado ou procedimento fiscal em curso) não configura quebra de sigilo, mas transferência constitucionalmente legítima do dever de sigilo da esfera bancária para o sigilo fiscal (art. 198 do CTN — STF RE 601.314, Tema 225)."
+        }
+      ]
+    },
+    "DOUT__DTRIB_LANCAMENTO_CREDITO": {
+      "id": "DOUT__DTRIB_LANCAMENTO_CREDITO",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Constituição do Crédito Tributário e Modalidades de Lançamento (Arts. 139–150 do CTN)",
+      "uso_banca": "Formulação doutrinária clássica adotada literalmente pelo Cebraspe sobre a natureza híbrida do lançamento (art. 142 do CTN)",
+      "trechos": [
+        {
+          "autor": "Paulo de Barros Carvalho • Hugo de Brito Machado",
+          "obra": "Curso de Direito Tributário",
+          "texto": "Segundo a fórmula consagrada pela doutrina clássica e pela jurisprudência dos tribunais superiores, o lançamento tributário (art. 142 do CTN) possui natureza jurídica mista ou dúplice: é declaratório da ocorrência do fato gerador e da obrigação tributária preexistente, e constitutivo do crédito tributário líquido e exigível."
+        },
+        {
+          "autor": "Alberto Xavier • Leandro Paulsen",
+          "obra": "Do Lançamento no Direito Tributário Brasileiro / Direito Tributário",
+          "texto": "Reporta-se o lançamento à legislação material vigente na data da ocorrência do fato gerador (tempus regit actum, art. 144, caput), aplicando-se porém de imediato a legislação procedimental posterior que amplie poderes de investigação fiscal ou outorgue maiores garantias e privilégios ao crédito, exceto para atribuir responsabilidade tributária a terceiros (art. 144, § 1º)."
+        }
+      ]
+    },
+    "DOUT__DTRIB_LIMITACOES_IMUNIDADES": {
+      "id": "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Limitações Constitucionais ao Poder de Tributar: Legalidade, Anterioridades e Imunidades (CF Arts. 150–152)",
+      "uso_banca": "Autores clássicos citados pelo Cebraspe e pelo STF em recursos sobre imunidades tributárias e anterioridade anual/nonagesimal",
+      "trechos": [
+        {
+          "autor": "Roque Antonio Carrazza",
+          "obra": "Curso de Direito Constitucional Tributário (Imunidades e Princípios)",
+          "texto": "A imunidade tributária é norma constitucional de incompetência (delimitação negativa da própria competência tributária), operando no plano da Constituição e qualificando-se como cláusula pétrea quando atrelada a direitos e garantias individuais, ao passo que a isenção atua no plano infraconstitucional da lei ordinária ou complementar."
+        },
+        {
+          "autor": "Aliomar Baleeiro • Misabel Abreu Machado Derzi",
+          "obra": "Limitações Constitucionais ao Poder de Tributar",
+          "texto": "Diferentemente das normas infraconstitucionais de isenção — sujeitas à interpretação estrita do art. 111 do CTN —, as imunidades constitucionais demandam interpretação teleológica e finalística capaz de assegurar a máxima efetividade dos valores protegidos pela Carta (liberdade religiosa, cultural, política e pacto federativo recíproco)."
+        }
+      ]
+    },
+    "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE": {
+      "id": "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Sujeição Passiva, Solidariedade, Responsabilidade de Terceiros e Denúncia Espontânea (Arts. 121–138 do CTN)",
+      "uso_banca": "Doutrina base do CTN e do STJ citada pelo Cebraspe em itens de grupo econômico (art. 124), redirecionamento a sócios (art. 135) e art. 138",
+      "trechos": [
+        {
+          "autor": "Rubens Gomes de Sousa • Luciano Amaro",
+          "obra": "Compêndio de Legislação Tributária / Direito Tributário Brasileiro",
+          "texto": "A sujeição passiva desdobra-se em direta (contribuinte, que mantém relação pessoal e direta com o fato gerador) e indireta (responsável, terceiro vinculado ao fato gerador eleito expressamente por lei), subdividindo-se a responsabilidade por substituição (originária) e por transferência (sucessão, solidariedade ou terceiros)."
+        },
+        {
+          "autor": "Leandro Paulsen • Ricardo Alexandre",
+          "obra": "Curso de Direito Tributário Completo / Direito Tributário",
+          "texto": "O 'interesse comum' gerador de solidariedade no art. 124, I, do CTN é o interesse jurídico na realização conjunta da mesma situação constitutiva do fato gerador — e não o mero interesse econômico de empresas do mesmo grupo; outrossim, o simples inadimplemento tributário não configura infração à lei apta a atrair a responsabilidade pessoal do sócio-gerente pelo art. 135, III (Súmula 430/STJ)."
+        }
+      ]
+    },
+    "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA": {
+      "id": "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Suspensão, Extinção, Decadência, Prescrição, Repetição de Indébito e Exclusão (Arts. 151–182 do CTN e LC 118/2005)",
+      "uso_banca": "Citação recorrente em recursos do Cebraspe sobre Súmula 555/STJ, art. 150 § 4º vs. art. 173 I do CTN e termo inicial da repetição (LC 118/05)",
+      "trechos": [
+        {
+          "autor": "Eurico Marcos Diniz de Santi • Ricardo Alexandre",
+          "obra": "Decadência e Prescrição no Direito Tributário / Direito Tributário",
+          "texto": "Nos tributos sujeitos a lançamento por homologação, havendo pagamento antecipado (ainda que parcial) e ausentes dolo, fraude ou simulação, o prazo decadencial quinquenal flui do próprio fato gerador (art. 150, § 4º); inexistindo qualquer antecipação de pagamento ou comprovado dolo/fraude, desloca-se a contagem para o primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado (art. 173, I — Súmula 555/STJ)."
+        },
+        {
+          "autor": "Hugo de Brito Machado • Luciano Amaro",
+          "obra": "Curso de Direito Tributário / Direito Tributário Brasileiro",
+          "texto": "Diferentemente da prescrição civil, no Direito Tributário tanto a decadência quanto a prescrição extinguem o próprio crédito tributário (art. 156, V, do CTN), de modo que o pagamento espontâneo de tributo prescrito ou decaído configura pagamento indevido passível de restituição no quinquênio contado da extinção (arts. 165 e 168 c/c art. 3º da LC 118/2005)."
+        }
+      ]
+    },
+    "DOUT__ECON_MACRO_MANKIW_BLANCHARD": {
+      "id": "DOUT__ECON_MACRO_MANKIW_BLANCHARD",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Macroeconomia: Contas Nacionais (PIB, PNB, Deflator vs. IPC), Multiplicador Keynesiano, Modelo IS-LM, Política Monetária/Fiscal e Setor Externo",
+      "uso_banca": "N. Gregory Mankiw e Olivier Blanchard — autores universais citados pelo Cebraspe em justificativas de gabarito de Macroeconomia",
+      "trechos": [
+        {
+          "autor": "N. Gregory Mankiw",
+          "obra": "Macroeconomia (8ª/10ª ed., LTC) / Introdução à Economia (Cengage)",
+          "texto": "Na contabilidade social (Mankiw), o PIB mede o valor de mercado de todos os bens e serviços finais produzidos internamente em dado período (PNB = PIB - RLEE), distinguindo-se o Deflator Implícito do PIB (cesta variável de toda produção doméstica corrente, índice tipo Paasche) do IPC/IPCA (cesta fixa consumida pelas famílias, incluindo importados de consumo, índice tipo Laspeyres); no mercado monetário, a Base Monetária (papel-moeda emitido + reservas bancárias) expande os meios de pagamento via multiplicador bancário, operado pelo Banco Central por meio de operações de mercado aberto (open market), redesconto e depósitos compulsórios."
+        },
+        {
+          "autor": "Olivier Blanchard",
+          "obra": "Macroeconomia (7ª ed., Pearson)",
+          "texto": "No modelo IS-LM e sua extensão aberta Mundell-Fleming com mobilidade perfeita de capitais (Blanchard), sob câmbio flutuante a política monetária é plenamente eficaz sobre a renda (via depreciação cambial e saldo comercial líquido) enquanto a política fiscal sofre crowding-out externo pela apreciação cambial; inversamente, sob câmbio fixo, a política fiscal é altamente eficaz e o Banco Central perde autonomia monetária (Trindade Impossível: impossibilidade simultânea de câmbio fixo, livre mobilidade de capitais e autonomia de política monetária)."
+        }
+      ]
+    },
+    "DOUT__ECON_MICRO_VARIAN_PINDYCK": {
+      "id": "DOUT__ECON_MICRO_VARIAN_PINDYCK",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Microeconomia: Escassez/FPP, Teoria do Consumidor (Slutsky, Giffen), Elasticidades, Custos e Oferta da Firma, Estruturas e Falhas de Mercado",
+      "uso_banca": "Hal R. Varian e Robert S. Pindyck & Daniel L. Rubinfeld — bibliografia padrão citada pelo Cebraspe em recursos de Microeconomia",
+      "trechos": [
+        {
+          "autor": "Hal R. Varian",
+          "obra": "Microeconomia: Uma Abordagem Moderna (9ª ed., Campus/Elsevier)",
+          "texto": "Pela Equação de Slutsky (Varian), o efeito total de uma variação de preço decompõe-se em efeito substituição (invariavelmente negativo/oposto à variação do preço quando preferências são convexas) e efeito renda: um Bem de Giffen constitui obrigatoriamente um bem inferior cujo efeito renda negativo supera em módulo o efeito substituição, violando a Lei da Demanda; quanto à incidência econômica de um imposto sobre consumo, o ônus tributário recai em maior proporção sobre o lado menos elástico (mais inelástico) do mercado, gerando peso morto (perda de eficiência de Harberger) proporcional às elasticidades."
+        },
+        {
+          "autor": "Robert S. Pindyck & Daniel L. Rubinfeld",
+          "obra": "Microeconomia (8ª/9ª ed., Pearson)",
+          "texto": "Na teoria da firma competitiva (Pindyck & Rubinfeld), a maximização de lucro ocorre onde Preço = Receita Marginal = Custo Marginal crescente, coincidindo a curva de oferta de curto prazo da firma com o segmento da curva de Custo Marginal situado acima do ponto mínimo do Custo Variável Médio (CMg >= CVMe — ponto de fechamento/shutdown); já sob monopólio (P > RMg = CMg, Índice de Lerner L = (P - CMg)/P = 1/|Ed|) e sob externalidades, o equilíbrio privado diverge do ótimo social de Pareto, justificando impostos/subsídios pigouvianos."
+        }
+      ]
+    },
+    "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER": {
+      "id": "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Estatística Descritiva, Análise Exploratória (Assimetria, Curtose, Boxplot), Probabilidade (Bayes), Variáveis Aleatórias e Amostragem",
+      "uso_banca": "Morettin & Bussab (Estatística Básica) e Paul L. Meyer — bibliografia nº 1 citada pelo Cebraspe em recursos de Estatística",
+      "trechos": [
+        {
+          "autor": "Pedro Alberto Morettin & Wilton de Oliveira Bussab",
+          "obra": "Estatística Básica (9ª ed., Saraiva)",
+          "texto": "Conforme Morettin & Bussab, a mediana e o intervalo interquartílico (IIQ = Q3 - Q1, base da detecção de outliers no Boxplot pelos limites Q1 - 1,5·IIQ e Q3 + 1,5·IIQ) são medidas robustas a valores extremos, diferentemente da média aritmética e da variância amostral — cujo denominador emprega n - 1 (correção de Bessel) para garantir estimador não viesado da variância populacional; em distribuições unimodais assimétricas à direita (positiva), observa-se tipicamente Moda < Mediana < Média."
+        },
+        {
+          "autor": "Paul L. Meyer • William G. Cochran",
+          "obra": "Probabilidade: Aplicações à Estatística (LTC) / Sampling Techniques (Wiley)",
+          "texto": "Na teoria axiomática de Kolmogorov e no Teorema de Bayes (Paul Meyer), P(A|B) = P(A ∩ B)/P(B), sendo dois eventos independentes quando P(A ∩ B) = P(A)·P(B) (distinto de eventos mutuamente exclusivos com probabilidades positivas, que são sempre dependentes!), valendo para qualquer variável aleatória E(aX + b) = aE(X) + b e Var(aX + b) = a²Var(X) (quando X e Y independentes, Var(X ± Y) = Var(X) + Var(Y)); em amostragem probabilística (Cochran), a Amostragem Estratificada exige estratos internamente homogêneos e heterogêneos entre si, enquanto a Amostragem por Conglomerados requer conglomerados internamente heterogêneos (miniaturas da população) e homogêneos entre si."
+        }
+      ]
+    },
+    "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF": {
+      "id": "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Direito Financeiro Constitucional, Ciclo Orçamentário (PPA/LDO/LOA), Créditos Adicionais, Regra de Ouro e LRF (CF Arts. 163–169, Lei 4.320/64 e LC 101/00)",
+      "uso_banca": "Autores clássicos de Direito Financeiro citados pelo Cebraspe e pelos Tribunais de Contas em respostas de recursos",
+      "trechos": [
+        {
+          "autor": "Harrison Leite • Régis Fernandes de Oliveira",
+          "obra": "Manual de Direito Financeiro / Curso de Direito Financeiro",
+          "texto": "O orçamento público brasileiro evoluiu do orçamento meramente autorizativo clássico para um modelo impositivo temperado (emendas individuais e de bancada no art. 166 da CF/88) integrado pela tríade PPA, LDO e LOA: enquanto a Lei 4.320/1964 estrutura a legalidade da execução da receita e dos três estágios da despesa (empenho, liquidação e pagamento, além de restos a pagar, DEA e suprimento de fundos), a Regra de Ouro (art. 167, III, da CF/88) veda que operações de crédito superem as despesas de capital, evitando endividamento para custeio corrente."
+        },
+        {
+          "autor": "Aliomar Baleeiro • Kiyoshi Harada",
+          "obra": "Uma Introdução à Ciência das Finanças / Direito Financeiro e Tributário",
+          "texto": "A Lei de Responsabilidade Fiscal (LC 101/2000) assenta a gestão fiscal responsável sobre planejamento, transparência, prevenção de riscos e equilíbrio intertemporal: condiciona a geração de despesa obrigatória continuada (arts. 16 e 17) e a renúncia de receita (art. 14) à estimativa de impacto trienal e medidas de compensação, ancora limites de pessoal e dívida na Receita Corrente Líquida (RCL) e veda no art. 42 a assunção, nos dois últimos quadrimestres do mandato, de obrigação de despesa sem disponibilidade líquida de caixa."
+        }
+      ]
+    },
+    "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS": {
+      "id": "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Sistema Financeiro Nacional, Política Monetária, Mercado de Capitais (Primário vs. Secundário) e Derivativos (Termo, Futuro, Opções e Swap)",
+      "uso_banca": "John C. Hull, Eduardo Fortuna e Assaf Neto — autores de referência absoluta citados pelo Cebraspe em recursos de Mercado Financeiro e Derivativos",
+      "trechos": [
+        {
+          "autor": "John C. Hull",
+          "obra": "Opções, Futuros e Outros Derivativos (Bookman — 9ª/11ª ed.)",
+          "texto": "Nos mercados de derivativos, contratos a termo são negociados tipicamente em balcão sem ajuste diário (liquidação concentrada no vencimento), ao passo que contratos futuros são padronizados em bolsa com câmara de compensação, margem de garantia e ajuste diário de ganhos e perdas; já nas opções, o titular (comprador da Call ou da Put, que paga o prêmio) adquire o direito — sem obrigação — de comprar ou vender o ativo-objeto pelo strike, enquanto o lançador (vendedor) assume obrigação simétrica caso exercido."
+        },
+        {
+          "autor": "Eduardo Fortuna • Alexandre Assaf Neto",
+          "obra": "Mercado Financeiro: Produtos e Serviços / Mercado Financeiro (Atlas)",
+          "texto": "Distingue-se o mercado primário (onde ocorre a emissão inicial do título ou ação e a efetiva captação de recursos novos para o caixa da companhia emissora) do mercado secundário (bolsas e balcão organizado, onde investidores negociam entre si títulos já emitidos, proporcionando liquidez e formação contínua de preços sem ingresso de caixa novo para o emissor)."
+        }
+      ]
+    },
+    "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL": {
+      "id": "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Teoria das Finanças Públicas: Funções Clássicas de Musgrave, Falhas de Mercado, Bens Públicos e Política Fiscal",
+      "uso_banca": "Richard Musgrave e Giambiagi & Além — bibliografia universal citada pelo Cebraspe em 100% dos recursos conceituais de Finanças Públicas",
+      "trechos": [
+        {
+          "autor": "Richard A. Musgrave • Peggy B. Musgrave",
+          "obra": "Finanças Públicas: Teoria e Prática (Public Finance in Theory and Practice)",
+          "texto": "Na tipologia clássica de Musgrave, a intervenção fiscal do Estado reparte-se em três funções interdependentes: (i) função alocativa (provisão de bens públicos puros — não rivais e não excludentes, sujeitos ao problema do carona/free rider — e correção de externalidades e monopólios naturais); (ii) função distributiva (ajustes na repartição de renda e riqueza via tributação progressiva e transferências); e (iii) função estabilizadora (uso da política fiscal e monetária para sustentar alto nível de emprego, estabilidade de preços e crescimento econômico)."
+        },
+        {
+          "autor": "Fábio Giambiagi • Ana Cláudia Além",
+          "obra": "Finanças Públicas: Teoria e Prática no Brasil (Elsevier / GEN)",
+          "texto": "A sustentabilidade intertemporal da dívida pública depende crucialmente da relação entre a taxa real de juros incidente sobre o estoque da dívida (r), a taxa real de crescimento do PIB (g) e o resultado primário (receitas não financeiras menos despesas não financeiras): quando r > g, o país necessita gerar superávits primários suficientes para estabilizar ou reduzir a razão Dívida/PIB."
+        }
+      ]
+    },
+    "DOUT__FINP_SIAFI_EXECUCAO_TESOURO": {
+      "id": "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "SIAFI, Conta Única do Tesouro, Programação Financeira e Descentralização Orçamentária/Financeira (Destaque, Provisão, Cota, Repasse e Sub-repasse)",
+      "uso_banca": "Manuais oficiais STN/SOF e Augustinho Paludo — referências literais das justificativas do Cebraspe em AFO e SIAFI",
+      "trechos": [
+        {
+          "autor": "Secretaria do Tesouro Nacional (STN) • SOF",
+          "obra": "Manual SIAFI e Manual Técnico de Orçamento (MTO 2026)",
+          "texto": "No SIAFI e na Conta Única do Tesouro (mantida no Banco Central, art. 164, § 3º, da CF/88), separam-se rigorosamente a descentralização de créditos orçamentários — externa entre ministérios/órgãos distintos (Destaque) vs. interna entre unidades do mesmo órgão (Provisão) — e a descentralização de recursos financeiros vinculada ao cronograma mensal de desembolso — Cota (Tesouro → Órgão setorial), Repasse (externa entre órgãos) e Sub-repasse (interna entre unidades do mesmo órgão)."
+        },
+        {
+          "autor": "Augustinho Paludo • James Giacomoni",
+          "obra": "Orçamento Público, AFO e LRF / Orçamento Público (Atlas)",
+          "texto": "O SIAFI constitui o sistema informatizado que processa e controla em tempo real a execução orçamentária, financeira, patrimonial e contábil da Administração Pública, operacionalizando documentos-chave como Nota de Dotação (ND), Nota de Movimentação de Crédito (NC), Nota de Empenho (NE), Nota de Lançamento (NL) e Ordem Bancária (OB) sob segurança da Conta Única."
+        }
+      ]
+    },
+    "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN": {
+      "id": "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Fundamentos de IA, Redes Neurais, Deep Learning (Ativações, Gradiente, Regularização), Visão Computacional (CNN) e PLN Clássico (TF-IDF)",
+      "uso_banca": "Russell & Norvig, Goodfellow/Bengio/Courville e Jurafsky & Martin — tríade acadêmica citada pelo Cebraspe em recursos de IA",
+      "trechos": [
+        {
+          "autor": "Stuart Russell & Peter Norvig • Ian Goodfellow, Yoshua Bengio & Aaron Courville",
+          "obra": "Inteligência Artificial: Uma Abordagem Moderna (4ª ed.) / Deep Learning (MIT Press)",
+          "texto": "Conforme Russell & Norvig e Goodfellow et al., enquanto um Perceptron simples resolve apenas problemas linearmente separáveis (falhando no XOR), redes profundas multicamadas (MLP/Deep Learning) treinadas por retropropagação do erro (Backpropagation) e gradiente descendente aproximam funções não lineares complexas — empregando ReLU e conexões residuais (ResNet) + Batch Normalization para mitigar o desaparecimento do gradiente (vanishing gradient) típico de sigmóides/tanh saturadas, e Dropout para reduzir coadaptação e overfitting; em Visão Computacional, CNNs exploram conectividade local e compartilhamento espacial de pesos (filtros convolucionais) para invariância/equivariância translacional."
+        },
+        {
+          "autor": "Daniel Jurafsky & James H. Martin",
+          "obra": "Speech and Language Processing (3ª ed., Stanford)",
+          "texto": "Na representação vetorial e mineração de texto (Jurafsky & Martin), a ponderação TF-IDF multiplica a frequência local do termo no documento (TF) pelo logaritmo inverso da frequência nos documentos da coleção (IDF), penalizando termos ubíquos de baixo poder discriminativo (stopwords) e destacando vocábulos raros e específicos de cada documento fiscal."
+        }
+      ]
+    },
+    "DOUT__IA_TRANSFORMERS_LLMS_RAG": {
+      "id": "DOUT__IA_TRANSFORMERS_LLMS_RAG",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Arquitetura Transformer (Self-Attention), Grandes Modelos de Linguagem (LLMs), Fine-Tuning (PEFT/LoRA) e Retrieval-Augmented Generation (RAG)",
+      "uso_banca": "Vaswani et al. (2017) e Patrick Lewis et al. (2020) — artigos seminais citados pelas bancas examinadoras em recursos de IA Generativa",
+      "trechos": [
+        {
+          "autor": "Ashish Vaswani et al. (Google Brain, NeurIPS 2017)",
+          "obra": "Attention Is All You Need (Arquitetura Transformer)",
+          "texto": "A arquitetura Transformer substituiu a recorrência sequencial das RNNs/LSTMs pelo mecanismo de Autoatenção Multi-Cabeça (Scaled Dot-Product Multi-Head Self-Attention sobre matrizes Query, Key e Value, acrescido de Positional Encoding), permitindo paralelização massiva durante o treinamento e captura direta de dependências contextuais de longo alcance sem gargalo sequencial."
+        },
+        {
+          "autor": "Patrick Lewis et al. (NeurIPS 2020) • Stuart Russell & Peter Norvig",
+          "obra": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (RAG)",
+          "texto": "Na arquitetura RAG (Lewis et al.), combina-se memória paramétrica (pesos do LLM pré-treinado) com memória não paramétrica indexada em base vetorial/documental: antes da geração, um recuperador (Retriever por embeddings densos/híbridos) injeta trechos normativos vigentes no contexto do prompt, reduzindo drasticamente alucinações factuais, permitindo rastreabilidade/citação da fonte primária e atualizando a base de conhecimento sem o custo de retreinamento ou Fine-Tuning completo dos pesos."
+        }
+      ]
+    },
+    "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS": {
+      "id": "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Computação em Nuvem e Serverless (NIST SP 800-145), Contêineres (Docker/Podman/OCI), Orquestração Kubernetes e Pipeline DevSecOps (SAST/DAST/SCA)",
+      "uso_banca": "NIST SP 800-145 / 800-204, Documentação Oficial CNCF Kubernetes / OCI / Red Hat Podman e Gene Kim et al. — citados em recursos do Cebraspe",
+      "trechos": [
+        {
+          "autor": "NIST SP 800-145 • CNCF Kubernetes & OCI / Red Hat Podman Documentation",
+          "obra": "The NIST Definition of Cloud Computing / Kubernetes & Podman Official Architecture",
+          "texto": "Diferentemente de máquinas virtuais (que virtualizam hardware via hypervisor com kernel convidado próprio), contêineres OCI compartilham o kernel Linux do host isolados por namespaces e cgroups — operando o Docker por daemon central, enquanto o Podman adota arquitetura daemonless e rootless nativa; no Kubernetes (CNCF), o Pod é a menor unidade escalável de implantação (compartilhando rede/IP e volumes), gerenciada pelo Control Plane (API Server, etcd, Scheduler, Controller Manager) e pelos nós trabalhadores (kubelet, kube-proxy, Container Runtime)."
+        },
+        {
+          "autor": "NIST SP 800-204 / OWASP DevSecOps • Gene Kim, Jez Humble, Patrick Debois & John Willis",
+          "obra": "DevSecOps Guidelines / The DevOps Handbook",
+          "texto": "Na engenharia DevSecOps ('Shift-Left Security'), controles automatizados de segurança integram o pipeline CI/CD desde a codificação: SAST (Static Application Security Testing, caixa-branca) analisa código-fonte/bytecode sem executá-lo, SCA audita vulnerabilidades (CVEs) e licenças em dependências de terceiros, IaC Scanning valida manifestos Terraform/Kubernetes, e DAST (Dynamic Application Security Testing, caixa-preta) testa a aplicação em execução contra falhas de runtime."
+        }
+      ]
+    },
+    "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO": {
+      "id": "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Forense Digital e Sanitização (ISO/IEC 27037, RFC 3227 e NIST SP 800-88), Redes (SD-WAN/MPLS/WAF), Zero Trust (NIST SP 800-207) e Criptografia/PKI",
+      "uso_banca": "Normas NIST/ISO/RFC, Kurose & Ross, Tanenbaum e William Stallings — bibliografia padrão de recursos do Cebraspe em Redes e Segurança",
+      "trechos": [
+        {
+          "autor": "ISO/IEC 27037:2012 • IETF RFC 3227 • NIST SP 800-88 Rev. 1 & NIST SP 800-207",
+          "obra": "Forense Digital, Sanitização de Mídias e Zero Trust Architecture (Rose et al., 2020)",
+          "texto": "Na perícia forense digital (ISO/IEC 27037 e RFC 3227), a coleta obedece à Ordem de Volatilidade (registradores/cache → RAM → estado de rede/processos → disco → backups) com bloqueio de escrita e hash criptográfico para preservar a cadeia de custódia; na sanitização de mídias (NIST SP 800-88 Rev. 1), a simples formatação lógica não sanitiza dados, distinguindo-se Clear (sobrescrita lógica), Purge (degaussing/Cryptographic Erase contra recuperação laboratorial) e Destroy (destruição física); já a arquitetura Zero Trust (NIST SP 800-207) elimina a confiança implícita baseada em perímetro de rede ('never trust, always verify'), autenticando e autorizando dinamicamente cada sessão por recurso via Policy Engine / Policy Administrator (PDP) e Policy Enforcement Point (PEP)."
+        },
+        {
+          "autor": "William Stallings • James F. Kurose & Keith W. Ross",
+          "obra": "Criptografia e Segurança de Redes (Pearson) / Redes de Computadores e a Internet",
+          "texto": "Segundo Stallings e Kurose & Ross, na assinatura digital assimétrica (como na ICP-Brasil — MP 2.200-2/2001), o remetente assina o hash da mensagem com sua chave privada (assegurando autenticidade, integridade e não repúdio, mas não confidencialidade por si só) e qualquer destinatário verifica com a chave pública certificada; na borda e transporte corporativo, o WAF inspeciona tráfego HTTP/HTTPS na Camada de Aplicação (L7) contra ataques web, enquanto o SD-WAN abstrai e orquestra dinamicamente múltiplos enlaces (MPLS, banda larga, 4G/5G) separando plano de controle e plano de dados."
+        }
+      ]
+    },
+    "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS": {
+      "id": "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Gerenciamento de Serviços de TI — ITIL® 4 Foundation (SVS, 4 Dimensões, 7 Princípios Orientadores, Cadeia de Valor e 34 Práticas)",
+      "uso_banca": "AXELOS ITIL® 4 Foundation (2019) — guia oficial citado ipsis litteris pelo Cebraspe em 100% dos recursos de ITIL v4",
+      "trechos": [
+        {
+          "autor": "AXELOS",
+          "obra": "ITIL® Foundation: ITIL 4 Edition (TSO — The Stationery Office, 2019)",
+          "texto": "Na ITIL 4, gerenciamento de serviços busca a cocriação de valor com consumidores por meio do Sistema de Valor de Serviço (SVS), composto por cinco elementos: (1) sete Princípios Orientadores (Focar no valor; Começar de onde você está; Progredir iterativamente com feedback; Colaborar e promover visibilidade; Pensar e trabalhar holisticamente; Manter de forma simples e prática; Otimizar e automatizar); (2) Governança; (3) Cadeia de Valor de Serviço (Planejar, Melhorar, Engajar, Desenho e Transição, Obtenção/Construção, Entrega e Suporte); (4) 34 Práticas; e (5) Melhoria Contínua, sustentados pelas 4 Dimensões."
+        },
+        {
+          "autor": "AXELOS",
+          "obra": "ITIL® 4 Management Practices (Incident, Problem, Change Enablement & Service Desk)",
+          "texto": "Nas práticas operacionais da ITIL 4, o Gerenciamento de Incidentes foca em restaurar a operação normal do serviço o mais rápido possível (minimizando impacto), enquanto o Gerenciamento de Problemas investiga e gerencia causas-raiz (erros conhecidos e contornos/workarounds); a Habilitação de Mudança equilibra velocidade e risco maximizando mudanças bem-sucedidas (padrão, normais e emergenciais), e a Central de Serviço (Service Desk) atua como ponto único de contato empático e omnicanal com os usuários."
+        }
+      ]
+    },
+    "DOUT__LTE_ICMS_KANDIR_5900": {
+      "id": "DOUT__LTE_ICMS_KANDIR_5900",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Regra-Matriz do ICMS, Circulação Jurídica, Não Cumulatividade, Base 'Por Dentro', ST e DIFAL (Lei AL 5.900/1996, LC 87/96 e LC 24/75)",
+      "uso_banca": "Roque Carrazza e Soares de Melo — autores nº 1 citados pelo Cebraspe e pelo STF/STJ em recursos de ICMS e Legislação Tributária Estadual",
+      "trechos": [
+        {
+          "autor": "Roque Antonio Carrazza",
+          "obra": "ICMS (Malheiros / Juspodivm)",
+          "texto": "A expressão 'operações relativas à circulação de mercadorias' exige circulação jurídica pressupondo negócio mercantil translativo de titularidade — razão pela qual o mero deslocamento físico entre estabelecimentos do mesmo titular não configura fato gerador do ICMS (Súmula 166/STJ e STF ADC 49, com transferência facultativa/regulamentada de créditos pela LC 204/2023); já os benefícios fiscais de ICMS submetem-se à reserva de convênio autorizativo unânime no CONFAZ (LC 24/1975 e LC 160/2017)."
+        },
+        {
+          "autor": "José Eduardo Soares de Melo • Ricardo Alexandre",
+          "obra": "ICMS: Teoria e Prática / Direito Tributário",
+          "texto": "Na sistemática da LC 87/1996 reproduzida na Lei Estadual de Alagoas nº 5.900/1996, o montante do próprio ICMS integra sua base de cálculo ('cálculo por dentro', art. 13, § 1º, I), o crédito de bem destinado ao ativo permanente apropria-se à razão de 1/48 ao mês proporcionalmente às saídas tributadas/exportações (CIAP, vedado saldo remanescente após 48 meses), e na substituição tributária 'para frente' é assegurada a restituição imediata e preferencial caso a base real da operação final seja inferior à presumida (art. 150, § 7º, da CF/88 — STF Tema 201)."
+        }
+      ]
+    },
+    "DOUT__LTE_IPVA_ITCD_AL": {
+      "id": "DOUT__LTE_IPVA_ITCD_AL",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "IPVA e ITCD na Constituição e na Legislação de Alagoas (Lei AL 6.555/2004 e Lei AL 5.077/1989)",
+      "uso_banca": "Doutrina constitucional-tributária citada pelo Cebraspe sobre competência plena supletiva do IPVA (CF art. 24, § 3º) e sujeição ativa do ITCD",
+      "trechos": [
+        {
+          "autor": "Ricardo Alexandre • Kiyoshi Harada",
+          "obra": "Direito Tributário / Direito Financeiro e Tributário",
+          "texto": "Inexistindo lei complementar federal de normas gerais sobre o IPVA, os Estados e o DF exercem competência legislativa plena para disciplinar o imposto (art. 24, § 3º, da CF/88 e STF Tema 708, como faz Alagoas na Lei 6.555/2004), observadas as balizas constitucionais do art. 155, § 6º (alíquotas mínimas pelo Senado e diferenciação em função do tipo, valor, utilização e impacto ambiental pós-EC 132/2023)."
+        },
+        {
+          "autor": "Leandro Paulsen • Hugo de Brito Machado",
+          "obra": "Curso de Direito Tributário Completo / Curso de Direito Tributário",
+          "texto": "No ITCD (art. 155, § 1º, da CF/88 e Lei AL 5.077/1989), a competência ativa cinde-se conforme a natureza do bem: relativamente a bens imóveis e respectivos direitos, compete invariavelmente ao Estado da situação do bem (lex rei sitae); relativamente a bens móveis, títulos e créditos, compete ao Estado onde era domiciliado o de cujus (pós-EC 132/2023) ou onde tiver domicílio o doador, respeitada a alíquota máxima de 8% fixada pela Resolução SF nº 9/1992."
+        }
+      ]
+    },
+    "DOUT__LTE_PAT_CONFORMIDADE_AL": {
+      "id": "DOUT__LTE_PAT_CONFORMIDADE_AL",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Processo Administrativo Tributário Estadual e Conformidade Cooperativa (Lei AL 6.771/2006 e Lei AL 8.085/2018 — Contribuinte Arretado)",
+      "uso_banca": "Doutrina de processo administrativo fiscal invocada em recursos sobre verdade material, efeito suspensivo da impugnação e compliance fiscal",
+      "trechos": [
+        {
+          "autor": "James Marins • Hugo de Brito Machado Segundo",
+          "obra": "Direito Processual Tributário Brasileiro / Processo Tributário",
+          "texto": "O processo administrativo tributário estadual (regido em Alagoas pela Lei 6.771/2006) pauta-se pelos princípios da verdade material, oficialidade, contraditório substancial e duplo grau administrativo: a impugnação tempestiva instaura a fase litigiosa do procedimento e suspende de pleno direito a exigibilidade do crédito tributário (art. 151, III, do CTN), sem exigência de depósito ou arrolamento prévio para admissibilidade recursal (Súmula Vinculante 21/STF)."
+        },
+        {
+          "autor": "Heleno Taveira Torres • Luís Eduardo Schoueri",
+          "obra": "Conformidade Fiscal Cooperativa (Cooperative Compliance) e Administração Tributária",
+          "texto": "Programas legais de conformidade tributária estadual — como o Programa Contribuinte Arretado da Lei AL 8.085/2018 — deslocam a relação Fisco-contribuinte do modelo puramente repressivo para a governança cooperativa (inspired by OECD Cooperative Compliance): privilegiam a autorregularização assistida antes do início da ação fiscal (art. 138 do CTN), a classificação objetiva de adimplência e a redução proporcional de penalidades sem renúncia ilegal de principal."
+        }
+      ]
+    },
+    "DOUT__MATFIN_ASSAF_NETO_PUCCINI": {
+      "id": "DOUT__MATFIN_ASSAF_NETO_PUCCINI",
+      "categoria": "AUTORES_REFERENCIA_BANCA",
+      "instituto": "Matemática Financeira: Capitalização Simples e Composta, Taxas Equivalentes/Efetivas/Reais (Fisher), Descontos, Sistemas SAC/Price e VPL/TIR",
+      "uso_banca": "Alexandre Assaf Neto e Abelardo de Lima Puccini — autores citados pelo Cebraspe em 100% dos recursos de Matemática Financeira",
+      "trechos": [
+        {
+          "autor": "Alexandre Assaf Neto",
+          "obra": "Matemática Financeira e suas Aplicações (14ª ed., Atlas / GEN)",
+          "texto": "Conforme Assaf Neto, pela convenção exponencial, no prazo fracionário inferior a um período unitário (0 < t < 1), o montante em juros simples supera o montante em juros compostos — invertendo-se para t > 1 e igualando-se em t = 0 e t = 1; na relação exata de Fisher entre taxa aparente/nominal (i), inflação (π) e taxa real (r), vigora (1 + i) = (1 + r)·(1 + π), jamais a simples subtração linear; e na comparação de descontos para a mesma taxa e prazo positivo, o Desconto Comercial/Bancário ('por fora') supera sempre o Desconto Racional ('por dentro'), implicando taxa efetiva superior à taxa nominal declarada."
+        },
+        {
+          "autor": "Abelardo de Lima Puccini • Alexandre Assaf Neto",
+          "obra": "Matemática Financeira Objetiva e Aplicada (Saraiva) / Matemática Financeira",
+          "texto": "Nos sistemas de amortização sobre juros compostos, tanto o Sistema Francês (Tabela Price — prestações constantes, amortizações crescentes em PG e juros decrescentes) quanto o SAC (amortizações constantes A = PV/n e prestações/juros linearmente decrescentes em PA de razão -A·i) são financeiramente equivalentes à taxa pactuada (mesmo Valor Presente, sem anatocismo ilícito intrínseco quando pagos os juros periódicos); na análise de investimentos, a TIR é a taxa que zera o VPL — aprovando-se projetos convencionais com VPL > 0 (isto é, TIR > TMA), prevalecendo o critério do VPL sobre a TIR na escolha entre projetos mutuamente excludentes de escalas distintas."
+        }
+      ]
+    },
+    "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO": {
+      "id": "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Federalismo Cooperativo, Comitê Gestor do IBS (CGIBS), Contencioso Administrativo Unificado e Transição 2026–2033 (LC 227/2026 e Res. CGIBS 6 e 13/2026)",
+      "uso_banca": "Doutrina constitucional-federativa sobre o Art. 156-B da CF/88, LC 227/2026 e governança paritária Estados/DF–Municípios",
+      "trechos": [
+        {
+          "autor": "Heleno Taveira Torres • Estevão Horvath",
+          "obra": "Federalismo Fiscal Cooperativo e Governança do CGIBS (CF Art. 156-B e LC 227/2026)",
+          "texto": "O Comitê Gestor do IBS (art. 156-B da CF/88 e LC 227/2026) ostenta natureza jurídica de entidade pública sob regime especial dotada de independência técnica, administrativa, orçamentária e financeira, estruturando o federalismo fiscal cooperativo mediante representação paritária entre o conjunto dos Estados/DF e o conjunto dos Municípios/DF, sem subordinação hierárquica à União e com harmonização interpretativa obrigatória junto à RFB."
+        },
+        {
+          "autor": "James Marins • Roque Antonio Carrazza",
+          "obra": "Direito Processual Tributário / Curso de Direito Constitucional Tributário",
+          "texto": "O processo administrativo tributário do IBS (LC 227/2026 e Res. CGIBS nº 6/2026) unifica nacionalmente o contencioso subnacional em câmaras colegiadas paritárias e instância de uniformização, preservando a atuação coordenada das administrações tributárias estaduais, distrital e municipais na fiscalização, lançamento e representação, ao longo da dupla transição normativa (2026–2033 para os contribuintes e 2029–2077 para a partilha federativa)."
+        }
+      ]
+    },
+    "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE": {
+      "id": "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Arquitetura Constitucional do IVA Dual (IBS e CBS), Crédito Financeiro Amplo, Destino e Cálculo 'Por Fora' (EC 132/2023 e LC 214/2025)",
+      "uso_banca": "Doutrina formuladora do modelo brasileiro de IVA Dual (EC 132/23 e LC 214/25) citada nas notas técnicas e bancas fiscais",
+      "trechos": [
+        {
+          "autor": "Bernard Appy • Eurico Marcos Diniz de Santi • Melina Rocha",
+          "obra": "Reforma Tributária e o IVA Dual Brasileiro (CCiF / FGV Direito SP)",
+          "texto": "A EC 132/2023 e a LC 214/2025 substituem a tributação cumulativa e fragmentada na origem por um IVA Dual de padrão internacional (CBS federal e IBS subnacional compartilhado), assentado em quatro pilares estruturais: base ampla de bens materiais/imateriais, direitos e serviços; cálculo transparente 'por fora' (sem incidência recíproca entre IBS e CBS); tributação integral no destino; e não cumulatividade plena sob regime de crédito financeiro (desvinculado da integração física ao produto, ressalvadas apenas aquisições de uso ou consumo pessoal)."
+        },
+        {
+          "autor": "Heleno Taveira Torres • Misabel Abreu Machado Derzi",
+          "obra": "Direito Constitucional Tributário e Reforma do Consumo",
+          "texto": "No regime da LC 214/2025, o direito ao crédito financeiro de IBS e CBS pressupõe, como regra de segurança arrecadatória e neutralidade contra fraudes ('notas frias'), a efetiva extinção do débito correspondente na etapa anterior — condição operacionalizada de modo automático e instantâneo quando liquidada a operação via split payment ou recolhimento direto pelo adquirente."
+        }
+      ]
+    },
+    "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD": {
+      "id": "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Regimes Específicos (Imóveis, Sinter/CIB, Financeiro, Combustíveis), Compras Governamentais, Imposto Seletivo e ITCMD pós-EC 132/2023",
+      "uso_banca": "Doutrina especializada sobre extrafiscalidade do Imposto Seletivo, tributação imobiliária via CIB/Sinter e ITCMD na EC 132/23 e LC 227/26",
+      "trechos": [
+        {
+          "autor": "Luís Eduardo Schoueri • Ricardo Alexandre",
+          "obra": "Normas Tributárias Indutoras / Direito Tributário Pós-EC 132/2023",
+          "texto": "O Imposto Seletivo federal (art. 153, VIII, da CF/88) possui função estritamente extrafiscal pigouviana de desestímulo à produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente — vedada sua incidência sobre exportações, energia elétrica e telecomunicações, com cobrança monofásica e integração à base de cálculo do IBS e da CBS; paralelamente, a EC 132/2023 tornou obrigatória a progressividade do ITCMD em razão do valor do quinhão, legado ou doação."
+        },
+        {
+          "autor": "Melina Rocha • Heleno Taveira Torres",
+          "obra": "Regimes Específicos e Cadastro Imobiliário Brasileiro (CIB/Sinter) na LC 214/2025",
+          "texto": "No regime específico de bens imóveis da LC 214/2025, a identificação unificada de cada imóvel urbano e rural pelo Código de Identificação Única (CIB) integrado ao Sinter vincula cartórios e administrações fiscais, combinando-se ao valor de referência, ao redutor de ajuste (que preserva o custo de aquisição atualizado contra tributação de ganho meramente patrimonial) e ao redutor social de moradia."
+        }
+      ]
+    },
+    "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES": {
+      "id": "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+      "categoria": "DOUTRINA_JURIDICA",
+      "instituto": "Split Payment, Apuração Assistida, Cashback Personalizado e Créditos Presumidos (cCredPres — LC 214/2025 e Res. CGIBS 6/2026)",
+      "uso_banca": "Referência técnica e doutrinária sobre o modelo digital de apuração assistida, split payment e equidade fiscal na LC 214/2025",
+      "trechos": [
+        {
+          "autor": "Eurico Marcos Diniz de Santi • Melina Rocha",
+          "obra": "Comentários à LC 214/2025 — Modelo Operacional do IBS e da CBS",
+          "texto": "A apuração assistida e o split payment invertem o paradigma tradicional de homologação: os documentos fiscais eletrônicos alimentam em tempo real o sistema centralizado do CGIBS e da RFB, segregando na liquidação financeira o valor do IBS/CBS devido (com devolução célere em até 3 dias úteis de retenções excedentes) e liberando imediatamente o crédito ao adquirente."
+        },
+        {
+          "autor": "Heleno Taveira Torres • Luís Eduardo Schoueri",
+          "obra": "Federalismo Fiscal, Equidade e Extrafiscalidade na Reforma Tributária",
+          "texto": "O cashback tributário (art. 156-A, § 5º, VIII, da CF/88 e LC 214/2025) substitui desonerações regressivas generalizadas pela devolução personalizada de percentuais de IBS e CBS às famílias de baixa renda (CadÚnico), mitigando a regressividade da tributação sobre o consumo sem distorcer os preços relativos nem quebrar a cadeia de créditos; já os créditos presumidos (codificados via cCredPres) restringem-se às hipóteses taxativas da LC 214/2025, como aquisições de produtor rural não contribuinte e transportador autônomo."
+        }
+      ]
+    }
+  },
   "questoes": [
     {
       "id_unico": "aud1_sped_dfe_ouro_50q_q01",
@@ -66739,6 +68076,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_19_16__CL_13",
           "alvo": "Cláusula 13ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -66825,6 +68165,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -66917,6 +68260,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E111",
           "alvo": "Registro E111"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67001,6 +68347,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67074,6 +68423,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC123__ART_23",
           "alvo": "Art. 23"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67163,6 +68515,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67251,6 +68606,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67340,6 +68699,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67439,6 +68801,9 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67519,6 +68884,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67588,6 +68957,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_9900",
           "alvo": "Registro 9900"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67665,6 +69037,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67749,6 +69124,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67832,6 +69210,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67916,6 +69297,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -67991,6 +69376,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68076,6 +69464,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68197,6 +69588,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68266,6 +69661,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1601",
           "alvo": "Registro 1601"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68354,6 +69753,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68489,6 +69891,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68569,6 +69974,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68660,6 +70068,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_19_16__CL_13",
           "alvo": "Cláusula 13ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68744,6 +70155,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68833,6 +70248,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -68938,6 +70356,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69023,6 +70444,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69145,6 +70570,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69237,6 +70666,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69334,6 +70766,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69443,6 +70878,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69553,6 +70991,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69629,6 +71070,10 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69724,6 +71169,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69805,6 +71253,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69889,6 +71340,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -69980,6 +71435,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70069,6 +71528,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70137,6 +71599,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1601",
           "alvo": "Registro 1601"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70221,6 +71687,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70289,6 +71759,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70368,6 +71842,10 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70451,6 +71929,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70554,6 +72035,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_198",
           "alvo": "Art. 198"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70634,6 +72118,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70706,6 +72193,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E115",
           "alvo": "Registro E115"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70783,6 +72273,10 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70882,6 +72376,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -70971,6 +72468,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -71044,6 +72544,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -71145,7 +72648,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q02",
@@ -71246,7 +72752,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q03",
@@ -71366,7 +72875,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q04",
@@ -71481,7 +72993,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q05",
@@ -71582,7 +73097,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q06",
@@ -71655,7 +73173,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q07",
@@ -71743,7 +73264,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q08",
@@ -71844,7 +73368,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "CD:10",
-      "edital_subtopico_key": "CD:10.1"
+      "edital_subtopico_key": "CD:10.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q09",
@@ -71935,7 +73462,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q10",
@@ -72038,7 +73568,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.5",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.5"
+      "edital_subtopico_key": "CD:8.5",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q11",
@@ -72126,7 +73659,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q12",
@@ -72220,7 +73756,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.4",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.4"
+      "edital_subtopico_key": "CD:8.4",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q13",
@@ -72305,7 +73844,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q14",
@@ -72378,6 +73920,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_104",
           "alvo": "Art. 104"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -72446,6 +73992,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_617",
           "alvo": "Art. 617 (c/ redação da Res. CGIBS nº 13/2026)"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -72513,6 +74062,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_587",
           "alvo": "Art. 587"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -72623,6 +74175,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -72731,6 +74286,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -72857,6 +74415,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_253",
           "alvo": "Art. 253"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -72951,6 +74513,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_170",
           "alvo": "Art. 170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -73062,6 +74628,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_396",
           "alvo": "Art. 396"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -73203,6 +74773,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -73299,6 +74873,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_374",
           "alvo": "Art. 374"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -73388,6 +74966,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -73491,6 +75072,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -73618,6 +75203,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -73713,6 +75301,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -73830,6 +75421,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -73950,6 +75544,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74045,6 +75642,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74161,6 +75761,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74256,6 +75859,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E110",
           "alvo": "Registro E110"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74353,6 +75959,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1601",
           "alvo": "Registro 1601"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74443,6 +76052,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74532,6 +76144,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74643,6 +76258,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74760,6 +76378,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74870,6 +76492,10 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -74972,6 +76598,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -75060,7 +76689,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.2"
+      "edital_subtopico_key": "FINP:8.2",
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q41",
@@ -75154,6 +76786,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -75278,6 +76913,9 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -75370,6 +77008,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -75438,7 +77080,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q45",
@@ -75544,7 +77189,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "FINP:9",
-      "edital_subtopico_key": "FINP:9.1"
+      "edital_subtopico_key": "FINP:9.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao10_hiperenfase_n1a3_parte3_50q_q46",
@@ -75660,6 +77308,9 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -75750,6 +77401,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -75862,6 +77516,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -75941,6 +77598,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -76016,6 +77676,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -76131,6 +77794,9 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -76214,6 +77880,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -76318,6 +77987,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STF__SUM_113",
           "alvo": "Súmula STF nº 113"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -76390,6 +78062,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -76475,6 +78150,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -76569,7 +78247,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q07",
@@ -76666,7 +78347,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q08",
@@ -76739,7 +78423,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q09",
@@ -76828,7 +78515,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.2"
+      "edital_subtopico_key": "DEV:10.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q10",
@@ -76919,7 +78609,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "DEV:9",
-      "edital_subtopico_key": "DEV:9.1"
+      "edital_subtopico_key": "DEV:9.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q11",
@@ -77006,7 +78699,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.1"
+      "edital_subtopico_key": "DEV:7.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q12",
@@ -77093,7 +78789,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q13",
@@ -77180,7 +78879,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q14",
@@ -77271,7 +78973,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q15",
@@ -77363,7 +79068,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q16",
@@ -77451,7 +79159,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q17",
@@ -77514,7 +79225,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "INFRA:4",
-      "edital_subtopico_key": "INFRA:4.1"
+      "edital_subtopico_key": "INFRA:4.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q18",
@@ -77617,7 +79331,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "IA:4",
-      "edital_subtopico_key": "IA:4.1"
+      "edital_subtopico_key": "IA:4.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q19",
@@ -77708,7 +79425,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q20",
@@ -77816,7 +79536,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "IA:3",
-      "edital_subtopico_key": "IA:3.1"
+      "edital_subtopico_key": "IA:3.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q21",
@@ -77913,7 +79636,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q22",
@@ -77976,7 +79702,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q23",
@@ -78085,7 +79814,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "IA:3",
-      "edital_subtopico_key": "IA:3.1"
+      "edital_subtopico_key": "IA:3.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q24",
@@ -78158,7 +79890,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q25",
@@ -78250,7 +79985,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q26",
@@ -78353,7 +80091,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q27",
@@ -78440,7 +80181,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q28",
@@ -78539,7 +80283,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q29",
@@ -78650,7 +80397,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q30",
@@ -78744,7 +80494,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q31",
@@ -78835,7 +80588,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q32",
@@ -78923,7 +80679,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q33",
@@ -79009,7 +80768,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q34",
@@ -79107,7 +80869,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q35",
@@ -79160,7 +80925,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q36",
@@ -79248,7 +81016,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q37",
@@ -79341,7 +81112,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q38",
@@ -79446,7 +81220,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q39",
@@ -79531,7 +81308,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q40",
@@ -79629,7 +81409,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q41",
@@ -79752,7 +81535,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q42",
@@ -79852,6 +81638,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_33",
           "alvo": "Art. 33"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -79944,6 +81733,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC118__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -80046,6 +81839,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -80135,6 +81932,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_112",
           "alvo": "Art. 112"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -80233,6 +82033,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -80311,6 +82114,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -80413,6 +82219,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -80508,7 +82318,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao11_hiperenfase_n1a3_parte4_50q_q50",
@@ -80603,7 +82416,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q01",
@@ -80692,7 +82508,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q02",
@@ -80781,7 +82600,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q03",
@@ -80867,7 +82689,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q04",
@@ -80961,7 +82786,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.1"
+      "edital_subtopico_key": "CD:4.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q05",
@@ -81052,7 +82880,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q06",
@@ -81151,7 +82982,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "CD:10",
-      "edital_subtopico_key": "CD:10.1"
+      "edital_subtopico_key": "CD:10.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q07",
@@ -81238,7 +83072,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q08",
@@ -81323,7 +83160,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q09",
@@ -81414,7 +83254,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q10",
@@ -81521,7 +83364,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.5",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.5"
+      "edital_subtopico_key": "CD:8.5",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q11",
@@ -81614,7 +83460,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q12",
@@ -81693,7 +83542,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q13",
@@ -81780,7 +83632,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q14",
@@ -81856,6 +83711,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -81929,6 +83788,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -82030,6 +83893,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -82152,6 +84018,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -82248,6 +84117,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_266",
           "alvo": "Art. 266"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -82338,6 +84211,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -82427,6 +84304,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_584",
           "alvo": "Art. 584"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -82555,6 +84435,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE"
       ]
     },
     {
@@ -82665,6 +84548,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_319",
           "alvo": "Art. 319"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -82740,6 +84626,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_281",
           "alvo": "Art. 281"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -82852,6 +84742,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_104",
           "alvo": "Art. 104"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -82972,6 +84866,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -83076,6 +84973,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_391",
           "alvo": "Art. 391"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -83191,6 +85092,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83308,6 +85212,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83417,6 +85324,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83531,6 +85442,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83629,6 +85543,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H005",
           "alvo": "Registro H005"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83746,6 +85663,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_0190",
           "alvo": "Registro 0190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83840,6 +85760,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_09_07__CL_16",
           "alvo": "Cláusula 16ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -83941,6 +85864,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -84039,6 +85965,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC123__ART_23",
           "alvo": "Art. 23"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -84157,6 +86086,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -84265,6 +86197,10 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -84368,6 +86304,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -84457,7 +86397,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "FINP:1",
-      "edital_subtopico_key": "FINP:1.1"
+      "edital_subtopico_key": "FINP:1.1",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q40",
@@ -84559,6 +86503,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -84687,6 +86634,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -84781,6 +86731,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LRF__ART_42",
           "alvo": "Art. 42"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -84868,7 +86821,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "FINP:10",
-      "edital_subtopico_key": "FINP:10.2"
+      "edital_subtopico_key": "FINP:10.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q44",
@@ -84969,7 +86925,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "FINP:10",
-      "edital_subtopico_key": "FINP:10.1"
+      "edital_subtopico_key": "FINP:10.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q45",
@@ -85037,7 +86996,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "calibracao12_hiperenfase_n1a3_parte5_50q_q46",
@@ -85144,6 +87106,9 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -85231,6 +87196,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -85333,6 +87301,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_162",
           "alvo": "Art. 162, parágrafo único"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -85406,6 +87377,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_592",
           "alvo": "Art. 592"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -85484,6 +87458,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -85588,6 +87565,9 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -85672,6 +87652,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -85772,6 +87755,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STF__SUM_113",
           "alvo": "Súmula STF nº 113"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -85848,6 +87834,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -85925,6 +87914,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -86018,7 +88010,42 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "lei_refs": [
+        {
+          "id": "SCRUM2020__PRODUCT_OWNER",
+          "alvo": "Scrum Team — Product Owner",
+          "hl_idx": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "SCRUM2020__PRODUCT_BACKLOG",
+          "alvo": "Artefato: Product Backlog & Compromisso: Meta do Produto",
+          "hl_idx": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "doutrina_refs": [
+        "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q07",
@@ -86105,7 +88132,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "DEV:8",
-      "edital_subtopico_key": "DEV:8.1"
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q08",
@@ -86184,7 +88214,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q09",
@@ -86276,7 +88309,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q10",
@@ -86367,7 +88403,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.3",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.3"
+      "edital_subtopico_key": "DEV:4.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q11",
@@ -86459,7 +88498,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q12",
@@ -86536,7 +88579,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q13",
@@ -86623,7 +88669,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q14",
@@ -86712,7 +88761,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q15",
@@ -86799,7 +88851,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q16",
@@ -86891,7 +88946,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q17",
@@ -86978,7 +89036,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q18",
@@ -87055,7 +89116,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q19",
@@ -87142,7 +89206,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q20",
@@ -87227,7 +89294,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q21",
@@ -87328,7 +89398,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q22",
@@ -87413,7 +89486,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q23",
@@ -87480,7 +89556,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q24",
@@ -87587,7 +89666,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q25",
@@ -87683,7 +89765,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q26",
@@ -87792,7 +89877,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q27",
@@ -87898,7 +89986,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q28",
@@ -87984,7 +90075,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q29",
@@ -88083,7 +90177,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q30",
@@ -88170,7 +90267,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q31",
@@ -88262,7 +90362,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CASP:4",
-      "edital_subtopico_key": "CASP:4.1"
+      "edital_subtopico_key": "CASP:4.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q32",
@@ -88347,7 +90450,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q33",
@@ -88434,7 +90540,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q34",
@@ -88521,7 +90630,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.2"
+      "edital_subtopico_key": "CASP:2.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q35",
@@ -88585,7 +90697,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q36",
@@ -88677,7 +90792,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q37",
@@ -88777,7 +90895,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q38",
@@ -88881,7 +91002,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q39",
@@ -88980,7 +91104,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q40",
@@ -89074,7 +91201,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q41",
@@ -89189,7 +91319,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao13_hiperenfase_n1a3_parte6_50q_q42",
@@ -89275,6 +91408,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -89375,6 +91511,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -89496,6 +91635,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -89608,6 +91750,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -89697,6 +91842,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_11",
           "alvo": "Art. 11"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -89817,6 +91965,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -89919,6 +92070,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_103-A",
           "alvo": "Art. 103-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -90021,6 +92175,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO",
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -90132,7 +92290,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q01",
@@ -90208,6 +92369,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_495",
           "alvo": "Art. 495"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -90318,6 +92483,9 @@ window.DAVI_QUESTOES_DB = {
             45
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -90422,6 +92590,9 @@ window.DAVI_QUESTOES_DB = {
             18
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -90515,6 +92686,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_253",
           "alvo": "Art. 253"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -90619,6 +92794,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_25",
           "alvo": "Art. 25, § 14"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -90735,6 +92914,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -90820,6 +93003,10 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -90882,7 +93069,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q09",
@@ -90971,7 +93161,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q10",
@@ -91054,7 +93247,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.5",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.5"
+      "edital_subtopico_key": "CD:8.5",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q11",
@@ -91116,7 +93312,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q12",
@@ -91203,7 +93402,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.6",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.6"
+      "edital_subtopico_key": "CD:8.6",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q13",
@@ -91265,7 +93467,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q14",
@@ -91337,6 +93542,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -91410,6 +93619,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -91524,6 +93736,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_584",
           "alvo": "Art. 584"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -91597,6 +93812,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -91702,6 +93920,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -91784,6 +94005,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -91833,7 +94057,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "FINP:3",
-      "edital_subtopico_key": "FINP:3.1"
+      "edital_subtopico_key": "FINP:3.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q21",
@@ -91904,7 +94131,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q22",
@@ -91966,7 +94196,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q23",
@@ -92070,6 +94303,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -92157,6 +94393,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -92219,7 +94458,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q26",
@@ -92281,7 +94523,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q27",
@@ -92344,7 +94589,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q28",
@@ -92407,7 +94655,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.2"
+      "edital_subtopico_key": "INFRA:5.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q29",
@@ -92508,6 +94759,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC105__ART_6",
           "alvo": "Art. 6º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM"
       ]
     },
     {
@@ -92619,6 +94873,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_156",
           "alvo": "Art. 156"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -92682,7 +94939,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q32",
@@ -92776,7 +95036,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CASP:4",
-      "edital_subtopico_key": "CASP:4.1"
+      "edital_subtopico_key": "CASP:4.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q33",
@@ -92839,7 +95102,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q34",
@@ -92900,7 +95166,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q35",
@@ -92989,7 +95258,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q36",
@@ -93052,7 +95324,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q37",
@@ -93168,7 +95443,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q38",
@@ -93299,7 +95577,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao1_acervo_ouro_40q_q39",
@@ -93400,6 +95681,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_103-A",
           "alvo": "Art. 103-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -93481,6 +95765,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_11462__ART_33",
           "alvo": "Art. 33"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -93565,6 +95852,10 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
       ]
     },
     {
@@ -93648,6 +95939,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -93724,6 +96018,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -93797,6 +96094,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LRF__ART_10",
           "alvo": "Art. 10"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -93864,7 +96164,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "FINP:2",
-      "edital_subtopico_key": "FINP:2.1"
+      "edital_subtopico_key": "FINP:2.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q06",
@@ -93925,7 +96228,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "FINP:10",
-      "edital_subtopico_key": "FINP:10.1"
+      "edital_subtopico_key": "FINP:10.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q07",
@@ -93994,6 +96300,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_36",
           "alvo": "Art. 36"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -94071,6 +96380,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -94135,7 +96447,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.2"
+      "edital_subtopico_key": "FINP:8.2",
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q10",
@@ -94229,7 +96544,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "FINP:1",
-      "edital_subtopico_key": "FINP:1.1"
+      "edital_subtopico_key": "FINP:1.1",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q11",
@@ -94300,6 +96619,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -94380,6 +96702,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_56",
           "alvo": "Art. 56"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -94443,7 +96769,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.1",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.1"
+      "edital_subtopico_key": "FINP:12.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q14",
@@ -94511,7 +96840,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q15",
@@ -94585,6 +96917,9 @@ window.DAVI_QUESTOES_DB = {
             26
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -94741,6 +97076,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -94827,6 +97165,9 @@ window.DAVI_QUESTOES_DB = {
             52
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -94954,6 +97295,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -95045,6 +97390,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -95203,6 +97552,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -95354,6 +97707,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_238",
           "alvo": "Art. 238"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -95425,6 +97781,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_215",
           "alvo": "Art. 215"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -95507,6 +97867,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_320",
           "alvo": "Art. 320"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -95617,6 +97980,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -95710,6 +98076,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -95823,6 +98193,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -95908,6 +98281,10 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -96002,6 +98379,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_587",
           "alvo": "Art. 587"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -96089,6 +98469,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96201,6 +98584,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96295,6 +98681,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96364,6 +98753,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_14",
           "alvo": "Cláusula 14ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96475,6 +98867,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96564,6 +98959,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96654,6 +99052,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96736,6 +99137,10 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96850,6 +99255,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -96963,6 +99372,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -97036,6 +99448,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1601",
           "alvo": "Registro 1601"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -97122,6 +99538,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -97209,7 +99628,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q42",
@@ -97277,7 +99699,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q43",
@@ -97344,7 +99769,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q44",
@@ -97412,7 +99840,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.1"
+      "edital_subtopico_key": "CD:9.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q45",
@@ -97495,7 +99926,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.6",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.6"
+      "edital_subtopico_key": "CD:8.6",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q46",
@@ -97591,7 +100025,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CD:1",
-      "edital_subtopico_key": "CD:1.1"
+      "edital_subtopico_key": "CD:1.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q47",
@@ -97658,7 +100095,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q48",
@@ -97726,7 +100166,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q49",
@@ -97790,7 +100233,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao2_erros2026_n1a4_parte1_50q_q50",
@@ -97857,7 +100303,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.1"
+      "edital_subtopico_key": "CD:3.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q01",
@@ -97951,6 +100400,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -98027,6 +100479,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -98172,6 +100627,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_156",
           "alvo": "Art. 156"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -98247,6 +100705,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -98340,6 +100801,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -98403,7 +100867,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q07",
@@ -98470,7 +100937,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q08",
@@ -98538,7 +101008,44 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "lei_refs": [
+        {
+          "id": "SCRUM2020__DEVELOPERS",
+          "alvo": "Scrum Team — Developers",
+          "hl_idx": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "SCRUM2020__SPRINT_PLANNING",
+          "alvo": "Eventos Scrum — Sprint Planning",
+          "hl_idx": [
+            0,
+            1,
+            4,
+            6,
+            9
+          ],
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9
+          ]
+        }
+      ],
+      "doutrina_refs": [
+        "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q09",
@@ -98602,7 +101109,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q10",
@@ -98681,7 +101192,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q11",
@@ -98817,7 +101331,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "IA:4",
-      "edital_subtopico_key": "IA:4.1"
+      "edital_subtopico_key": "IA:4.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q12",
@@ -98880,7 +101397,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q13",
@@ -98948,7 +101468,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q14",
@@ -99011,7 +101534,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q15",
@@ -99079,7 +101605,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q16",
@@ -99128,7 +101657,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q17",
@@ -99207,7 +101739,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q18",
@@ -99300,7 +101835,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q19",
@@ -99379,7 +101917,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ECON:1",
-      "edital_subtopico_key": "ECON:1.1"
+      "edital_subtopico_key": "ECON:1.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q20",
@@ -99440,7 +101981,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q21",
@@ -99553,7 +102097,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q22",
@@ -99614,7 +102161,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q23",
@@ -99681,7 +102231,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q24",
@@ -99775,7 +102328,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q25",
@@ -99836,7 +102392,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q26",
@@ -99903,7 +102462,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q27",
@@ -99952,7 +102514,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q28",
@@ -100051,7 +102616,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q29",
@@ -100118,7 +102686,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q30",
@@ -100182,7 +102753,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q31",
@@ -100243,7 +102817,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q32",
@@ -100311,7 +102888,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q33",
@@ -100418,7 +102998,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q34",
@@ -100554,7 +103137,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q35",
@@ -100656,7 +103242,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q36",
@@ -100723,7 +103312,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q37",
@@ -100842,7 +103434,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q38",
@@ -100925,7 +103520,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q39",
@@ -100998,6 +103596,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_185",
           "alvo": "Art. 185"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -101097,6 +103699,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_115",
           "alvo": "Art. 115"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -101188,6 +103793,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -101306,6 +103915,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_8137__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -101367,7 +103979,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q44",
@@ -101469,7 +104084,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q45",
@@ -101536,7 +104154,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q46",
@@ -101600,7 +104221,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao3_erros2026_n1a4_parte2_50q_q47",
@@ -101690,6 +104314,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -101844,6 +104471,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -101930,6 +104560,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -101993,6 +104626,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -102060,7 +104696,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q02",
@@ -102128,7 +104767,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "CD:1",
-      "edital_subtopico_key": "CD:1.2"
+      "edital_subtopico_key": "CD:1.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q03",
@@ -102196,7 +104838,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q04",
@@ -102311,7 +104956,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q05",
@@ -102374,7 +105022,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q06",
@@ -102442,7 +105093,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q07",
@@ -102510,7 +105164,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q08",
@@ -102577,7 +105234,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q09",
@@ -102641,7 +105301,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q10",
@@ -102696,7 +105359,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q11",
@@ -102760,7 +105426,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q12",
@@ -102842,7 +105511,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q13",
@@ -102915,6 +105587,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -102970,6 +105645,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103060,6 +105738,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103169,6 +105850,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103285,6 +105969,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103401,6 +106088,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103490,6 +106180,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103578,6 +106271,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103660,6 +106356,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ART_5",
           "alvo": "Art. 5º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103746,6 +106445,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -103839,6 +106542,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -103944,6 +106650,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -104028,6 +106737,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_472",
           "alvo": "Art. 472"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -104152,6 +106865,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -104280,6 +106997,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_139",
           "alvo": "Art. 139"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -104370,6 +107091,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_19",
           "alvo": "Art. 19"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -104472,6 +107197,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -104609,6 +107338,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -104705,6 +107438,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_257",
           "alvo": "Art. 257"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -104784,6 +107521,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -104878,6 +107618,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -104959,6 +107702,9 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -105027,7 +107773,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q36",
@@ -105088,7 +107837,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "FINP:9",
-      "edital_subtopico_key": "FINP:9.1"
+      "edital_subtopico_key": "FINP:9.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q37",
@@ -105156,7 +107908,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q38",
@@ -105224,7 +107979,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "11",
       "edital_subtopico_cod": "11.1",
       "edital_topico_key": "FINP:11",
-      "edital_subtopico_key": "FINP:11.1"
+      "edital_subtopico_key": "FINP:11.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q39",
@@ -105305,6 +108063,9 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -105386,6 +108147,9 @@ window.DAVI_QUESTOES_DB = {
             50
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -105463,6 +108227,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -105561,6 +108328,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -105639,6 +108409,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_13",
           "alvo": "Art. 13"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -105742,6 +108515,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -105817,7 +108593,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "IA:1",
-      "edital_subtopico_key": "IA:1.1"
+      "edital_subtopico_key": "IA:1.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q46",
@@ -105880,7 +108659,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q47",
@@ -105943,7 +108725,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "IA:4",
-      "edital_subtopico_key": "IA:4.1"
+      "edital_subtopico_key": "IA:4.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q48",
@@ -106010,7 +108795,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q49",
@@ -106089,7 +108877,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao4_clone_sefaz_al_n1a4_parte1_50q_q50",
@@ -106152,7 +108943,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q01",
@@ -106242,7 +109036,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q02",
@@ -106310,7 +109107,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "DEV:3",
-      "edital_subtopico_key": "DEV:3.1"
+      "edital_subtopico_key": "DEV:3.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q03",
@@ -106378,7 +109178,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q04",
@@ -106446,7 +109249,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q05",
@@ -106513,7 +109319,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "DEV:8",
-      "edital_subtopico_key": "DEV:8.1"
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q06",
@@ -106628,7 +109437,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q07",
@@ -106696,7 +109508,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q08",
@@ -106764,7 +109579,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q09",
@@ -106832,7 +109650,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q10",
@@ -106896,7 +109717,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q11",
@@ -106963,7 +109787,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "INFRA:4",
-      "edital_subtopico_key": "INFRA:4.1"
+      "edital_subtopico_key": "INFRA:4.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q12",
@@ -107030,7 +109857,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q13",
@@ -107104,6 +109934,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_7",
           "alvo": "Art. 7º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -107180,6 +110013,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -107248,6 +110084,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -107324,6 +110164,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -107399,6 +110242,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -107529,6 +110376,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -107590,7 +110440,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q20",
@@ -107651,7 +110504,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q21",
@@ -107713,7 +110569,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q22",
@@ -107762,7 +110621,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q23",
@@ -107823,7 +110685,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q24",
@@ -107891,7 +110756,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q25",
@@ -107959,7 +110827,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q26",
@@ -108060,7 +110931,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.2"
+      "edital_subtopico_key": "CASP:2.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q27",
@@ -108128,7 +111002,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CASP:4",
-      "edital_subtopico_key": "CASP:4.1"
+      "edital_subtopico_key": "CASP:4.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q28",
@@ -108189,7 +111066,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q29",
@@ -108257,7 +111137,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q30",
@@ -108324,7 +111207,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q31",
@@ -108407,7 +111293,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q32",
@@ -108549,7 +111438,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q33",
@@ -108612,7 +111504,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q34",
@@ -108757,7 +111652,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q35",
@@ -108818,7 +111716,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q36",
@@ -108901,7 +111802,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q37",
@@ -108962,7 +111866,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q38",
@@ -109023,7 +111930,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q39",
@@ -109148,7 +112058,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q40",
@@ -109234,6 +112147,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -109308,6 +112224,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_144",
           "alvo": "Art. 144"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -109386,6 +112305,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_53",
           "alvo": "Art. 53"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -109456,6 +112379,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CP__ART_316",
           "alvo": "Art. 316, § 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -109532,6 +112458,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -109602,6 +112531,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_103-A",
           "alvo": "Art. 103-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -109686,6 +112618,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -109785,6 +112720,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO",
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -109846,7 +112785,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CTBG:1",
-      "edital_subtopico_key": "CTBG:1.1"
+      "edital_subtopico_key": "CTBG:1.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q49",
@@ -109914,7 +112856,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CTBG:1",
-      "edital_subtopico_key": "CTBG:1.1"
+      "edital_subtopico_key": "CTBG:1.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao5_clone_sefaz_al_n1a4_parte2_50q_q50",
@@ -109975,7 +112920,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q01",
@@ -110084,7 +113032,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q02",
@@ -110170,7 +113121,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q03",
@@ -110262,7 +113216,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q04",
@@ -110356,7 +113313,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q05",
@@ -110442,7 +113402,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q06",
@@ -110549,7 +113512,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q07",
@@ -110647,7 +113613,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q08",
@@ -110738,7 +113707,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q09",
@@ -110823,7 +113795,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q10",
@@ -110914,7 +113889,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q11",
@@ -110999,7 +113977,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q12",
@@ -111087,7 +114068,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.5",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.5"
+      "edital_subtopico_key": "CD:8.5",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q13",
@@ -111188,7 +114172,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q14",
@@ -111287,6 +114274,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_118",
           "alvo": "Art. 118"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -111417,6 +114408,9 @@ window.DAVI_QUESTOES_DB = {
             18
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -111540,6 +114534,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -111654,6 +114652,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_90",
           "alvo": "Art. 90"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -111775,6 +114777,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -111871,6 +114876,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_54",
           "alvo": "Art. 54"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -111968,6 +114976,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_8",
           "alvo": "Art. 8º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -112082,6 +115093,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -112205,6 +115219,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -112302,6 +115320,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_256",
           "alvo": "Art. 256"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -112432,6 +115454,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -112525,6 +115551,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_273",
           "alvo": "Art. 273"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -112635,6 +115665,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -112749,6 +115782,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -112863,6 +115899,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -112981,6 +116020,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113117,6 +116159,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113222,6 +116267,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113314,6 +116362,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H005",
           "alvo": "Registro H005"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113422,6 +116473,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113530,6 +116584,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113644,6 +116701,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113755,6 +116815,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113853,6 +116916,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -113953,6 +117020,10 @@ window.DAVI_QUESTOES_DB = {
             18
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -114056,6 +117127,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_58",
           "alvo": "Art. 58"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -114163,6 +117237,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -114280,6 +117357,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -114394,6 +117474,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_36",
           "alvo": "Art. 36"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -114486,7 +117569,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q44",
@@ -114589,7 +117675,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "FINP:9",
-      "edital_subtopico_key": "FINP:9.1"
+      "edital_subtopico_key": "FINP:9.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q45",
@@ -114681,7 +117770,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao6_notion_red_roi_n1a4_parte1_50q_q46",
@@ -114795,6 +117887,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -114903,6 +117998,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -115017,6 +118115,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -115106,6 +118207,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_47",
           "alvo": "Art. 47"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -115223,6 +118327,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -115344,6 +118451,9 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -115445,6 +118555,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_130",
           "alvo": "Art. 130"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -115553,6 +118666,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -115654,6 +118770,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -115739,7 +118858,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q06",
@@ -115842,7 +118964,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "IA:3",
-      "edital_subtopico_key": "IA:3.1"
+      "edital_subtopico_key": "IA:3.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q07",
@@ -115943,7 +119068,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "IA:4",
-      "edital_subtopico_key": "IA:4.1"
+      "edital_subtopico_key": "IA:4.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q08",
@@ -116028,7 +119156,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q09",
@@ -116120,7 +119251,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q10",
@@ -116211,7 +119345,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q11",
@@ -116303,7 +119440,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q12",
@@ -116394,7 +119534,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q13",
@@ -116486,7 +119629,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.3",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.3"
+      "edital_subtopico_key": "DEV:4.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q14",
@@ -116578,7 +119724,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.1"
+      "edital_subtopico_key": "DEV:7.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q15",
@@ -116669,7 +119818,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "DEV:9",
-      "edital_subtopico_key": "DEV:9.1"
+      "edital_subtopico_key": "DEV:9.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q16",
@@ -116761,7 +119913,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.1"
+      "edital_subtopico_key": "DEV:10.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q17",
@@ -116867,7 +120022,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q18",
@@ -116959,7 +120117,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q19",
@@ -117051,7 +120212,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q20",
@@ -117138,7 +120302,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.2"
+      "edital_subtopico_key": "INFRA:5.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q21",
@@ -117230,7 +120397,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "INFRA:4",
-      "edital_subtopico_key": "INFRA:4.1"
+      "edital_subtopico_key": "INFRA:4.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q22",
@@ -117322,7 +120492,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q23",
@@ -117414,7 +120587,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q24",
@@ -117515,7 +120691,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q25",
@@ -117610,7 +120789,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q26",
@@ -117704,7 +120886,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q27",
@@ -117797,7 +120982,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q28",
@@ -117891,7 +121079,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q29",
@@ -117986,7 +121177,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q30",
@@ -118080,7 +121274,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q31",
@@ -118172,7 +121369,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q32",
@@ -118264,7 +121464,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q33",
@@ -118356,7 +121559,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q34",
@@ -118448,7 +121654,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q35",
@@ -118540,7 +121749,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q36",
@@ -118623,7 +121835,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CASP:4",
-      "edital_subtopico_key": "CASP:4.1"
+      "edital_subtopico_key": "CASP:4.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q37",
@@ -118726,7 +121941,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q38",
@@ -118826,7 +122044,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q39",
@@ -118947,7 +122168,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q40",
@@ -119066,7 +122290,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q41",
@@ -119174,7 +122401,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q42",
@@ -119286,6 +122516,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -119383,6 +122617,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_186",
           "alvo": "Art. 186"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -119476,6 +122714,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_138",
           "alvo": "Art. 138"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -119585,6 +122827,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -119707,6 +122953,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -119808,6 +123057,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_11462__ART_22",
           "alvo": "Art. 22"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -119908,6 +123160,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -120001,7 +123256,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao7_notion_red_roi_n1a4_parte2_50q_q50",
@@ -120097,7 +123355,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q01",
@@ -120189,7 +123450,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q02",
@@ -120294,7 +123558,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q03",
@@ -120385,7 +123652,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q04",
@@ -120477,7 +123747,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q05",
@@ -120569,7 +123842,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q06",
@@ -120661,7 +123937,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q07",
@@ -120758,7 +124037,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q08",
@@ -120849,7 +124131,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q09",
@@ -120940,7 +124225,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q10",
@@ -121047,7 +124335,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q11",
@@ -121154,7 +124445,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q12",
@@ -121239,7 +124533,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q13",
@@ -121354,7 +124651,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q14",
@@ -121482,6 +124782,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -121619,6 +124922,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -121788,6 +125094,10 @@ window.DAVI_QUESTOES_DB = {
             58
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -121924,6 +125234,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -121992,6 +125306,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -122098,6 +125416,9 @@ window.DAVI_QUESTOES_DB = {
             26
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -122235,6 +125556,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -122351,6 +125676,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -122419,6 +125748,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_506",
           "alvo": "Art. 506"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -122555,6 +125888,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -122629,6 +125965,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_378",
           "alvo": "Art. 378"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -122735,6 +126075,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "ADCT__ART_126",
           "alvo": "Art. 126"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -122839,6 +126182,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS13__ART_1",
           "alvo": "Art. 1º (nova redação do Art. 617 do RIBS)"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -122969,6 +126315,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123079,6 +126428,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123177,6 +126529,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123295,6 +126650,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123430,6 +126788,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123529,6 +126890,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123637,6 +127001,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123751,6 +127118,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123837,6 +127207,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -123939,6 +127312,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -124037,6 +127413,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -124132,6 +127512,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -124219,7 +127603,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "FINP:4",
-      "edital_subtopico_key": "FINP:4.2"
+      "edital_subtopico_key": "FINP:4.2",
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q40",
@@ -124327,6 +127714,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_63",
           "alvo": "Art. 63"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -124426,6 +127816,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -124529,6 +127923,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -124644,6 +128042,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -124712,7 +128113,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q45",
@@ -124780,7 +128184,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "calibracao8_hiperenfase_n1a3_parte1_50q_q46",
@@ -124875,6 +128282,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -124969,6 +128379,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -125078,6 +128491,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -125159,6 +128575,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -125244,6 +128663,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -125354,6 +128776,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_19",
           "alvo": "Art. 19, inc. II"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -125440,6 +128865,9 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -125515,6 +128943,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -125608,6 +129039,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -125696,7 +129130,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q06",
@@ -125788,7 +129225,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q07",
@@ -125880,7 +129320,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q08",
@@ -125953,7 +129396,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q09",
@@ -126045,7 +129491,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "DEV:9",
-      "edital_subtopico_key": "DEV:9.1"
+      "edital_subtopico_key": "DEV:9.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q10",
@@ -126167,7 +129617,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q11",
@@ -126235,7 +129688,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q12",
@@ -126313,7 +129769,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q13",
@@ -126381,7 +129840,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q14",
@@ -126474,7 +129936,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q15",
@@ -126565,7 +130030,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "INFRA:4",
-      "edital_subtopico_key": "INFRA:4.1"
+      "edital_subtopico_key": "INFRA:4.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q16",
@@ -126658,7 +130126,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q17",
@@ -126765,7 +130236,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q18",
@@ -126873,7 +130347,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "IA:1",
-      "edital_subtopico_key": "IA:1.1"
+      "edital_subtopico_key": "IA:1.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q19",
@@ -126964,7 +130441,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q20",
@@ -127032,7 +130512,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q21",
@@ -127125,7 +130608,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q22",
@@ -127193,7 +130679,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q23",
@@ -127308,7 +130797,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q24",
@@ -127423,7 +130915,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q25",
@@ -127511,7 +131006,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q26",
@@ -127615,7 +131113,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q27",
@@ -127709,7 +131210,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q28",
@@ -127801,7 +131305,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q29",
@@ -127911,7 +131418,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q30",
@@ -128006,7 +131516,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q31",
@@ -128098,7 +131611,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q32",
@@ -128199,7 +131715,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q33",
@@ -128284,7 +131803,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q34",
@@ -128378,7 +131900,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q35",
@@ -128471,7 +131996,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q36",
@@ -128539,7 +132067,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q37",
@@ -128642,7 +132173,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q38",
@@ -128742,7 +132276,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q39",
@@ -128848,7 +132385,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q40",
@@ -128921,7 +132461,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q41",
@@ -129029,7 +132572,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "calibracao9_hiperenfase_n1a3_parte2_50q_q42",
@@ -129131,6 +132677,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_118",
           "alvo": "Art. 118"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -129243,6 +132792,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_112",
           "alvo": "Art. 112"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -129340,6 +132893,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_123",
           "alvo": "Art. 123"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -129449,6 +133005,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_150",
           "alvo": "Art. 150"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -129559,6 +133118,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CP__ART_316",
           "alvo": "Art. 316"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -129663,6 +133226,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -129779,6 +133345,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -129883,6 +133452,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -129975,7 +133547,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q01",
@@ -130059,6 +133634,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130173,6 +133751,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130261,6 +133842,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130351,6 +133936,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130440,6 +134028,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130512,6 +134103,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130655,6 +134249,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130772,6 +134370,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130895,6 +134496,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_21_10__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -130987,6 +134591,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -131134,6 +134742,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -131244,6 +134855,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -131317,6 +134931,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_23",
           "alvo": "Art. 23"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -131458,6 +135075,10 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -131531,6 +135152,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_444",
           "alvo": "Art. 444"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -131605,6 +135230,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_112",
           "alvo": "Art. 112"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -131689,6 +135318,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_7",
           "alvo": "Art. 7º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -131766,6 +135398,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -131877,6 +135513,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -131981,6 +135620,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -132084,6 +135726,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -132165,6 +135810,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -132275,6 +135923,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -132415,6 +136066,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -132518,6 +136172,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -132645,6 +136303,10 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -132755,6 +136417,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_274",
           "alvo": "Art. 274"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -132864,6 +136530,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -132932,7 +136601,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q30",
@@ -133046,6 +136718,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -133114,7 +136790,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q32",
@@ -133217,6 +136897,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
       ]
     },
     {
@@ -133282,6 +136966,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -133437,6 +137125,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -133516,6 +137208,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -133570,7 +137266,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q37",
@@ -133731,6 +137431,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -133804,6 +137508,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -133908,7 +137616,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q40",
@@ -134017,6 +137728,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -134107,7 +137822,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus1_guruja_p2_fisco_reforma_fin_50q_q42",
@@ -134188,6 +137906,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -134331,6 +138052,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -134431,6 +138156,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -134506,6 +138234,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -134581,6 +138312,10 @@ window.DAVI_QUESTOES_DB = {
             60
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -134649,6 +138384,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_14",
           "alvo": "Art. 14"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -134766,6 +138504,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -134912,6 +138653,9 @@ window.DAVI_QUESTOES_DB = {
             35
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -135047,6 +138791,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -135115,7 +138863,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q02",
@@ -135244,7 +138995,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q03",
@@ -135317,7 +139071,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q04",
@@ -135370,7 +139127,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.5",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.5"
+      "edital_subtopico_key": "CD:8.5",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q05",
@@ -135424,7 +139184,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q06",
@@ -135492,7 +139255,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q07",
@@ -135630,7 +139396,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q08",
@@ -135697,7 +139466,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q09",
@@ -135765,7 +139537,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "CD:10",
-      "edital_subtopico_key": "CD:10.1"
+      "edital_subtopico_key": "CD:10.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q10",
@@ -135901,7 +139676,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q11",
@@ -136001,7 +139779,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q12",
@@ -136074,7 +139855,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q13",
@@ -136127,7 +139911,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q14",
@@ -136181,7 +139968,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q15",
@@ -136245,7 +140035,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.3",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.3"
+      "edital_subtopico_key": "DEV:4.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q16",
@@ -136320,7 +140113,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q17",
@@ -136385,7 +140181,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q18",
@@ -136459,7 +140259,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q19",
@@ -136527,7 +140331,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q20",
@@ -136593,7 +140400,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.1"
+      "edital_subtopico_key": "DEV:10.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q21",
@@ -136661,7 +140471,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q22",
@@ -136728,7 +140541,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q23",
@@ -136796,7 +140612,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q24",
@@ -136858,7 +140678,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q25",
@@ -136926,7 +140749,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q26",
@@ -136989,7 +140815,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q27",
@@ -137051,7 +140880,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q28",
@@ -137119,7 +140951,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q29",
@@ -137240,7 +141075,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q30",
@@ -137306,7 +141144,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q31",
@@ -137374,7 +141215,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q32",
@@ -137437,7 +141281,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q33",
@@ -137505,7 +141352,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q34",
@@ -137568,7 +141418,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q35",
@@ -137636,7 +141489,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q36",
@@ -137721,6 +141577,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -137865,6 +141725,10 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -137969,6 +141833,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -138029,7 +141897,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q40",
@@ -138091,7 +141962,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q41",
@@ -138154,7 +142028,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q42",
@@ -138209,7 +142086,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q43",
@@ -138359,7 +142239,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "MATFIN:4",
-      "edital_subtopico_key": "MATFIN:4.1"
+      "edital_subtopico_key": "MATFIN:4.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q44",
@@ -138495,7 +142378,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "MATFIN:4",
-      "edital_subtopico_key": "MATFIN:4.1"
+      "edital_subtopico_key": "MATFIN:4.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q45",
@@ -138608,7 +142494,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ECON:1",
-      "edital_subtopico_key": "ECON:1.1"
+      "edital_subtopico_key": "ECON:1.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "destbizus2_guruja_ti_dados_p1_ouro_50q_q46",
@@ -138706,6 +142595,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -138783,6 +142675,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -138856,6 +142751,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_78",
           "alvo": "Art. 78"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -138953,6 +142851,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -139012,7 +142914,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q01",
@@ -139130,6 +143035,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139241,6 +143149,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_02_09__CL_11",
           "alvo": "Cláusula 11ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139330,6 +143241,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139425,6 +143339,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139539,6 +143456,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139629,6 +143550,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139730,6 +143654,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139840,6 +143767,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -139947,6 +143877,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_5",
           "alvo": "Art. 5º, § 3º, inc. I, II"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -140016,6 +143949,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -140156,6 +144093,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -140263,6 +144203,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -140345,6 +144288,9 @@ window.DAVI_QUESTOES_DB = {
             30
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -140516,6 +144462,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -140623,6 +144572,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -140754,6 +144706,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -140819,6 +144774,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_420",
           "alvo": "Art. 420"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -140940,6 +144898,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -141040,6 +145002,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -141147,6 +145112,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -141225,6 +145193,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -141339,6 +145310,9 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -141429,6 +145403,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -141562,6 +145539,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -141641,6 +145621,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -141729,6 +145712,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -141817,6 +145803,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -141935,6 +145924,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_464",
           "alvo": "Art. 464"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -142003,7 +145995,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q30",
@@ -142097,6 +146093,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -142240,6 +146240,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -142331,6 +146335,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -142435,6 +146443,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LRF__ART_44",
           "alvo": "Art. 44"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -142550,6 +146562,10 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -142665,6 +146681,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
       ]
     },
     {
@@ -142767,7 +146787,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q37",
@@ -142845,6 +146869,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -142934,7 +146962,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q39",
@@ -143056,6 +147087,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "ADCT__ART_24",
           "alvo": "Art. 24, inc. I"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -143173,7 +147208,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus3_guruja_p2_fisco_reforma_fin_50q_q41",
@@ -143307,6 +147345,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -143388,6 +147430,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -143470,6 +147515,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_25",
           "alvo": "Art. 25"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -143541,6 +147589,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_13",
           "alvo": "Art. 13, inc. V, VI"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -143647,6 +147698,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -143772,6 +147826,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_5",
           "alvo": "Art. 5º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -143872,6 +147929,9 @@ window.DAVI_QUESTOES_DB = {
             30
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -143973,6 +148033,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -144073,6 +148136,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -144152,6 +148218,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_21",
           "alvo": "Art. 21"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -144257,7 +148326,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q02",
@@ -144324,7 +148396,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.4",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.4"
+      "edital_subtopico_key": "CD:8.4",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q03",
@@ -144449,7 +148524,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q04",
@@ -144518,7 +148596,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q05",
@@ -144581,7 +148662,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q06",
@@ -144649,7 +148733,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.1"
+      "edital_subtopico_key": "CD:3.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q07",
@@ -144712,7 +148799,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q08",
@@ -144820,7 +148910,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q09",
@@ -144887,7 +148980,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.1"
+      "edital_subtopico_key": "CD:3.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q10",
@@ -145015,7 +149111,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q11",
@@ -145088,7 +149187,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q12",
@@ -145150,7 +149252,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q13",
@@ -145203,7 +149308,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q14",
@@ -145266,7 +149374,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q15",
@@ -145319,7 +149430,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q16",
@@ -145382,7 +149496,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "DEV:8",
-      "edital_subtopico_key": "DEV:8.1"
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q17",
@@ -145448,7 +149565,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q18",
@@ -145514,7 +149634,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q19",
@@ -145581,7 +149704,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.2"
+      "edital_subtopico_key": "DEV:10.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q20",
@@ -145649,7 +149775,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.1"
+      "edital_subtopico_key": "DEV:10.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q21",
@@ -145711,7 +149840,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q22",
@@ -145778,7 +149910,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.1"
+      "edital_subtopico_key": "DEV:7.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q23",
@@ -145841,7 +149976,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q24",
@@ -145904,7 +150042,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q25",
@@ -145973,7 +150114,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q26",
@@ -146037,7 +150181,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q27",
@@ -146105,7 +150252,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q28",
@@ -146172,7 +150323,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q29",
@@ -146239,7 +150393,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q30",
@@ -146333,7 +150490,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q31",
@@ -146395,7 +150555,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q32",
@@ -146462,7 +150625,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q33",
@@ -146525,7 +150691,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q34",
@@ -146588,7 +150757,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q35",
@@ -146656,7 +150828,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q36",
@@ -146758,6 +150933,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -146910,6 +151088,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_94",
           "alvo": "Art. 94"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -147038,6 +151219,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_137",
           "alvo": "Art. 137"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM"
       ]
     },
     {
@@ -147140,7 +151325,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q40",
@@ -147190,7 +151378,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q41",
@@ -147327,7 +151518,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q42",
@@ -147459,7 +151653,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q43",
@@ -147522,7 +151719,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q44",
@@ -147676,7 +151876,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "MATFIN:4",
-      "edital_subtopico_key": "MATFIN:4.1"
+      "edital_subtopico_key": "MATFIN:4.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q45",
@@ -147797,7 +152000,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "destbizus4_guruja_ti_dados_p1_ouro_50q_q46",
@@ -147891,6 +152097,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -147960,6 +152170,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_97",
           "alvo": "Art. 97"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -148035,6 +152249,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -148119,6 +152336,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -148182,7 +152402,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q01",
@@ -148250,7 +152473,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q02",
@@ -148313,7 +152539,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.3"
+      "edital_subtopico_key": "CD:8.3",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q03",
@@ -148408,7 +152637,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q04",
@@ -148563,7 +152795,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q05",
@@ -148658,6 +152893,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -148743,6 +152981,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -148816,6 +153057,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E300",
           "alvo": "Registro E300"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -148901,6 +153145,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -149011,6 +153258,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -149130,6 +153380,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -149230,6 +153483,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -149352,6 +153608,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -149414,6 +153673,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -149482,6 +153744,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_423",
           "alvo": "Art. 423"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -149600,6 +153865,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_244",
           "alvo": "Art. 244"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -149681,6 +153949,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_145",
           "alvo": "Art. 145"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -149797,6 +154068,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -149900,6 +154174,9 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -149981,6 +154258,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -150086,6 +154366,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -150191,6 +154474,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -150305,6 +154591,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -150368,7 +154657,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q24",
@@ -150443,6 +154736,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -150552,6 +154849,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_53",
           "alvo": "Art. 53"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -150610,7 +154911,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q27",
@@ -150716,6 +155020,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -150820,6 +155128,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -150959,6 +155271,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -151063,6 +155379,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -151175,6 +155495,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -151259,6 +155582,9 @@ window.DAVI_QUESTOES_DB = {
             26
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -151326,7 +155652,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q34",
@@ -151388,7 +155718,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q35",
@@ -151487,7 +155820,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q36",
@@ -151550,7 +155886,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q37",
@@ -151613,7 +155952,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q38",
@@ -151675,7 +156017,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q39",
@@ -151738,7 +156084,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q40",
@@ -151806,7 +156155,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q41",
@@ -151869,7 +156221,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q42",
@@ -151932,7 +156287,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q43",
@@ -152076,7 +156434,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "MATFIN:4",
-      "edital_subtopico_key": "MATFIN:4.1"
+      "edital_subtopico_key": "MATFIN:4.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q44",
@@ -152143,7 +156504,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "destbizus5_guruja_fechamento_ouro_50q_q45",
@@ -152226,6 +156590,10 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO",
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -152306,6 +156674,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -152399,6 +156770,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -152482,6 +156856,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -152563,6 +156940,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -152626,7 +157007,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q01",
@@ -152694,7 +157078,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q02",
@@ -152762,7 +157149,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q03",
@@ -152830,7 +157220,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q04",
@@ -152898,7 +157291,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q05",
@@ -152967,7 +157363,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q06",
@@ -153035,7 +157434,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q07",
@@ -153103,7 +157505,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q08",
@@ -153171,7 +157576,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q09",
@@ -153239,7 +157647,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q10",
@@ -153307,7 +157718,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q11",
@@ -153375,7 +157789,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q12",
@@ -153443,7 +157860,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q13",
@@ -153511,7 +157931,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q14",
@@ -153579,7 +158002,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q15",
@@ -153647,7 +158073,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q16",
@@ -153715,7 +158144,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q17",
@@ -153789,6 +158221,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LRF__ART_8",
           "alvo": "Art. 8º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -153857,7 +158293,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q19",
@@ -153925,7 +158365,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q20",
@@ -153993,7 +158436,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q21",
@@ -154061,7 +158508,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q22",
@@ -154129,7 +158580,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q23",
@@ -154197,7 +158651,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q24",
@@ -154265,7 +158722,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q25",
@@ -154333,7 +158793,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q26",
@@ -154401,7 +158864,39 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "lei_refs": [
+        {
+          "id": "MANIFESTO_AGIL__VALORES",
+          "alvo": "Os 4 Valores Fundamentais do Manifesto Ágil",
+          "hl_idx": [
+            2,
+            4
+          ]
+        },
+        {
+          "id": "MANIFESTO_AGIL__PRINCIPIOS",
+          "alvo": "Os 12 Princípios por trás do Manifesto Ágil",
+          "hl_idx": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "slice_idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8
+          ]
+        }
+      ],
+      "doutrina_refs": [
+        "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN",
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q27",
@@ -154469,7 +158964,34 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "lei_refs": [
+        {
+          "id": "SCRUM2020__SCRUM_TEAM",
+          "alvo": "Scrum Team (Time Scrum)",
+          "hl_idx": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "SCRUM2020__SPRINT_BACKLOG",
+          "alvo": "Artefato: Sprint Backlog & Compromisso: Meta da Sprint",
+          "hl_idx": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "doutrina_refs": [
+        "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q28",
@@ -154537,7 +159059,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q29",
@@ -154605,7 +159130,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q30",
@@ -154673,7 +159201,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q31",
@@ -154741,7 +159272,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q32",
@@ -154809,7 +159343,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q33",
@@ -154877,7 +159414,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q34",
@@ -154945,7 +159485,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q35",
@@ -155013,7 +159556,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q36",
@@ -155094,6 +159640,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -155171,6 +159721,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -155253,6 +159807,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_206",
           "alvo": "Art. 206"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM"
       ]
     },
     {
@@ -155338,6 +159896,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -155406,7 +159968,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q41",
@@ -155474,7 +160039,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q42",
@@ -155542,7 +160110,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q43",
@@ -155610,7 +160181,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q44",
@@ -155678,7 +160252,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q45",
@@ -155746,7 +160323,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q46",
@@ -155814,7 +160394,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q47",
@@ -155882,7 +160465,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q48",
@@ -155950,7 +160536,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q49",
@@ -156019,7 +160608,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "destbizus6_guruja_ineditos_alta_prob_50q_q50",
@@ -156087,7 +160679,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q01",
@@ -156149,7 +160744,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q02",
@@ -156218,7 +160816,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q03",
@@ -156271,7 +160872,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.1"
+      "edital_subtopico_key": "CD:3.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q04",
@@ -156338,7 +160942,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q05",
@@ -156402,7 +161009,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q06",
@@ -156472,7 +161082,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q07",
@@ -156543,7 +161156,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q08",
@@ -156597,7 +161213,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q09",
@@ -156666,7 +161285,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q10",
@@ -156794,7 +161416,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q11",
@@ -156857,7 +161482,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q12",
@@ -156928,7 +161556,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q13",
@@ -157009,6 +161640,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157125,6 +161759,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157209,6 +161847,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157332,6 +161973,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157395,6 +162039,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157473,6 +162121,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157546,6 +162198,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157655,6 +162311,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -157727,6 +162387,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_493",
           "alvo": "Art. 493"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -157795,6 +162459,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_493",
           "alvo": "Art. 493"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -157873,6 +162541,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_10",
           "alvo": "Art. 10"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -157947,6 +162618,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_453",
           "alvo": "Art. 453"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -158061,6 +162735,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -158194,6 +162872,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -158270,6 +162952,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_238",
           "alvo": "Art. 238"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -158374,6 +163060,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -158491,6 +163181,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -158601,6 +163295,9 @@ window.DAVI_QUESTOES_DB = {
             45
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -158682,6 +163379,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "EC132__ART_16",
           "alvo": "Art. 16"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -158808,6 +163509,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -158879,6 +163583,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -158982,6 +163690,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
       ]
     },
     {
@@ -159082,6 +163794,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159163,6 +163878,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159253,6 +163971,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159327,6 +164048,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159394,6 +164118,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_42",
           "alvo": "Art. 42"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159459,7 +164186,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "FINP:3",
-      "edital_subtopico_key": "FINP:3.1"
+      "edital_subtopico_key": "FINP:3.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q41",
@@ -159524,7 +164254,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "FINP:4",
-      "edital_subtopico_key": "FINP:4.1"
+      "edital_subtopico_key": "FINP:4.1",
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q42",
@@ -159601,6 +164334,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -159663,7 +164400,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "FINP:1",
-      "edital_subtopico_key": "FINP:1.1"
+      "edital_subtopico_key": "FINP:1.1",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "lulu1_marcadores_ouro_parte1_50q_q44",
@@ -159743,6 +164484,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159820,6 +164564,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -159918,6 +164665,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -160030,6 +164781,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
       ]
     },
     {
@@ -160129,6 +164884,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -160203,6 +164961,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -160313,6 +165074,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -160380,7 +165144,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q02",
@@ -160445,7 +165212,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q03",
@@ -160531,6 +165301,9 @@ window.DAVI_QUESTOES_DB = {
             18
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -160600,6 +165373,9 @@ window.DAVI_QUESTOES_DB = {
             36
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -160678,6 +165454,9 @@ window.DAVI_QUESTOES_DB = {
             50
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -160770,6 +165549,9 @@ window.DAVI_QUESTOES_DB = {
             48
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -160856,6 +165638,9 @@ window.DAVI_QUESTOES_DB = {
             35
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -160932,6 +165717,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -161008,6 +165796,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC192__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -161076,6 +165867,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161176,6 +165970,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161278,6 +166075,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_33",
           "alvo": "Art. 33, inc. I"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161379,6 +166179,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161464,6 +166267,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161544,6 +166350,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161651,6 +166460,9 @@ window.DAVI_QUESTOES_DB = {
             28
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161739,6 +166551,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -161843,6 +166658,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -161959,6 +166777,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -162027,7 +166848,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q21",
@@ -162080,7 +166904,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q22",
@@ -162148,7 +166975,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q23",
@@ -162215,7 +167045,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q24",
@@ -162283,7 +167116,33 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "DEV:3",
-      "edital_subtopico_key": "DEV:3.1"
+      "edital_subtopico_key": "DEV:3.1",
+      "lei_refs": [
+        {
+          "id": "SCRUM2020__DEFINICAO",
+          "alvo": "Definição do Scrum",
+          "hl_idx": [
+            0,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "id": "MANIFESTO_AGIL__VALORES",
+          "alvo": "Os 4 Valores Fundamentais do Manifesto Ágil",
+          "hl_idx": [
+            0,
+            2,
+            4
+          ]
+        }
+      ],
+      "doutrina_refs": [
+        "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN",
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q25",
@@ -162354,7 +167213,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q26",
@@ -162407,7 +167269,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q27",
@@ -162474,7 +167339,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q28",
@@ -162568,7 +167436,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q29",
@@ -162635,7 +167506,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q30",
@@ -162737,7 +167611,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q31",
@@ -162790,7 +167667,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q32",
@@ -162854,7 +167734,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q33",
@@ -162918,7 +167801,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q34",
@@ -163012,7 +167898,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q35",
@@ -163080,7 +167969,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q36",
@@ -163134,7 +168026,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q37",
@@ -163201,7 +168096,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q38",
@@ -163266,7 +168164,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q39",
@@ -163371,7 +168272,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q40",
@@ -163444,7 +168348,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q41",
@@ -163498,7 +168405,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q42",
@@ -163562,7 +168472,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q43",
@@ -163676,7 +168589,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "lulu2_marcadores_ouro_parte2_50q_q44",
@@ -163767,6 +168683,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -163844,6 +168764,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM"
       ]
     },
     {
@@ -163919,6 +168842,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -163997,6 +168924,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_79",
           "alvo": "Art. 79"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO",
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -164080,6 +169011,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_149-A",
           "alvo": "Art. 149-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO",
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -164174,6 +169109,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195, inc. V"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -164287,6 +169226,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO",
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -164404,6 +169347,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -164489,6 +169436,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -164583,6 +169534,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -164661,6 +169615,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_146",
           "alvo": "Art. 146"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -164766,6 +169723,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_173",
           "alvo": "Art. 173"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -164847,6 +169807,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -164951,6 +169914,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_184",
           "alvo": "Art. 184"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM"
       ]
     },
     {
@@ -165028,6 +169994,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_199",
           "alvo": "Art. 199"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -165088,6 +170058,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_100",
           "alvo": "Art. 100"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -165208,6 +170181,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -165329,6 +170306,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_111",
           "alvo": "Art. 111"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -165402,6 +170383,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -165521,6 +170506,10 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -165628,6 +170617,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -165689,6 +170682,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -165835,6 +170832,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -165918,6 +170919,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -165992,6 +170997,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -166125,6 +171134,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_126",
           "alvo": "Art. 126"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -166198,6 +171211,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_134",
           "alvo": "Art. 134"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -166265,6 +171282,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_138",
           "alvo": "Art. 138"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -166344,6 +171365,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -166490,6 +171515,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_155",
           "alvo": "Art. 155, § 1º, inc. VI"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -166592,6 +171621,10 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -166674,6 +171707,10 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -166750,6 +171787,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -166849,6 +171890,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -166927,6 +171971,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_149-A",
           "alvo": "Art. 149-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -167009,6 +172057,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -167116,6 +172168,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_149-A",
           "alvo": "Art. 149-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -167227,6 +172283,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_148",
           "alvo": "Art. 148"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -167380,7 +172440,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q33",
@@ -167446,7 +172509,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q34",
@@ -167591,7 +172657,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q35",
@@ -167688,7 +172757,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q36",
@@ -167742,7 +172814,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q37",
@@ -167793,7 +172868,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q38",
@@ -167859,7 +172937,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q39",
@@ -167935,7 +173016,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q40",
@@ -168052,7 +173136,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q41",
@@ -168105,7 +173192,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q42",
@@ -168160,7 +173250,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q43",
@@ -168228,7 +173321,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q44",
@@ -168310,7 +173406,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q45",
@@ -168472,7 +173571,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q46",
@@ -168525,7 +173627,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q47",
@@ -168579,7 +173684,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q48",
@@ -168646,7 +173754,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q49",
@@ -168750,7 +173861,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu3_marcadores_ouro_parte3_50q_q50",
@@ -168816,7 +173930,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q01",
@@ -168885,7 +174002,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q02",
@@ -168953,7 +174073,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q03",
@@ -169068,7 +174191,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q04",
@@ -169133,7 +174259,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q05",
@@ -169195,7 +174324,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q06",
@@ -169263,7 +174395,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q07",
@@ -169325,7 +174460,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q08",
@@ -169390,7 +174528,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q09",
@@ -169459,7 +174600,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q10",
@@ -169521,7 +174665,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q11",
@@ -169584,7 +174731,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q12",
@@ -169646,7 +174796,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q13",
@@ -169707,7 +174860,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q14",
@@ -169771,7 +174927,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CASP:4",
-      "edital_subtopico_key": "CASP:4.1"
+      "edital_subtopico_key": "CASP:4.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q15",
@@ -169837,7 +174996,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q16",
@@ -169900,7 +175062,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q17",
@@ -169962,7 +175127,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q18",
@@ -170024,7 +175192,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q19",
@@ -170088,7 +175259,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q20",
@@ -170150,7 +175324,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q21",
@@ -170231,7 +175408,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q22",
@@ -170296,7 +175476,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q23",
@@ -170360,7 +175543,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q24",
@@ -170409,7 +175595,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q25",
@@ -170494,7 +175683,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q26",
@@ -170590,7 +175782,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q27",
@@ -170732,7 +175927,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q28",
@@ -170796,7 +175994,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q29",
@@ -170849,7 +176050,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q30",
@@ -170903,7 +176107,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q31",
@@ -170967,7 +176174,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q32",
@@ -171034,7 +176244,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q33",
@@ -171093,7 +176306,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q34",
@@ -171145,7 +176361,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q35",
@@ -171199,7 +176418,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q36",
@@ -171264,7 +176486,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q37",
@@ -171332,7 +176557,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q38",
@@ -171396,7 +176624,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q39",
@@ -171449,7 +176680,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q40",
@@ -171504,7 +176738,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q41",
@@ -171568,7 +176805,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q42",
@@ -171637,7 +176877,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q43",
@@ -171722,7 +176965,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q44",
@@ -171775,7 +177021,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q45",
@@ -171829,7 +177078,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q46",
@@ -171893,7 +177145,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q47",
@@ -171964,7 +177219,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q48",
@@ -172023,7 +177281,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q49",
@@ -172076,7 +177337,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu4_marcadores_ouro_parte4_50q_q50",
@@ -172198,7 +177462,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q01",
@@ -172292,7 +177559,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "lulu5_marcadores_ouro_parte5_50q_q02",
@@ -172370,6 +177640,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -172447,6 +177720,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -172529,6 +177805,9 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -172597,6 +177876,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_103-A",
           "alvo": "Art. 103-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -172671,6 +177954,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_103-A",
           "alvo": "Art. 103-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -172747,6 +178033,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -172806,6 +178095,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_97",
           "alvo": "Art. 97"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -172888,6 +178180,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -172973,6 +178268,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -173049,6 +178348,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -173126,6 +178429,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -173199,6 +178505,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC105__ART_6",
           "alvo": "Art. 6º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -173265,6 +178574,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -173348,6 +178660,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -173432,6 +178747,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -173522,6 +178840,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -173614,6 +178935,10 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO",
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -173690,6 +179015,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -173764,6 +179092,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_219-B",
           "alvo": "Art. 219-B"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -173842,6 +179173,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_18",
           "alvo": "Art. 18"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -173927,6 +179261,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_77",
           "alvo": "Art. 77"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -174004,6 +179341,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -174077,6 +179417,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_80",
           "alvo": "Art. 80"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -174149,6 +179492,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -174228,6 +179574,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -174309,6 +179658,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -174387,6 +179740,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_67",
           "alvo": "Art. 67"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -174475,6 +179831,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -174557,6 +179916,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -174632,6 +179994,9 @@ window.DAVI_QUESTOES_DB = {
             43
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -174711,6 +180076,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_48",
           "alvo": "Art. 48"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -174805,6 +180174,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -174879,6 +180251,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_53",
           "alvo": "Art. 53"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -174956,6 +180332,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175034,6 +180413,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LINDB__ART_24",
           "alvo": "Art. 24"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -175118,6 +180500,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -175197,6 +180582,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175283,6 +180671,9 @@ window.DAVI_QUESTOES_DB = {
             38
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175373,6 +180764,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175451,6 +180845,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175558,6 +180955,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175638,6 +181038,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175730,6 +181133,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_60",
           "alvo": "Art. 60"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175831,6 +181237,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -175995,6 +181404,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176063,6 +181475,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_73",
           "alvo": "Art. 73"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176168,6 +181583,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176266,6 +181684,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_70",
           "alvo": "Art. 70"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176334,6 +181755,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176406,6 +181830,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_125",
           "alvo": "Art. 125"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176508,6 +181935,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176594,6 +182024,9 @@ window.DAVI_QUESTOES_DB = {
             33
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176681,6 +182114,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_178",
           "alvo": "Art. 178"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176751,6 +182187,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_186",
           "alvo": "Art. 186"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -176860,6 +182299,9 @@ window.DAVI_QUESTOES_DB = {
             39
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -176937,6 +182379,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -177074,6 +182519,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -177174,6 +182622,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_119",
           "alvo": "Art. 119"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -177242,6 +182693,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STF__SUM_473",
           "alvo": "Súmula STF nº 473"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -177320,6 +182774,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_53",
           "alvo": "Art. 53"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -177388,6 +182846,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_73",
           "alvo": "Art. 73"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -177455,6 +182916,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -177544,6 +183008,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -177629,6 +183096,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -177709,6 +183179,10 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -177795,6 +183269,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -177888,6 +183365,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -177947,6 +183427,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_78",
           "alvo": "Art. 78"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -178072,6 +183555,9 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -178150,6 +183636,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_54",
           "alvo": "Art. 54"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -178218,6 +183708,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_27",
           "alvo": "Art. 27"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -178308,6 +183802,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -178384,6 +183881,9 @@ window.DAVI_QUESTOES_DB = {
             34
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -178443,6 +183943,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_175",
           "alvo": "Art. 175"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -178505,7 +184008,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q27",
@@ -178573,7 +184079,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q28",
@@ -178635,7 +184144,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q29",
@@ -178696,7 +184208,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q30",
@@ -178766,7 +184281,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q31",
@@ -178831,7 +184349,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q32",
@@ -178899,7 +184420,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q33",
@@ -178961,7 +184485,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q34",
@@ -179022,7 +184549,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q35",
@@ -179086,7 +184616,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q36",
@@ -179148,7 +184681,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q37",
@@ -179216,7 +184752,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q38",
@@ -179278,7 +184817,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q39",
@@ -179340,7 +184882,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q40",
@@ -179407,7 +184952,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q41",
@@ -179469,7 +185017,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q42",
@@ -179537,7 +185088,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q43",
@@ -179600,7 +185154,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q44",
@@ -179661,7 +185218,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q45",
@@ -179725,7 +185285,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q46",
@@ -179787,7 +185350,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q47",
@@ -179856,7 +185422,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q48",
@@ -179918,7 +185487,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q49",
@@ -179979,7 +185551,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "lulu6_marcadores_ouro_parte6_50q_q50",
@@ -180043,7 +185618,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "motor1_reforma_auditoria_40q_q01",
@@ -180124,6 +185702,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -180267,6 +185848,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -180403,6 +185988,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -180475,6 +186063,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -180575,6 +186166,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -180645,6 +186239,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -180740,6 +186337,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_265",
           "alvo": "Art. 265"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -180849,6 +186449,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_449",
           "alvo": "Art. 449"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -180955,6 +186559,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_276",
           "alvo": "Art. 276"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -181123,6 +186730,10 @@ window.DAVI_QUESTOES_DB = {
             24
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -181212,6 +186823,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -181346,6 +186960,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_472",
           "alvo": "Art. 472"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -181494,6 +187112,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -181629,6 +187250,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -181722,6 +187346,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -181866,6 +187493,9 @@ window.DAVI_QUESTOES_DB = {
             17
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE"
       ]
     },
     {
@@ -181999,6 +187629,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -182130,6 +187763,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_52",
           "alvo": "Art. 52"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -182240,6 +187876,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_110",
           "alvo": "Art. 110"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -182337,6 +187976,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -182435,6 +188078,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -182559,6 +188205,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -182632,6 +188281,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -182755,6 +188407,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -182829,6 +188484,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -182902,6 +188560,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1601",
           "alvo": "Registro 1601"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183016,6 +188678,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183149,6 +188815,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183218,6 +188888,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STJ__SUM_457",
           "alvo": "Súmula STJ nº 457"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183327,6 +189000,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183433,6 +189109,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183541,6 +189220,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ART_5",
           "alvo": "Art. 5º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183630,6 +189312,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183782,6 +189467,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183853,6 +189541,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STJ__SUM_509",
           "alvo": "Súmula STJ nº 509"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -183946,6 +189637,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E111",
           "alvo": "Registro E111"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -184015,6 +189709,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E310",
           "alvo": "Registro E310"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -184087,6 +189784,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -184152,6 +189853,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H005",
           "alvo": "Registro H005"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -184226,6 +189930,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC123__ART_23",
           "alvo": "Art. 23"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -184294,7 +190001,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "FINP:1",
-      "edital_subtopico_key": "FINP:1.1"
+      "edital_subtopico_key": "FINP:1.1",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q02",
@@ -184374,6 +190085,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -184509,6 +190223,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_37",
           "alvo": "Art. 37"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -184620,6 +190338,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_68",
           "alvo": "Art. 68"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -184705,6 +190426,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -184795,6 +190519,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -184867,7 +190594,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q08",
@@ -184969,6 +190699,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -185030,7 +190763,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "FINP:9",
-      "edital_subtopico_key": "FINP:9.1"
+      "edital_subtopico_key": "FINP:9.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q10",
@@ -185097,7 +190833,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.1",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.1"
+      "edital_subtopico_key": "FINP:12.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q11",
@@ -185165,7 +190904,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q12",
@@ -185233,7 +190975,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q13",
@@ -185347,7 +191092,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "FINP:2",
-      "edital_subtopico_key": "FINP:2.1"
+      "edital_subtopico_key": "FINP:2.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q14",
@@ -185441,7 +191189,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "11",
       "edital_subtopico_cod": "11.1",
       "edital_topico_key": "FINP:11",
-      "edital_subtopico_key": "FINP:11.1"
+      "edital_subtopico_key": "FINP:11.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q15",
@@ -185509,7 +191260,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "FINP:10",
-      "edital_subtopico_key": "FINP:10.2"
+      "edital_subtopico_key": "FINP:10.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q16",
@@ -185627,7 +191381,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q17",
@@ -185694,7 +191451,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q18",
@@ -185758,7 +191518,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q19",
@@ -185811,7 +191574,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q20",
@@ -185872,7 +191638,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q21",
@@ -185976,7 +191745,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q22",
@@ -186038,7 +191810,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q23",
@@ -186105,7 +191880,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q24",
@@ -186173,7 +191951,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q25",
@@ -186237,7 +192018,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.2"
+      "edital_subtopico_key": "CASP:2.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q26",
@@ -186304,7 +192088,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q27",
@@ -186365,7 +192152,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q28",
@@ -186426,7 +192216,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q29",
@@ -186527,7 +192320,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q30",
@@ -186594,7 +192390,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor2_financas_contpub_lte_40q_q31",
@@ -186708,6 +192507,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -186797,6 +192599,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -186891,6 +192696,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -186980,6 +192788,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -187085,6 +192896,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162, parágrafo único"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -187172,6 +192986,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -187304,6 +193121,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -187411,6 +193231,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -187505,6 +193328,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -187595,6 +193421,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -187662,7 +193491,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q02",
@@ -187730,7 +193562,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q03",
@@ -187862,7 +193697,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q04",
@@ -187967,7 +193805,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q05",
@@ -188062,7 +193903,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
       "edital_topico_key": "CD:7",
-      "edital_subtopico_key": "CD:7.1"
+      "edital_subtopico_key": "CD:7.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q06",
@@ -188130,7 +193974,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q07",
@@ -188193,7 +194040,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.5",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.5"
+      "edital_subtopico_key": "CD:8.5",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q08",
@@ -188285,7 +194135,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q09",
@@ -188352,7 +194205,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "CD:10",
-      "edital_subtopico_key": "CD:10.1"
+      "edital_subtopico_key": "CD:10.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q10",
@@ -188458,7 +194314,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.3",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.3"
+      "edital_subtopico_key": "CD:5.3",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q11",
@@ -188557,7 +194416,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q12",
@@ -188622,7 +194484,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q13",
@@ -188689,7 +194554,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q14",
@@ -188756,7 +194624,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q15",
@@ -188829,7 +194700,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q16",
@@ -188893,7 +194767,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q17",
@@ -188954,7 +194831,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q18",
@@ -189022,7 +194902,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q19",
@@ -189090,7 +194973,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q20",
@@ -189154,7 +195041,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.1"
+      "edital_subtopico_key": "DEV:10.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q21",
@@ -189221,7 +195112,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q22",
@@ -189284,7 +195178,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "DEV:8",
-      "edital_subtopico_key": "DEV:8.1"
+      "edital_subtopico_key": "DEV:8.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q23",
@@ -189351,7 +195248,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q24",
@@ -189446,7 +195347,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q25",
@@ -189509,7 +195413,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q26",
@@ -189571,7 +195478,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q27",
@@ -189661,7 +195571,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q28",
@@ -189728,7 +195641,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "INFRA:4",
-      "edital_subtopico_key": "INFRA:4.1"
+      "edital_subtopico_key": "INFRA:4.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q29",
@@ -189818,7 +195734,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.2"
+      "edital_subtopico_key": "INFRA:5.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor3_tic_30q_q30",
@@ -189885,7 +195805,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q01",
@@ -189954,6 +195877,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_185",
           "alvo": "Art. 185"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -190051,6 +195978,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_133",
           "alvo": "Art. 133"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -190194,6 +196125,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -190302,6 +196237,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -190372,6 +196310,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_138",
           "alvo": "Art. 138"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -190518,6 +196460,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -190613,6 +196558,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_8137__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CRIMES_ORDEM_TRIBUTARIA"
       ]
     },
     {
@@ -190703,6 +196651,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SV_STF__SUM_57",
           "alvo": "Súmula Vinculante nº 57"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -190780,6 +196731,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_186",
           "alvo": "Art. 186"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -190849,6 +196804,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_151",
           "alvo": "Art. 151"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -190953,7 +196912,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q12",
@@ -191131,7 +197093,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q13",
@@ -191225,7 +197190,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q14",
@@ -191274,7 +197242,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q15",
@@ -191335,7 +197306,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q16",
@@ -191398,7 +197372,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q17",
@@ -191502,7 +197479,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q18",
@@ -191564,7 +197544,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q19",
@@ -191625,7 +197608,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.1"
+      "edital_subtopico_key": "ESTAT:3.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q20",
@@ -191686,7 +197672,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q21",
@@ -191826,7 +197815,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q22",
@@ -191928,7 +197920,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q23",
@@ -191989,7 +197984,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q24",
@@ -192062,7 +198060,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q25",
@@ -192124,7 +198125,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q26",
@@ -192237,7 +198241,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q27",
@@ -192333,7 +198340,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q28",
@@ -192466,7 +198476,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q29",
@@ -192567,7 +198580,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q30",
@@ -192694,7 +198710,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q31",
@@ -192788,6 +198807,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -192879,6 +198901,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_11",
           "alvo": "Art. 11"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -193010,6 +199035,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -193132,6 +199160,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CP__ART_16",
           "alvo": "Art. 16"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -193257,6 +199288,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -193367,6 +199402,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_103-A",
           "alvo": "Art. 103-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -193526,6 +199564,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -193634,7 +199675,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CTBG:1",
-      "edital_subtopico_key": "CTBG:1.1"
+      "edital_subtopico_key": "CTBG:1.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q39",
@@ -193734,7 +199778,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "motor4_p1_trib_estat_adm_econ_40q_q40",
@@ -193864,7 +199911,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q01",
@@ -193931,7 +199981,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "CD:1",
-      "edital_subtopico_key": "CD:1.2"
+      "edital_subtopico_key": "CD:1.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q02",
@@ -194036,7 +200089,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CD:1",
-      "edital_subtopico_key": "CD:1.1"
+      "edital_subtopico_key": "CD:1.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q03",
@@ -194109,7 +200165,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q04",
@@ -194225,7 +200284,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q05",
@@ -194298,7 +200360,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q06",
@@ -194365,7 +200430,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q07",
@@ -194438,7 +200506,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.1",
       "edital_topico_key": "CD:7",
-      "edital_subtopico_key": "CD:7.1"
+      "edital_subtopico_key": "CD:7.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q08",
@@ -194529,7 +200600,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q09",
@@ -194597,7 +200671,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.3"
+      "edital_subtopico_key": "CD:8.3",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q10",
@@ -194665,7 +200742,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.4",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.4"
+      "edital_subtopico_key": "CD:8.4",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q11",
@@ -194718,7 +200798,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "CD:10",
-      "edital_subtopico_key": "CD:10.1"
+      "edital_subtopico_key": "CD:10.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q12",
@@ -194782,7 +200865,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q13",
@@ -194862,7 +200948,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "IA:1",
-      "edital_subtopico_key": "IA:1.1"
+      "edital_subtopico_key": "IA:1.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q14",
@@ -194930,7 +201019,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q15",
@@ -194997,7 +201089,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "IA:3",
-      "edital_subtopico_key": "IA:3.1"
+      "edital_subtopico_key": "IA:3.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q16",
@@ -195093,7 +201188,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "IA:4",
-      "edital_subtopico_key": "IA:4.1"
+      "edital_subtopico_key": "IA:4.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q17",
@@ -195166,7 +201264,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q18",
@@ -195233,7 +201334,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q19",
@@ -195301,7 +201405,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q20",
@@ -195370,7 +201477,34 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "DEV:2",
-      "edital_subtopico_key": "DEV:2.1"
+      "edital_subtopico_key": "DEV:2.1",
+      "lei_refs": [
+        {
+          "id": "SCRUM2020__SCRUM_TEAM",
+          "alvo": "Scrum Team (Time Scrum)",
+          "hl_idx": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "id": "SCRUM2020__ARTEFATOS",
+          "alvo": "Artefatos do Scrum (Scrum Artifacts)",
+          "hl_idx": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "doutrina_refs": [
+        "DOUT__DEV_SCRUM_SOMMERVILLE_PRESSMAN",
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q21",
@@ -195443,7 +201577,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "DEV:3",
-      "edital_subtopico_key": "DEV:3.1"
+      "edital_subtopico_key": "DEV:3.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q22",
@@ -195511,7 +201649,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.1"
+      "edital_subtopico_key": "DEV:4.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q23",
@@ -195578,7 +201720,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q24",
@@ -195645,7 +201790,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q25",
@@ -195713,7 +201861,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q26",
@@ -195781,7 +201932,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "7",
       "edital_subtopico_cod": "7.2",
       "edital_topico_key": "DEV:7",
-      "edital_subtopico_key": "DEV:7.2"
+      "edital_subtopico_key": "DEV:7.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q27",
@@ -195850,7 +202004,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "DEV:9",
-      "edital_subtopico_key": "DEV:9.1"
+      "edital_subtopico_key": "DEV:9.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q28",
@@ -195917,7 +202074,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.1"
+      "edital_subtopico_key": "DEV:10.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q29",
@@ -195981,7 +202142,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.3",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.3"
+      "edital_subtopico_key": "DEV:10.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q30",
@@ -196043,7 +202208,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q31",
@@ -196111,7 +202279,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q32",
@@ -196179,7 +202350,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q33",
@@ -196247,7 +202421,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q34",
@@ -196320,7 +202497,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "INFRA:4",
-      "edital_subtopico_key": "INFRA:4.1"
+      "edital_subtopico_key": "INFRA:4.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q35",
@@ -196388,7 +202568,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.1"
+      "edital_subtopico_key": "INFRA:5.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q36",
@@ -196451,7 +202634,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "INFRA:5",
-      "edital_subtopico_key": "INFRA:5.2"
+      "edital_subtopico_key": "INFRA:5.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q37",
@@ -196539,7 +202725,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q38",
@@ -196603,7 +202792,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q39",
@@ -196692,7 +202884,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor5_ti_cd_ia_dev_infra_40q_q40",
@@ -196759,7 +202954,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "motor6_reforma_auditoria_lte_40q_q01",
@@ -196858,6 +203056,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -196963,6 +203165,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -197119,6 +203324,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_52",
           "alvo": "Art. 52"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE"
       ]
     },
     {
@@ -197219,6 +203427,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_27",
           "alvo": "Art. 27"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -197287,6 +203499,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_68",
           "alvo": "Art. 68"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -197418,6 +203633,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -197529,6 +203747,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -197655,6 +203876,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS13__ART_1",
           "alvo": "Art. 1º (nova redação do Art. 617 do RIBS)"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -197771,6 +203995,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -197882,6 +204109,9 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -198010,6 +204240,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -198076,6 +204309,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_178",
           "alvo": "Art. 178"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -198164,6 +204400,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -198237,6 +204477,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_19_16__CL_13",
           "alvo": "Cláusula 13ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -198359,6 +204602,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_439",
           "alvo": "Art. 439"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -198453,6 +204699,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_23",
           "alvo": "Art. 23"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -198525,6 +204775,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_160",
           "alvo": "Art. 160"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -198614,6 +204867,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -198748,6 +205004,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_0190",
           "alvo": "Registro 0190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -198873,6 +205133,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -198963,6 +205226,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199047,6 +205313,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199149,6 +205418,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_12",
           "alvo": "Cláusula 12ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199244,6 +205516,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199312,6 +205587,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E110",
           "alvo": "Registro E110"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199423,6 +205702,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199542,6 +205825,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199632,6 +205919,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199700,6 +205990,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199804,6 +206098,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -199904,6 +206201,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STJ__SUM_457",
           "alvo": "Súmula STJ nº 457"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -200037,6 +206337,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -200175,6 +206478,9 @@ window.DAVI_QUESTOES_DB = {
             63
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -200277,6 +206583,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -200366,6 +206675,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -200451,6 +206763,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -200526,6 +206841,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -200599,6 +206917,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_48",
           "alvo": "Art. 48"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -200688,6 +207009,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -200776,6 +207100,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -200844,7 +207171,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "FINP:1",
-      "edital_subtopico_key": "FINP:1.2"
+      "edital_subtopico_key": "FINP:1.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q02",
@@ -200906,7 +207236,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "FINP:2",
-      "edital_subtopico_key": "FINP:2.2"
+      "edital_subtopico_key": "FINP:2.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q03",
@@ -200974,7 +207307,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "FINP:3",
-      "edital_subtopico_key": "FINP:3.1"
+      "edital_subtopico_key": "FINP:3.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q04",
@@ -201063,6 +207399,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
       ]
     },
     {
@@ -201131,7 +207471,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "FINP:4",
-      "edital_subtopico_key": "FINP:4.1"
+      "edital_subtopico_key": "FINP:4.1",
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q06",
@@ -201199,7 +207542,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "FINP:5",
-      "edital_subtopico_key": "FINP:5.1"
+      "edital_subtopico_key": "FINP:5.1",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q07",
@@ -201273,6 +207619,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -201346,6 +207695,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -201407,7 +207759,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "FINP:9",
-      "edital_subtopico_key": "FINP:9.1"
+      "edital_subtopico_key": "FINP:9.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q10",
@@ -201537,7 +207892,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "FINP:10",
-      "edital_subtopico_key": "FINP:10.1"
+      "edital_subtopico_key": "FINP:10.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q11",
@@ -201633,7 +207991,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "11",
       "edital_subtopico_cod": "11.1",
       "edital_topico_key": "FINP:11",
-      "edital_subtopico_key": "FINP:11.1"
+      "edital_subtopico_key": "FINP:11.1",
+      "doutrina_refs": [
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q12",
@@ -201697,7 +208058,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "FINP:10",
-      "edital_subtopico_key": "FINP:10.2"
+      "edital_subtopico_key": "FINP:10.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q13",
@@ -201791,7 +208155,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q14",
@@ -201854,7 +208221,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q15",
@@ -201916,7 +208286,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q16",
@@ -201984,7 +208357,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CASP:3",
-      "edital_subtopico_key": "CASP:3.1"
+      "edital_subtopico_key": "CASP:3.1",
+      "doutrina_refs": [
+        "DOUT__CASP_CUSTOS_SETOR_PUBLICO_NBCTSP34"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q17",
@@ -202052,7 +208428,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q18",
@@ -202120,7 +208499,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q19",
@@ -202188,7 +208570,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q20",
@@ -202252,7 +208637,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CASP:2",
-      "edital_subtopico_key": "CASP:2.1"
+      "edital_subtopico_key": "CASP:2.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q21",
@@ -202314,7 +208702,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q22",
@@ -202409,7 +208800,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "MATFIN:4",
-      "edital_subtopico_key": "MATFIN:4.1"
+      "edital_subtopico_key": "MATFIN:4.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q23",
@@ -202521,6 +208915,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -202624,6 +209021,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_EFICACIA_DIREITOS_FUNDAMENTAIS"
       ]
     },
     {
@@ -202746,6 +209146,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -202851,6 +209254,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_170",
           "alvo": "Art. 170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -202925,6 +209331,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "SUM_STF__SUM_473",
           "alvo": "Súmula STF nº 473"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -203019,6 +209429,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9784__ART_50",
           "alvo": "Art. 50"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -203125,6 +209538,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_78",
           "alvo": "Art. 78"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -203232,6 +209648,10 @@ window.DAVI_QUESTOES_DB = {
             34
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -203321,6 +209741,10 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_ATOS_PODERES_ORG"
       ]
     },
     {
@@ -203414,6 +209838,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_14133__ART_155",
           "alvo": "Art. 155"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -203487,7 +209914,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q34",
@@ -203574,7 +210004,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.1"
+      "edital_subtopico_key": "CTBG:2.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q35",
@@ -203683,6 +210116,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -203823,6 +210259,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_126",
           "alvo": "Art. 126"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -203968,6 +210408,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_198",
           "alvo": "Art. 198, § 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_GARANTIAS_SIGILO_ADM",
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -204110,7 +210554,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q39",
@@ -204255,7 +210702,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ECON:1",
-      "edital_subtopico_key": "ECON:1.1"
+      "edital_subtopico_key": "ECON:1.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "motor7_financas_contpub_p1_40q_q40",
@@ -204400,7 +210850,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q01",
@@ -204459,7 +210912,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q02",
@@ -204527,7 +210983,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q03",
@@ -204595,7 +211054,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q04",
@@ -204663,7 +211125,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q05",
@@ -204724,7 +211189,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q06",
@@ -204842,6 +211310,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -204917,6 +211388,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -205013,6 +211487,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_272",
           "alvo": "Art. 272"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -205126,6 +211603,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -205203,6 +211683,9 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -205297,6 +211780,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -205371,6 +211857,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1010",
           "alvo": "Registro 1010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -205466,6 +211955,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -205546,6 +212038,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -205664,6 +212159,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -205746,6 +212245,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -205911,6 +212413,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -205997,6 +212502,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
       ]
     },
     {
@@ -206060,7 +212569,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q20",
@@ -206128,7 +212640,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "12",
       "edital_subtopico_cod": "12.2",
       "edital_topico_key": "FINP:12",
-      "edital_subtopico_key": "FINP:12.2"
+      "edital_subtopico_key": "FINP:12.2",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS"
+      ]
     },
     {
       "id_unico": "motor8_top5_25q_q21",
@@ -206246,6 +212761,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -206329,6 +212847,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -206470,6 +212991,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -206547,6 +213071,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -206632,6 +213159,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -206709,6 +213239,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -206799,6 +213333,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_132",
           "alvo": "Art. 132"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -206880,6 +213418,9 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -206966,6 +213507,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -207043,6 +213587,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -207121,6 +213668,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_149",
           "alvo": "Art. 149"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LANCAMENTO_CREDITO",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -207203,6 +213754,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -207285,6 +213839,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_138",
           "alvo": "Art. 138"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_RESPONSABILIDADE_SOLIDARIEDADE"
       ]
     },
     {
@@ -207374,6 +213932,9 @@ window.DAVI_QUESTOES_DB = {
             24
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -207468,6 +214029,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -207536,7 +214101,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q12",
@@ -207604,7 +214172,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q13",
@@ -207672,7 +214243,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "ESTAT:1",
-      "edital_subtopico_key": "ESTAT:1.1"
+      "edital_subtopico_key": "ESTAT:1.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q14",
@@ -207740,7 +214314,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q15",
@@ -207808,7 +214385,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q16",
@@ -207876,7 +214456,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ESTAT:3",
-      "edital_subtopico_key": "ESTAT:3.2"
+      "edital_subtopico_key": "ESTAT:3.2",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q17",
@@ -207944,7 +214527,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q18",
@@ -208012,7 +214598,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q19",
@@ -208080,7 +214669,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ESTAT:2",
-      "edital_subtopico_key": "ESTAT:2.1"
+      "edital_subtopico_key": "ESTAT:2.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q20",
@@ -208148,7 +214740,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "ESTAT:4",
-      "edital_subtopico_key": "ESTAT:4.1"
+      "edital_subtopico_key": "ESTAT:4.1",
+      "doutrina_refs": [
+        "DOUT__ESTAT_MORETTIN_BUSSAB_MEYER"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q21",
@@ -208216,7 +214811,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q22",
@@ -208284,7 +214882,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q23",
@@ -208352,7 +214953,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q24",
@@ -208420,7 +215024,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q25",
@@ -208488,7 +215095,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "CASP:1",
-      "edital_subtopico_key": "CASP:1.1"
+      "edital_subtopico_key": "CASP:1.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q26",
@@ -208556,7 +215166,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.1"
+      "edital_subtopico_key": "CASP:5.1",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q27",
@@ -208624,7 +215237,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q28",
@@ -208692,7 +215308,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q29",
@@ -208760,7 +215379,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q30",
@@ -208828,7 +215450,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CASP:5",
-      "edital_subtopico_key": "CASP:5.2"
+      "edital_subtopico_key": "CASP:5.2",
+      "doutrina_refs": [
+        "DOUT__CASP_MCASP_PCASP_DCASP_NBCTSP"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q31",
@@ -208896,7 +215521,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q32",
@@ -208964,7 +215592,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q33",
@@ -209032,7 +215663,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.1"
+      "edital_subtopico_key": "ECON:2.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q34",
@@ -209100,7 +215734,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.2"
+      "edital_subtopico_key": "ECON:3.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q35",
@@ -209168,7 +215805,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.3",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.3"
+      "edital_subtopico_key": "ECON:2.3",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q36",
@@ -209236,7 +215876,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q37",
@@ -209304,7 +215947,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q38",
@@ -209372,7 +216018,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q39",
@@ -209440,7 +216089,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "ECON:3",
-      "edital_subtopico_key": "ECON:3.1"
+      "edital_subtopico_key": "ECON:3.1",
+      "doutrina_refs": [
+        "DOUT__ECON_MACRO_MANKIW_BLANCHARD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q40",
@@ -209508,7 +216160,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "ECON:2",
-      "edital_subtopico_key": "ECON:2.2"
+      "edital_subtopico_key": "ECON:2.2",
+      "doutrina_refs": [
+        "DOUT__ECON_MICRO_VARIAN_PINDYCK"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q41",
@@ -209576,7 +216231,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "MATFIN:4",
-      "edital_subtopico_key": "MATFIN:4.1"
+      "edital_subtopico_key": "MATFIN:4.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q42",
@@ -209644,7 +216302,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "MATFIN:3",
-      "edital_subtopico_key": "MATFIN:3.1"
+      "edital_subtopico_key": "MATFIN:3.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q43",
@@ -209712,7 +216373,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "MATFIN:1",
-      "edital_subtopico_key": "MATFIN:1.1"
+      "edital_subtopico_key": "MATFIN:1.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q44",
@@ -209780,7 +216444,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q45",
@@ -209848,7 +216515,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "MATFIN:2",
-      "edital_subtopico_key": "MATFIN:2.1"
+      "edital_subtopico_key": "MATFIN:2.1",
+      "doutrina_refs": [
+        "DOUT__MATFIN_ASSAF_NETO_PUCCINI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q46",
@@ -209929,6 +216599,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -210018,6 +216691,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE"
       ]
     },
     {
@@ -210110,6 +216786,10 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_CONTROLE_CONSTITUCIONALIDADE",
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -210208,6 +216888,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_74",
           "alvo": "Art. 74"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_PROCESSO_LEGISLATIVO"
       ]
     },
     {
@@ -210291,6 +216974,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DCON_ORGANIZACAO_ESTADO_ADM"
       ]
     },
     {
@@ -210412,6 +217098,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -210490,6 +217179,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CP__ART_337-E",
           "alvo": "Art. 337-E"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA",
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -210571,6 +217264,9 @@ window.DAVI_QUESTOES_DB = {
             34
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_PROCESSO_SEGURANCA_RESP"
       ]
     },
     {
@@ -210661,6 +217357,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_IMPROBIDADE_AGENTES_CRIMES"
       ]
     },
     {
@@ -210742,6 +217441,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DADM_LICITACOES_CONTRATOS_SRP_SLA"
       ]
     },
     {
@@ -210810,7 +217512,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q57",
@@ -210878,7 +217583,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.1"
+      "edital_subtopico_key": "CTBG:3.1",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q58",
@@ -210946,7 +217654,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q59",
@@ -211014,7 +217725,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CTBG:3",
-      "edital_subtopico_key": "CTBG:3.2"
+      "edital_subtopico_key": "CTBG:3.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q60",
@@ -211082,7 +217796,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.2",
       "edital_topico_key": "CTBG:2",
-      "edital_subtopico_key": "CTBG:2.2"
+      "edital_subtopico_key": "CTBG:2.2",
+      "doutrina_refs": [
+        "DOUT__CTBG_CPC_FIPECAFI"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q61",
@@ -211151,7 +217868,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q62",
@@ -211219,7 +217939,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q63",
@@ -211287,7 +218010,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q64",
@@ -211355,7 +218081,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q65",
@@ -211423,7 +218152,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q66",
@@ -211491,7 +218223,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q67",
@@ -211559,7 +218294,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q68",
@@ -211627,7 +218365,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q69",
@@ -211695,7 +218436,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q70",
@@ -211763,7 +218507,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q71",
@@ -211831,7 +218578,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q72",
@@ -211899,7 +218649,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q73",
@@ -211967,7 +218720,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.2",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.2"
+      "edital_subtopico_key": "CD:5.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q74",
@@ -212035,7 +218791,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.1",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.1"
+      "edital_subtopico_key": "CD:9.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q75",
@@ -212103,7 +218862,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q76",
@@ -212171,7 +218933,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q77",
@@ -212239,7 +219004,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.4",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.4"
+      "edital_subtopico_key": "CD:8.4",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q78",
@@ -212307,7 +219075,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q79",
@@ -212375,7 +219146,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q80",
@@ -212443,7 +219217,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.2",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.2"
+      "edital_subtopico_key": "CD:3.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q81",
@@ -212537,6 +219314,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -212615,6 +219395,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -212705,6 +219488,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -212795,6 +219581,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -212869,6 +219659,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -212962,6 +219756,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213055,6 +219853,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213145,6 +219947,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213223,6 +220028,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213297,6 +220105,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_0000",
           "alvo": "Registro 0000"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213411,6 +220222,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_147",
           "alvo": "Art. 147"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213504,6 +220318,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213597,6 +220415,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213683,6 +220505,10 @@ window.DAVI_QUESTOES_DB = {
             24
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213813,6 +220639,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -213905,6 +220734,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -213988,6 +220821,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214078,6 +220914,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214172,6 +221011,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214266,6 +221108,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214374,6 +221220,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214468,6 +221317,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214542,6 +221395,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_425",
           "alvo": "Art. 425"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214616,6 +221472,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_140",
           "alvo": "Art. 140"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214700,6 +221559,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -214774,6 +221636,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_83",
           "alvo": "Art. 83"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -214848,6 +221713,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_424",
           "alvo": "Art. 424"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -214925,6 +221793,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -215002,6 +221873,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -215076,6 +221950,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_68",
           "alvo": "Art. 68"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -215177,6 +222054,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LRF__ART_38",
           "alvo": "Art. 38"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215273,6 +222153,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215370,6 +222253,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215447,6 +222333,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215521,6 +222410,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_92",
           "alvo": "Art. 92"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215599,6 +222491,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_63",
           "alvo": "Art. 63"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215673,6 +222568,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_37",
           "alvo": "Art. 37"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215767,6 +222665,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_13",
           "alvo": "Art. 13"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215841,6 +222742,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_13",
           "alvo": "Art. 13"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF"
       ]
     },
     {
@@ -215922,6 +222826,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_15",
           "alvo": "Art. 15"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_MUSGRAVE_FALHAS_POLITICA_FISCAL"
       ]
     },
     {
@@ -216025,6 +222933,9 @@ window.DAVI_QUESTOES_DB = {
             62
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216130,6 +223041,9 @@ window.DAVI_QUESTOES_DB = {
             40
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216214,6 +223128,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216312,6 +223229,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216389,6 +223309,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216463,6 +223386,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_45",
           "alvo": "Art. 45"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216547,6 +223473,9 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216635,6 +223564,9 @@ window.DAVI_QUESTOES_DB = {
             31
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216709,6 +223641,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_14",
           "alvo": "Art. 14"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -216794,6 +223729,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -216862,7 +223800,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q132",
@@ -216930,7 +223871,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q133",
@@ -216999,7 +223943,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q134",
@@ -217067,7 +224014,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q135",
@@ -217135,7 +224085,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.1"
+      "edital_subtopico_key": "IA:6.1",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q136",
@@ -217203,7 +224156,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q137",
@@ -217271,7 +224227,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q138",
@@ -217339,7 +224298,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "IA:4",
-      "edital_subtopico_key": "IA:4.1"
+      "edital_subtopico_key": "IA:4.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q139",
@@ -217407,7 +224369,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "IA:2",
-      "edital_subtopico_key": "IA:2.1"
+      "edital_subtopico_key": "IA:2.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q140",
@@ -217475,7 +224440,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "IA:5",
-      "edital_subtopico_key": "IA:5.1"
+      "edital_subtopico_key": "IA:5.1",
+      "doutrina_refs": [
+        "DOUT__IA_FUNDAMENTOS_DL_CNN_PLN"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q141",
@@ -217543,7 +224511,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q142",
@@ -217611,7 +224582,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q143",
@@ -217679,7 +224653,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q144",
@@ -217747,7 +224724,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q145",
@@ -217815,7 +224795,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q146",
@@ -217883,7 +224866,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q147",
@@ -217951,7 +224937,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q148",
@@ -218019,7 +225008,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q149",
@@ -218087,7 +225079,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.2"
+      "edital_subtopico_key": "DEV:4.2",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q150",
@@ -218155,7 +225150,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.2"
+      "edital_subtopico_key": "DEV:10.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q151",
@@ -218223,7 +225221,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q152",
@@ -218291,7 +225292,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q153",
@@ -218359,7 +225363,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q154",
@@ -218427,7 +225434,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q155",
@@ -218495,7 +225505,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.2"
+      "edital_subtopico_key": "INFRA:6.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q156",
@@ -218563,7 +225576,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q157",
@@ -218631,7 +225647,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q158",
@@ -218699,7 +225718,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q159",
@@ -218767,7 +225789,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "opus55_guruja_bizus_ineditos_top160_prova_20_12_q160",
@@ -218835,7 +225860,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "rabelo1_ltf_ouro_prova_20_12_50q_q01",
@@ -218923,6 +225951,10 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -219010,6 +226042,10 @@ window.DAVI_QUESTOES_DB = {
             23
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -219096,6 +226132,10 @@ window.DAVI_QUESTOES_DB = {
             38
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -219197,6 +226237,10 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -219292,6 +226336,9 @@ window.DAVI_QUESTOES_DB = {
             30
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -219383,6 +226430,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES"
       ]
     },
     {
@@ -219466,6 +226516,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -219550,6 +226603,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -219638,6 +226694,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -219716,6 +226775,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_148",
           "alvo": "Art. 148"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -219802,6 +226865,9 @@ window.DAVI_QUESTOES_DB = {
             35
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -219885,6 +226951,9 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -219976,6 +227045,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -220059,6 +227131,9 @@ window.DAVI_QUESTOES_DB = {
             18
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -220136,6 +227211,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -220214,6 +227292,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_102",
           "alvo": "Art. 102"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -220297,6 +227378,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -220375,6 +227459,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -220462,6 +227549,9 @@ window.DAVI_QUESTOES_DB = {
             23
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -220546,6 +227636,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA",
+        "DOUT__DTRIB_LANCAMENTO_CREDITO"
       ]
     },
     {
@@ -220640,6 +227734,10 @@ window.DAVI_QUESTOES_DB = {
             48
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -220719,6 +227817,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -220812,6 +227913,10 @@ window.DAVI_QUESTOES_DB = {
             52
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -220922,6 +228027,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -221001,6 +228110,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -221081,6 +228193,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -221157,6 +228272,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -221233,6 +228351,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -221313,6 +228434,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_32-A",
           "alvo": "Art. 32-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -221398,6 +228522,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC24__ART_5",
           "alvo": "Art. 5º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -221479,6 +228606,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -221565,6 +228695,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -221645,6 +228778,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC24__ART_8",
           "alvo": "Art. 8º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -221737,6 +228873,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -221829,6 +228968,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -221921,6 +229063,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222044,6 +229189,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222176,6 +229324,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222252,6 +229403,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_21_10__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222351,6 +229505,9 @@ window.DAVI_QUESTOES_DB = {
             27
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222447,6 +229604,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222539,6 +229699,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222618,6 +229782,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222708,6 +229875,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_02_09__CL_7",
           "alvo": "Cláusula 7ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222784,6 +229954,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_02_09__CL_5",
           "alvo": "Cláusula 5ª, § 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222914,6 +230087,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -222988,6 +230164,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -223062,6 +230241,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -223155,6 +230337,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -223229,6 +230414,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -223358,6 +230546,9 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -223445,6 +230636,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_114",
           "alvo": "Art. 114"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -223523,6 +230717,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -223636,6 +230833,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_34",
           "alvo": "Art. 34"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -223773,6 +230973,10 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -223859,6 +231063,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE"
       ]
     },
     {
@@ -223964,6 +231171,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_51",
           "alvo": "Art. 51, § 1º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_IVA_DUAL_NAO_CUMULATIVIDADE"
       ]
     },
     {
@@ -224047,6 +231257,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -224161,6 +231374,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -224235,6 +231452,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -224349,6 +231569,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -224428,6 +231651,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -224507,6 +231733,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -224581,6 +231810,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -224670,6 +231902,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -224780,6 +232015,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -224892,6 +232131,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -225018,6 +232260,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -225088,6 +232333,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225209,6 +232457,9 @@ window.DAVI_QUESTOES_DB = {
             40
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225281,6 +232532,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_10",
           "alvo": "Art. 10"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -225363,6 +232617,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225441,6 +232698,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225572,6 +232832,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_11",
           "alvo": "Art. 11"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225685,6 +232948,9 @@ window.DAVI_QUESTOES_DB = {
             36
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225791,6 +233057,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225887,6 +233156,9 @@ window.DAVI_QUESTOES_DB = {
             39
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -225993,6 +233265,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_7",
           "alvo": "Art. 7º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226101,6 +233376,9 @@ window.DAVI_QUESTOES_DB = {
             57
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226205,6 +233483,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_11",
           "alvo": "Art. 11, inc. I, al. \"f\""
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226322,6 +233603,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226401,6 +233685,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_19",
           "alvo": "Art. 19"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226521,6 +233808,9 @@ window.DAVI_QUESTOES_DB = {
             23
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226607,6 +233897,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_10",
           "alvo": "Art. 10"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226706,6 +233999,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -226756,7 +234052,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q37",
@@ -226851,7 +234150,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q38",
@@ -226914,7 +234216,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q39",
@@ -227003,7 +234308,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q40",
@@ -227066,7 +234375,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q41",
@@ -227128,7 +234440,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q42",
@@ -227217,7 +234532,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q43",
@@ -227279,7 +234597,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q44",
@@ -227328,7 +234649,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q45",
@@ -227390,7 +234714,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "INFRA:2",
-      "edital_subtopico_key": "INFRA:2.1"
+      "edital_subtopico_key": "INFRA:2.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q46",
@@ -227457,7 +234784,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q47",
@@ -227515,7 +234845,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q48",
@@ -227577,7 +234910,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q49",
@@ -227645,7 +234981,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers10_guruja_fusao_p2_50q_q50",
@@ -227707,7 +235046,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers11_guruja_fusao_p2_50q_q01",
@@ -227780,6 +235122,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_341-D",
           "alvo": "Art. 341-D"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -227859,6 +235205,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -227928,6 +235277,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_412",
           "alvo": "Art. 412"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228033,6 +235385,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228102,6 +235457,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_424",
           "alvo": "Art. 424"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228179,6 +235538,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_236",
           "alvo": "Art. 236"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228290,6 +235652,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_179",
           "alvo": "Art. 179"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228374,6 +235739,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228458,6 +235826,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228531,6 +235902,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_140",
           "alvo": "Art. 140"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228618,6 +235993,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_237",
           "alvo": "Art. 237"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228694,6 +236072,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_281",
           "alvo": "Art. 281"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228798,6 +236179,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_253",
           "alvo": "Art. 253"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228874,6 +236258,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_177",
           "alvo": "Art. 177"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -228966,6 +236354,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_184",
           "alvo": "Art. 184"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229055,6 +236446,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229141,6 +236535,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_62",
           "alvo": "Art. 62"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -229292,6 +236689,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229377,6 +236777,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229451,6 +236855,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_38",
           "alvo": "Art. 38, § 2º, § 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229545,6 +236953,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229636,6 +237048,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229741,6 +237157,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -229822,6 +237242,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_135",
           "alvo": "Art. 135"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -229936,6 +237359,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -230034,6 +237461,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC116__ART_6",
           "alvo": "Art. 6º, inc. IV"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230129,6 +237559,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230254,6 +237687,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230354,6 +237790,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_23",
           "alvo": "Art. 23"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230460,6 +237899,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230567,6 +238009,9 @@ window.DAVI_QUESTOES_DB = {
             34
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230661,6 +238106,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230757,6 +238205,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230840,6 +238291,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -230928,6 +238382,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_45",
           "alvo": "Art. 45"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231011,6 +238468,9 @@ window.DAVI_QUESTOES_DB = {
             57
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231090,6 +238550,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -231176,6 +238640,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -231264,6 +238731,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_66",
           "alvo": "Art. 66"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -231336,6 +238806,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_67",
           "alvo": "Art. 67"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231435,6 +238908,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231502,6 +238978,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -231591,6 +239070,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231679,6 +239161,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231752,6 +239237,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_70",
           "alvo": "Art. 70"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -231821,6 +239309,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_49-A",
           "alvo": "Art. 49-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231902,6 +239393,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_41",
           "alvo": "Art. 41"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -231982,6 +239476,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -232059,6 +239556,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -232128,6 +239628,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_97",
           "alvo": "Art. 97"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -232197,6 +239700,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_140",
           "alvo": "Art. 140"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -232279,6 +239785,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_138",
           "alvo": "Art. 138"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -232350,6 +239859,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -232434,6 +239946,10 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -232509,6 +240025,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -232605,6 +240124,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -232729,6 +240251,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -232810,6 +240335,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_310",
           "alvo": "Art. 310"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -232886,6 +240414,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -232961,6 +240492,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -233041,6 +240575,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -233131,6 +240669,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233206,6 +240747,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233276,6 +240820,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_1",
           "alvo": "Art. 1º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233384,6 +240931,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233453,6 +241003,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CF88__ART_149-A",
           "alvo": "Art. 149-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -233522,6 +241076,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_139",
           "alvo": "Art. 139"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233600,6 +241157,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233703,6 +241263,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -233782,6 +241346,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -233863,6 +241430,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -233965,6 +241536,10 @@ window.DAVI_QUESTOES_DB = {
             24
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -234049,6 +241624,10 @@ window.DAVI_QUESTOES_DB = {
             18
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -234164,6 +241743,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -234274,6 +241857,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_37",
           "alvo": "Art. 37"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -234348,6 +241935,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -234444,6 +242034,9 @@ window.DAVI_QUESTOES_DB = {
             49
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -234569,6 +242162,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -234668,6 +242264,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -234755,6 +242354,9 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -234860,6 +242462,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -234955,6 +242560,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235050,6 +242658,9 @@ window.DAVI_QUESTOES_DB = {
             35
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235119,6 +242730,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_61",
           "alvo": "Art. 61"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235218,6 +242832,9 @@ window.DAVI_QUESTOES_DB = {
             51
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235328,6 +242945,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235404,6 +243024,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235467,6 +243090,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_8085__ART_1",
           "alvo": "Art. 1º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -235551,6 +243177,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -235640,6 +243269,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -235734,6 +243367,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_8085__ART_5",
           "alvo": "Art. 5º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -235827,6 +243464,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -235934,6 +243575,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -236005,6 +243650,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -236087,6 +243736,9 @@ window.DAVI_QUESTOES_DB = {
             23
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -236166,6 +243818,9 @@ window.DAVI_QUESTOES_DB = {
             37
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -236290,6 +243945,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -236365,6 +244023,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -236500,6 +244161,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -236603,6 +244267,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -236671,6 +244338,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_53",
           "alvo": "Art. 53"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -236773,6 +244443,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -236843,6 +244516,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_155",
           "alvo": "Art. 155"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -236915,6 +244592,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -236991,6 +244672,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -237082,6 +244767,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -237157,6 +244846,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_41",
           "alvo": "Art. 41"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -237265,6 +244957,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -237335,6 +245031,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -237427,6 +245126,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -237508,6 +245211,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_41",
           "alvo": "Art. 41"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -237610,6 +245316,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -237716,6 +245425,10 @@ window.DAVI_QUESTOES_DB = {
             34
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -237809,6 +245522,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -237904,6 +245620,9 @@ window.DAVI_QUESTOES_DB = {
             27
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -237985,6 +245704,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -238109,6 +245831,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -238188,6 +245913,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -238291,6 +246019,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_83",
           "alvo": "Art. 83"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -238367,6 +246098,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_74",
           "alvo": "Art. 74"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -238462,6 +246196,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -238580,6 +246318,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -238694,6 +246436,10 @@ window.DAVI_QUESTOES_DB = {
             24
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -238852,6 +246598,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -238961,6 +246711,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239043,6 +246797,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239180,6 +246938,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239261,6 +247023,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239343,6 +247109,10 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -239415,6 +247185,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239498,6 +247271,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239572,6 +247348,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239670,6 +247449,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -239776,6 +247558,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -239849,6 +247634,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -239924,6 +247713,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -240009,6 +247801,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -240088,6 +247883,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -240176,6 +247974,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -240249,6 +248051,10 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -240339,6 +248145,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240417,6 +248226,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240508,6 +248320,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240602,6 +248417,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C170",
           "alvo": "Registro C170"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240693,6 +248511,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240784,6 +248605,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240875,6 +248699,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -240989,6 +248817,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241103,6 +248935,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241216,6 +249052,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241330,6 +249170,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241437,6 +249280,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241550,6 +249396,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241644,6 +249494,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241757,6 +249610,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241842,6 +249699,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E110",
           "alvo": "Registro E110"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -241955,6 +249815,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -242030,6 +249894,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -242140,6 +250007,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -242254,6 +250124,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -242328,6 +250202,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS13__ART_1",
           "alvo": "Art. 1º (nova redação do Art. 617 do RIBS)"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -242402,6 +250280,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS13__ART_1",
           "alvo": "Art. 1º (nova redação do Art. 617 do RIBS)"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -242476,6 +250358,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS13__ART_1",
           "alvo": "Art. 1º (nova redação do Art. 617 do RIBS)"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -242554,6 +250439,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_79",
           "alvo": "Art. 79"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -242651,6 +250539,9 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -242729,6 +250620,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -242806,6 +250700,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -242888,6 +250786,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_8",
           "alvo": "Art. 8º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -242982,6 +250883,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -243076,6 +250981,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -243180,6 +251089,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -243294,6 +251206,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -243376,6 +251291,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_2",
           "alvo": "Art. 2º, inc. I"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -243486,6 +251404,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -243580,6 +251501,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -243661,6 +251586,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -243769,6 +251697,9 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -243871,6 +251802,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -243984,6 +251918,10 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -244096,6 +252034,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -244180,6 +252121,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -244270,6 +252214,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_16",
           "alvo": "Art. 16"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -244348,6 +252295,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -244431,6 +252381,9 @@ window.DAVI_QUESTOES_DB = {
             30
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -244516,6 +252469,9 @@ window.DAVI_QUESTOES_DB = {
             50
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -244601,6 +252557,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -244684,6 +252643,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_7",
           "alvo": "Art. 7º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -244770,6 +252732,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -244848,6 +252813,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -244932,6 +252900,9 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -245024,6 +252995,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245120,6 +253095,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245193,6 +253171,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245279,6 +253261,9 @@ window.DAVI_QUESTOES_DB = {
             12
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245359,6 +253344,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245434,6 +253422,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E100",
           "alvo": "Registro E100"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245522,6 +253513,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245607,6 +253601,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245716,6 +253713,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245809,6 +253810,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -245893,6 +253898,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -246000,6 +254009,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -246080,6 +254092,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -246188,6 +254204,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -246277,6 +254296,9 @@ window.DAVI_QUESTOES_DB = {
             22
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -246354,6 +254376,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -246425,6 +254450,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -246521,6 +254549,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -246588,6 +254619,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -246682,6 +254717,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_137",
           "alvo": "Art. 137"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -246757,6 +254795,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -246847,6 +254888,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -246918,6 +254962,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -246990,6 +255037,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -247070,6 +255120,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -247142,6 +255195,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -247218,6 +255274,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_144",
           "alvo": "Art. 144"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -247290,6 +255349,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -247364,6 +255426,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -247452,6 +255517,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_21",
           "alvo": "Art. 21"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -247531,6 +255599,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -247620,6 +255692,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -247687,6 +255762,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -247774,6 +255852,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_17-A",
           "alvo": "Art. 17-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -247849,6 +255930,10 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -247948,6 +256033,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -248017,6 +256106,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -248081,6 +256173,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6555__ART_12",
           "alvo": "Art. 12"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -248164,6 +256260,9 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -248268,6 +256367,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -248331,7 +256433,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q42",
@@ -248405,6 +256510,10 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -248480,6 +256589,10 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -248585,6 +256698,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -248657,6 +256774,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -248720,7 +256841,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q47",
@@ -248792,6 +256917,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -248881,6 +257010,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_92",
           "alvo": "Art. 92"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -248949,7 +257082,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers1_guruja_p2_fisco_50q_q50",
@@ -249011,7 +257148,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q01",
@@ -249088,6 +257229,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -249165,6 +257309,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_39",
           "alvo": "Art. 39"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -249243,6 +257391,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -249307,6 +257458,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_38",
           "alvo": "Art. 38, § 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -249380,6 +257535,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_19",
           "alvo": "Art. 19"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -249435,6 +257593,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_17",
           "alvo": "Art. 17"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -249514,6 +257675,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_165",
           "alvo": "Art. 165"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -249575,6 +257739,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_3",
           "alvo": "Art. 3º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -249642,6 +257809,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -249727,6 +257897,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -249786,6 +257959,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_4-A",
           "alvo": "Art. 4º-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -249892,6 +258068,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -249964,6 +258144,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -250038,6 +258222,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_35",
           "alvo": "Art. 35"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -250132,6 +258319,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -250228,6 +258419,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_18",
           "alvo": "Art. 18"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -250303,7 +258497,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.4",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.4"
+      "edital_subtopico_key": "CD:8.4",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q18",
@@ -250371,7 +258568,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "2",
       "edital_subtopico_cod": "2.1",
       "edital_topico_key": "CD:2",
-      "edital_subtopico_key": "CD:2.1"
+      "edital_subtopico_key": "CD:2.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q19",
@@ -250434,7 +258634,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q20",
@@ -250587,7 +258790,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q21",
@@ -250660,7 +258866,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q22",
@@ -250727,7 +258936,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q23",
@@ -250823,7 +259035,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q24",
@@ -250891,7 +259106,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q25",
@@ -250959,7 +259177,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "11",
       "edital_subtopico_cod": "11.1",
       "edital_topico_key": "CD:11",
-      "edital_subtopico_key": "CD:11.1"
+      "edital_subtopico_key": "CD:11.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q26",
@@ -251026,7 +259247,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q27",
@@ -251094,7 +259318,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q28",
@@ -251161,7 +259388,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q29",
@@ -251224,7 +259454,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q30",
@@ -251287,7 +259520,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q31",
@@ -251350,7 +259587,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q32",
@@ -251426,7 +259666,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q33",
@@ -251489,7 +259732,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q34",
@@ -251539,7 +259785,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q35",
@@ -251607,7 +259856,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q36",
@@ -251670,7 +259922,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.2"
+      "edital_subtopico_key": "DEV:10.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q37",
@@ -251738,7 +259993,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.3",
       "edital_topico_key": "DEV:4",
-      "edital_subtopico_key": "DEV:4.3"
+      "edital_subtopico_key": "DEV:4.3",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q38",
@@ -251805,7 +260063,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q39",
@@ -251872,7 +260133,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q40",
@@ -251945,7 +260209,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q41",
@@ -252034,7 +260301,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q42",
@@ -252084,7 +260354,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q43",
@@ -252147,7 +260420,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q44",
@@ -252214,7 +260490,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q45",
@@ -252277,7 +260556,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q46",
@@ -252344,7 +260626,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q47",
@@ -252402,7 +260687,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q48",
@@ -252455,7 +260743,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q49",
@@ -252518,7 +260809,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers2_guruja_ti_reforma_lte_50q_q50",
@@ -252585,7 +260879,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q01",
@@ -252688,6 +260985,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_E110",
           "alvo": "Registro E110"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -252779,6 +261079,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -252852,6 +261155,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -252971,6 +261277,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253052,6 +261361,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253121,6 +261433,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_H010",
           "alvo": "Registro H010"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253194,6 +261510,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_09_07__CL_16",
           "alvo": "Cláusula 16ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253291,6 +261610,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253380,6 +261702,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253469,6 +261795,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253542,6 +261871,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253628,6 +261960,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253713,6 +262048,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253803,6 +262141,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253903,6 +262244,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -253996,6 +262340,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -254077,6 +262424,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -254178,6 +262528,9 @@ window.DAVI_QUESTOES_DB = {
             27
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -254251,6 +262604,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -254324,6 +262680,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC123__ART_24",
           "alvo": "Art. 24"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -254442,6 +262801,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -254501,6 +262864,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_11",
           "alvo": "Art. 11"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -254559,6 +262926,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -254628,6 +262999,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_35",
           "alvo": "Art. 35"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -254732,6 +263107,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -254796,6 +263175,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_32",
           "alvo": "Art. 32"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -254867,6 +263250,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -254945,6 +263332,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -255042,6 +263433,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_6",
           "alvo": "Art. 6º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -255105,7 +263500,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q31",
@@ -255173,7 +263571,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_MERCADO_FINANCEIRO_DERIVATIVOS",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q32",
@@ -255245,7 +263647,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q33",
@@ -255345,7 +263750,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.1"
+      "edital_subtopico_key": "CD:4.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q34",
@@ -255413,7 +263821,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q35",
@@ -255476,7 +263887,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "CD:10",
-      "edital_subtopico_key": "CD:10.1"
+      "edital_subtopico_key": "CD:10.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q36",
@@ -255543,7 +263957,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q37",
@@ -255659,7 +264076,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q38",
@@ -255805,7 +264225,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q39",
@@ -255869,7 +264292,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.1",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.1"
+      "edital_subtopico_key": "CD:8.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q40",
@@ -255932,7 +264358,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.1"
+      "edital_subtopico_key": "CD:6.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q41",
@@ -256040,7 +264469,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q42",
@@ -256103,7 +264535,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q43",
@@ -256171,7 +264606,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q44",
@@ -256238,7 +264676,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "CD:3",
-      "edital_subtopico_key": "CD:3.1"
+      "edital_subtopico_key": "CD:3.1",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q45",
@@ -256301,7 +264742,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "CD:6",
-      "edital_subtopico_key": "CD:6.2"
+      "edital_subtopico_key": "CD:6.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q46",
@@ -256360,7 +264804,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q47",
@@ -256446,7 +264893,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q48",
@@ -256509,7 +264959,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q49",
@@ -256577,7 +265030,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers3_guruja_aud_dados_ia_fp_50q_q50",
@@ -256645,7 +265101,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.2",
       "edital_topico_key": "IA:6",
-      "edital_subtopico_key": "IA:6.2"
+      "edital_subtopico_key": "IA:6.2",
+      "doutrina_refs": [
+        "DOUT__IA_TRANSFORMERS_LLMS_RAG"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q01",
@@ -256735,6 +265194,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -256824,6 +265286,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -256946,6 +265411,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_195",
           "alvo": "Art. 195"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257015,6 +265483,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257099,6 +265570,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257167,6 +265641,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "SINIEF_07_05__CL_10",
           "alvo": "Cláusula 10ª"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257272,6 +265749,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257337,6 +265817,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_1601",
           "alvo": "Registro 1601"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257446,6 +265929,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_K100",
           "alvo": "Registro K100"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257534,6 +266020,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -257653,6 +266143,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_19",
           "alvo": "Art. 19"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -257745,6 +266238,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -257854,6 +266350,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -257932,6 +266431,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -258005,6 +266507,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_64",
           "alvo": "Art. 64"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -258079,6 +266584,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_1",
           "alvo": "Art. 1º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -258166,6 +266675,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -258291,6 +266803,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -258442,6 +266958,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -258552,6 +267072,10 @@ window.DAVI_QUESTOES_DB = {
             59
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -258614,7 +267138,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q22",
@@ -258677,7 +267204,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q23",
@@ -258740,7 +267270,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q24",
@@ -258790,7 +267323,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q25",
@@ -258853,7 +267389,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q26",
@@ -258915,7 +267454,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q27",
@@ -258967,7 +267509,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q28",
@@ -259029,7 +267574,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q29",
@@ -259091,7 +267639,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q30",
@@ -259159,7 +267711,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q31",
@@ -259222,7 +267777,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q32",
@@ -259286,7 +267844,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q33",
@@ -259348,7 +267909,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q34",
@@ -259410,7 +267974,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q35",
@@ -259477,7 +268044,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q36",
@@ -259567,7 +268137,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q37",
@@ -259667,7 +268240,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q38",
@@ -259734,7 +268311,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q39",
@@ -259828,7 +268408,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q40",
@@ -259891,7 +268474,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q41",
@@ -259954,7 +268540,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q42",
@@ -260017,7 +268606,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q43",
@@ -260084,7 +268676,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q44",
@@ -260151,7 +268746,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.2",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.2"
+      "edital_subtopico_key": "INFRA:1.2",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q45",
@@ -260214,7 +268812,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS",
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q46",
@@ -260283,7 +268885,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q47",
@@ -260336,7 +268941,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q48",
@@ -260395,7 +269003,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q49",
@@ -260458,7 +269069,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers4_guruja_ti_aud_reforma_50q_q50",
@@ -260508,7 +269122,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers5_guruja_reforma_lte_ouro_50q_q01",
@@ -260599,6 +269216,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -260668,6 +269289,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_98",
           "alvo": "Art. 98"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -260754,6 +269378,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_43",
           "alvo": "Art. 43"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -260855,6 +269482,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -260949,6 +269579,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -261099,6 +269732,10 @@ window.DAVI_QUESTOES_DB = {
             16
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -261177,6 +269814,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -261307,6 +269948,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_110",
           "alvo": "Art. 110"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -261412,6 +270056,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -261502,6 +270150,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -261601,6 +270253,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -261730,6 +270386,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -261811,6 +270470,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -261899,6 +270562,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_130",
           "alvo": "Art. 130"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -261985,6 +270652,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -262112,6 +270782,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -262196,6 +270870,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_35",
           "alvo": "Art. 35"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -262284,6 +270962,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -262364,6 +271045,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -262448,6 +271132,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -262552,6 +271240,10 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -262650,6 +271342,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -262762,6 +271457,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -262862,6 +271561,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_51",
           "alvo": "Art. 51"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -262956,6 +271658,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -263040,6 +271745,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_38",
           "alvo": "Art. 38"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -263127,6 +271835,9 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -263259,6 +271970,10 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263341,6 +272056,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263412,6 +272131,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_182",
           "alvo": "Art. 182"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263557,6 +272280,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5077__ART_162",
           "alvo": "Art. 162"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263626,6 +272353,10 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263703,6 +272434,10 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263782,6 +272517,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -263886,6 +272625,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_84",
           "alvo": "Art. 84"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -263959,6 +272701,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_99",
           "alvo": "Art. 99"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -264046,6 +272791,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_9",
           "alvo": "Art. 9º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -264121,6 +272869,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_16",
           "alvo": "Art. 16"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -264199,6 +272950,9 @@ window.DAVI_QUESTOES_DB = {
             27
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -264303,6 +273057,10 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264389,6 +273147,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264487,6 +273248,10 @@ window.DAVI_QUESTOES_DB = {
             28
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264567,6 +273332,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_38-I",
           "alvo": "Art. 38-I"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264671,6 +273439,9 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264770,6 +273541,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264845,6 +273620,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CTN__ART_179",
           "alvo": "Art. 179"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -264942,6 +273720,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -265052,6 +273833,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_57",
           "alvo": "Art. 57"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -265185,6 +273969,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -265296,6 +274083,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -265421,6 +274211,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -265573,6 +274367,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -265738,6 +274536,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -265852,6 +274654,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -265936,6 +274742,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -266073,6 +274882,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -266214,6 +275026,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -266326,6 +275141,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -266431,6 +275249,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -266580,6 +275401,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -266665,6 +275489,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_54",
           "alvo": "Art. 54"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -266750,6 +275577,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -266877,6 +275707,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -266950,6 +275784,9 @@ window.DAVI_QUESTOES_DB = {
             1
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -267063,6 +275900,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -267185,6 +276025,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267272,6 +276115,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267373,6 +276219,9 @@ window.DAVI_QUESTOES_DB = {
             50
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267464,6 +276313,9 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267563,6 +276415,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267651,6 +276506,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_31",
           "alvo": "Art. 31"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267748,6 +276606,9 @@ window.DAVI_QUESTOES_DB = {
             61
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -267826,6 +276687,10 @@ window.DAVI_QUESTOES_DB = {
             11
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -267902,6 +276767,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -267979,6 +276848,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -268028,7 +276901,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q27",
@@ -268092,7 +276968,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q28",
@@ -268160,6 +277039,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_4320__ART_36",
           "alvo": "Art. 36"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -268232,6 +277115,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__FINP_DIREITO_FINANCEIRO_ORCAMENTO_LRF",
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
       ]
     },
     {
@@ -268294,7 +277181,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.3",
       "edital_topico_key": "FINP:8",
-      "edital_subtopico_key": "FINP:8.3"
+      "edital_subtopico_key": "FINP:8.3",
+      "doutrina_refs": [
+        "DOUT__FINP_SIAFI_EXECUCAO_TESOURO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q31",
@@ -268348,7 +277238,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q32",
@@ -268401,7 +277294,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "9",
       "edital_subtopico_cod": "9.2",
       "edital_topico_key": "CD:9",
-      "edital_subtopico_key": "CD:9.2"
+      "edital_subtopico_key": "CD:9.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q33",
@@ -268463,7 +277359,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "CD:5",
-      "edital_subtopico_key": "CD:5.1"
+      "edital_subtopico_key": "CD:5.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q34",
@@ -268556,7 +277455,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.1",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.1"
+      "edital_subtopico_key": "CD:4.1",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q35",
@@ -268624,7 +277526,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "4",
       "edital_subtopico_cod": "4.2",
       "edital_topico_key": "CD:4",
-      "edital_subtopico_key": "CD:4.2"
+      "edital_subtopico_key": "CD:4.2",
+      "doutrina_refs": [
+        "DOUT__CD_SGBD_MODELAGEM_DW_OLAP_SQL"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q36",
@@ -268687,7 +277592,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "8",
       "edital_subtopico_cod": "8.2",
       "edital_topico_key": "CD:8",
-      "edital_subtopico_key": "CD:8.2"
+      "edital_subtopico_key": "CD:8.2",
+      "doutrina_refs": [
+        "DOUT__CD_CRISPDM_ML_METRICAS_ANOMALIAS"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q37",
@@ -268751,7 +277659,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q38",
@@ -268815,7 +277726,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q39",
@@ -268866,7 +277780,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q40",
@@ -268929,7 +277846,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_DDD_MICROSSERVICOS_ARQ",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q41",
@@ -269001,7 +277922,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q42",
@@ -269064,7 +277988,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q43",
@@ -269117,7 +278044,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q44",
@@ -269179,7 +278109,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q45",
@@ -269242,7 +278175,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q46",
@@ -269304,7 +278240,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q47",
@@ -269362,7 +278301,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q48",
@@ -269431,7 +278373,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q49",
@@ -269499,7 +278444,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers6_guruja_fusao_p2_50q_q50",
@@ -269562,7 +278510,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q01",
@@ -269668,6 +278619,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -269753,6 +278707,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -269842,6 +278799,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -269922,6 +278882,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270030,6 +278993,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270137,6 +279103,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270232,6 +279201,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "DEC_6022__ART_2",
           "alvo": "Art. 2º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270307,6 +279279,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270420,6 +279395,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270524,6 +279502,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -270627,6 +279608,10 @@ window.DAVI_QUESTOES_DB = {
             36
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -270749,6 +279734,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -270860,6 +279848,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -270941,6 +279932,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -271046,6 +280040,10 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -271131,6 +280129,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -271241,6 +280242,10 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -271349,6 +280354,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -271486,6 +280494,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -271606,6 +280618,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -271684,6 +280700,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -271776,6 +280795,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -271874,6 +280896,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -271964,6 +280989,9 @@ window.DAVI_QUESTOES_DB = {
             39
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272054,6 +281082,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272131,6 +281162,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272216,6 +281250,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272284,6 +281321,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_6",
           "alvo": "Art. 6º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272357,6 +281397,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_10",
           "alvo": "Art. 10"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272438,6 +281481,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -272498,7 +281544,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q32",
@@ -272588,7 +281637,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.2",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.2"
+      "edital_subtopico_key": "DEV:10.2",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q33",
@@ -272648,7 +281700,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q34",
@@ -272711,7 +281767,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "DEV:6",
-      "edital_subtopico_key": "DEV:6.1"
+      "edital_subtopico_key": "DEV:6.1",
+      "doutrina_refs": [
+        "DOUT__DEV_KANBAN_XP_TDD"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q35",
@@ -272770,7 +281829,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "5",
       "edital_subtopico_cod": "5.1",
       "edital_topico_key": "DEV:5",
-      "edital_subtopico_key": "DEV:5.1"
+      "edital_subtopico_key": "DEV:5.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q36",
@@ -272821,7 +281883,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q37",
@@ -272880,7 +281945,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q38",
@@ -272943,7 +282011,11 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "DEV:1",
-      "edital_subtopico_key": "DEV:1.1"
+      "edital_subtopico_key": "DEV:1.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS",
+        "DOUT__DEV_BPMN_ENG_SW_CI_CD"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q39",
@@ -273005,7 +282077,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "10",
       "edital_subtopico_cod": "10.1",
       "edital_topico_key": "DEV:10",
-      "edital_subtopico_key": "DEV:10.1"
+      "edital_subtopico_key": "DEV:10.1",
+      "doutrina_refs": [
+        "DOUT__DEV_WEB_CAP_OAUTH_JWT_OWASP_LANGS"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q40",
@@ -273072,7 +282147,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q41",
@@ -273136,7 +282214,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q42",
@@ -273186,7 +282267,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q43",
@@ -273247,7 +282331,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q44",
@@ -273310,7 +282397,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q45",
@@ -273377,7 +282467,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q46",
@@ -273445,7 +282538,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q47",
@@ -273508,7 +282604,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q48",
@@ -273575,7 +282674,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q49",
@@ -273633,7 +282735,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers7_guruja_fusao_p2_50q_q50",
@@ -273696,7 +282801,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q01",
@@ -273789,6 +282897,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -273904,6 +283016,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -273991,6 +283107,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274101,6 +283221,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_9430__ART_40",
           "alvo": "Art. 40"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274206,6 +283330,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274280,6 +283407,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274360,6 +283490,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274444,6 +283577,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274546,6 +283682,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_OMISSAO_RECEITAS_ESTOQUES",
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274626,6 +283766,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274706,6 +283849,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274798,6 +283944,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "GUIA_EFD_V322__REG_C190",
           "alvo": "Registro C190"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -274898,6 +284047,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_159",
           "alvo": "Art. 159"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -275002,6 +284155,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -275092,6 +284248,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -275172,6 +284331,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC214__ART_86",
           "alvo": "Art. 86"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -275260,6 +284422,9 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -275368,6 +284533,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -275450,6 +284618,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_54",
           "alvo": "Art. 54"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -275569,6 +284740,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_82",
           "alvo": "Art. 82"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -275685,6 +284859,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -275764,6 +284941,9 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -275856,6 +285036,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -275942,6 +285125,9 @@ window.DAVI_QUESTOES_DB = {
             31
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -276040,6 +285226,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -276135,6 +285324,9 @@ window.DAVI_QUESTOES_DB = {
             9
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -276219,6 +285411,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -276325,6 +285520,9 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -276398,6 +285596,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_38-A",
           "alvo": "Art. 38-A"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -276503,6 +285704,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -276605,6 +285809,10 @@ window.DAVI_QUESTOES_DB = {
             14
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -276693,6 +285901,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -276779,6 +285991,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_16",
           "alvo": "Art. 16"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -276911,6 +286126,10 @@ window.DAVI_QUESTOES_DB = {
             54
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -276984,6 +286203,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_57",
           "alvo": "Art. 57"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -277074,6 +286296,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -277160,6 +286385,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -277294,6 +286523,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_6771__ART_47",
           "alvo": "Art. 47"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -277356,7 +286588,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q40",
@@ -277418,7 +286653,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q41",
@@ -277485,7 +286723,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q42",
@@ -277538,7 +286779,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q43",
@@ -277601,7 +286845,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q44",
@@ -277652,7 +286899,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q45",
@@ -277714,7 +286964,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q46",
@@ -277777,7 +287030,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q47",
@@ -277844,7 +287100,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q48",
@@ -277906,7 +287165,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q49",
@@ -277979,7 +287241,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers8_guruja_fusao_p2_50q_q50",
@@ -278041,7 +287306,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q01",
@@ -278124,6 +287392,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "CONV_SN_1970__ANEXO_CFOP",
           "alvo": "Anexo II — Estrutura de Grupos CFOP"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -278223,6 +287494,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__AUD_SPED_DFE_EFD"
       ]
     },
     {
@@ -278292,6 +287566,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -278371,6 +287648,9 @@ window.DAVI_QUESTOES_DB = {
             7
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -278470,6 +287750,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -278542,6 +287825,9 @@ window.DAVI_QUESTOES_DB = {
             23
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -278654,6 +287940,10 @@ window.DAVI_QUESTOES_DB = {
             19
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -278757,6 +288047,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -278906,6 +288199,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "CGIBS6__ART_8",
           "alvo": "Art. 8º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -279020,6 +288317,10 @@ window.DAVI_QUESTOES_DB = {
             15
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES"
       ]
     },
     {
@@ -279114,6 +288415,10 @@ window.DAVI_QUESTOES_DB = {
             20
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_SPLIT_APURACAO_CASHBACK_CCREDPRES",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -279196,6 +288501,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -279268,6 +288576,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC227__ART_95",
           "alvo": "Art. 95"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -279395,6 +288706,9 @@ window.DAVI_QUESTOES_DB = {
             5
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -279514,6 +288828,10 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO",
+        "DOUT__RETRI_REGIMES_IMOVEIS_SINTER_IS_ITCMD"
       ]
     },
     {
@@ -279603,6 +288921,9 @@ window.DAVI_QUESTOES_DB = {
             41
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -279678,6 +288999,9 @@ window.DAVI_QUESTOES_DB = {
             13
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -279757,6 +289081,9 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__RETRI_CGIBS_CONTENCIOSO_TRANSICAO"
       ]
     },
     {
@@ -279841,6 +289168,9 @@ window.DAVI_QUESTOES_DB = {
             8
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -279940,6 +289270,10 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_8085__ART_4",
           "alvo": "Art. 4º"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL",
+        "DOUT__LTE_IPVA_ITCD_AL"
       ]
     },
     {
@@ -280038,6 +289372,9 @@ window.DAVI_QUESTOES_DB = {
             61
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280120,6 +289457,9 @@ window.DAVI_QUESTOES_DB = {
             48
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280205,6 +289545,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LC87__ART_14",
           "alvo": "Art. 14"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_PAT_CONFORMIDADE_AL"
       ]
     },
     {
@@ -280328,6 +289671,9 @@ window.DAVI_QUESTOES_DB = {
             10
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280413,6 +289759,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280509,6 +289858,9 @@ window.DAVI_QUESTOES_DB = {
             2
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280604,6 +289956,9 @@ window.DAVI_QUESTOES_DB = {
             0
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280690,6 +290045,9 @@ window.DAVI_QUESTOES_DB = {
             3
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280797,6 +290155,9 @@ window.DAVI_QUESTOES_DB = {
             21
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280894,6 +290255,9 @@ window.DAVI_QUESTOES_DB = {
             40
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -280985,6 +290349,9 @@ window.DAVI_QUESTOES_DB = {
           "id": "LEI_AL_5900__ART_11",
           "alvo": "Art. 11"
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -281103,6 +290470,9 @@ window.DAVI_QUESTOES_DB = {
             34
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -281207,6 +290577,9 @@ window.DAVI_QUESTOES_DB = {
             36
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -281296,6 +290669,9 @@ window.DAVI_QUESTOES_DB = {
             57
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__LTE_ICMS_KANDIR_5900"
       ]
     },
     {
@@ -281358,7 +290734,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q36",
@@ -281421,7 +290800,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q37",
@@ -281484,7 +290866,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q38",
@@ -281552,7 +290937,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q39",
@@ -281614,7 +291002,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "1",
       "edital_subtopico_cod": "1.1",
       "edital_topico_key": "INFRA:1",
-      "edital_subtopico_key": "INFRA:1.1"
+      "edital_subtopico_key": "INFRA:1.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_CLOUD_CONTAINERS_K8S_DEVSECOPS"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q40",
@@ -281672,7 +291063,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q41",
@@ -281734,7 +291128,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "3",
       "edital_subtopico_cod": "3.1",
       "edital_topico_key": "INFRA:3",
-      "edital_subtopico_key": "INFRA:3.1"
+      "edital_subtopico_key": "INFRA:3.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_ITIL4_GOVERNANCA_SERVICOS"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q42",
@@ -281796,7 +291193,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q43",
@@ -281863,7 +291263,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q44",
@@ -281925,7 +291328,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q45",
@@ -281992,7 +291398,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q46",
@@ -282054,7 +291463,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q47",
@@ -282117,7 +291529,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q48",
@@ -282184,7 +291599,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q49",
@@ -282237,7 +291655,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "spoilers9_guruja_fusao_p2_50q_q50",
@@ -282295,7 +291716,10 @@ window.DAVI_QUESTOES_DB = {
       "edital_topico_cod": "6",
       "edital_subtopico_cod": "6.1",
       "edital_topico_key": "INFRA:6",
-      "edital_subtopico_key": "INFRA:6.1"
+      "edital_subtopico_key": "INFRA:6.1",
+      "doutrina_refs": [
+        "DOUT__INFRA_FORENSE_REDES_ZEROTRUST_SEGINFO"
+      ]
     },
     {
       "id_unico": "vacina_difal_art155_n1a7_10q_q01",
@@ -282379,6 +291803,10 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -282467,6 +291895,10 @@ window.DAVI_QUESTOES_DB = {
             28
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -282552,6 +291984,10 @@ window.DAVI_QUESTOES_DB = {
             25
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -282639,6 +292075,10 @@ window.DAVI_QUESTOES_DB = {
             29
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -282726,6 +292166,10 @@ window.DAVI_QUESTOES_DB = {
             30
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -282831,6 +292275,10 @@ window.DAVI_QUESTOES_DB = {
             29
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -282911,6 +292359,9 @@ window.DAVI_QUESTOES_DB = {
             32
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_CONCEITO_TRIBUTO"
       ]
     },
     {
@@ -283011,6 +292462,10 @@ window.DAVI_QUESTOES_DB = {
             30
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     },
     {
@@ -283096,6 +292551,10 @@ window.DAVI_QUESTOES_DB = {
             6
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_FATO_GERADOR_INTERPRETACAO"
       ]
     },
     {
@@ -283206,6 +292665,10 @@ window.DAVI_QUESTOES_DB = {
             4
           ]
         }
+      ],
+      "doutrina_refs": [
+        "DOUT__DTRIB_LIMITACOES_IMUNIDADES",
+        "DOUT__DTRIB_SUSPENSAO_EXTINCAO_DECADENCIA"
       ]
     }
   ]
