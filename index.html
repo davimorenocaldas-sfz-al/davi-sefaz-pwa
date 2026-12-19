@@ -6288,7 +6288,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-19T15:43:39.913979+00:00",
+  "gerado_em": "2026-12-19T16:09:54.205115+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2505,
   "baterias": [
@@ -299919,6 +299919,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
               <option value="UNSOLVED" selected>🆕 Não Resolvidas</option>
               <option value="ALL">📋 Todas as Questões</option>
               <option value="ERRORS">🔥 Caderno de Erros (Apenas Erradas)</option>
+              <option value="ERRORS_2PLUS">🔁 Errou 2x ou mais</option>
               <option value="ERRORS_BLANK">⚠️ Erradas + Deixadas em Branco</option>
               <option value="FAV">⭐ Favoritas / Marcadas p/ Revisão</option>
               <option value="NIVEL_DAVI">✍️ Nível Ajustado por Mim (Davi)</option>
@@ -300375,8 +300376,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     let sessionRecentDisciplines = [];   // Últimas 2 disciplinas visitadas (quando fltDisciplina === ALL)
     let sessionVisitedByFilterSig = {};  // { [filterSig]: { [qid]: true } } p/ Modo Híbrido em filtros já respondidos
     let prevStateBeforeQuickFsrs = null; // Guarda filtro anterior ao alternar 🧠 Fila FSRS em 1 toque
-    let fsrsRedoDoneByQid = {};          // { [qid]: true } — itens já refeitos na sessão atual da Fila FSRS
-    let wasInFsrsRedoMode = false;       // Controla transição de entrada/saída do modo FSRS_DUE
+    let fsrsRedoDoneByQid = {};          // { [qid]: true } — itens já refeitos na sessão atual (Fila FSRS / Errou 2x+)
+    let activeBlindRedoModeKey = "";     // "" | "FSRS_DUE" | "ERRORS_2PLUS"
 
     const EXAM_DATE_UTC_MS = Date.UTC(2026, 11, 20, 12, 0, 0); // 20/12/2026
 
@@ -301233,9 +301234,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         : `🧠 FSRS (${dueCount})`;
     }
 
-    function isFsrsRedoModeActive() {
+    function getBlindRedoModeKey() {
       const diagEl = document.getElementById("fltDiagCausa");
-      return Boolean(diagEl && diagEl.value === "FSRS_DUE");
+      if (diagEl && diagEl.value === "FSRS_DUE") return "FSRS_DUE";
+      const selSt = document.getElementById("fltStatus");
+      const effSt = tempStatusFilterOverride || lockedStatusFilter || (selSt ? selSt.value : "UNSOLVED");
+      if (effSt === "ERRORS_2PLUS") return "ERRORS_2PLUS";
+      return "";
+    }
+
+    function isFsrsRedoModeActive() {
+      return Boolean(getBlindRedoModeKey());
     }
 
     function isQuestionPendingFsrsRedo(qid) {
@@ -304645,6 +304654,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const isHit = answered && r.escolha !== "BRANCO" && r.escolha === q.gabarito;
       const isMiss = answered && r.escolha !== "BRANCO" && r.escolha !== q.gabarito;
       const isBlank = answered && r.escolha === "BRANCO";
+      const missCount = (!isEliminated && r) ? getQuestionAttemptHistoryStats(q, r).misses : 0;
+      const isMiss2Plus = missCount >= 2;
       const isFav = !isEliminated && Boolean(r && r.favorita);
       const isContest = !isEliminated && Boolean(r && r.contestada);
       const hasDaviNivel = !isEliminated && getDaviNivelOverride(q.id_unico) !== null;
@@ -304654,7 +304665,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const isVacinaHist = !isEliminated && !(isNotionPulado && !/Erro\s+2026|Vacina/i.test(histText)) &&
         /🔴\s*Notion|Notion\s+(?:Red|Card)|Card\s+[1-7]\b|Vacina|Erro\s+2026/i.test(histText);
       const isGapZero = !isEliminated && /Gap\s+Zero/i.test(histText);
-      return { r, isEliminated, answered, isHit, isMiss, isBlank, isFav, isContest, hasDaviNivel, isNotionRed, isVacinaHist, isGapZero };
+      return { r, isEliminated, answered, isHit, isMiss, isBlank, missCount, isMiss2Plus, isFav, isContest, hasDaviNivel, isNotionRed, isVacinaHist, isGapZero };
     }
 
     function matchesStatusFilter(flags, st, diagFlt) {
@@ -304663,6 +304674,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (!st || st === "ALL") return true;
       if (st === "UNSOLVED") return !(diagFlt === "ALL" && flags.answered);
       if (st === "ERRORS") return flags.isMiss;
+      if (st === "ERRORS_2PLUS") return Boolean(flags.isMiss2Plus);
       if (st === "ERRORS_BLANK") return flags.isMiss || flags.isBlank;
       if (st === "FAV") return flags.isFav;
       if (st === "NIVEL_DAVI") return flags.hasDaviNivel;
@@ -306424,10 +306436,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       const st = tempStatusFilterOverride || lockedStatusFilter;
       const diagFlt = document.getElementById("fltDiagCausa") ? document.getElementById("fltDiagCausa").value : "ALL";
-      if ((diagFlt === "FSRS_DUE") !== wasInFsrsRedoMode) {
+      const nextBlindModeKey = diagFlt === "FSRS_DUE" ? "FSRS_DUE" : (st === "ERRORS_2PLUS" ? "ERRORS_2PLUS" : "");
+      if (nextBlindModeKey !== activeBlindRedoModeKey) {
         resetFsrsRedoSession();
       }
-      wasInFsrsRedoMode = (diagFlt === "FSRS_DUE");
+      activeBlindRedoModeKey = nextBlindModeKey;
       syncDefaultProbFilterIfAuto(st);
       const bat = document.getElementById("fltBateria").value;
       const vizQFlt = document.getElementById("fltVizQuality") ? document.getElementById("fltVizQuality").value : "ALL";
@@ -311218,10 +311231,21 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function toggleGabaritoManual() {
       const q = filteredQuestions[currentIndex];
       if (!q) return;
-      if (!progress.respostas[q.id_unico] || !progress.respostas[q.id_unico].escolha || isQuestionPendingFsrsRedo(q.id_unico)) {
-        // Se ainda não respondeu (ou está pendente de refazer na Fila FSRS), confirma rascunho/BRANCO antes de exibir
+      const rec = progress.respostas[q.id_unico];
+      if (!rec || !rec.escolha) {
+        // Se nunca foi respondida, marca como BRANCO (ou rascunho selecionado) antes de exibir
         draftChoice = draftChoice || "BRANCO";
         confirmAnswer();
+        return;
+      }
+      if (isQuestionPendingFsrsRedo(q.id_unico)) {
+        if (draftChoice) {
+          confirmAnswer();
+          return;
+        }
+        fsrsRedoDoneByQid[q.id_unico] = true;
+        showCommentary = true;
+        renderAllResolver();
         return;
       }
       showCommentary = !showCommentary;
