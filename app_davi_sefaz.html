@@ -1472,6 +1472,23 @@
       color: var(--warning);
     }
 
+    .q-attempt-hist-subtle {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+      font-size: 0.73rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      background: rgba(128, 122, 112, 0.09);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 9px;
+      line-height: 1.35;
+      letter-spacing: 0.01em;
+      opacity: 0.9;
+    }
+
     .diag-bar {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -6271,7 +6288,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-17T18:14:26.753106+00:00",
+  "gerado_em": "2026-12-19T15:43:39.913979+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2505,
   "baterias": [
@@ -300358,6 +300375,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     let sessionRecentDisciplines = [];   // Últimas 2 disciplinas visitadas (quando fltDisciplina === ALL)
     let sessionVisitedByFilterSig = {};  // { [filterSig]: { [qid]: true } } p/ Modo Híbrido em filtros já respondidos
     let prevStateBeforeQuickFsrs = null; // Guarda filtro anterior ao alternar 🧠 Fila FSRS em 1 toque
+    let fsrsRedoDoneByQid = {};          // { [qid]: true } — itens já refeitos na sessão atual da Fila FSRS
+    let wasInFsrsRedoMode = false;       // Controla transição de entrada/saída do modo FSRS_DUE
 
     const EXAM_DATE_UTC_MS = Date.UTC(2026, 11, 20, 12, 0, 0); // 20/12/2026
 
@@ -300786,7 +300805,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         intervalDays = Math.max(1, Math.min(rawInt, maxCap));
       }
 
-      const examCapMs = EXAM_DATE_UTC_MS - 43200000;
+      const examCapMs = EXAM_DATE_UTC_MS - 43200001;
       const targetMs = nowMs + intervalDays * 86400000;
       const nextMs = nowMs < examCapMs ? Math.min(examCapMs, targetMs) : targetMs;
       const nextReview = new Date(Math.max(nowMs, nextMs)).toISOString().slice(0, 10);
@@ -300853,9 +300872,19 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function isFsrsDueToday(r, q) {
       if (!r || !r.escolha || r.eliminada) return false;
-      const todayIso = getLocalDateKey(new Date());
+      const todayIso = getLocalDateKey(Date.now());
       if (r.fsrs && r.fsrs.shielded_until_exam && todayIso <= "2026-12-20") return false;
       if (!isFsrsTracked(r, q)) return false;
+      if (
+        todayIso === "2026-12-19" &&
+        r.fsrs &&
+        Number(r.fsrs.last_review_ms) > 0 &&
+        getLocalDateKey(Number(r.fsrs.last_review_ms)) === todayIso &&
+        Number(r.fsrs.grade) >= 3 &&
+        Number(r.fsrs.manual_grade || 0) !== 1
+      ) {
+        return false;
+      }
       if (!r.fsrs_next_review) return true;
       if (String(r.fsrs_next_review) <= todayIso) return true;
       const m = getFsrsLiveMetrics(r, q);
@@ -301204,12 +301233,63 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         : `🧠 FSRS (${dueCount})`;
     }
 
+    function isFsrsRedoModeActive() {
+      const diagEl = document.getElementById("fltDiagCausa");
+      return Boolean(diagEl && diagEl.value === "FSRS_DUE");
+    }
+
+    function isQuestionPendingFsrsRedo(qid) {
+      if (!qid || !isFsrsRedoModeActive()) return false;
+      return !fsrsRedoDoneByQid[qid];
+    }
+
+    function resetFsrsRedoSession() {
+      fsrsRedoDoneByQid = {};
+    }
+
+    function getQuestionAttemptHistoryStats(q, r) {
+      let hits = 0;
+      let misses = 0;
+      let blanks = 0;
+      const hist = (r && Array.isArray(r.historico)) ? r.historico : [];
+      if (hist.length > 0) {
+        for (const h of hist) {
+          if (!h || !h.escolha) continue;
+          if (h.escolha === "BRANCO") {
+            blanks++;
+          } else if (typeof h.acertou === "boolean") {
+            if (h.acertou) hits++;
+            else misses++;
+          } else if (q && q.gabarito) {
+            if (h.escolha === q.gabarito) hits++;
+            else misses++;
+          }
+        }
+      } else if (r && r.escolha) {
+        if (r.escolha === "BRANCO") blanks = 1;
+        else if (typeof r.acertou === "boolean") {
+          if (r.acertou) hits = 1;
+          else misses = 1;
+        } else if (q && q.gabarito) {
+          if (r.escolha === q.gabarito) hits = 1;
+          else misses = 1;
+        }
+      }
+      return {
+        hits,
+        misses,
+        blanks,
+        total: hits + misses + blanks
+      };
+    }
+
     function toggleQuickFsrsQueue() {
       const diagEl = document.getElementById("fltDiagCausa");
       const selSt = document.getElementById("fltStatus");
       const selProb = document.getElementById("fltProb");
       if (!diagEl) return;
       if (diagEl.value === "FSRS_DUE") {
+        resetFsrsRedoSession();
         const restoreSt = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.status) || "UNSOLVED";
         const restoreDiag = (prevStateBeforeQuickFsrs && prevStateBeforeQuickFsrs.diag && prevStateBeforeQuickFsrs.diag !== "FSRS_DUE")
           ? prevStateBeforeQuickFsrs.diag
@@ -301229,6 +301309,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         }
         return;
       }
+      resetFsrsRedoSession();
       prevStateBeforeQuickFsrs = {
         status: lockedStatusFilter || (selSt ? selSt.value : "UNSOLVED"),
         diag: diagEl.value || "ALL",
@@ -301237,7 +301318,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       };
       jumpToNeuroFilter("FSRS_DUE", "ALL");
       if (typeof showNbmToast === "function") {
-        showNbmToast(`🧠 Fila FSRS ativada (${filteredQuestions.length} itens ordenados por risco de esquecimento + Interleaving)!`);
+        showNbmToast(`🧠 Fila FSRS ativada (${filteredQuestions.length} para refazer — resposta oculta até confirmar)!`);
       }
     }
 
@@ -301246,12 +301327,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       if (total === 0) {
         return { mode: "EMPTY", candidates: [], remainingCount: 0, cycleReset: false };
       }
+      const fsrsRedoActive = isFsrsRedoModeActive();
       const unsolvedOther = [];
       let currentIsUnsolved = false;
       for (let i = 0; i < total; i++) {
         const q = filteredQuestions[i];
         const r = progress.respostas[q.id_unico];
-        const hasAns = Boolean(r && r.escolha);
+        const hasAns = fsrsRedoActive
+          ? Boolean(fsrsRedoDoneByQid[q.id_unico])
+          : Boolean(r && r.escolha);
         if (!hasAns) {
           if (i === currentIndex) currentIsUnsolved = true;
           else unsolvedOther.push(i);
@@ -302132,12 +302216,16 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
 
       if (info.mode === "UNSOLVED") {
+        const fsrsRedoActive = isFsrsRedoModeActive();
         const n = filteredQuestions.length;
         for (let step = 1; step < n; step++) {
           const idx = (currentIndex + step) % n;
           const q = filteredQuestions[idx];
           const r = progress.respostas[q.id_unico];
-          if (!r || !r.escolha) {
+          const hasAns = fsrsRedoActive
+            ? Boolean(fsrsRedoDoneByQid[q.id_unico])
+            : Boolean(r && r.escolha);
+          if (!hasAns) {
             goToQuestion(idx);
             return;
           }
@@ -306336,6 +306424,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       }
       const st = tempStatusFilterOverride || lockedStatusFilter;
       const diagFlt = document.getElementById("fltDiagCausa") ? document.getElementById("fltDiagCausa").value : "ALL";
+      if ((diagFlt === "FSRS_DUE") !== wasInFsrsRedoMode) {
+        resetFsrsRedoSession();
+      }
+      wasInFsrsRedoMode = (diagFlt === "FSRS_DUE");
       syncDefaultProbFilterIfAuto(st);
       const bat = document.getElementById("fltBateria").value;
       const vizQFlt = document.getElementById("fltVizQuality") ? document.getElementById("fltVizQuality").value : "ALL";
@@ -306416,9 +306508,11 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         draftEliminateCustomText = "";
       }
       const r = progress.respostas[q.id_unico];
-      draftChoice = r && r.escolha ? r.escolha : null;
-      draftDoubt = !!(r && r.escolha && String(r.confianca || "").toUpperCase() === "DUVIDA");
-      showCommentary = (modoOperacao === "treino" && !!(r && r.escolha)) || blindSimuladoRevealed;
+      const pendingFsrsRedo = isQuestionPendingFsrsRedo(q.id_unico);
+      const hasVisibleAns = Boolean(r && r.escolha) && !pendingFsrsRedo;
+      draftChoice = hasVisibleAns ? r.escolha : null;
+      draftDoubt = !!(hasVisibleAns && String(r.confianca || "").toUpperCase() === "DUVIDA");
+      showCommentary = (modoOperacao === "treino" && hasVisibleAns) || blindSimuladoRevealed;
       if (currentStopwatchQid !== q.id_unico) {
         textoBaseExpanded = false;
         uiVizPreSolveExpandedQid = "";
@@ -306498,7 +306592,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const dAct = draftDoubt ? "doubt-active" : "";
       const fsrsCls = (isFsrsHybridNav && !hasTop160ExitOrRollover) ? "is-fsrs-hybrid" : "";
       const canToggleComm = (modoOperacao === "treino" || blindSimuladoRevealed);
-      const commOpen = Boolean(showCommentary && r.escolha && canToggleComm);
+      const pendingFsrsRedo = Boolean(q && isQuestionPendingFsrsRedo(q.id_unico));
+      const commOpen = Boolean(showCommentary && r.escolha && !pendingFsrsRedo && canToggleComm);
       const commAct = commOpen ? "comm-active" : "";
       bar.classList.toggle("no-comm", !canToggleComm);
 
@@ -306520,6 +306615,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       for (const q of filteredQuestions) {
         const r = progress.respostas[q.id_unico];
         if (!r || !r.escolha || r.eliminada) continue;
+        if (isQuestionPendingFsrsRedo(q.id_unico)) continue;
         if (r.escolha === "BRANCO") b++;
         else if (r.escolha === q.gabarito) c++;
         else e++;
@@ -306570,7 +306666,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         if (idx === currentIndex) cls += " current";
         if (r && r.favorita) cls += " fav";
 
-        if (r && r.escolha) {
+        if (r && r.escolha && !isQuestionPendingFsrsRedo(q.id_unico)) {
           if (modoOperacao === "simulado" && !blindSimuladoRevealed) {
             cls += " blind-answered";
           } else if (r.escolha === "BRANCO") {
@@ -310188,8 +310284,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const selB = draftChoice === "BRANCO" ? "selected-BRANCO" : "";
 
       // Montar painel de Gabarito Comentado se showCommentary for true
+      const pendingFsrsRedo = isQuestionPendingFsrsRedo(q.id_unico);
       let commentaryHtml = "";
-      if (showCommentary && r.escolha) {
+      if (showCommentary && r.escolha && !pendingFsrsRedo) {
         const isBlank = r.escolha === "BRANCO";
         const isHit = !isBlank && r.escolha === q.gabarito;
         const bannerClass = isBlank ? "blank" : (isHit ? "hit" : "miss");
@@ -310309,11 +310406,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           </div>
         `;
 
+        const attemptStats = getQuestionAttemptHistoryStats(q, r);
+        const blankHistPart = attemptStats.blanks > 0 ? ` · ○ branco ${attemptStats.blanks}x` : "";
+        const discreetHistTitle = `Histórico acumulado nesta questão: acertou ${attemptStats.hits}x, errou ${attemptStats.misses}x${attemptStats.blanks > 0 ? `, em branco ${attemptStats.blanks}x` : ""}`;
+
         commentaryHtml = `
           <div class="gabarito-panel">
             <div class="feedback-banner ${bannerClass}">
               <span>${bannerTitle}</span>
-              <span style="font-size:0.8rem; opacity:0.9;">${secsStr}Tentativas: ${(r.historico || []).length}</span>
+              <span class="q-attempt-hist-subtle" data-hits="${attemptStats.hits}" data-misses="${attemptStats.misses}" data-blanks="${attemptStats.blanks}" title="${discreetHistTitle}">${secsStr}✓ acertou ${attemptStats.hits}x · ✗ errou ${attemptStats.misses}x${blankHistPart}</span>
             </div>
 
             ${renderNeuroVizBlock(q, "gabarito")}
@@ -310348,7 +310449,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
       const vizQMeta = getQuestionVizQualityMeta(q);
       const canInspectVizNow = !(modoOperacao === "simulado" && !blindSimuladoRevealed);
-      const alreadyShowingCommentaryViz = Boolean(showCommentary && r.escolha);
+      const alreadyShowingCommentaryViz = Boolean(showCommentary && r.escolha && !pendingFsrsRedo);
       const questionSpecificVizHtml = (canInspectVizNow && !alreadyShowingCommentaryViz)
         ? renderNeuroVizBlock(q, "inspector")
         : "";
@@ -310408,7 +310509,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
             ${formatRichText(q.enunciado, strikedList)}
           </div>
 
-          <div class="cebraspe-options"${(showCommentary && r.escolha) ? ' data-revealed="1"' : ''}>
+          <div class="cebraspe-options"${(showCommentary && r.escolha && !pendingFsrsRedo) ? ' data-revealed="1"' : ''}>
             <button type="button" class="opt-btn ${selC}" onclick="selectOption('CERTO')" title="Certo (Atalho: C)" aria-label="Certo">
               <span>[C]</span>
             </button>
@@ -310551,7 +310652,31 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         causa_erro: ""
       };
 
-      const hist = Array.isArray(prev.historico) ? [...prev.historico, histEntry] : [histEntry];
+      let baseHist = Array.isArray(prev.historico) ? [...prev.historico] : [];
+      if (baseHist.length === 0 && prev && prev.escolha) {
+        const legacyBlank = prev.escolha === "BRANCO";
+        const legacyHit = legacyBlank
+          ? null
+          : (typeof prev.acertou === "boolean" ? prev.acertou : (prev.escolha === q.gabarito));
+        const legacyTs = prev.updated_at ||
+          (prev.fsrs && Number(prev.fsrs.last_review_ms) > 0
+            ? new Date(Number(prev.fsrs.last_review_ms)).toISOString()
+            : "2026-01-01T00:00:00.000Z");
+        baseHist = [{
+          timestamp: legacyTs,
+          escolha: prev.escolha,
+          acertou: legacyHit,
+          confianca: prev.confianca || "CERTEZA",
+          tempo_ms: Number(prev.tempo_ms) || 0,
+          sistema_kahneman: prev.sistema_kahneman || "",
+          hipercorrecao: Boolean(prev.hipercorrecao),
+          acerto_inseguro: Boolean(prev.acerto_inseguro),
+          causa_codigo: prev.causa_codigo || "",
+          eixo_cia: prev.eixo_cia || "",
+          causa_erro: prev.causa_erro || ""
+        }];
+      }
+      const hist = [...baseHist, histEntry];
       progress.schema_version = "2.4";
       progress.respostas[q.id_unico] = {
         ...prev,
@@ -310575,6 +310700,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         progress.recalibracoes_nivel[q.id_unico].tempo_ms = elapsedMs;
       }
 
+      if (isFsrsRedoModeActive()) {
+        fsrsRedoDoneByQid[q.id_unico] = true;
+      }
       delete uiOpenPillarByQid[q.id_unico];
       delete uiVizPostSolveCollapsedByQid[q.id_unico];
       uiVizPreSolveExpandedQid = "";
@@ -311090,8 +311218,8 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     function toggleGabaritoManual() {
       const q = filteredQuestions[currentIndex];
       if (!q) return;
-      if (!progress.respostas[q.id_unico] || !progress.respostas[q.id_unico].escolha) {
-        // Se ainda não respondeu, marca como BRANCO ou mostra gabarito
+      if (!progress.respostas[q.id_unico] || !progress.respostas[q.id_unico].escolha || isQuestionPendingFsrsRedo(q.id_unico)) {
+        // Se ainda não respondeu (ou está pendente de refazer na Fila FSRS), confirma rascunho/BRANCO antes de exibir
         draftChoice = draftChoice || "BRANCO";
         confirmAnswer();
         return;
@@ -311141,6 +311269,17 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
     }
 
     async function resetCurrentFilterProgress() {
+      if (isFsrsRedoModeActive()) {
+        resetFsrsRedoSession();
+        for (const q of filteredQuestions) {
+          delete uiVizPostSolveCollapsedByQid[q.id_unico];
+        }
+        uiVizPreSolveExpandedQid = "";
+        vizPreviewInspectorOpen = false;
+        loadQuestionStateForCurrent();
+        renderAllResolver();
+        return;
+      }
       if (!confirm(`Deseja limpar as respostas atuais das ${filteredQuestions.length} questões listadas neste filtro para refazê-las? (O histórico anterior de tentativas continuará salvo).`)) {
         return;
       }
@@ -311204,6 +311343,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function jumpToNeuroFilter(diagValue, statusValue) {
       userManuallyChangedProbFilter = true;
+      if (diagValue === "FSRS_DUE") {
+        resetFsrsRedoSession();
+        if (statusValue === "ALL") {
+          lockedStatusFilter = "ALL";
+          tempStatusFilterOverride = "";
+          const selSt = document.getElementById("fltStatus");
+          if (selSt) selSt.value = "ALL";
+        }
+      }
       document.getElementById("fltBateria").value = "ALL";
       if (document.getElementById("fltVizQuality")) document.getElementById("fltVizQuality").value = "ALL";
       vizPreviewInspectorOpen = false;
