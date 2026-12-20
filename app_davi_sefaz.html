@@ -6288,7 +6288,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-19T16:09:54.205115+00:00",
+  "gerado_em": "2026-12-20T22:57:06.922961+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2505,
   "baterias": [
@@ -299753,6 +299753,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         <span class="sync-pill metric" id="pillTotalProgress" onclick="filterUnsolvedFromPill()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para filtrar questões Não Resolvidas">📊 Resolvidas: 0/0 (0,0%)</span>
         <span class="sync-pill metric-today" id="pillTodayProgress" onclick="openDailyGoalPrompt()" style="cursor:pointer; font-variant-numeric:tabular-nums; white-space:nowrap;" title="Clique para ver o resumo do dia ou ajustar sua Meta Diária">🔥 Hoje: 0</span>
         <a class="sync-pill ok" id="pillRadar10d" href="./painel_reta_final_10d.html" target="_blank" rel="noopener noreferrer" style="cursor:pointer; text-decoration:none; white-space:nowrap;" title="Abrir Painel / Radar Tático da Reta Final 10 Dias (QC 2026 | TEC 2026 | PWA)">🎯 Radar 10D ↗</a>
+        <a class="sync-pill" id="pillModoDiscursivaP3" href="./p3/" onclick="return openDiscursivaP3Mode(event)" style="cursor:pointer; text-decoration:none; white-space:nowrap; border-color:var(--warning); color:var(--warning); background:var(--warning-bg); font-weight:800;" title="Abrir App Modo Discursiva P3 de Rua (2ª Etapa SEFAZ/AL 10/01/2027 • 4 × 10 = 40 pts: C/E + Múltipla Escolha + 24 Espelhos)">✍️ Modo P3</a>
         <span id="timerDisplay" class="sync-pill kpi-badge hidden" style="border-color:var(--warning); color:var(--warning); font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap;">⏱️ 00:00:00</span>
       </div>
     </div>
@@ -299766,6 +299767,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       </div>
 
       <div class="toolbar-actions">
+        <a class="btn-sm" id="btnToolbarModoP3" href="./p3/" onclick="return openDiscursivaP3Mode(event)" style="text-decoration:none; border-color:var(--warning); color:var(--warning); font-weight:800;" title="Alternar para o App Independente Modo Discursiva P3 de Rua (40,00 pts)">✍️ Modo P3 (2ª Etapa)</a>
         <button class="btn-sm hidden" id="btnInstallPwa" onclick="triggerPwaInstall()" style="border-color:var(--primary); color:var(--primary); font-weight:700;" title="Instalar Novo Ícone FuturoAFE_AL 2.2 na Tela Inicial">📲 Instalar FuturoAFE_AL 2.2</button>
         <button class="btn-sm" onclick="openOfflineModal()" title="Painel Modo Interior 100% Offline (PWA + Fila Automática)">📡 Interior</button>
         <button class="btn-sm" onclick="configureCloudGasUrl()" title="Conectar URL do Google Apps Script (Solução 3 — Poco X6 Pro 4G/5G)">☁️ Nuvem 4G</button>
@@ -303188,6 +303190,28 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         "2. No Chrome, toque nos 3 pontinhos (⋮) → 'Instalar aplicativo'.\n" +
         "3. Procure o novo ícone VERDE 'FuturoAFE_AL 2.2' na tela inicial."
       );
+    }
+
+    function getDiscursivaP3Href() {
+      try {
+        const params = new URLSearchParams(window.location.search || "");
+        const gas = params.get("gas");
+        return gas ? `./p3/?gas=${encodeURIComponent(gas)}` : "./p3/";
+      } catch (_) {
+        return "./p3/";
+      }
+    }
+
+    function openDiscursivaP3Mode(ev) {
+      try {
+        if (typeof persistActiveFiltersState === "function") {
+          persistActiveFiltersState();
+        }
+      } catch (_) {}
+      const target = getDiscursivaP3Href();
+      if (ev && typeof ev.preventDefault === "function") ev.preventDefault();
+      window.location.href = target;
+      return false;
     }
 
     // =========================================================================

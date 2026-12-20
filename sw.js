@@ -8,7 +8,7 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v16-42f09a46";
+const CACHE_NAME = "davi-sefaz-interior-v16-270fca73";
 
 const CORE_ASSETS = [
   "./",
@@ -104,6 +104,11 @@ self.addEventListener("fetch", (event) => {
 
   // Apenas recursos da mesma origem
   if (urlObj.origin !== self.location.origin) {
+    return;
+  }
+
+  // Sub-app independente Modo Discursiva P3 (/p3/) possui Service Worker e CacheStorage próprios
+  if (urlObj.pathname.includes("/p3/") || urlObj.pathname.endsWith("/p3")) {
     return;
   }
 
