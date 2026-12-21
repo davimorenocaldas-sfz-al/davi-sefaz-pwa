@@ -3,7 +3,7 @@
   "name": "FuturoAFE_AL 2.2",
   "short_name": "FuturoAFE_AL 2.2",
   "description": "FuturoAFE_AL 2.2 — Plataforma Oficial SEFAZ/AL 2026 com Diagnóstico Neuro-CIA + Kahneman S1/S2, Modo Interior 100% Offline e Auto-Update.",
-  "start_url": "./",
+  "start_url": "./p3/",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",

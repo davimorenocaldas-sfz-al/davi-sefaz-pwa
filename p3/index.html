@@ -1203,7 +1203,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-21T14:29:48.851251+00:00",
+  "gerado_em": "2026-12-21T15:35:21.575413+00:00",
   "total_casos_30l": 24,
   "total_ineditas_p3": 160,
   "total_arsenal_curado_0tok": 80,
@@ -19242,7 +19242,7 @@ window.DAVI_P3_DB = {
     function getObjetivaTargetHref() {
       const params = new URLSearchParams(window.location.search);
       const gas = params.get("gas");
-      return gas ? `../?gas=${encodeURIComponent(gas)}` : "../";
+      return gas ? `../?modo=objetiva&gas=${encodeURIComponent(gas)}` : "../?modo=objetiva";
     }
 
     function switchToObjetivaMode(ev) {
