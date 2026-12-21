@@ -4,7 +4,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-21T12:40:27.848233+00:00",
+  "gerado_em": "2026-12-21T14:12:47.019529+00:00",
   "total_casos_30l": 24,
   "total_ineditas_p3": 160,
   "total_arsenal_curado_0tok": 80,
@@ -529,11 +529,11 @@ window.DAVI_P3_DB = {
         "Hastie, Tibshirani & Friedman (ESL) — Validação Cruzada $k$-fold com pré-processamento interno aos $k-1$ folds",
         "Lei Estadual AL nº 5.900/1996 — Priorização objetiva de ações fiscais contra omissão de saídas de ICMS"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 76,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-02",
@@ -589,11 +589,11 @@ window.DAVI_P3_DB = {
         "CTN, art. 144 (regra da contemporaneidade da legislação aplicável à data do fato gerador — exige SCD Tipo 2)",
         "Classificação de medidas em tabelas fato: Aditivas, Semiaditivas (saldos) e Não Aditivas (razões/alíquotas)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 60,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 1 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-03",
@@ -653,7 +653,7 @@ window.DAVI_P3_DB = {
       "nivel_label": "Muito Difícil",
       "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 1 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-04",
@@ -710,11 +710,11 @@ window.DAVI_P3_DB = {
         "Agrawal & Srikant (1994) — Apriori: $\\text{Lift}(X \\Rightarrow Y) = \\frac{P(X \\cap Y)}{P(X)P(Y)}$ ($>1$ associação positiva)",
         "PAT/AL (Lei Estadual nº 6.771/2006) e Lei nº 5.900/1996 — Documentação fiscal inidônea e glosa de créditos fictícios"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 72,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
     },
     {
       "caso_id": "CD-CASO-05",
@@ -770,11 +770,11 @@ window.DAVI_P3_DB = {
         "Breiman (2001) — Random Forest: Bagging + subamostragem aleatória de preditores reduz variância sem inflar viés",
         "Desigualdade de Cauchy-Schwarz / Jensen em regressão: $\\text{RMSE} = \\sqrt{\\frac{1}{n}\\sum e_i^2} \\ge \\text{MAE} = \\frac{1}{n}\\sum |e_i|$"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 56,
-      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)."
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
     },
     {
       "caso_id": "CD-CASO-06",
@@ -831,11 +831,11 @@ window.DAVI_P3_DB = {
         "CTN, art. 198 (Sigilo Fiscal sobre situação econômica/financeira e natureza/estado dos negócios, salvo § 3º)",
         "LGPD (Lei nº 13.709/2018, arts. 12 e 13, § 4º) e LAI (Lei nº 12.527/2011, art. 8º, § 3º — Dados Abertos)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 1 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "AUD-CASO-01",
@@ -896,11 +896,11 @@ window.DAVI_P3_DB = {
         "Lei Estadual AL nº 5.900/1996 (ICMS/AL — apuração, vedação de crédito em duplicidade e penalidades)",
         "Lei Estadual AL nº 6.771/2006 (PAT/AL — lançamento de ofício mediante Auto de Infração)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 78,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 5 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-02",
@@ -964,7 +964,7 @@ window.DAVI_P3_DB = {
       "nivel_label": "Muito Difícil",
       "nivel_score_100": 86,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-03",
@@ -1025,9 +1025,9 @@ window.DAVI_P3_DB = {
       ],
       "nivel_num": 5,
       "nivel_label": "Muito Difícil",
-      "nivel_score_100": 79,
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 5 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-04",
@@ -1088,9 +1088,9 @@ window.DAVI_P3_DB = {
       ],
       "nivel_num": 5,
       "nivel_label": "Muito Difícil",
-      "nivel_score_100": 82,
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 5 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-05",
@@ -1148,11 +1148,11 @@ window.DAVI_P3_DB = {
         "Eventos de Manifestação do Destinatário: 210210 (não conclusivo) vs. 210200, 210220 e 210240 (conclusivos)",
         "Lei Estadual AL nº 5.900/1996, art. 56-A (presunção de omissão de receitas por falta de escrituração de NF-e de entrada)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 59,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-06",
@@ -1208,11 +1208,11 @@ window.DAVI_P3_DB = {
         "MOC MDF-e v3.0b e Ajuste SINIEF nº 21/2010 (vedação de CC-e, cancelamento em 24h sem trânsito, Encerramento 110112 e Rej. 686)",
         "Lei Estadual AL nº 5.900/1996 (infrações relativas à documentação fiscal no transporte e falta de encerramento de MDF-e)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 61,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "RETRI-CASO-01",
@@ -1274,11 +1274,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 27, 32, 33, 47, 51 a 53 e 57 (extinção do débito, Split Payment, alíquota zero vs. isenção e uso ou consumo pessoal)",
         "Resolução CGIBS nº 6/2026 (RIBS), art. 5º, art. 29 e art. 30, § 7º, II (uniformes/EPIs, Split Payment padrão e vedação de crédito regular no Split simplificado B2C)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 74,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-02",
@@ -1341,9 +1341,9 @@ window.DAVI_P3_DB = {
       ],
       "nivel_num": 5,
       "nivel_label": "Muito Difícil",
-      "nivel_score_100": 80,
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-03",
@@ -1404,11 +1404,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 118, 127, 157 e 285 (cashback 100%/20% + autonomia para lei específica superior, redução de 30% em profissões regulamentadas e transporte coletivo)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 233 e 396 (isenção no transporte coletivo urbano/metropolitano vs. redução de 40% no transporte regional)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 66,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-04",
@@ -1473,7 +1473,7 @@ window.DAVI_P3_DB = {
       "nivel_label": "Muito Difícil",
       "nivel_score_100": 91,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-05",
@@ -1535,11 +1535,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 64, 69, § 2º, 168, 169, 180 e 410 a 417 (base do IBS/CBS na importação, cCredPres rural vs. TAC PF, crédito no consumo de combustível e IS por fora)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 79, 253, 254 e 266 (inclusão de II+IS+Siscomex+AFRMM na importação, vedação de ressarcimento em espécie no cCredPres de TAC e crédito de combustível-insumo)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 72,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-06",
@@ -1600,11 +1600,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, Livro III — Disposições Transitórias (ano-teste 2026 com dispensa condicionada a obrigações acessórias e transição das alíquotas de referência)",
         "LC nº 227/2026, arts. 104 a 134 (regras de distribuição federativa pelo CGIBS, protocolo em 5 anos, homologação tácita em 24 meses e cessão de saldos credores de ICMS restrita à compensação) + Ponte Lei AL nº 5.900/1996 (regime atual de créditos e ativo 1/48)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 67,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "FINP-CASO-01",
@@ -1693,11 +1693,11 @@ window.DAVI_P3_DB = {
         "LC nº 101/2000 (LRF), art. 42 c/c art. 8º, parágrafo único, e art. 50, I (Restos a Pagar nos 2 últimos quadrimestres por fonte vinculada)",
         "CF/1988, art. 150, § 6º, art. 155, § 2º, XII, 'g', e LC nº 24/1975 (Lei específica e Convênio CONFAZ no ICMS)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 61,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-02",
@@ -1780,11 +1780,11 @@ window.DAVI_P3_DB = {
         "Lei nº 4.320/1964, arts. 68 e 69 (Regime de Adiantamento/Suprimento de Fundos: servidor em alcance e responsável por 2 suprimentos)",
         "Lei nº 4.320/1964, arts. 92 e 98 c/c LRF, art. 29, I e § 3º, e art. 38 (Dívida Flutuante e ARO vs. Dívida Fundada/Consolidada)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 65,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-03",
@@ -1869,11 +1869,11 @@ window.DAVI_P3_DB = {
         "CF/1988, art. 165, § 8º, e art. 167, V, §§ 2º e 3º (Exceções à exclusividade e reabertura nos últimos 4 meses)",
         "CF/1988, art. 167, III (Regra de Ouro e ressalva por maioria absoluta mediante créditos suplementares ou especiais com finalidade precisa)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 69,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-04",
@@ -1954,11 +1954,11 @@ window.DAVI_P3_DB = {
         "Documentos Operacionais SIAFI: NE (Empenho), NL (Lançamento manual), NS (Sistema/automática), PF (Programação Financeira) e OB (Pagamento)",
         "Subsistema CPR (Contas a Pagar e a Receber: Documentos Hábeis — DH, liquidação, retenções DARF/GRU e programação de desembolso)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)."
     },
     {
       "caso_id": "FINP-CASO-05",
@@ -2037,11 +2037,11 @@ window.DAVI_P3_DB = {
         "Derivativos B3: Contrato a Termo (liquidação no vencimento, sem ajuste diário padrão) vs. Contrato Futuro (padronização, clearing, margem e ajuste diário)",
         "Mercado de Opções e Gestão de Riscos: Call vs. Put, assimetria Titular (prêmio -> direito) vs. Lançador (prêmio -> obrigação) e Hedge vs. Especulação vs. Arbitragem"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 60,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-06",
@@ -2122,11 +2122,11 @@ window.DAVI_P3_DB = {
         "Sustentabilidade da Dívida Pública: Δd = [(r - g) / (1 + g)] · d_{t-1} - s_t (Resultado Primário vs. Resultado Nominal)",
         "Macroeconomia Aberta (BPM6/FMI e Trilema de Mundell-Fleming / Impossible Trinity: Câmbio Flutuante + Mobilidade de Capitais -> Autonomia Monetária)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 77,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     }
   ],
   "questoes": [

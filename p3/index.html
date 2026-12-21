@@ -550,6 +550,21 @@
       color: var(--p3-gold);
       box-shadow: inset 0 0 0 1px var(--p3-gold);
     }
+    .badge.badge-btn-nivel {
+      cursor: pointer;
+      gap: 4px;
+      transition: transform 0.1s ease, box-shadow 0.14s ease;
+    }
+    .badge.badge-btn-nivel:hover {
+      box-shadow: 0 0 0 1px var(--p3-gold);
+    }
+    .inline-nivel-drawer {
+      margin: 7px 0 9px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px dashed var(--p3-gold-border);
+    }
     .quick-nivel-strip {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1087,7 +1102,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-21T12:40:27.848233+00:00",
+  "gerado_em": "2026-12-21T14:12:47.019529+00:00",
   "total_casos_30l": 24,
   "total_ineditas_p3": 160,
   "total_arsenal_curado_0tok": 80,
@@ -1612,11 +1627,11 @@ window.DAVI_P3_DB = {
         "Hastie, Tibshirani & Friedman (ESL) — Validação Cruzada $k$-fold com pré-processamento interno aos $k-1$ folds",
         "Lei Estadual AL nº 5.900/1996 — Priorização objetiva de ações fiscais contra omissão de saídas de ICMS"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 76,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-02",
@@ -1672,11 +1687,11 @@ window.DAVI_P3_DB = {
         "CTN, art. 144 (regra da contemporaneidade da legislação aplicável à data do fato gerador — exige SCD Tipo 2)",
         "Classificação de medidas em tabelas fato: Aditivas, Semiaditivas (saldos) e Não Aditivas (razões/alíquotas)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 60,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 1 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-03",
@@ -1736,7 +1751,7 @@ window.DAVI_P3_DB = {
       "nivel_label": "Muito Difícil",
       "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 1 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-04",
@@ -1793,11 +1808,11 @@ window.DAVI_P3_DB = {
         "Agrawal & Srikant (1994) — Apriori: $\\text{Lift}(X \\Rightarrow Y) = \\frac{P(X \\cap Y)}{P(X)P(Y)}$ ($>1$ associação positiva)",
         "PAT/AL (Lei Estadual nº 6.771/2006) e Lei nº 5.900/1996 — Documentação fiscal inidônea e glosa de créditos fictícios"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 72,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
     },
     {
       "caso_id": "CD-CASO-05",
@@ -1853,11 +1868,11 @@ window.DAVI_P3_DB = {
         "Breiman (2001) — Random Forest: Bagging + subamostragem aleatória de preditores reduz variância sem inflar viés",
         "Desigualdade de Cauchy-Schwarz / Jensen em regressão: $\\text{RMSE} = \\sqrt{\\frac{1}{n}\\sum e_i^2} \\ge \\text{MAE} = \\frac{1}{n}\\sum |e_i|$"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 56,
-      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)."
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
     },
     {
       "caso_id": "CD-CASO-06",
@@ -1914,11 +1929,11 @@ window.DAVI_P3_DB = {
         "CTN, art. 198 (Sigilo Fiscal sobre situação econômica/financeira e natureza/estado dos negócios, salvo § 3º)",
         "LGPD (Lei nº 13.709/2018, arts. 12 e 13, § 4º) e LAI (Lei nº 12.527/2011, art. 8º, § 3º — Dados Abertos)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 1 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "AUD-CASO-01",
@@ -1979,11 +1994,11 @@ window.DAVI_P3_DB = {
         "Lei Estadual AL nº 5.900/1996 (ICMS/AL — apuração, vedação de crédito em duplicidade e penalidades)",
         "Lei Estadual AL nº 6.771/2006 (PAT/AL — lançamento de ofício mediante Auto de Infração)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 78,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 5 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-02",
@@ -2047,7 +2062,7 @@ window.DAVI_P3_DB = {
       "nivel_label": "Muito Difícil",
       "nivel_score_100": 86,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-03",
@@ -2108,9 +2123,9 @@ window.DAVI_P3_DB = {
       ],
       "nivel_num": 5,
       "nivel_label": "Muito Difícil",
-      "nivel_score_100": 79,
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 5 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-04",
@@ -2171,9 +2186,9 @@ window.DAVI_P3_DB = {
       ],
       "nivel_num": 5,
       "nivel_label": "Muito Difícil",
-      "nivel_score_100": 82,
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 5 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-05",
@@ -2231,11 +2246,11 @@ window.DAVI_P3_DB = {
         "Eventos de Manifestação do Destinatário: 210210 (não conclusivo) vs. 210200, 210220 e 210240 (conclusivos)",
         "Lei Estadual AL nº 5.900/1996, art. 56-A (presunção de omissão de receitas por falta de escrituração de NF-e de entrada)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 59,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-06",
@@ -2291,11 +2306,11 @@ window.DAVI_P3_DB = {
         "MOC MDF-e v3.0b e Ajuste SINIEF nº 21/2010 (vedação de CC-e, cancelamento em 24h sem trânsito, Encerramento 110112 e Rej. 686)",
         "Lei Estadual AL nº 5.900/1996 (infrações relativas à documentação fiscal no transporte e falta de encerramento de MDF-e)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 61,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "RETRI-CASO-01",
@@ -2357,11 +2372,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 27, 32, 33, 47, 51 a 53 e 57 (extinção do débito, Split Payment, alíquota zero vs. isenção e uso ou consumo pessoal)",
         "Resolução CGIBS nº 6/2026 (RIBS), art. 5º, art. 29 e art. 30, § 7º, II (uniformes/EPIs, Split Payment padrão e vedação de crédito regular no Split simplificado B2C)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 74,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-02",
@@ -2424,9 +2439,9 @@ window.DAVI_P3_DB = {
       ],
       "nivel_num": 5,
       "nivel_label": "Muito Difícil",
-      "nivel_score_100": 80,
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-03",
@@ -2487,11 +2502,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 118, 127, 157 e 285 (cashback 100%/20% + autonomia para lei específica superior, redução de 30% em profissões regulamentadas e transporte coletivo)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 233 e 396 (isenção no transporte coletivo urbano/metropolitano vs. redução de 40% no transporte regional)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 66,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-04",
@@ -2556,7 +2571,7 @@ window.DAVI_P3_DB = {
       "nivel_label": "Muito Difícil",
       "nivel_score_100": 91,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-05",
@@ -2618,11 +2633,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 64, 69, § 2º, 168, 169, 180 e 410 a 417 (base do IBS/CBS na importação, cCredPres rural vs. TAC PF, crédito no consumo de combustível e IS por fora)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 79, 253, 254 e 266 (inclusão de II+IS+Siscomex+AFRMM na importação, vedação de ressarcimento em espécie no cCredPres de TAC e crédito de combustível-insumo)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 72,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-06",
@@ -2683,11 +2698,11 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, Livro III — Disposições Transitórias (ano-teste 2026 com dispensa condicionada a obrigações acessórias e transição das alíquotas de referência)",
         "LC nº 227/2026, arts. 104 a 134 (regras de distribuição federativa pelo CGIBS, protocolo em 5 anos, homologação tácita em 24 meses e cessão de saldos credores de ICMS restrita à compensação) + Ponte Lei AL nº 5.900/1996 (regime atual de créditos e ativo 1/48)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 67,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "FINP-CASO-01",
@@ -2776,11 +2791,11 @@ window.DAVI_P3_DB = {
         "LC nº 101/2000 (LRF), art. 42 c/c art. 8º, parágrafo único, e art. 50, I (Restos a Pagar nos 2 últimos quadrimestres por fonte vinculada)",
         "CF/1988, art. 150, § 6º, art. 155, § 2º, XII, 'g', e LC nº 24/1975 (Lei específica e Convênio CONFAZ no ICMS)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 61,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-02",
@@ -2863,11 +2878,11 @@ window.DAVI_P3_DB = {
         "Lei nº 4.320/1964, arts. 68 e 69 (Regime de Adiantamento/Suprimento de Fundos: servidor em alcance e responsável por 2 suprimentos)",
         "Lei nº 4.320/1964, arts. 92 e 98 c/c LRF, art. 29, I e § 3º, e art. 38 (Dívida Flutuante e ARO vs. Dívida Fundada/Consolidada)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 65,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-03",
@@ -2952,11 +2967,11 @@ window.DAVI_P3_DB = {
         "CF/1988, art. 165, § 8º, e art. 167, V, §§ 2º e 3º (Exceções à exclusividade e reabertura nos últimos 4 meses)",
         "CF/1988, art. 167, III (Regra de Ouro e ressalva por maioria absoluta mediante créditos suplementares ou especiais com finalidade precisa)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 69,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 2 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-04",
@@ -3037,11 +3052,11 @@ window.DAVI_P3_DB = {
         "Documentos Operacionais SIAFI: NE (Empenho), NL (Lançamento manual), NS (Sistema/automática), PF (Programação Financeira) e OB (Pagamento)",
         "Subsistema CPR (Contas a Pagar e a Receber: Documentos Hábeis — DH, liquidação, retenções DARF/GRU e programação de desembolso)"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 3 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)."
     },
     {
       "caso_id": "FINP-CASO-05",
@@ -3120,11 +3135,11 @@ window.DAVI_P3_DB = {
         "Derivativos B3: Contrato a Termo (liquidação no vencimento, sem ajuste diário padrão) vs. Contrato Futuro (padronização, clearing, margem e ajuste diário)",
         "Mercado de Opções e Gestão de Riscos: Call vs. Put, assimetria Titular (prêmio -> direito) vs. Lançador (prêmio -> obrigação) e Hedge vs. Especulação vs. Arbitragem"
       ],
-      "nivel_num": 3,
-      "nivel_label": "Médio",
-      "nivel_score_100": 60,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-06",
@@ -3205,11 +3220,11 @@ window.DAVI_P3_DB = {
         "Sustentabilidade da Dívida Pública: Δd = [(r - g) / (1 + g)] · d_{t-1} - s_t (Resultado Primário vs. Resultado Nominal)",
         "Macroeconomia Aberta (BPM6/FMI e Trilema de Mundell-Fleming / Impossible Trinity: Câmbio Flutuante + Mobilidade de Capitais -> Autonomia Monetária)"
       ],
-      "nivel_num": 4,
-      "nivel_label": "Difícil",
-      "nivel_score_100": 77,
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
       "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
-      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
+      "nivel_motivo": "Questão Discursiva / Estudo de Caso completo de 30 linhas (3 quesitos baremados = 10,00 pts, 0 referenciais normativos/técnicos, com cálculo/trace pericial) — Nível 5/5 padrão (ajustável em 1 toque), molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     }
   ],
   "questoes": [
@@ -15403,7 +15418,7 @@ window.DAVI_P3_DB = {
         <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
           <div>
             <h2 style="font-size:1rem; font-weight:900; color:var(--p3-gold);">📄 24 Estudos de Caso &amp; Espelhos Oficiais (30 Linhas)</h2>
-            <p style="font-size:0.78rem; color:var(--text-muted);">6 casos de alta probabilidade por matéria P3 com barema a/b/c, esqueleto L1–L30 e redação-modelo Nota 10.</p>
+            <p style="font-size:0.78rem; color:var(--text-muted);">Todas as 24 questões discursivas em Nível 5/5 por padrão (toque em <strong>⚖️ Alterar Nível</strong> em qualquer caso para ajustar de 1 a 5).</p>
           </div>
           <div style="display:flex; gap:6px; flex-wrap:wrap;">
             <select id="fltCasosTabDisc" class="form-control" style="width:auto;" onchange="renderCasosTab()">
@@ -15412,6 +15427,14 @@ window.DAVI_P3_DB = {
               <option value="AUD">Auditoria Fiscal (6)</option>
               <option value="RETRI">Reforma Tributária (6)</option>
               <option value="FINP">Finanças Públicas (6)</option>
+            </select>
+            <select id="fltCasosTabNivel" class="form-control" style="width:auto;" onchange="renderCasosTab()">
+              <option value="ALL">⚖️ Todos os Níveis (24)</option>
+              <option value="5">🔴 Nível 5/5 (24)</option>
+              <option value="4">🟠 Nível 4/5 (0)</option>
+              <option value="3">🟡 Nível 3/5 (0)</option>
+              <option value="2">🩵 Nível 2/5 (0)</option>
+              <option value="1">🟢 Nível 1/5 (0)</option>
             </select>
           </div>
         </div>
@@ -15696,6 +15719,9 @@ window.DAVI_P3_DB = {
     let p3CurrentIndex = 0;
     let p3DraftChoice = null;
     let p3ElimDrawerOpenFor = "";
+    let p3QuestionNivelDrawerOpenFor = "";
+    let p3CaseNivelDrawerOpenFor = "";
+    let p3CaseBannerNivelOpenFor = "";
     let p3BlindRedoDoneSession = {};
     let p3VisitedBySig = {};
     let p3RecentVisitedQids = [];
@@ -15829,6 +15855,27 @@ window.DAVI_P3_DB = {
         short: meta.short,
         ancora: (q && q.nivel_ancora_prova) || "10 Discursivas Fisco Cebraspe",
         motivo: (q && q.nivel_motivo) || ""
+      };
+    }
+
+    function getEffectiveCaseNivelP3(c) {
+      const baseNum = Math.max(1, Math.min(5, parseInt(c && c.nivel_num, 10) || 5));
+      const key = (c && c.caso_id) ? `__caso__${c.caso_id}` : "";
+      const r = (key && p3Progress.respostas && p3Progress.respostas[key]) || null;
+      const userNum = r && [1, 2, 3, 4, 5].includes(parseInt(r.nivel_usuario, 10))
+        ? parseInt(r.nivel_usuario, 10)
+        : 0;
+      const num = userNum || baseNum;
+      const meta = NIVEL_META_P3[num] || NIVEL_META_P3[5];
+      return {
+        num,
+        baseNum,
+        isCustom: userNum > 0,
+        label: meta.label,
+        icon: meta.icon,
+        short: meta.short,
+        ancora: (c && c.nivel_ancora_prova) || "10 Discursivas Fisco Cebraspe",
+        motivo: (c && c.nivel_motivo) || ""
       };
     }
 
@@ -16107,7 +16154,8 @@ window.DAVI_P3_DB = {
             if (!fl.isEliminated && fl.hasAnswer) solvedInCase++;
           }
         }
-        html += `<option value="${dmEscapeHtml(c.caso_id)}">${dmEscapeHtml(c.caso_id)} [N${c.nivel_num || 4}/5] (${solvedInCase}/4) — ${dmEscapeHtml(c.titulo.slice(0, 34))}</option>`;
+        const effCaseNiv = getEffectiveCaseNivelP3(c);
+        html += `<option value="${dmEscapeHtml(c.caso_id)}">${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/4) — ${dmEscapeHtml(c.titulo.slice(0, 34))}</option>`;
       }
       sel.innerHTML = html;
       if ([...sel.options].some((o) => o.value === curVal)) sel.value = curVal;
@@ -16560,15 +16608,26 @@ window.DAVI_P3_DB = {
           return `<button type="button" class="${cls}" onclick="jumpToP3QuestionId('${cq.id_unico}')" title="Passo ${idx + 1}/4 • Nível ${cqNiv}/5">${stepLabels[idx] || `${idx + 1}/4`} [N${cqNiv}]</button>`;
         }).join("");
 
+        const effBannerCaseNiv = getEffectiveCaseNivelP3(c);
+        const bannerCaseNivelOpen = p3CaseBannerNivelOpenFor === c.caso_id;
         caseBox.innerHTML = `
           <div class="case-banner">
             <div class="case-banner-head">
               <div class="case-banner-title">📄 ${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</div>
               <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                <button type="button" class="btn-sm" onclick="toggleCaseNivelBannerDrawerP3('${c.caso_id}')" title="Alterar nível desta questão discursiva de 30 linhas">⚖️ Caso N${effBannerCaseNiv.num}/5 ▾</button>
                 <button type="button" class="btn-sm" onclick="toggleCaseComandoBox()">${p3CaseCmdExpanded ? "▲ Ocultar Comando" : "▼ Comando 30L"}</button>
                 <button type="button" class="btn-sm gold" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Espelho 30L</button>
               </div>
             </div>
+            ${bannerCaseNivelOpen ? `
+              <div class="inline-nivel-drawer">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                  <span style="font-size:0.74rem; font-weight:800; color:var(--text-secondary);">⚖️ Alterar nível do Estudo de Caso ${dmEscapeHtml(c.caso_id)}:</span>
+                  <button type="button" class="btn-sm" onclick="toggleCaseNivelBannerDrawerP3('${c.caso_id}')">✕</button>
+                </div>
+                <div class="nivel-calibrator-row">${renderCaseNivelButtonsHtmlP3(c.caso_id, effBannerCaseNiv, false)}</div>
+              </div>` : ""}
             <div class="case-steps-row">${stepsHtml}</div>
             ${p3CaseCmdExpanded ? `<div class="case-comando-box">${formatRichText(c.comando_30l)}</div>` : ""}
           </div>`;
@@ -16762,6 +16821,21 @@ window.DAVI_P3_DB = {
       }
 
       const effHeaderNiv = getEffectiveNivelP3(q);
+      const qNivelDrawerOpen = p3QuestionNivelDrawerOpenFor === q.id_unico;
+      const preNivelDrawerHtml = qNivelDrawerOpen ? `
+        <div class="inline-nivel-drawer" id="p3PreAnswerNivelDrawer">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+            <span style="font-size:0.75rem; font-weight:800; color:var(--text-secondary);">⚖️ Alterar nível desta questão (1 a 5):</span>
+            <button type="button" class="btn-sm" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')">✕</button>
+          </div>
+          <div class="nivel-calibrator-row">
+            ${[1, 2, 3, 4, 5].map((lv) =>
+              `<button type="button" class="nivel-cal-btn ${effHeaderNiv.num === lv ? "active" : ""}" data-set-nivel-pre="${lv}" onclick="setUserNivelP3('${q.id_unico}', ${lv})">${lv}/5 ${dmEscapeHtml(NIVEL_META_P3[lv].label)}</button>`
+            ).join("")}
+            ${effHeaderNiv.isCustom ? `<button type="button" class="nivel-cal-btn" onclick="setUserNivelP3('${q.id_unico}', 0)">↺ Base (${effHeaderNiv.baseNum}/5)</button>` : ""}
+          </div>
+        </div>` : "";
+
       qBox.innerHTML = `
         <article class="card" id="p3QuestionArticle" data-qid="${dmEscapeHtml(q.id_unico)}" data-nivel="${effHeaderNiv.num}">
           <div class="q-header">
@@ -16769,10 +16843,11 @@ window.DAVI_P3_DB = {
               <span class="badge">#${p3CurrentIndex + 1}/${p3Filtered.length}</span>
               <span class="badge disc">${discInfo.icon} ${dmEscapeHtml(q.disciplina_nome)}</span>
               <span class="badge ${q.modalidade === "MC" ? "mod-mc" : "mod-ce"}">${q.modalidade === "MC" ? "🅰️ Múltipla Escolha" : "⚖️ Certo/Errado"}</span>
-              <span class="badge lvl-${effHeaderNiv.num}" title="${dmEscapeHtml(effHeaderNiv.ancora)}">${effHeaderNiv.isCustom ? "⚖️ " : ""}Nível ${effHeaderNiv.num}/5 — ${dmEscapeHtml(effHeaderNiv.label)}</span>
+              <button type="button" class="badge badge-btn-nivel lvl-${effHeaderNiv.num}" id="btnHeaderNivelBadgeP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Toque para alterar o nível desta questão (${dmEscapeHtml(effHeaderNiv.ancora)})">${effHeaderNiv.isCustom ? "⚖️ " : ""}Nível ${effHeaderNiv.num}/5 — ${dmEscapeHtml(effHeaderNiv.label)} ▾</button>
               <span class="badge">${dmEscapeHtml(q.quesito_foco || "")}</span>
             </div>
             <div class="q-actions">
+              <button type="button" class="btn-sm" id="btnQuickAlterNivelP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Alterar nível da questão (1 a 5)">⚖️ Nível</button>
               <button type="button" class="btn-sm" onclick="toggleFavoriteP3('${q.id_unico}')" title="Favoritar questão">${fl.isFav ? "⭐" : "☆"}</button>
               <button type="button" class="btn-sm" onclick="copyCurrentP3Question()" title="Copiar enunciado">📋</button>
               ${!fl.isEliminated
@@ -16780,6 +16855,7 @@ window.DAVI_P3_DB = {
                 : `<button type="button" class="btn-sm primary" onclick="restoreEliminatedP3('${q.id_unico}')">↺ Restaurar</button>`}
             </div>
           </div>
+          ${preNivelDrawerHtml}
           ${elimBannerHtml}
           <div class="q-topico-line">📌 ${dmEscapeHtml(q.topico_edital || "")} • 🏛️ ${dmEscapeHtml(effHeaderNiv.ancora)}</div>
           <div class="q-enunciado">${formatRichText(q.enunciado)}</div>
@@ -16874,10 +16950,49 @@ window.DAVI_P3_DB = {
         nivel_usuario_updated_at: nowIso,
         updated_at: prev.updated_at || nowIso
       };
+      p3QuestionNivelDrawerOpenFor = "";
       saveP3Progress();
       updateFilterOptionCountsP3();
       renderCurrentP3Question();
       showP3Toast(val > 0 ? `⚖️ Nível recalibrado para ${val}/5 (${NIVEL_META_P3[val].label})!` : "↺ Nível restaurado para a régua das 10 provas Cebraspe.");
+    }
+
+    function toggleQuestionNivelDrawerP3(qid) {
+      p3QuestionNivelDrawerOpenFor = (p3QuestionNivelDrawerOpenFor === qid) ? "" : qid;
+      renderCurrentP3Question();
+    }
+
+    function toggleCaseNivelDrawerP3(casoId) {
+      p3CaseNivelDrawerOpenFor = (p3CaseNivelDrawerOpenFor === casoId) ? "" : casoId;
+      renderCasosTab();
+    }
+
+    function toggleCaseNivelBannerDrawerP3(casoId) {
+      p3CaseBannerNivelOpenFor = (p3CaseBannerNivelOpenFor === casoId) ? "" : casoId;
+      renderCurrentP3Question();
+    }
+
+    function setUserCaseNivelP3(casoId, novoNivel, reopenModal = false) {
+      if (!casoId || !p3CasoById[casoId]) return;
+      const nowIso = new Date().toISOString();
+      const key = `__caso__${casoId}`;
+      const prev = p3Progress.respostas[key] || {};
+      const val = [1, 2, 3, 4, 5].includes(parseInt(novoNivel, 10)) ? parseInt(novoNivel, 10) : 0;
+      p3Progress.respostas[key] = {
+        ...prev,
+        nivel_usuario: val,
+        nivel_usuario_updated_at: nowIso,
+        updated_at: prev.updated_at || nowIso
+      };
+      p3CaseNivelDrawerOpenFor = "";
+      p3CaseBannerNivelOpenFor = "";
+      saveP3Progress();
+      populateCasosDropdownP3();
+      if (p3ActiveTab === "casos") renderCasosTab();
+      else if (p3ActiveTab === "painel") renderPainelP3();
+      else renderCurrentP3Question();
+      if (reopenModal) openFullCaseEspelhoModal(casoId);
+      showP3Toast(val > 0 ? `⚖️ Nível de ${casoId} alterado para ${val}/5 (${NIVEL_META_P3[val].label})!` : `↺ Nível de ${casoId} restaurado para o padrão 5/5!`);
     }
 
     function toggleStrikeAltP3(qid, letter) {
@@ -17231,6 +17346,16 @@ window.DAVI_P3_DB = {
     }
 
     /* ==================== ABA 2: 24 CASOS & ESPELHOS ==================== */
+    function renderCaseNivelButtonsHtmlP3(casoId, effCaseNiv, inModal) {
+      const btns = [1, 2, 3, 4, 5].map((lv) =>
+        `<button type="button" class="nivel-cal-btn ${effCaseNiv.num === lv ? "active" : ""}" data-set-case-nivel="${lv}" onclick="setUserCaseNivelP3('${casoId}', ${lv}, ${inModal ? "true" : "false"})">${lv}/5 ${dmEscapeHtml(NIVEL_META_P3[lv].label)}</button>`
+      ).join("");
+      const resetBtn = effCaseNiv.isCustom
+        ? `<button type="button" class="nivel-cal-btn" onclick="setUserCaseNivelP3('${casoId}', 0, ${inModal ? "true" : "false"})" title="Restaurar nível padrão (${effCaseNiv.baseNum}/5)">↺ Base (${effCaseNiv.baseNum}/5)</button>`
+        : "";
+      return `${btns}${resetBtn}`;
+    }
+
     function openFullCaseEspelhoModal(casoId) {
       const c = p3CasoById[casoId];
       if (!c) return;
@@ -17244,20 +17369,23 @@ window.DAVI_P3_DB = {
       const esqHtml = (c.esqueleto_30_linhas || []).map((l) => `<li>📐 ${formatRichText(l)}</li>`).join("");
       const kitHtml = (c.kit_citacao_caso || []).map((k) => `<li>⚖️ ${formatRichText(k)}</li>`).join("");
 
-      const cNiv = Math.max(1, Math.min(5, parseInt(c.nivel_num, 10) || 4));
-      const cNivLabel = c.nivel_label || (NIVEL_META_P3[cNiv] && NIVEL_META_P3[cNiv].label) || "Difícil";
+      const effCaseNiv = getEffectiveCaseNivelP3(c);
       const modal = document.getElementById("p3ModalContent");
       modal.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:10px;">
           <div>
             <div style="display:flex; gap:5px; flex-wrap:wrap;">
               <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)} • 10,00 pts</span>
-              <span class="badge lvl-${cNiv}">Nível ${cNiv}/5 — ${dmEscapeHtml(cNivLabel)}</span>
+              <span class="badge lvl-${effCaseNiv.num}">${effCaseNiv.isCustom ? "⚖️ " : ""}Nível ${effCaseNiv.num}/5 — ${dmEscapeHtml(effCaseNiv.label)}</span>
             </div>
             <h3 style="font-size:1rem; font-weight:900; color:var(--p3-gold); margin-top:4px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
-            ${c.nivel_ancora_prova ? `<div style="font-size:0.73rem; color:var(--text-muted); margin-top:2px;">🏛️ ${dmEscapeHtml(c.nivel_ancora_prova)}</div>` : ""}
+            ${effCaseNiv.ancora ? `<div style="font-size:0.73rem; color:var(--text-muted); margin-top:2px;">🏛️ ${dmEscapeHtml(effCaseNiv.ancora)}</div>` : ""}
           </div>
           <button type="button" class="btn-sm" onclick="closeP3Modal()">✕ Fechar</button>
+        </div>
+        <div class="inline-nivel-drawer" id="p3CaseModalNivelCalibrator">
+          <div style="font-size:0.75rem; font-weight:800; color:var(--text-secondary);">⚖️ Alterar Nível desta Questão Discursiva (1 a 5):</div>
+          <div class="nivel-calibrator-row">${renderCaseNivelButtonsHtmlP3(c.caso_id, effCaseNiv, true)}</div>
         </div>
         <div class="p3-mod-box" style="margin-bottom:10px;">
           <div class="p3-mod-title">📄 Comando Oficial Cebraspe (Até 30 Linhas)</div>
@@ -17295,7 +17423,38 @@ window.DAVI_P3_DB = {
 
     function renderCasosTab() {
       const disc = document.getElementById("fltCasosTabDisc").value;
-      const list = p3Db.casos.filter((c) => disc === "ALL" || c.disciplina_cod === disc);
+      const nivSel = document.getElementById("fltCasosTabNivel");
+      const nivFilter = nivSel ? nivSel.value : "ALL";
+      const discMatched = p3Db.casos.filter((c) => disc === "ALL" || c.disciplina_cod === disc);
+
+      if (nivSel) {
+        const countsByLv = { ALL: discMatched.length, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+        for (const c of discMatched) {
+          countsByLv[getEffectiveCaseNivelP3(c).num]++;
+        }
+        const baseLabels = {
+          ALL: "⚖️ Todos os Níveis",
+          "1": "🟢 Nível 1/5",
+          "2": "🩵 Nível 2/5",
+          "3": "🟡 Nível 3/5",
+          "4": "🟠 Nível 4/5",
+          "5": "🔴 Nível 5/5"
+        };
+        for (const opt of nivSel.options) {
+          opt.textContent = `${baseLabels[opt.value] || opt.value} (${countsByLv[opt.value] || 0})`;
+        }
+      }
+
+      const list = discMatched.filter((c) => nivFilter === "ALL" || String(getEffectiveCaseNivelP3(c).num) === nivFilter);
+      if (!list.length) {
+        document.getElementById("casosListContainer").innerHTML = `
+          <div class="p3-mod-box" style="text-align:center; padding:18px 12px;">
+            <div style="font-size:0.88rem; font-weight:800; margin-bottom:6px;">Nenhuma das 24 questões discursivas está neste nível agora.</div>
+            <button type="button" class="btn-sm gold" onclick="document.getElementById('fltCasosTabNivel').value='ALL'; renderCasosTab();">⚖️ Ver Todos os Níveis</button>
+          </div>`;
+        return;
+      }
+
       const html = list.map((c) => {
         const qs = p3Db.questoes.filter((q) => q.caso_id === c.caso_id);
         let solved = 0, hits = 0;
@@ -17304,25 +17463,34 @@ window.DAVI_P3_DB = {
           if (fl.hasAnswer) { solved++; if (fl.isHit) hits++; }
         }
         const pct = Math.round((solved / 4) * 100);
-        const cNiv = Math.max(1, Math.min(5, parseInt(c.nivel_num, 10) || 4));
-        const cNivLabel = c.nivel_label || (NIVEL_META_P3[cNiv] && NIVEL_META_P3[cNiv].label) || "Difícil";
+        const effCaseNiv = getEffectiveCaseNivelP3(c);
+        const drawerOpen = p3CaseNivelDrawerOpenFor === c.caso_id;
         return `
-          <div class="p3-mod-box" style="margin-bottom:9px;">
+          <div class="p3-mod-box" style="margin-bottom:9px;" data-caso-card="${dmEscapeHtml(c.caso_id)}" data-caso-nivel="${effCaseNiv.num}">
             <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
               <div style="min-width:0; flex:1 1 220px;">
                 <div style="display:flex; gap:5px; flex-wrap:wrap;">
                   <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)}</span>
-                  <span class="badge lvl-${cNiv}">Nível ${cNiv}/5 — ${dmEscapeHtml(cNivLabel)}</span>
+                  <button type="button" class="badge badge-btn-nivel lvl-${effCaseNiv.num}" onclick="toggleCaseNivelDrawerP3('${c.caso_id}')" title="Toque para alterar o nível desta questão discursiva">${effCaseNiv.isCustom ? "⚖️ " : ""}Nível ${effCaseNiv.num}/5 — ${dmEscapeHtml(effCaseNiv.label)} ▾</button>
                   <span class="badge">${solved}/4 resolvidas (${hits} acertos)</span>
                 </div>
                 <h3 style="font-size:0.93rem; font-weight:900; margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
-                <div style="font-size:0.75rem; color:var(--text-muted);">📌 ${dmEscapeHtml(c.topico_edital)}${c.nivel_ancora_prova ? ` • 🏛️ ${dmEscapeHtml(c.nivel_ancora_prova)}` : ""}</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">📌 ${dmEscapeHtml(c.topico_edital)}${effCaseNiv.ancora ? ` • 🏛️ ${dmEscapeHtml(effCaseNiv.ancora)}` : ""}</div>
               </div>
               <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <button type="button" class="btn-sm" data-btn-alterar-nivel-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleCaseNivelDrawerP3('${c.caso_id}')">⚖️ Alterar Nível</button>
                 <button type="button" class="btn-sm" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Ler Espelho 30L</button>
                 <button type="button" class="btn-sm gold" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar (4q) →</button>
               </div>
             </div>
+            ${drawerOpen ? `
+              <div class="inline-nivel-drawer" id="caseNivelDrawer_${dmEscapeHtml(c.caso_id)}">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                  <span style="font-size:0.75rem; font-weight:800; color:var(--text-secondary);">⚖️ Escolha o nível de ${dmEscapeHtml(c.caso_id)} (1 a 5):</span>
+                  <button type="button" class="btn-sm" onclick="toggleCaseNivelDrawerP3('${c.caso_id}')">✕</button>
+                </div>
+                <div class="nivel-calibrator-row">${renderCaseNivelButtonsHtmlP3(c.caso_id, effCaseNiv, false)}</div>
+              </div>` : ""}
             <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
           </div>`;
       }).join("");
