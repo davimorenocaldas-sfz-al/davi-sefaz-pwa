@@ -1,10 +1,10 @@
 // Auto-gerado por publish_pwa_pages.py (Modo Discursiva P3 de Rua — Public Build)
 window.DAVI_P3_DB = {
-  "schema_version": "p3-discursiva-rua-v1.1",
+  "schema_version": "p3-discursiva-rua-v1.3",
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-21T14:12:47.019529+00:00",
+  "gerado_em": "2026-12-21T14:29:48.851251+00:00",
   "total_casos_30l": 24,
   "total_ineditas_p3": 160,
   "total_arsenal_curado_0tok": 80,
@@ -444,6 +444,3119 @@ window.DAVI_P3_DB = {
         "ano": 2021,
         "cargo": "Auditor Fiscal de Tributos Estaduais (AFTE)",
         "motivo_expurgo": "Edital nº 1/2021 – SEFAZ/RR composto apenas por provas objetivas e curso de formação, sem prova discursiva."
+      }
+    ]
+  },
+  "guruja_discursivas": {
+    "schema_version": "guruja-discursivas-p3-v1.0",
+    "gerado_em": "2026-12-21T14:11:03.464456+00:00",
+    "total_cards": 32,
+    "total_dicas_estrategicas": 21,
+    "total_ineditas_guruja": 5,
+    "total_anteriores_guruja": 6,
+    "cards": [
+      {
+        "id": "GURUJA-DICA-01",
+        "ordem": 1,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #01/20",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #01 — O primeiro ponto decisivo: quatro tópicos poderão ser cobrados",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Vamos aprender as regras do jogo? 🎯",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Vamos aprender as regras do jogo? 🎯"
+          },
+          {
+            "kind": "p",
+            "text": "O edital diz o seguinte:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Disciplinas:"
+              ],
+              [
+                "Ciência de Dados"
+              ],
+              [
+                "Auditoria Fiscal"
+              ],
+              [
+                "Finanças Públicas"
+              ],
+              [
+                "Reforma Tributária"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-02",
+        "ordem": 2,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #02/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #02 — A banca quer conteúdo muito mais do que ornamentação textual",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "O item 9.7.4 é particularmente importante:",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "overfitting",
+          "validação cruzada",
+          "NCi",
+          "comando"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "O item 9.7.4 é particularmente importante:"
+          },
+          {
+            "kind": "p",
+            "text": "a prova avaliará o conteúdo (conhecimento do tema), a capacidade de expressão escrita e o domínio da norma padrão."
+          },
+          {
+            "kind": "p",
+            "text": "E o item 9.7.5 reforça que a nota principal de cada questão deriva da:"
+          },
+          {
+            "kind": "p",
+            "text": "apresentação + estrutura textual + desenvolvimento do tema = NCi, até 10 pontos."
+          },
+          {
+            "kind": "p",
+            "text": "Portanto, para o Cebraspe, a resposta precisa principalmente entregar os elementos técnicos pedidos pelo comando."
+          },
+          {
+            "kind": "p",
+            "text": "Isso significa que uma resposta elegante, mas genérica, tende a perder muitos pontos. Em sentido contrário, uma resposta tecnicamente consistente, organizada e diretamente relacionada aos tópicos solicitados tende a ser muito mais competitiva."
+          },
+          {
+            "kind": "p",
+            "text": "Em uma questão sobre ciência de dados, por exemplo, não adianta escrever uma introdução extensa sobre “a importância dos dados na sociedade contemporânea”. Se a questão pedir:"
+          },
+          {
+            "kind": "p",
+            "text": "diferença entre aprendizado supervisionado e não supervisionado;"
+          },
+          {
+            "kind": "p",
+            "text": "overfitting;"
+          },
+          {
+            "kind": "p",
+            "text": "validação cruzada;"
+          },
+          {
+            "kind": "p",
+            "text": "métricas de avaliação;"
+          },
+          {
+            "kind": "p",
+            "text": "nesses quatro elementos que estarão concentrados os pontos."
+          },
+          {
+            "kind": "p",
+            "text": "Regra prática"
+          },
+          {
+            "kind": "p",
+            "text": "Cada verbo do comando deve virar conteúdo explícito na resposta."
+          },
+          {
+            "kind": "p",
+            "text": "Se o Cebraspe pedir:"
+          },
+          {
+            "kind": "p",
+            "text": "conceitue X, diferencie X de Y e explique duas aplicações..."
+          },
+          {
+            "kind": "p",
+            "text": "sua resposta precisa possuir claramente:"
+          },
+          {
+            "kind": "p",
+            "text": "conceito → diferença → aplicações."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-03",
+        "ordem": 3,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #03/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #03 — O limite de 30 linhas torna a seleção de conteúdo fundamental",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Essa talvez seja uma das características mais importantes dessa prova.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "30 linhas",
+          "comando"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Essa talvez seja uma das características mais importantes dessa prova."
+          },
+          {
+            "kind": "p",
+            "text": "Não estamos diante de uma dissertação tradicional de 60 ou 90 linhas. São apenas 30 linhas para desenvolver um problema técnico."
+          },
+          {
+            "kind": "p",
+            "text": "Isso significa que você terá pouco espaço para:"
+          },
+          {
+            "kind": "p",
+            "text": "introduções extensas;"
+          },
+          {
+            "kind": "p",
+            "text": "contextualizações históricas;"
+          },
+          {
+            "kind": "p",
+            "text": "repetições;"
+          },
+          {
+            "kind": "p",
+            "text": "frases ornamentais;"
+          },
+          {
+            "kind": "p",
+            "text": "conclusões genéricas."
+          },
+          {
+            "kind": "p",
+            "text": "A estrutura mais eficiente tende a ser:"
+          },
+          {
+            "kind": "p",
+            "text": "1º parágrafo: contextualização curta + conceito central.2º parágrafo: primeiro núcleo exigido.3º parágrafo: segundo núcleo exigido.4º parágrafo: terceiro núcleo/consequências/aplicação.Conclusão: somente quando efetivamente necessária."
+          },
+          {
+            "kind": "p",
+            "text": "Dependendo do comando, três parágrafos podem ser suficientes."
+          },
+          {
+            "kind": "p",
+            "text": "O treinamento precisa fazer você aprender algo essencial para provas discursivas do Cebraspe:"
+          },
+          {
+            "kind": "p",
+            "text": "escrever tudo o que pontua e eliminar tudo o que apenas ocupa linha."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-04",
+        "ordem": 4,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #04/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #04 — A estrutura do comando provavelmente será mais importante que uma “introdução bonita”",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "O Cebraspe frequentemente constrói questões discursivas dividindo o comando em aspectos ou tópicos específicos.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "comando",
+          "espelho"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "O Cebraspe frequentemente constrói questões discursivas dividindo o comando em aspectos ou tópicos específicos."
+          },
+          {
+            "kind": "p",
+            "text": "Exemplo hipotético:"
+          },
+          {
+            "kind": "p",
+            "text": "Considerando determinada situação envolvendo um modelo preditivo utilizado pela administração tributária, redija texto abordando:"
+          },
+          {
+            "kind": "p",
+            "text": "conceito de classificação supervisionada;"
+          },
+          {
+            "kind": "p",
+            "text": "problema de desbalanceamento das classes;"
+          },
+          {
+            "kind": "p",
+            "text": "métricas adequadas para avaliação do modelo."
+          },
+          {
+            "kind": "p",
+            "text": "Nesse tipo de questão, existe praticamente um espelho implícito de correção."
+          },
+          {
+            "kind": "p",
+            "text": "Provavelmente haverá pontos associados separadamente a:"
+          },
+          {
+            "kind": "p",
+            "text": "classificação supervisionada;"
+          },
+          {
+            "kind": "p",
+            "text": "desbalanceamento;"
+          },
+          {
+            "kind": "p",
+            "text": "precision/recall/F1/AUC etc."
+          },
+          {
+            "kind": "p",
+            "text": "Por isso, é muito perigoso desenvolver bem dois aspectos e esquecer completamente o terceiro."
+          },
+          {
+            "kind": "p",
+            "text": "Na preparação, faça sempre este procedimento:"
+          },
+          {
+            "kind": "p",
+            "text": "Antes de escrever, transforme o comando em uma espécie de checklist:"
+          },
+          {
+            "kind": "p",
+            "text": "A — O que preciso conceituar?B — O que preciso explicar?C — O que preciso comparar?D — Existe alguma consequência, exemplo ou aplicação exigida?"
+          },
+          {
+            "kind": "p",
+            "text": "Depois escreva."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-05",
+        "ordem": 5,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #05/20",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #05 — Ciência de Dados: provavelmente será a discursiva de maior risco técnico",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Esse eixo merece atenção porque permite ao Cebraspe construir questões altamente conceituais e, ao mesmo tempo, aplicadas à Administração Tributária.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "overfitting",
+          "validação cruzada"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Esse eixo merece atenção porque permite ao Cebraspe construir questões altamente conceituais e, ao mesmo tempo, aplicadas à Administração Tributária."
+          },
+          {
+            "kind": "p",
+            "text": "Não basta memorizar definições isoladas. Você precisa conseguir explicar o funcionamento, distinguir técnicas e justificar escolhas."
+          },
+          {
+            "kind": "p",
+            "text": "Entre os assuntos com maior potencial discursivo estão:"
+          },
+          {
+            "kind": "p",
+            "text": "Data Mining;"
+          },
+          {
+            "kind": "p",
+            "text": "aprendizado supervisionado e não supervisionado;"
+          },
+          {
+            "kind": "p",
+            "text": "classificação;"
+          },
+          {
+            "kind": "p",
+            "text": "regressão;"
+          },
+          {
+            "kind": "p",
+            "text": "clustering;"
+          },
+          {
+            "kind": "p",
+            "text": "árvores de decisão;"
+          },
+          {
+            "kind": "p",
+            "text": "redes neurais;"
+          },
+          {
+            "kind": "p",
+            "text": "machine learning;"
+          },
+          {
+            "kind": "p",
+            "text": "treinamento, validação e teste;"
+          },
+          {
+            "kind": "p",
+            "text": "overfitting e underfitting;"
+          },
+          {
+            "kind": "p",
+            "text": "validação cruzada;"
+          },
+          {
+            "kind": "p",
+            "text": "matriz de confusão;"
+          },
+          {
+            "kind": "p",
+            "text": "acurácia, precisão, recall, especificidade e F1-score;"
+          },
+          {
+            "kind": "p",
+            "text": "balanceamento de classes;"
+          },
+          {
+            "kind": "p",
+            "text": "feature engineering;"
+          },
+          {
+            "kind": "p",
+            "text": "normalização e padronização;"
+          },
+          {
+            "kind": "p",
+            "text": "tratamento de dados;"
+          },
+          {
+            "kind": "p",
+            "text": "dados ausentes e outliers;"
+          },
+          {
+            "kind": "p",
+            "text": "redução de dimensionalidade;"
+          },
+          {
+            "kind": "p",
+            "text": "análise exploratória;"
+          },
+          {
+            "kind": "p",
+            "text": "Big Data;"
+          },
+          {
+            "kind": "p",
+            "text": "mineração de dados aplicada à fiscalização;"
+          },
+          {
+            "kind": "p",
+            "text": "identificação de padrões, anomalias e indícios de fraude."
+          },
+          {
+            "kind": "p",
+            "text": "E existe uma característica interessante: o contexto da SEFAZ permite transformar praticamente qualquer assunto de Ciência de Dados em uma situação fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "Por exemplo:"
+          },
+          {
+            "kind": "p",
+            "text": "utilização de modelos para identificação de contribuintes com maior risco de irregularidade."
+          },
+          {
+            "kind": "p",
+            "text": "A banca poderia exigir que Você discutisse:"
+          },
+          {
+            "kind": "p",
+            "text": "classificação;"
+          },
+          {
+            "kind": "p",
+            "text": "treinamento;"
+          },
+          {
+            "kind": "p",
+            "text": "dados históricos;"
+          },
+          {
+            "kind": "p",
+            "text": "desbalanceamento;"
+          },
+          {
+            "kind": "p",
+            "text": "falsos positivos e falsos negativos;"
+          },
+          {
+            "kind": "p",
+            "text": "métricas de desempenho."
+          },
+          {
+            "kind": "p",
+            "text": "Por isso, o treinamento não deve ficar restrito à reprodução da teoria."
+          },
+          {
+            "kind": "p",
+            "text": "É preciso saber responder:"
+          },
+          {
+            "kind": "p",
+            "text": "qual técnica usar, por quê, com quais limitações e como avaliar seu desempenho."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-06",
+        "ordem": 6,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #06/20",
+        "disciplina_cod": "AUD",
+        "disciplina_nome": "Auditoria Fiscal",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #06 — Auditoria Fiscal: forte possibilidade de questões situacionais",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Aqui provavelmente haverá grande oportunidade para o Cebraspe construir casos concretos.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "SPED",
+          "EFD"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Aqui provavelmente haverá grande oportunidade para o Cebraspe construir casos concretos."
+          },
+          {
+            "kind": "p",
+            "text": "Você poderá receber uma pequena situação envolvendo:"
+          },
+          {
+            "kind": "p",
+            "text": "contribuinte;"
+          },
+          {
+            "kind": "p",
+            "text": "inconsistência fiscal;"
+          },
+          {
+            "kind": "p",
+            "text": "documentos fiscais eletrônicos;"
+          },
+          {
+            "kind": "p",
+            "text": "cruzamento de dados;"
+          },
+          {
+            "kind": "p",
+            "text": "indícios de infração;"
+          },
+          {
+            "kind": "p",
+            "text": "procedimento de fiscalização;"
+          },
+          {
+            "kind": "p",
+            "text": "SPED;"
+          },
+          {
+            "kind": "p",
+            "text": "EFD, etc"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-07",
+        "ordem": 7,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #07/20",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #07 — Finanças Públicas: atenção especial para relações entre institutos",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Aqui existe um erro comum de preparação: estudar os conceitos isoladamente.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "LRF",
+          "PPA",
+          "LDO",
+          "LOA",
+          "dívida consolidada"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Aqui existe um erro comum de preparação: estudar os conceitos isoladamente."
+          },
+          {
+            "kind": "p",
+            "text": "Para discursiva, será muito mais importante saber construir relações."
+          },
+          {
+            "kind": "p",
+            "text": "Exemplos:"
+          },
+          {
+            "kind": "p",
+            "text": "PPA → LDO → LOA"
+          },
+          {
+            "kind": "p",
+            "text": "receita → previsão → arrecadação → renúncia"
+          },
+          {
+            "kind": "p",
+            "text": "despesa → empenho → liquidação → pagamento"
+          },
+          {
+            "kind": "p",
+            "text": "resultado primário → metas fiscais → responsabilidade fiscal"
+          },
+          {
+            "kind": "p",
+            "text": "despesa obrigatória → impacto fiscal → mecanismos da LRF"
+          },
+          {
+            "kind": "p",
+            "text": "dívida pública → limites → controle fiscal"
+          },
+          {
+            "kind": "p",
+            "text": "Também possuem forte potencial discursivo:"
+          },
+          {
+            "kind": "p",
+            "text": "princípios orçamentários;"
+          },
+          {
+            "kind": "p",
+            "text": "créditos adicionais;"
+          },
+          {
+            "kind": "p",
+            "text": "restos a pagar;"
+          },
+          {
+            "kind": "p",
+            "text": "despesas de exercícios anteriores;"
+          },
+          {
+            "kind": "p",
+            "text": "renúncia de receita;"
+          },
+          {
+            "kind": "p",
+            "text": "geração de despesa;"
+          },
+          {
+            "kind": "p",
+            "text": "despesa obrigatória de caráter continuado;"
+          },
+          {
+            "kind": "p",
+            "text": "despesas com pessoal;"
+          },
+          {
+            "kind": "p",
+            "text": "limites da LRF;"
+          },
+          {
+            "kind": "p",
+            "text": "metas fiscais;"
+          },
+          {
+            "kind": "p",
+            "text": "resultado primário e nominal;"
+          },
+          {
+            "kind": "p",
+            "text": "dívida consolidada;"
+          },
+          {
+            "kind": "p",
+            "text": "operações de crédito;"
+          },
+          {
+            "kind": "p",
+            "text": "transferências;"
+          },
+          {
+            "kind": "p",
+            "text": "regras fiscais."
+          },
+          {
+            "kind": "p",
+            "text": "O Cebraspe pode fornecer uma situação envolvendo determinada decisão governamental e exigir que Você examine sua compatibilidade com a Constituição, LRF ou legislação orçamentária."
+          },
+          {
+            "kind": "p",
+            "text": "Por isso, treine respostas na estrutura:"
+          },
+          {
+            "kind": "p",
+            "text": "regra → requisito → aplicação ao caso → conclusão."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-08",
+        "ordem": 8,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #08/20",
+        "disciplina_cod": "RETRI",
+        "disciplina_nome": "Reforma Tributária",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #08 — Reforma Tributária pode ser uma das discursivas mais discriminatórias",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Esse eixo merece prioridade elevada por uma razão simples: trata-se de matéria relativamente recente, extensa e repleta de conceitos novos.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "IBS",
+          "CBS",
+          "não cumulatividade",
+          "cashback"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Esse eixo merece prioridade elevada por uma razão simples: trata-se de matéria relativamente recente, extensa e repleta de conceitos novos."
+          },
+          {
+            "kind": "p",
+            "text": "Você precisa possuir uma visão organizada da arquitetura da reforma, especialmente das relações entre:"
+          },
+          {
+            "kind": "p",
+            "text": "IBS;"
+          },
+          {
+            "kind": "p",
+            "text": "CBS;"
+          },
+          {
+            "kind": "p",
+            "text": "Imposto Seletivo;"
+          },
+          {
+            "kind": "p",
+            "text": "tributação no destino;"
+          },
+          {
+            "kind": "p",
+            "text": "não cumulatividade;"
+          },
+          {
+            "kind": "p",
+            "text": "créditos;"
+          },
+          {
+            "kind": "p",
+            "text": "cashback;"
+          },
+          {
+            "kind": "p",
+            "text": "regimes diferenciados;"
+          },
+          {
+            "kind": "p",
+            "text": "regimes específicos;"
+          },
+          {
+            "kind": "p",
+            "text": "transição;"
+          },
+          {
+            "kind": "p",
+            "text": "Comitê Gestor do IBS;"
+          },
+          {
+            "kind": "p",
+            "text": "repartição de receitas;"
+          },
+          {
+            "kind": "p",
+            "text": "substituição gradual de tributos;"
+          },
+          {
+            "kind": "p",
+            "text": "impactos sobre estados e municípios."
+          },
+          {
+            "kind": "p",
+            "text": "Também é necessário distinguir institutos que aparentemente parecem semelhantes. Exemplo:"
+          },
+          {
+            "kind": "p",
+            "text": "CBS ≠ IBS"
+          },
+          {
+            "kind": "p",
+            "text": "Ainda que ambos componham o novo modelo de tributação do consumo, possuem competências e estruturas diferentes."
+          },
+          {
+            "kind": "p",
+            "text": "Da mesma forma:"
+          },
+          {
+            "kind": "p",
+            "text": "alíquota reduzida ≠ regime específico ≠ imunidade ≠ cashback."
+          },
+          {
+            "kind": "p",
+            "text": "É nesse tipo de diferenciação que uma discursiva consegue separar quem “leu sobre a reforma” de quem realmente domina sua estrutura."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-09",
+        "ordem": 9,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #09/20",
+        "disciplina_cod": "RETRI",
+        "disciplina_nome": "Reforma Tributária",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #09 — Reforma Tributária exige atualização legislativa",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Aqui há uma particularidade importante.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "EC 132/2023"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Aqui há uma particularidade importante."
+          },
+          {
+            "kind": "p",
+            "text": "Ao contrário de temas mais estáveis, a reforma tributária envolve:"
+          },
+          {
+            "kind": "p",
+            "text": "EC 132/2023 + legislação complementar + regulamentação posterior."
+          },
+          {
+            "kind": "p",
+            "text": "Consequentemente, a preparação não pode utilizar apenas materiais antigos ou resumos construídos logo após a promulgação da emenda."
+          },
+          {
+            "kind": "p",
+            "text": "É preciso saber distinguir:"
+          },
+          {
+            "kind": "p",
+            "text": "o que está constitucionalizado;"
+          },
+          {
+            "kind": "p",
+            "text": "o que foi regulamentado;"
+          },
+          {
+            "kind": "p",
+            "text": "o que depende de implementação;"
+          },
+          {
+            "kind": "p",
+            "text": "quais regras pertencem à transição."
+          },
+          {
+            "kind": "p",
+            "text": "Essa precisão normativa pode render muitos pontos em uma questão discursiva."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-10",
+        "ordem": 10,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #10/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #10 — Português reduz a nota, mas a fórmula mostra algo importante",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "TLi = número de linhas efetivamente escritas.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "NCi",
+          "NEi",
+          "TLi",
+          "30 linhas"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "A fórmula é:"
+          },
+          {
+            "kind": "p",
+            "text": "Em termos práticos:"
+          },
+          {
+            "kind": "p",
+            "text": "NCi = nota de conteúdo;"
+          },
+          {
+            "kind": "p",
+            "text": "NEi = número de erros;"
+          },
+          {
+            "kind": "p",
+            "text": "TLi = número de linhas efetivamente escritas."
+          },
+          {
+            "kind": "p",
+            "text": "Observe uma consequência importante: o erro gramatical não retira simplesmente um valor fixo."
+          },
+          {
+            "kind": "p",
+            "text": "Se Você escrever 30 linhas:"
+          },
+          {
+            "kind": "p",
+            "text": "1 erro: desconto de aproximadamente 0,067 ponto;"
+          },
+          {
+            "kind": "p",
+            "text": "3 erros: cerca de 0,20;"
+          },
+          {
+            "kind": "p",
+            "text": "5 erros: cerca de 0,33;"
+          },
+          {
+            "kind": "p",
+            "text": "10 erros: cerca de 0,67."
+          },
+          {
+            "kind": "p",
+            "text": "Isso mostra que o conteúdo será determinante."
+          },
+          {
+            "kind": "p",
+            "text": "Não faz sentido sacrificar informações técnicas importantes pelo medo de cometer algum pequeno erro de português."
+          },
+          {
+            "kind": "p",
+            "text": "Ao mesmo tempo, erros reiterados podem se acumular porque serão quatro textos."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-11",
+        "ordem": 11,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #11/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #11 — Existe uma consequência estratégica interessante na fórmula",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "A banca divide o número de erros pelo total de linhas efetivamente escritas. Portanto, textos excessivamente curtos podem aumentar proporcionalmente o impacto dos erros.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "30 linhas",
+          "comando"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "A banca divide o número de erros pelo total de linhas efetivamente escritas. Portanto, textos excessivamente curtos podem aumentar proporcionalmente o impacto dos erros."
+          },
+          {
+            "kind": "p",
+            "text": "Exemplo com 4 erros:"
+          },
+          {
+            "kind": "p",
+            "text": "30 linhas:"
+          },
+          {
+            "kind": "p",
+            "text": "15 linhas:"
+          },
+          {
+            "kind": "p",
+            "text": "Então não é interessante produzir respostas telegráficas. Mas isso não significa preencher 30 linhas artificialmente."
+          },
+          {
+            "kind": "p",
+            "text": "O objetivo deveria ser, na maior parte dos casos, produzir algo como 24 a 29 linhas de conteúdo efetivo, dependendo da complexidade do comando."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-12",
+        "ordem": 12,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #12/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #12 — Há outro risco relevante: tudo acima da linha 30 desaparece para a banca",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "qualquer fragmento que ultrapassar a extensão máxima será desconsiderado.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "30 linhas"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "O edital é inequívoco:"
+          },
+          {
+            "kind": "p",
+            "text": "qualquer fragmento que ultrapassar a extensão máxima será desconsiderado."
+          },
+          {
+            "kind": "p",
+            "text": "Isso pode gerar uma situação desastrosa."
+          },
+          {
+            "kind": "p",
+            "text": "Imagine que Você desenvolva os três primeiros tópicos e deixe a conclusão ou o quarto tópico para as últimas linhas. Se ultrapassar a linha 30, aquele conteúdo simplesmente não será avaliado. Por isso, treinar apenas digitando respostas no computador é insuficiente."
+          },
+          {
+            "kind": "p",
+            "text": "É indispensável fazer parte dos treinos:"
+          },
+          {
+            "kind": "p",
+            "text": "à mão + folha pautada + limite real de 30 linhas."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-13",
+        "ordem": 13,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #13/20",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #13 — Os quatro textos devem ser tratados como quatro pequenas provas",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Esse aspecto merece muita atenção.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Esse aspecto merece muita atenção."
+          },
+          {
+            "kind": "p",
+            "text": "Não existe no texto apresentado uma exigência de nota mínima individual por questão. Em tese, seria possível algo como:"
+          },
+          {
+            "kind": "p",
+            "text": "Ciência de Dados: 8"
+          },
+          {
+            "kind": "p",
+            "text": "Auditoria Fiscal: 7"
+          },
+          {
+            "kind": "p",
+            "text": "Finanças Públicas: 4"
+          },
+          {
+            "kind": "p",
+            "text": "Reforma Tributária: 3"
+          },
+          {
+            "kind": "p",
+            "text": "Total:"
+          },
+          {
+            "kind": "p",
+            "text": "22 pontos → aprovação na discursiva."
+          },
+          {
+            "kind": "p",
+            "text": "Mas essa não deve ser a estratégia de preparação. Uma meta muito mais segura seria buscar aproximadamente: 7+ por questão."
+          },
+          {
+            "kind": "p",
+            "text": "Isso levaria a uma faixa de: 28/40, criando boa margem."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-14",
+        "ordem": 14,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #14/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #14 — A preparação deve ser muito diferente de “estudar teoria e depois fazer redação”",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Para esta prova, eu trabalharia cada tema em três níveis.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "overfitting"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Para esta prova, eu trabalharia cada tema em três níveis."
+          },
+          {
+            "kind": "p",
+            "text": "Nível 1 — Domínio conceitual"
+          },
+          {
+            "kind": "p",
+            "text": "Você consegue explicar o instituto sem consultar material?"
+          },
+          {
+            "kind": "p",
+            "text": "Exemplo:"
+          },
+          {
+            "kind": "p",
+            "text": "O que é overfitting?"
+          },
+          {
+            "kind": "p",
+            "text": "Nível 2 — Relações e diferenciações"
+          },
+          {
+            "kind": "p",
+            "text": "Você consegue comparar conceitos?"
+          },
+          {
+            "kind": "p",
+            "text": "Overfitting × underfitting."
+          },
+          {
+            "kind": "p",
+            "text": "Nível 3 — Aplicação discursiva"
+          },
+          {
+            "kind": "p",
+            "text": "Você consegue aplicar o conceito a uma situação?"
+          },
+          {
+            "kind": "p",
+            "text": "Um modelo de seleção fiscal apresenta desempenho quase perfeito na base de treinamento, mas desempenho significativamente inferior em novos dados. Explique o problema e apresente mecanismos para mitigá-lo."
+          },
+          {
+            "kind": "p",
+            "text": "É principalmente o nível 3 que precisa entrar no treinamento daqui para a prova."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-15",
+        "ordem": 15,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #15/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #15 — O Cebraspe permite antecipar um padrão provável de comando",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "É bastante plausível que apareçam questões no seguinte formato:",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "overfitting",
+          "comando"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "É bastante plausível que apareçam questões no seguinte formato:"
+          },
+          {
+            "kind": "p",
+            "text": "texto motivador/situação hipotética + 3 ou 4 aspectos obrigatórios."
+          },
+          {
+            "kind": "p",
+            "text": "Portanto, os treinos devem imitar esse formato."
+          },
+          {
+            "kind": "p",
+            "text": "Em vez de perguntas amplas como:"
+          },
+          {
+            "kind": "p",
+            "text": "“Discorra sobre machine learning.”"
+          },
+          {
+            "kind": "p",
+            "text": "prefira:"
+          },
+          {
+            "kind": "p",
+            "text": "Uma administração tributária pretende utilizar técnicas de aprendizado de máquina para identificar contribuintes com maior risco de irregularidade. Considerando essa situação, discorra sobre:"
+          },
+          {
+            "kind": "p",
+            "text": "aprendizado supervisionado;"
+          },
+          {
+            "kind": "p",
+            "text": "divisão das bases em treinamento, validação e teste;"
+          },
+          {
+            "kind": "p",
+            "text": "overfitting;"
+          },
+          {
+            "kind": "p",
+            "text": "métricas apropriadas para avaliação de modelos de classificação."
+          },
+          {
+            "kind": "p",
+            "text": "Esse tipo de treino se aproxima muito mais das competências que a banca efetivamente avaliará."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-16",
+        "ordem": 16,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #16/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #16 — Uma habilidade será transversal às quatro disciplinas: conceituar com precisão",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Em respostas de apenas 30 linhas, definições ruins custam caro.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "validação cruzada",
+          "IBS",
+          "30 linhas"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Em respostas de apenas 30 linhas, definições ruins custam caro."
+          },
+          {
+            "kind": "p",
+            "text": "Você deve treinar construções como:"
+          },
+          {
+            "kind": "p",
+            "text": "“A validação cruzada consiste em...”"
+          },
+          {
+            "kind": "p",
+            "text": "“A renúncia de receita compreende...”"
+          },
+          {
+            "kind": "p",
+            "text": "“O IBS caracteriza-se por...”"
+          },
+          {
+            "kind": "p",
+            "text": "“O risco de detecção corresponde à possibilidade de...”"
+          },
+          {
+            "kind": "p",
+            "text": "Depois da definição, desenvolve-se:"
+          },
+          {
+            "kind": "p",
+            "text": "características → consequências → aplicação."
+          },
+          {
+            "kind": "p",
+            "text": "Essa fórmula funciona muito bem para discursivas técnicas."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-17",
+        "ordem": 17,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #17/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #17 — A gestão do tempo também será determinante",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "São quatro questões. Portanto, Você não poderá dedicar uma parcela desproporcional da prova à primeira resposta.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "IBS",
+          "CBS",
+          "não cumulatividade"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "São quatro questões. Portanto, Você não poderá dedicar uma parcela desproporcional da prova à primeira resposta."
+          },
+          {
+            "kind": "p",
+            "text": "Um procedimento eficiente é reservar, antes de cada texto, alguns minutos para criar um microesqueleto. Exemplo:"
+          },
+          {
+            "kind": "p",
+            "text": "Questão – Reforma Tributária"
+          },
+          {
+            "kind": "p",
+            "text": "IBS/CBS – conceito."
+          },
+          {
+            "kind": "p",
+            "text": "destino."
+          },
+          {
+            "kind": "p",
+            "text": "não cumulatividade."
+          },
+          {
+            "kind": "p",
+            "text": "transição."
+          },
+          {
+            "kind": "p",
+            "text": "Depois escreva."
+          },
+          {
+            "kind": "p",
+            "text": "Esses 30–60 segundos de planejamento podem evitar esquecer justamente um item que valeria vários pontos."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-18",
+        "ordem": 18,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #18/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #18 — O maior erro possível é fugir parcialmente do comando",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "O edital prevê zero em caso de fuga ao tema.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "comando",
+          "NCi",
+          "espelho"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "O edital prevê zero em caso de fuga ao tema."
+          },
+          {
+            "kind": "p",
+            "text": "Mas existe outra situação mais frequente: não fugir integralmente do tema, porém escrever muito sobre aspectos periféricos."
+          },
+          {
+            "kind": "p",
+            "text": "Isso reduz o NCi."
+          },
+          {
+            "kind": "p",
+            "text": "A pergunta não é:"
+          },
+          {
+            "kind": "p",
+            "text": "“O que eu sei sobre esse assunto?”"
+          },
+          {
+            "kind": "p",
+            "text": "A pergunta correta durante a prova será:"
+          },
+          {
+            "kind": "p",
+            "text": "“Qual informação o examinador provavelmente colocou no espelho desta questão?”"
+          },
+          {
+            "kind": "p",
+            "text": "Essa mentalidade deve orientar todos os treinamentos."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-19",
+        "ordem": 19,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #19/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #19 — Como eu dividir a preparação discursiva",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Prioridade para conceitos, comparações, métricas e aplicações fiscais.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "LRF",
+          "IBS",
+          "CBS",
+          "não cumulatividade"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Prioridade para conceitos, comparações, métricas e aplicações fiscais."
+          },
+          {
+            "kind": "p",
+            "text": "Prioridade para situações práticas, procedimentos, evidências, riscos e fiscalização baseada em dados."
+          },
+          {
+            "kind": "p",
+            "text": "Prioridade para regras constitucionais, LRF, orçamento, receita, despesa, limites e aplicação prática."
+          },
+          {
+            "kind": "p",
+            "text": "Reforma Tributária"
+          },
+          {
+            "kind": "p",
+            "text": "Prioridade máxima para arquitetura do novo sistema, IBS/CBS/IS, não cumulatividade, destino, regimes e transição."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-20",
+        "ordem": 20,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🎯 Dica Guruja #20/20",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Leidi/Meta-01",
+        "titulo": "Dica #20 — O mais importante neste edital",
+        "subtitulo": "Guia Oficial Guruja • Estratégia de Discursiva Cebraspe 30 Linhas",
+        "resumo_rua": "Conteúdo técnico deverá comandar a preparação. Não é prova de redação genérica.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "30 linhas",
+          "comando"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Conteúdo técnico deverá comandar a preparação. Não é prova de redação genérica."
+          },
+          {
+            "kind": "p",
+            "text": "Os quatro eixos precisam ser treinados discursivamente."
+          },
+          {
+            "kind": "p",
+            "text": "O limite de 30 linhas exige respostas densas, objetivas e estruturadas pelo comando."
+          },
+          {
+            "kind": "p",
+            "text": "Reforma Tributária e Ciência de Dados têm enorme potencial para diferenciação, pela quantidade de conceitos técnicos e relações possíveis."
+          },
+          {
+            "kind": "p",
+            "text": "Treinar o padrão Cebraspe é tão importante quanto dominar a matéria: situação-problema, tópicos obrigatórios, conceitos precisos, aplicação e conclusão objetiva."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-DICA-21",
+        "ordem": 21,
+        "tipo": "DICA_ESTRATEGICA",
+        "tipo_label": "🔎 Dica Portal Guruja",
+        "disciplina_cod": "GERAL",
+        "disciplina_nome": "Estratégia Geral P3",
+        "meta_origem": "Metas 06 / 11 / 15",
+        "titulo": "Dica Extra — Como localizar atividades pelo Código DISC no Portal Guruja",
+        "subtitulo": "Revisão de Temas Trabalhados • Área do Aluno Guruja",
+        "resumo_rua": "Na área do aluno Guruja, abra 'Arquivo' e cole o código da atividade (ex.: DISC.xxx) para localizar instantaneamente a meta correspondente.",
+        "tempo_leitura_min": 1,
+        "gatilhos_memoria": [
+          "Menu Arquivo",
+          "Código DISC",
+          "Busca de Meta"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "",
+        "redacao_modelo_paragrafos": [],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "▶️Como usar a ferramente de Buscar atividade:"
+          },
+          {
+            "kind": "p",
+            "text": "Na sua área do aluno, clique em Arquivo:"
+          },
+          {
+            "kind": "p",
+            "text": "Digite (ou cole) o código da atividade buscada no campo de pesquisa:Automaticamente, a meta em que essa atividade consta aparecerá na parte de baixo da sua tela:"
+          },
+          {
+            "kind": "p",
+            "text": "Aí é só abrir a atividade buscada 😉"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-01",
+        "ordem": 101,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #01",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Leidi/Meta-04 • Meta-05",
+        "titulo": "Inédita Guruja 01 — Ciência em Dados. Banco de Dados",
+        "subtitulo": "Ciência de Dados • Meta Discursiva SEFAZ/AL (Leidi/Meta-04 • Meta-05)",
+        "resumo_rua": "Modelagem relacional de compras/suprimentos envolvendo Fornecedor, Pedido, Produto e Item: (1) cardinalidades e participação mínima/máxima; (2) modelo lógico relacional com PKs e FKs resolvendo N:M; (3) integridades de entidade, referencial…",
+        "tempo_leitura_min": 8,
+        "gatilhos_memoria": [
+          "N:M",
+          "chave substituta",
+          "NOT NULL",
+          "chave natural",
+          "1:N",
+          "CHECK",
+          "PK"
+        ],
+        "cenario_resumo": "Modelagem relacional de compras/suprimentos envolvendo Fornecedor, Pedido, Produto e Item: (1) cardinalidades e participação mínima/máxima; (2) modelo lógico relacional com PKs e FKs resolvendo N:M; (3) integridades de entidade, referencial e de domínio aplicadas ao caso; e (4) avaliação da tese equivocada de que adotar chave substituta (surrogate key) dispensaria restrição UNIQUE/NOT NULL sobre a chave natural (CNPJ) ou sobre o par (id_pedido, id_produto).",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / ~28 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Fornecedor–Pedido é 1:N: o fornecedor pode não possuir pedidos ou possuir vários, mas cada pedido tem um fornecedor. Pedido–Item também é 1:N: cada pedido contém pelo menos um item, e cada item pertence a um pedido. Produto–Item é 1:N: um produto pode não integrar pedidos ou constar em vários itens, cada qual referente a um único produto.",
+          "O modelo pode conter FORNECEDOR(id_fornecedor, cnpj, razao_social), PRODUTO(id_produto, descricao), PEDIDO(id_pedido, data_pedido, id_fornecedor) e ITEM(id_pedido, id_produto, quantidade, preco_unitario). Os identificadores das três primeiras relações são suas chaves primárias. Em PEDIDO, id_fornecedor é chave estrangeira obrigatória. Em ITEM, o par de identificadores constitui a chave primária, e seus componentes são chaves estrangeiras obrigatórias. ITEM resolve a associação N:M entre pedidos e produtos e armazena quantidade e preço, específicos daquela negociação.",
+          "A integridade de entidade assegura chaves primárias únicas e não nulas, impedindo pedidos com a mesma identificação. A referencial exige correspondência entre chaves estrangeiras e registros existentes, evitando, por exemplo, pedidos associados a fornecedores inexistentes. A de domínio restringe os valores permitidos: quantidade inteira positiva e preço não negativo, ambos obrigatórios, podem ser controlados por tipos, NOT NULL e CHECK.",
+          "A chave natural representa um identificador do negócio, como o CNPJ; a substituta é artificial, como id_fornecedor. Embora a substituta desacople as referências do identificador de negócio, ela não impede CNPJs duplicados. Logo, o CNPJ deve continuar único e obrigatório. Se ITEM receber uma PK artificial, também será necessária a unicidade de (id_pedido, id_produto). A afirmação da equipe, portanto, é incorreta."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Padrão de resposta esperado"
+          },
+          {
+            "kind": "p",
+            "text": "Conteúdo de referência. Não é necessário reproduzir literalmente esta redação nem todos os esclarecimentos complementares."
+          },
+          {
+            "kind": "p",
+            "text": "2.1 — Cardinalidades e participação"
+          },
+          {
+            "kind": "p",
+            "text": "Fornecedor–Pedido é 1:N: um fornecedor participa de zero a muitos pedidos; cada pedido possui exatamente um fornecedor. Pedido–Item é 1:N: um pedido possui de um a muitos itens; cada item pertence a exatamente um pedido. Produto–Item é 1:N: um produto participa de zero a muitos itens; cada item referencia exatamente um produto. A relação conceitual Pedido–Produto é N:M e é resolvida pela relação associativa Item."
+          },
+          {
+            "kind": "p",
+            "text": "2.2 — Modelo lógico de referência"
+          },
+          {
+            "kind": "p",
+            "text": "Uma solução é FORNECEDOR(id_fornecedor PK, cnpj, razao_social); PEDIDO(id_pedido PK, data_pedido, id_fornecedor FK); PRODUTO(id_produto PK, descricao); ITEM(id_pedido PK/FK, id_produto PK/FK, quantidade, preco_unitario). As FKs apontam para as PKs das respectivas relações. Quantidade e preço negociado pertencem à associação, pois caracterizam o produto naquele pedido, e não apenas o cadastro do produto."
+          },
+          {
+            "kind": "p",
+            "text": "A chave composta de ITEM impede a repetição do par pedido–produto. Também se admite id_item como PK, desde que se preserve a unicidade de (id_pedido, id_produto). Fornecedores e produtos permanecem cadastráveis independentemente da existência de pedidos. Não é necessário escrever comandos SQL."
+          },
+          {
+            "kind": "p",
+            "text": "2.3 — Integridade aplicada ao cenário"
+          },
+          {
+            "kind": "p",
+            "text": "A integridade de entidade exige identificação única e não nula pela chave primária; por exemplo, não podem existir dois pedidos com a mesma PK. A integridade referencial exige que cada FK não nula corresponda a uma chave válida na relação referenciada; a FK de PEDIDO deve apontar para fornecedor existente e ser obrigatória no caso. A integridade de domínio restringe valores admissíveis: quantidade inteira, obrigatória e maior que zero, e preço obrigatório e não negativo. Tipos de dados, NOT NULL e CHECK podem implementar essas regras."
+          },
+          {
+            "kind": "p",
+            "text": "Uma FK de ITEM para PEDIDO não garante, sozinha, que todo pedido tenha ao menos um item. Essa participação mínima exige controle adicional, por exemplo na transação de confirmação do pedido. Trata-se de esclarecimento técnico, não de requisito adicional de pontuação."
+          },
+          {
+            "kind": "p",
+            "text": "2.4 — Chaves e unicidade de negócio"
+          },
+          {
+            "kind": "p",
+            "text": "A chave natural deriva do domínio de negócio, como o CNPJ no cenário; a substituta é um identificador artificial, como id_fornecedor. A chave substituta pode estabilizar referências e desacoplá-las do identificador de negócio, mas não impede dois registros com o mesmo CNPJ. Portanto, o CNPJ continua sujeito à unicidade e à obrigatoriedade. Da mesma forma, uma PK artificial em ITEM exige UNIQUE(id_pedido, id_produto), além de FKs obrigatórias. A afirmação da equipe é incorreta."
+          },
+          {
+            "kind": "p",
+            "text": "Espelho de avaliação — 1/2"
+          },
+          {
+            "kind": "p",
+            "text": "2.1 — Cardinalidades e participação | 2,00 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Descreveu Fornecedor–Pedido com fornecedor em 0..N pedidos e pedido ligado a exatamente 1 fornecedor."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Descreveu Pedido–Item com pedido contendo 1..N itens e item ligado a exatamente 1 pedido."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Descreveu Produto–Item com produto em 0..N itens e item ligado a exatamente 1 produto."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota*"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhum dos três relacionamentos com suas participações mínima e máxima.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente um dos três relacionamentos, incluindo as participações mínima e máxima.",
+                "1,00"
+              ],
+              [
+                "2",
+                "Apresentou corretamente dois dos três relacionamentos, incluindo as participações mínima e máxima.",
+                "1,50"
+              ],
+              [
+                "3",
+                "Apresentou corretamente os três relacionamentos, incluindo as participações mínima e máxima.",
+                "2,00"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Orientação ao corretor: Notações equivalentes são aceitas. Escrever apenas “1:N” não esclarece a participação mínima solicitada."
+          },
+          {
+            "kind": "p",
+            "text": "2.2 — Relações, chaves e associação | 4,00 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Estruturou FORNECEDOR e PRODUTO com atributos descritivos pertinentes e PKs coerentes."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Estruturou PEDIDO com PK, data e FK obrigatória para o fornecedor."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Resolveu Pedido–Produto por ITEM com FKs para as duas relações e identificação coerente da associação."
+          },
+          {
+            "kind": "p",
+            "text": "E4. Alocou quantidade e preço negociado em ITEM e justificou que dependem do produto naquele pedido."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota*"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhuma das entregas acima.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente uma entrega completa entre as indicadas acima.",
+                "1,00"
+              ],
+              [
+                "2",
+                "Apresentou corretamente 2 entregas completas entre as indicadas acima.",
+                "2,00"
+              ],
+              [
+                "3",
+                "Apresentou corretamente 3 entregas completas entre as indicadas acima.",
+                "3,00"
+              ],
+              [
+                "4",
+                "Apresentou corretamente as 4 entregas completas indicadas acima.",
+                "4,00"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Orientação ao corretor: Uma solução com PK artificial em ITEM é admissível. A unicidade do par pedido–produto é avaliada especificamente no quesito 2.4."
+          },
+          {
+            "kind": "p",
+            "text": "Espelho de avaliação — 2/2"
+          },
+          {
+            "kind": "p",
+            "text": "2.3 — Restrições de integridade | 1,50 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Explicou a identificação única e não nula pela PK e apresentou um exemplo de integridade de entidade no cenário."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Explicou a correspondência da FK à chave referenciada e apresentou um exemplo de integridade referencial no cenário."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Explicou a limitação dos valores admissíveis e apresentou exemplo válido para quantidade ou preço, contemplando a obrigatoriedade."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota*"
+              ],
+              [
+                "0",
+                "Não explicou corretamente nenhuma das três integridades com exemplo pertinente ao caso.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Explicou corretamente uma das três integridades e apresentou seu exemplo de aplicação.",
+                "0,50"
+              ],
+              [
+                "2",
+                "Explicou corretamente duas das três integridades e apresentou exemplo para cada uma.",
+                "1,00"
+              ],
+              [
+                "3",
+                "Explicou corretamente as três integridades e apresentou exemplo para cada uma.",
+                "1,50"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Orientação ao corretor: Apenas mencionar PRIMARY KEY, FOREIGN KEY ou CHECK, sem explicar a regra e sua aplicação, não completa a respectiva entrega."
+          },
+          {
+            "kind": "p",
+            "text": "2.4 — Chaves naturais e substitutas | 2,50 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Distinguiu a origem de negócio da chave natural da origem artificial da chave substituta, com exemplos do caso."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Explicou que a substituta identifica a linha, mas não assegura, por si só, a unicidade da entidade de negócio."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Rejeitou a dispensa de unicidade do CNPJ e manteve sua unicidade e obrigatoriedade."
+          },
+          {
+            "kind": "p",
+            "text": "E4. Manteve a unicidade de (pedido, produto) por PK composta ou por UNIQUE adicional à PK artificial."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota*"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhuma das entregas acima.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente uma entrega completa entre as indicadas acima.",
+                "1,00"
+              ],
+              [
+                "2",
+                "Apresentou corretamente 2 entregas completas entre as indicadas acima.",
+                "1,50"
+              ],
+              [
+                "3",
+                "Apresentou corretamente 3 entregas completas entre as indicadas acima.",
+                "2,00"
+              ],
+              [
+                "4",
+                "Apresentou corretamente as 4 entregas completas indicadas acima.",
+                "2,50"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Orientação ao corretor: Não se exige preferência universal por chave natural ou substituta. Exige-se preservar as regras de negócio, qualquer que seja a opção."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-02",
+        "ordem": 102,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #02",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-07 • Meta-05",
+        "titulo": "Inédita Guruja 02 — AFO - LRF. Dívida Pública",
+        "subtitulo": "Finanças Públicas • Meta Discursiva SEFAZ/AL (Leidi/Meta-07 • Meta-05)",
+        "resumo_rua": "Caso prático estadual sobre LRF (LC 101/2000) e Dívida Pública: (1) enquadramento na dívida consolidada (art. 29) de empréstimo de 18 meses, operação de 10 meses prevista na LOA (§ 3º) e confissão de dívida de 2 anos (§ 1º); (2) excesso de …",
+        "tempo_leitura_min": 5,
+        "gatilhos_memoria": [
+          "LRF",
+          "LC 101/2000",
+          "art. 29",
+          "art. 31",
+          "art. 167, III",
+          "art. 33",
+          "art. 33, § 4º"
+        ],
+        "cenario_resumo": "Caso prático estadual sobre LRF (LC 101/2000) e Dívida Pública: (1) enquadramento na dívida consolidada (art. 29) de empréstimo de 18 meses, operação de 10 meses prevista na LOA (§ 3º) e confissão de dívida de 2 anos (§ 1º); (2) excesso de R$ 800 milhões sobre o limite da dívida consolidada no 1º quadrimestre do último ano de mandato (art. 31: recondução em 3 quadrimestres, 25% = R$ 200 mi no 1º → teto R$ 10,6 bi, restrições imediatas); (3) sanção após o prazo (bloqueio de transferências voluntárias); e (4) operação irregular de R$ 120 milhões com excesso de R$ 40 milhões frente à Regra de Ouro (art. 167, III, CF e art. 33, §§ 1º a 4º, LRF: nulidade, devolução só do principal sem juros e reserva específica na LOA seguinte).",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / 30 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Quanto ao primeiro tópico, o empréstimo bancário de dezoito meses constitui operação de crédito e integra a dívida consolidada, pois representa obrigação financeira com amortização superior a doze meses, segundo o art. 29 da LC nº 101/2000 (LRF). A operação de dez meses também integra excepcionalmente a dívida consolidada, porque, embora inferior a doze meses, seus recursos constaram do orçamento. Já a confissão de dívida é equiparada a operação de crédito e, como a obrigação será amortizada em dois anos, compõe também a dívida consolidada ou fundada.",
+          "Acerca do segundo tópico, a dívida excedeu o limite em R$ 800 milhões. O Estado deverá reconduzi-la até o término dos três quadrimestres subsequentes, reduzindo pelo menos 25% do excedente já no primeiro, isto é, R$ 200 milhões, de modo que, mantido o limite, a dívida não poderá superar R$ 10,6 bilhões ao final desse quadrimestre. Enquanto perdurar o excesso, ficam vedadas novas operações de crédito internas ou externas, inclusive ARO, ressalvadas as destinadas ao pagamento de dívida mobiliária, devendo o Estado obter resultado primário necessário à recondução, inclusive mediante limitação de empenho — conforme as regras do art. 31 da supracitada lei. Como o excesso ocorreu no primeiro quadrimestre do último ano do mandato, tais restrições incidem imediatamente.",
+          "Quanto ao terceiro item, se, ao final dos três quadrimestres, a dívida não tiver retornado ao limite, o Estado, enquanto persistir o excesso, ficará também impedido de receber transferências voluntárias.",
+          "Por fim, a operação de R$ 120 milhões infringiu a LRF, e a instituição financeira deveria ter exigido comprovação do atendimento das condições e limites elencados na lei (por exemplo, cumprimentos de limites de dívidas dadas pelo Senado Federal). A operação é nula, devendo ser cancelada mediante devolução apenas do principal, sem juros ou encargos. Como a devolução não ocorrerá no exercício do ingresso, deverá ser consignada reserva específica na LOA seguinte. Essa disciplina também desestimula a própria instituição financeira a participar de uma contratação irregular, pois ela não poderá auferir a remuneração normal do crédito. Até o cancelamento da operação, incidem as restrições a seguir: receber transferências voluntárias; obter garantia, direta ou indireta, de outro ente; e contratar operações de crédito, ressalvadas as destinadas ao pagamento da dívida mobiliária. Ademais, diante do excesso de R$ 40 milhões em relação à regra constitucional referida (regra de ouro, tratada na Constituição Federal em seu art. 167, III), deverá ser constituída reserva nesse mesmo montante. O art. 33, § 4º, determina a constituição de reserva no montante equivalente ao excesso quando não for atendida a regra de ouro constitucional. A lógica da chamada regra de ouro é limitar a utilização do endividamento para financiamento de despesas que não representem formação ou aquisição de ativos, preservadas as exceções constitucionais. Isso reforça a equidade intergeracional e a sustentabilidade fiscal."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não conceituou corretamente nenhum dos institutos."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Apenas conceituou um dos institutos."
+          },
+          {
+            "kind": "p",
+            "text": "1,50 – Conceituou dois institutos"
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Conceituou corretamente os três institutos"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não discorreu sobre o prazo e restrições."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Elencou o prazo correto e montante mínimo, apenas (art. 31 da LRF)."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Elencou o prazo correto e montante mínimo, bem como trouxe as restrições e providências aplicáveis ao Estado enquanto perdurar o excesso."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não elencou as consequências caso a dívida não seja integralmente reconduzida ao limite até o final do prazo legal."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 - Explicou as consequências caso a dívida não seja integralmente reconduzida ao limite até o final do prazo legal."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não analisou a validade, não elencou as obrigações e nem as providências. Não trouxe o tratamento orçamentário caso o principal não seja devolvido no exercício e a consequência decorrente do descumprimento."
+          },
+          {
+            "kind": "p",
+            "text": "1 - Analisou a validade, mas não elencou as obrigações e nem as providências. Não trouxe o tratamento orçamentário caso o principal não seja devolvido no exercício e a consequência decorrente do descumprimento."
+          },
+          {
+            "kind": "p",
+            "text": "2 - Analisou a validade e elencou as obrigações e as providências, mas não trouxe o tratamento orçamentário caso o principal não seja devolvido no exercício e a consequência decorrente do descumprimento."
+          },
+          {
+            "kind": "p",
+            "text": "2,5 - Analisou corretamente todos os tópicos solicitados."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-03",
+        "ordem": 103,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #03",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-10 • Meta-05",
+        "titulo": "Inédita Guruja 03 — Finanças Públicas - Funções do Governo. Bens Públicos",
+        "subtitulo": "Finanças Públicas • Meta Discursiva SEFAZ/AL (Leidi/Meta-10 • Meta-05)",
+        "resumo_rua": "Caso prático de calamidade/reconstrução regional e poluição hídrica cobrando: (1) identificação das 3 funções de Musgrave (alocativa na drenagem/encostas/saneamento, distributiva no auxílio a desalojados e tarifa social, estabilizadora na l…",
+        "tempo_leitura_min": 5,
+        "gatilhos_memoria": [
+          "Musgrave",
+          "seleção adversa",
+          "risco moral",
+          "problema do carona",
+          "Pigou",
+          "Coase"
+        ],
+        "cenario_resumo": "Caso prático de calamidade/reconstrução regional e poluição hídrica cobrando: (1) identificação das 3 funções de Musgrave (alocativa na drenagem/encostas/saneamento, distributiva no auxílio a desalojados e tarifa social, estabilizadora na linha de crédito anticíclica); (2) refutação de crítica contra crédito público de longo prazo (mercados incompletos, assimetria de informação, seleção adversa, risco moral e externalidades positivas); (3) bem público puro e problema do carona (drenagem/encostas via tributos) vs. bens excludentes tarifáveis com tarifa social (água/esgoto); e (4) externalidade negativa de efluentes industriais: tributo corretivo de Pigou vs. inviabilidade prática do Teorema de Coase ante milhares de afetados dispersos (altos custos de transação).",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / ~29 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Na tipologia de Musgrave, o governo exerce três funções. A alocativa corrige falhas de mercado ao prover bens que o mercado não oferta de forma eficiente, como a drenagem e a expansão do saneamento. A distributiva ajusta a repartição da renda, presente no auxílio às famílias desalojadas e na tarifa social. A estabilizadora busca o pleno emprego e a estabilidade de preços, papel da linha de crédito voltada a evitar demissões na retração.",
+          "O argumento da oposição ignora que o crédito de longo prazo é um mercado incompleto. Com assimetria de informação, juros mais altos atraem tomadores mais arriscados, agravando a seleção adversa e o risco moral. Por isso, os bancos racionam crédito, sobretudo a pequenas empresas sem garantias. Além disso, a retomada gera externalidades positivas, como emprego e renda na região, ausentes do retorno privado. Logo, o investimento fica abaixo do ótimo social, o que justifica o Estado financiador.",
+          "Bem público puro é um bem não rival, pois o consumo de um não reduz o de outro, e não excludente, pois não se pode impedir que quem não paga o utilize. Por isso, gera o problema do carona e deve ser custeado pelo Estado, é o caso da drenagem e da contenção de encostas. Por outro lado, a água e o esgoto são excludentes, já que a ligação pode ser cortada, e admitem tarifa, assim, a adoção da tarifa social atende à equidade sem exigir gratuidade.",
+          "O lançamento de efluentes é externalidade negativa, pois o custo marginal social supera o privado e a produção excede o ótimo. A cobrança proposta segue Pigou, pois faz a indústria internalizar o dano. Para Coase, a negociação privada seria eficiente se os direitos de propriedade fossem definidos e os custos de transação, baixos. Porém, na situação hipotética, os afetados são milhares e dispersos, o que encarece a negociação e favorece a solução pigouviana."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não conceituou nem identificou corretamente nenhuma das funções do governo."
+          },
+          {
+            "kind": "p",
+            "text": "0,60 – Conceituou e identificou no caso apenas uma das funções (alocativa, distributiva ou estabilizadora)."
+          },
+          {
+            "kind": "p",
+            "text": "1,30 – Conceituou e identificou no caso apenas duas das funções."
+          },
+          {
+            "kind": "p",
+            "text": "2,00 – Conceituou as três funções e identificou corretamente cada uma no caso: alocativa (drenagem, contenção de encostas ou saneamento), distributiva (auxílio às famílias desalojadas ou tarifa social) e estabilizadora (linha de crédito voltada a evitar demissões na retração)."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou corretamente nenhuma das falhas de mercado nem avaliou o argumento da oposição."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Explicou apenas uma das falhas: mercados incompletos no crédito de longo prazo ou externalidades positivas da retomada dos investimentos."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Explicou as duas falhas, mas não avaliou de forma fundamentada o argumento da oposição ou não relacionou a assimetria de informação (seleção adversa ou risco moral) ao racionamento de crédito (por exemplo, afirmou que bastaria aos bancos elevar os juros)."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Explicou as duas falhas, relacionando a assimetria de informação ao racionamento de crédito e a divergência entre retorno social e privado ao subinvestimento, e concluiu, de forma fundamentada, que elas justificam a atuação do Estado como financiador, refutando o argumento da oposição."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não conceituou corretamente bem público puro."
+          },
+          {
+            "kind": "p",
+            "text": "0,80 – Conceituou bem público puro pela não rivalidade e pela não exclusão, mas não aplicou o conceito ao caso."
+          },
+          {
+            "kind": "p",
+            "text": "1,60 – Conceituou bem público puro e explicou, com base no problema do carona, o financiamento da drenagem e da contenção de encostas por tributos, mas não diferenciou os serviços de água e esgoto ou os classificou como bem público puro."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Conceituou bem público puro, explicou o financiamento da drenagem e da contenção de encostas por tributos com base no problema do carona e demonstrou que água e esgoto são excludentes e admitem tarifa."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não caracterizou a externalidade negativa nem abordou as soluções de Pigou e de Coase."
+          },
+          {
+            "kind": "p",
+            "text": "0,80 – Caracterizou o lançamento de efluentes como externalidade negativa (custo marginal social superior ao privado e produção acima do ótimo), mas não abordou as soluções de Pigou e de Coase."
+          },
+          {
+            "kind": "p",
+            "text": "1,60 – Caracterizou a externalidade e explicou as soluções de Pigou (cobrança como tributo corretivo, que internaliza o custo social) e de Coase (negociação privada com direitos de propriedade definidos e baixos custos de transação), mas não avaliou se essas condições estão presentes no caso."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Caracterizou a externalidade, explicou as duas soluções e concluiu, de forma fundamentada, que as condições de Coase não estão presentes no caso (muitos afetados dispersos, custos de transação elevados ou dano difuso), o que favorece a solução pigouviana ou a regulação direta."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-04",
+        "ordem": 104,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #04",
+        "disciplina_cod": "RETRI",
+        "disciplina_nome": "Reforma Tributária",
+        "meta_origem": "Leidi/Meta-12 • Meta-05",
+        "titulo": "Inédita Guruja 04 — Reforma Tributária",
+        "subtitulo": "Reforma Tributária • Meta Discursiva SEFAZ/AL (Leidi/Meta-12 • Meta-05)",
+        "resumo_rua": "Planejamento tributário equivocado da 'Indústria Massagueira' (fabricante de utensílios fora da exceção da ZFM) na transição da Reforma Tributária (EC 132/2023 e LC 214/2025): (1) em 2027–2028, PIS/Cofins são extintos com a entrada da CBS (…",
+        "tempo_leitura_min": 17,
+        "gatilhos_memoria": [
+          "EC 132/2023",
+          "LC 214/2025",
+          "art. 126, III",
+          "art. 128",
+          "Art. 126",
+          "art. 195, V",
+          "art. 153, VIII"
+        ],
+        "cenario_resumo": "Planejamento tributário equivocado da 'Indústria Massagueira' (fabricante de utensílios fora da exceção da ZFM) na transição da Reforma Tributária (EC 132/2023 e LC 214/2025): (1) em 2027–2028, PIS/Cofins são extintos com a entrada da CBS (sem cumulatividade com ela) e o IPI não é extinto, mas tem alíquotas reduzidas a zero salvo produtos incentivados na ZFM (art. 126, III, ADCT); (2) em 2027–2028, o IBS é cobrado a 0,05% estadual + 0,05% municipal (e não 0,1% estadual, que é de 2026), reduzindo-se a CBS em 0,1 p.p., sendo as alíquotas de referência fixadas por Resolução do Senado Federal; e (3) entre 2029 e 2032, o ICMS cai em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032 — só aqui há redução de 40%), reduzindo-se na mesma proporção os benefícios fiscais não alcançados pela queda de alíquota (art. 128 ADCT).",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 3 Parágrafos / ~25 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Inicialmente, as premissas da empresa quanto aos tributos federais em 2027 e 2028 estão incorretas. A partir de 2027, com a cobrança da CBS, a contribuição para o PIS e a Cofins são extintas, de modo que não há pagamento simultâneo desses tributos. O IPI, por sua vez, não é extinto: suas alíquotas são reduzidas a zero, exceto para os produtos com industrialização incentivada na Zona Franca de Manaus. Como os utensílios da empresa não se enquadram nessa exceção, o imposto subsiste, com alíquota zero.",
+          "Quanto às alíquotas, em 2027 e 2028 o IBS é cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%, e não apenas pela alíquota estadual de 0,1%, própria de 2026. Em correlação, a alíquota da CBS é reduzida em 0,1 ponto percentual nesse período, o que compensa o acréscimo trazido pelo IBS. As alíquotas de referência, por sua vez, são fixadas por resolução do Senado Federal, e não por lei complementar.",
+          "Por fim, de 2029 a 2032 as alíquotas do ICMS são fixadas em proporções decrescentes das alíquotas previstas na legislação: 9/10 em 2029, 8/10 em 2030, 7/10 em 2031 e 6/10 em 2032. A redução de 40% considerada pela empresa aplica-se, portanto, apenas a 2032. Os benefícios fiscais também são afetados, pois aqueles não alcançados pela redução das alíquotas são reduzidos na mesma proporção, de modo que não permanecem inalterados."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Tópico 1 – Contribuição para o PIS, Cofins e IPI em 2027 e 2028 (3,00 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Espera-se que o candidato esclareça que as premissas da empresa estão incorretas. A partir de 2027, é cobrada a CBS e são extintas a contribuição para o PIS e a Cofins, de modo que não há pagamento simultâneo dessas contribuições com a CBS. Deve registrar, ainda, que o IPI não é extinto: suas alíquotas são reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus. Como os produtos da empresa não têm industrialização incentivada naquela região, o IPI subsiste, com alíquota zero."
+          },
+          {
+            "kind": "p",
+            "text": "Tópico 2 – Alíquotas do IBS, correlação com a CBS e alíquotas de referência (3,50 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Espera-se que o candidato indique que, em 2027 e 2028, o IBS é cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%, e não apenas pela alíquota estadual de 0,1%, aplicável a 2026. Deve apontar a correlação com a CBS: no mesmo período, a alíquota da CBS é reduzida em 0,1 ponto percentual, valor equivalente à soma das alíquotas do IBS. Deve registrar, ainda, que as alíquotas de referência são fixadas por resolução do Senado Federal, e não por lei complementar."
+          },
+          {
+            "kind": "p",
+            "text": "Tópico 3 – Alíquotas do ICMS de 2029 a 2032 e benefícios fiscais (3,50 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Espera-se que o candidato indique que, de 2029 a 2032, as alíquotas do ICMS são fixadas nas seguintes proporções das alíquotas previstas na legislação: 9/10 em 2029, 8/10 em 2030, 7/10 em 2031 e 6/10 em 2032. A redução de 40% considerada pela empresa aplica-se apenas a 2032. Quanto aos benefícios fiscais, deve registrar que os benefícios ou incentivos não alcançados pela redução das alíquotas são reduzidos na mesma proporção, o que afasta a premissa de que permaneceriam inalterados. Admite-se a menção de que são mantidos, até 31 de dezembro de 2032, os percentuais utilizados para calcular os benefícios já reduzidos por força da redução das alíquotas."
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1 – Contribuição para o PIS, Cofins e IPI em 2027 e 2028"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou o tema ou manteve as duas premissas da empresa."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Afastou apenas uma das premissas: a manutenção da contribuição para o PIS e da Cofins ou a extinção do IPI."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Afastou as duas premissas, mas sem indicar que as alíquotas do IPI são reduzidas a zero, com exceção dos produtos de industrialização incentivada na Zona Franca de Manaus."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Indicou a extinção da contribuição para o PIS e da Cofins a partir de 2027, com a cobrança da CBS, e a manutenção do IPI com alíquotas reduzidas a zero, exceto para os produtos de industrialização incentivada na Zona Franca de Manaus, aplicando a regra à empresa."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2 – Alíquotas do IBS, correlação com a CBS e alíquotas de referência"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou o tema ou errou os três pontos: alíquotas do IBS, correlação com a CBS e ato que fixa as alíquotas de referência."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Acertou apenas um dos três pontos."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Acertou dois dos três pontos."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Indicou as alíquotas estadual e municipal de 0,05% cada, a redução da alíquota da CBS em 0,1 ponto percentual no mesmo período e a fixação das alíquotas de referência por resolução do Senado Federal."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3 – Alíquotas do ICMS de 2029 a 2032 e benefícios fiscais"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou o tema ou manteve a redução de 40% em todos os exercícios e a inalterabilidade dos benefícios."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Indicou que a redução das alíquotas é gradual, mas sem apresentar as proporções de cada exercício e sem tratar dos benefícios fiscais."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Apresentou as proporções de 2029 a 2032, mas sem tratar dos benefícios fiscais, ou tratou dos benefícios fiscais sem apresentar todas as proporções."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Apresentou as proporções de 9/10, 8/10, 7/10 e 6/10 para 2029, 2030, 2031 e 2032 e indicou que os benefícios fiscais não alcançados pela redução das alíquotas são reduzidos na mesma proporção."
+          },
+          {
+            "kind": "p",
+            "text": "FUNDAMENTAÇÃO"
+          },
+          {
+            "kind": "p",
+            "text": "A transição para o consumidor e para o contribuinte vai de 2026 a 2032 e substitui, por etapas, os tributos atuais sobre o consumo pelo IBS e pela CBS. O ano de 2026 é de teste. Em 2027 e 2028 ocorre a troca dos tributos federais, e de 2029 a 2032 o ICMS e o ISS são reduzidos gradualmente, até a extinção a partir de 2033."
+          },
+          {
+            "kind": "p",
+            "text": "As premissas da Indústria Massagueira erram em cada uma dessas etapas pelo mesmo motivo: aplicam a um período a regra que pertence a outro. O caso exige, por isso, a identificação da regra própria de cada intervalo."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "ETAPAS DA TRANSIÇÃO (2026 A 2033)"
+              ],
+              [
+                "Período",
+                "IBS e CBS",
+                "Tributos substituídos"
+              ],
+              [
+                "2026",
+                "IBS à alíquota estadual de 0,1% e CBS à alíquota de 0,9%",
+                "Todos mantidos"
+              ],
+              [
+                "2027 e 2028",
+                "CBS cobrada, com alíquota reduzida em 0,1 ponto percentual; IBS a 0,05% estadual e 0,05% municipal",
+                "Extintas a contribuição para o PIS e a Cofins; IPI com alíquotas reduzidas a zero, salvo produtos incentivados na Zona Franca de Manaus"
+              ],
+              [
+                "2029 a 2032",
+                "IBS implementado na proporção da redução do ICMS e do ISS: 1/10, 2/10, 3/10 e 4/10",
+                "ICMS e ISS em 9/10, 8/10, 7/10 e 6/10 das alíquotas"
+              ],
+              [
+                "A partir de 2033",
+                "IBS e CBS",
+                "ICMS e ISS extintos"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "1 Esclareça se estão corretas as premissas da empresa para 2027 e 2028 quanto à contribuição para o PIS, à Cofins e ao IPI."
+          },
+          {
+            "kind": "p",
+            "text": "ADCT, Art. 126. A partir de 2027:"
+          },
+          {
+            "kind": "p",
+            "text": "I - serão cobrados:"
+          },
+          {
+            "kind": "p",
+            "text": "a) a contribuição prevista no art. 195, V(CBS), da Constituição Federal;"
+          },
+          {
+            "kind": "p",
+            "text": "b) o imposto previsto no art. 153, VIII(Imposto Seletivo), da Constituição Federal;"
+          },
+          {
+            "kind": "p",
+            "text": "II - serão extintas as contribuições previstas no art. 195, I, \"b\" (COFINS), e IV (Contribuição sobre a importação de bens e serviços – notadamente substituída pela CBS), e a contribuição para o Programa de Integração Social (PIS) de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição (CBS) referida na alínea \"a\" do inciso I;"
+          },
+          {
+            "kind": "p",
+            "text": "III - o imposto previsto no art. 153, IV (IPI), da Constituição Federal:"
+          },
+          {
+            "kind": "p",
+            "text": "a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e"
+          },
+          {
+            "kind": "p",
+            "text": "b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII (Imposto Seletivo), da Constituição Federal.\""
+          },
+          {
+            "kind": "p",
+            "text": "O ano de 2027 marca a cobrança efetiva da CBS e do Imposto Seletivo. Na mesma data são extintas a Cofins, a contribuição sobre a importação de bens e serviços e a contribuição para o PIS, desde que instituída a CBS. A CBS substitui essas contribuições, de modo que a premissa de pagamento simultâneo em 2027 e 2028 não se sustenta."
+          },
+          {
+            "kind": "p",
+            "text": "O IPI recebe tratamento diverso. A Emenda não o extingue: reduz suas alíquotas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar. Os utensílios domésticos da empresa não têm industrialização incentivada naquela região, de modo que o IPI continua a existir para eles, com alíquota zero. O imposto também não incide de forma cumulativa com o Imposto Seletivo."
+          },
+          {
+            "kind": "p",
+            "text": "A diferença entre extinção e alíquota zero tem efeito prático. O IPI permanece no sistema para preservar o tratamento dos produtos incentivados da Zona Franca de Manaus: fabricados na região, continuam sem a cobrança do imposto; fabricados fora dela, permanecem sujeitos ao IPI."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "TRIBUTOS FEDERAIS A PARTIR DE 2027"
+              ],
+              [
+                "Tributo",
+                "Tratamento",
+                "No caso"
+              ],
+              [
+                "Contribuição para o PIS e Cofins",
+                "Extintas, com a cobrança da CBS",
+                "A empresa deixa de pagá-las"
+              ],
+              [
+                "CBS",
+                "Cobrada a partir de 2027",
+                "Substitui as contribuições extintas"
+              ],
+              [
+                "IPI",
+                "Mantido, com alíquotas reduzidas a zero, salvo produtos de industrialização incentivada na Zona Franca de Manaus",
+                "Alíquota zero para os utensílios da empresa"
+              ],
+              [
+                "Imposto Seletivo",
+                "Cobrado a partir de 2027, sem cumulação com o IPI",
+                "Não é objeto do caso"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "FIQUE DE OLHO! O IPI não foi extinto. Suas alíquotas foram reduzidas a zero, com exceção dos produtos que tenham industrialização incentivada na Zona Franca de Manaus."
+          },
+          {
+            "kind": "p",
+            "text": "2 Indique as alíquotas do IBS aplicáveis em 2027 e 2028, a sua correlação com a alíquota da CBS nesse período e o ato que fixa as alíquotas de referência desses tributos."
+          },
+          {
+            "kind": "p",
+            "text": "ADCT, Art. 127. Em 2027 e 2028, o imposto previsto no art. 156-A (IBS) da Constituição Federal será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento)."
+          },
+          {
+            "kind": "p",
+            "text": "Parágrafo único. No período referido no caput, a alíquota da contribuição prevista no art. 195, V (CBS), da Constituição Federal, será reduzida em 0,1 (um décimo) ponto percentual."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 344. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2027 a 31 de dezembro de 2028, o IBS será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento)."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 347. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2027 a 31 de dezembro de 2028, a alíquota da CBS será aquela fixada nos termos do inciso I do caput e dos §§ 2º e 3º, todos do art. 14, reduzida em 0,1 (um décimo) ponto percentual, exceto em relação aos combustíveis sujeitos ao regime específico de que tratam os arts. 172 a 180 desta Lei Complementar."
+          },
+          {
+            "kind": "p",
+            "text": "Em 2026, o IBS é cobrado apenas pela alíquota estadual de 0,1%. Em 2027 e 2028, a alíquota passa a ser dividida entre as duas esferas: 0,05% para o Estado e 0,05% para o Município, com total de 0,1%. A premissa da empresa repete a regra do ano de teste em um período que tem regra própria."
+          },
+          {
+            "kind": "p",
+            "text": "A correlação com a CBS está no parágrafo único do art. 127 do ADCT: no mesmo período, a alíquota da CBS é reduzida em 0,1 ponto percentual. A redução equivale à soma das alíquotas do IBS, de modo que a cobrança do IBS não eleva a carga sobre a operação. Se a alíquota da CBS fosse fixada em 9%, por exemplo, seriam aplicados 8,9% em 2027 e 2028."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 130. Resolução do Senado Federal fixará, para todas as esferas federativas, as alíquotas de referência dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, observados a forma de cálculo e os limites previstos em lei complementar, de forma a assegurar:"
+          },
+          {
+            "kind": "p",
+            "text": "§ 1º As alíquotas de referência serão fixadas no ano anterior ao de sua vigência, não se aplicando o disposto no art. 150, III, \"c\"( anterioridade nonagesimal - noventena), da Constituição Federal, com base em cálculo realizado pelo Tribunal de Contas da União."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 349. Observadas a forma de cálculo e os limites previstos nesta Seção, resolução do Senado Federal fixará:"
+          },
+          {
+            "kind": "p",
+            "text": "I - para os anos de 2027 a 2033, a alíquota de referência da CBS;"
+          },
+          {
+            "kind": "p",
+            "text": "II - para os anos de 2029 a 2033:"
+          },
+          {
+            "kind": "p",
+            "text": "a) a alíquota de referência do IBS para os Estados;"
+          },
+          {
+            "kind": "p",
+            "text": "b) a alíquota de referência do IBS para os Municípios;"
+          },
+          {
+            "kind": "p",
+            "text": "c) a alíquota de referência do IBS para o Distrito Federal, que corresponderá à soma das alíquotas de referência previstas nas alíneas “a” e “b” deste inciso;"
+          },
+          {
+            "kind": "p",
+            "text": "As alíquotas de referência não são fixadas por lei complementar. Cabe à resolução do Senado Federal fixá-las, no ano anterior ao de sua vigência, com base em cálculo realizado pelo Tribunal de Contas da União, observados a forma de cálculo e os limites previstos em lei complementar. A lei complementar define como calcular; o ato que fixa a alíquota de referência é a resolução."
+          },
+          {
+            "kind": "p",
+            "text": "O calendário é diferente para cada tributo. Para a CBS, a resolução fixa a alíquota de referência dos anos de 2027 a 2033. Para o IBS, fixa as alíquotas de referência estadual, municipal e distrital dos anos de 2029 a 2033, porque em 2027 e 2028 as alíquotas do imposto já estão definidas em 0,05% para cada esfera."
+          },
+          {
+            "kind": "p",
+            "text": "3 Indique as alíquotas do ICMS aplicáveis aos produtos da empresa de 2029 a 2032 e o possível impacto nos benefícios fiscais do ICMS."
+          },
+          {
+            "kind": "p",
+            "text": "ADCT, Art. 128. De 2029 a 2032, as alíquotas dos impostos previstos nos arts. 155, II (ICMS), e 156, III(ISS), da Constituição Federal, serão fixadas nas seguintes proporções das alíquotas fixadas nas respectivas legislações:"
+          },
+          {
+            "kind": "p",
+            "text": "I - 9/10 (nove décimos), em 2029;"
+          },
+          {
+            "kind": "p",
+            "text": "II - 8/10 (oito décimos), em 2030;"
+          },
+          {
+            "kind": "p",
+            "text": "III - 7/10 (sete décimos), em 2031;"
+          },
+          {
+            "kind": "p",
+            "text": "IV - 6/10 (seis décimos), em 2032."
+          },
+          {
+            "kind": "p",
+            "text": "§ 1º Os benefícios ou os incentivos fiscais ou financeiros relativos aos impostos previstos nos arts. 155, II(ICMS), e 156, III (ISS), da Constituição Federal não alcançados pelo disposto no caput deste artigo serão reduzidos na mesma proporção."
+          },
+          {
+            "kind": "p",
+            "text": "§ 2º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar."
+          },
+          {
+            "kind": "p",
+            "text": "§ 3º Ficam mantidos em sua integralidade, até 31 de dezembro de 2032, os percentuais utilizados para calcular os benefícios ou incentivos fiscais ou financeiros já reduzidos por força da redução das alíquotas, em decorrência do disposto no caput.\""
+          },
+          {
+            "kind": "p",
+            "text": "Art. 129. Ficam extintos, a partir de 2033, os impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal."
+          },
+          {
+            "kind": "p",
+            "text": "De 2029 a 2032, as alíquotas do ICMS e do ISS são fixadas em proporções decrescentes das alíquotas previstas nas respectivas legislações: 9/10 em 2029, 8/10 em 2030, 7/10 em 2031 e 6/10 em 2032. Em termos de redução, são 10%, 20%, 30% e 40%. A premissa da empresa aplica a todo o período a redução que vale apenas para 2032."
+          },
+          {
+            "kind": "p",
+            "text": "Uma alíquota de 18% prevista na legislação, por exemplo, corresponde a 16,2% em 2029, 14,4% em 2030, 12,6% em 2031 e 10,8% em 2032. A partir de 2033, o ICMS e o ISS estão extintos."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "ICMS E ISS DE 2029 A 2033"
+              ],
+              [
+                "Ano",
+                "Proporção da alíquota prevista na legislação",
+                "Redução"
+              ],
+              [
+                "2029",
+                "9/10",
+                "10%"
+              ],
+              [
+                "2030",
+                "8/10",
+                "20%"
+              ],
+              [
+                "2031",
+                "7/10",
+                "30%"
+              ],
+              [
+                "2032",
+                "6/10",
+                "40%"
+              ],
+              [
+                "2033",
+                "Extinção do ICMS e do ISS",
+                "Não se aplica"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Os benefícios fiscais do ICMS também são atingidos. Os benefícios ou incentivos fiscais ou financeiros não alcançados pela redução das alíquotas são reduzidos na mesma proporção, o que afasta a premissa de que permaneceriam inalterados até a extinção do imposto."
+          },
+          {
+            "kind": "p",
+            "text": "Para os benefícios que já diminuem por efeito da própria redução das alíquotas, a Emenda mantém em sua integralidade, até 31 de dezembro de 2032, os percentuais utilizados para calculá-los. O percentual do benefício é o mesmo, mas ele passa a ser aplicado sobre uma alíquota menor."
+          },
+          {
+            "kind": "p",
+            "text": "FIQUE DE OLHO! A redução do ICMS e do ISS é gradual. A proporção de 6/10, equivalente à redução de 40%, vale apenas para 2032, e a extinção ocorre a partir de 2033."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-05",
+        "ordem": 105,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #05",
+        "disciplina_cod": "AUD",
+        "disciplina_nome": "Auditoria Fiscal",
+        "meta_origem": "Leidi/Meta-14 • Meta-06",
+        "titulo": "Inédita Guruja 05 — Auditoria Fiscal",
+        "subtitulo": "Auditoria Fiscal • Meta Discursiva SEFAZ/AL (Leidi/Meta-14 • Meta-06)",
+        "resumo_rua": "Auditoria fiscal no Ativo Circulante de indústria alimentícia em Alagoas cuja conta Caixa apresenta saldo credor ('estouro de caixa'): natureza devedora da conta Caixa, nexo com pagamentos à margem da escrituração por omissão de receitas, t…",
+        "tempo_leitura_min": 5,
+        "gatilhos_memoria": [
+          "Lei Estadual nº 5.900/1996",
+          "estouro de caixa",
+          "omissão de receitas",
+          "presunção legal",
+          "saldo credor de caixa",
+          "omissão de receita",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "Auditoria fiscal no Ativo Circulante de indústria alimentícia em Alagoas cuja conta Caixa apresenta saldo credor ('estouro de caixa'): natureza devedora da conta Caixa, nexo com pagamentos à margem da escrituração por omissão de receitas, técnica de recomposição do fluxo para apurar o limite inferior omitido e presunção legal de ocorrência de operação tributável sem pagamento do imposto na Lei Estadual AL nº 5.900/1996.",
+        "redacao_modelo_titulo": "Proposta de Solução / Espelho Oficial Guruja (Auditoria Fiscal ICMS/AL)",
+        "redacao_modelo_paragrafos": [
+          "Trata-se de auditoria no ativo circulante de empresa fabricante de produtos alimentícios, localizada no Estado de Alagoas.",
+          "A conta caixa está apresentando saldo credor, situação conhecida como saldo credor de caixa ou estouro de caixa. Essa é uma conta que representa o numerário que existe fisicamente na empresa, de maneira que – em condições normais – seu saldo não poderia ser negativo (credor). Na pior das hipóteses, o saldo da conta caixa seria igual a zero. (2,5 pontos)",
+          "O cenário observado pode ter sido causado pela omissão de receitas, tendo o contribuinte deixado de escriturá-las para reduzir a base de cálculo dos tributos correspondentes. Nesse sentido, a empresa deixa de efetuar lançamentos de receitas que aumentariam o saldo da conta “caixa”, e não faz o mesmo com as despesas que reduzem o saldo dessa conta. Em outros termos, o contribuinte omite um ou mais lançamentos a débito na conta caixa (por exemplo, receitas recebidas à vista), e escritura os lançamentos a crédito nessa conta de forma regular (por exemplo, pagamento de despesas a vista). (2,5 pontos)",
+          "É possível determinar um limite inferior para a receita omitida, ou seja, é possível concluir que o contribuinte omitiu – no mínimo – um determinado valor. Para apurar esse montante, a auditoria fiscal deve calcular o saldo do caixa ao longo de todo o período analisado. Esse procedimento é denominado recomposição contábil do fluxo de caixa da empresa. Ao efetuar a recomposição, pode-se concluir que a receita omitida seria, no mínimo, igual ao maior saldo credor existente no período. (2,5 pontos)",
+          "Finalmente, pode-se dizer que o saldo credor de caixa caracteriza hipótese de presunção de omissão de receita. É o que prevê a lei do ICMS/AL, ao estatuir que se presumem ocorridas operações ou prestações, internas, tributadas, sem pagamento do imposto e desacompanhadas de documento fiscal, ressalvada ao sujeito passivo a prova da improcedência da presunção, dentre outras, a omissão de registro de aplicação de recursos em contas representativas de disponibilidades ou direitos. (2,5 pontos)"
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Durante a resolução, dê especial atenção aos seguintes aspectos:"
+          },
+          {
+            "kind": "p",
+            "text": "Natureza da conta Caixa e interpretação de seus saldos;"
+          },
+          {
+            "kind": "p",
+            "text": "Saldo credor da conta Caixa (estouro de caixa);"
+          },
+          {
+            "kind": "p",
+            "text": "Indícios de omissão de receitas;"
+          },
+          {
+            "kind": "p",
+            "text": "Procedimentos de auditoria para identificação e quantificação de irregularidades;"
+          },
+          {
+            "kind": "p",
+            "text": "Presunções legais de omissão de receitas previstas na Lei Estadual nº 5.900/1996."
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Trata-se de auditoria no ativo circulante de empresa fabricante de produtos alimentícios, localizada no Estado de Alagoas."
+          },
+          {
+            "kind": "p",
+            "text": "A conta caixa está apresentando saldo credor, situação conhecida como saldo credor de caixa ou estouro de caixa. Essa é uma conta que representa o numerário que existe fisicamente na empresa, de maneira que – em condições normais – seu saldo não poderia ser negativo (credor). Na pior das hipóteses, o saldo da conta caixa seria igual a zero. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "O cenário observado pode ter sido causado pela omissão de receitas, tendo o contribuinte deixado de escriturá-las para reduzir a base de cálculo dos tributos correspondentes. Nesse sentido, a empresa deixa de efetuar lançamentos de receitas que aumentariam o saldo da conta “caixa”, e não faz o mesmo com as despesas que reduzem o saldo dessa conta. Em outros termos, o contribuinte omite um ou mais lançamentos a débito na conta caixa (por exemplo, receitas recebidas à vista), e escritura os lançamentos a crédito nessa conta de forma regular (por exemplo, pagamento de despesas a vista). (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "É possível determinar um limite inferior para a receita omitida, ou seja, é possível concluir que o contribuinte omitiu – no mínimo – um determinado valor. Para apurar esse montante, a auditoria fiscal deve calcular o saldo do caixa ao longo de todo o período analisado. Esse procedimento é denominado recomposição contábil do fluxo de caixa da empresa. Ao efetuar a recomposição, pode-se concluir que a receita omitida seria, no mínimo, igual ao maior saldo credor existente no período. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Finalmente, pode-se dizer que o saldo credor de caixa caracteriza hipótese de presunção de omissão de receita. É o que prevê a lei do ICMS/AL, ao estatuir que se presumem ocorridas operações ou prestações, internas, tributadas, sem pagamento do imposto e desacompanhadas de documento fiscal, ressalvada ao sujeito passivo a prova da improcedência da presunção, dentre outras, a omissão de registro de aplicação de recursos em contas representativas de disponibilidades ou direitos. (2,5 pontos)"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-01",
+        "ordem": 201,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #01",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Leidi/Meta-08",
+        "titulo": "Discursiva Comentada #01 — Ciência de Dados - Banco de Dados. Chaves. Relacionamentos. Normalização - PCDF - 2025",
+        "subtitulo": "Ciência de Dados • Espelho Selecionado Guruja (Leidi/Meta-08)",
+        "resumo_rua": "1 - Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é…",
+        "tempo_leitura_min": 2,
+        "gatilhos_memoria": [
+          "3FN",
+          "1:1",
+          "1:N",
+          "N:M",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "redacao_modelo_paragrafos": [
+          "1 - Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é um campo ou conjunto de campos que estabelece uma relação entre duas tabelas de um banco de dados relacional e se refere a uma chave primária de outra tabela.",
+          "2 - Para que uma tabela esteja na terceira forma normal (3FN), ela deve ter (i) uma chave primária única para registrar cada registro, além disso (ii) todos os atributos que não são chave devem depender da chave primária completa e (iii) todos os atributos que não são chave devem depender diretamente da chave primária.",
+          "3 - Existem três variações possíveis de cardinalidade: (i) 1:1 – cada instância de uma entidade relaciona-se com uma, e somente uma, instância da outra; (ii) 1:N (ou N:1) – uma instância relaciona-se com várias na outra entidade, mas cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira entidade; (iii) N:N (ou N:M) – uma instância relaciona-se com várias ocorrências na outra entidade, e vice-versa.",
+          "4 - Para representar o relacionamento de PROPRIEDADE entre essas entidades, a tabela CLIENTE deve conter os campos CPF e NOME, cuja chave primária deve ser o CPF; e a tabela TELEFONE deve conter os campos CPF, DDD e TELEFONE, em que a chave primária consiste dos campos CPF, DDD e TELEFONE, e a chave estrangeira é o CPF, que é a chave primária na tabela."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "1 - Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é um campo ou conjunto de campos que estabelece uma relação entre duas tabelas de um banco de dados relacional e se refere a uma chave primária de outra tabela."
+          },
+          {
+            "kind": "p",
+            "text": "2 - Para que uma tabela esteja na terceira forma normal (3FN), ela deve ter (i) uma chave primária única para registrar cada registro, além disso (ii) todos os atributos que não são chave devem depender da chave primária completa e (iii) todos os atributos que não são chave devem depender diretamente da chave primária."
+          },
+          {
+            "kind": "p",
+            "text": "3 - Existem três variações possíveis de cardinalidade: (i) 1:1 – cada instância de uma entidade relaciona-se com uma, e somente uma, instância da outra; (ii) 1:N (ou N:1) – uma instância relaciona-se com várias na outra entidade, mas cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira entidade; (iii) N:N (ou N:M) – uma instância relaciona-se com várias ocorrências na outra entidade, e vice-versa."
+          },
+          {
+            "kind": "p",
+            "text": "4 - Para representar o relacionamento de PROPRIEDADE entre essas entidades, a tabela CLIENTE deve conter os campos CPF e NOME, cuja chave primária deve ser o CPF; e a tabela TELEFONE deve conter os campos CPF, DDD e TELEFONE, em que a chave primária consiste dos campos CPF, DDD e TELEFONE, e a chave estrangeira é o CPF, que é a chave primária na tabela."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-02",
+        "ordem": 202,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #02",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Leidi/Meta-03",
+        "titulo": "Discursiva Comentada #02 — Ciência de Dados - ETL - ANATEL - 2023",
+        "subtitulo": "Ciência de Dados • Espelho Selecionado Guruja (Leidi/Meta-03)",
+        "resumo_rua": "1. Etapas envolvidas nas duas abordagens. Extração: a extração é a primeira etapa do ETL e do ELT. Esta etapa trata da coleta de dados brutos de diferentes fontes. Podem ser bancos de dados, arquivos, aplicações de software como s…",
+        "tempo_leitura_min": 5,
+        "gatilhos_memoria": [
+          "ETL",
+          "ELT",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "redacao_modelo_paragrafos": [
+          "1. Etapas envolvidas nas duas abordagens. Extração: a extração é a primeira etapa do ETL e do ELT. Esta etapa trata da coleta de dados brutos de diferentes fontes. Podem ser bancos de dados, arquivos, aplicações de software como serviço (SaaS), sensores da Internet das Coisas (IoT) ou eventos de aplicações. Os dados coletados nessa etapa podem ser semiestruturados, estruturados ou não estruturados. Transformação: no processo de ETL, a transformação é a segunda etapa, enquanto no ELT é a terceira. Essa etapa se concentra em transformar os dados brutos de sua estrutura original em um formato que atenda aos requisitos do sistema de destino em que se planeja armazenar os dados para análise. Exemplos de transformação incluem alteração de tipos ou formatos de dados, remoção de dados inconsistentes ou imprecisos, remoção de dados duplicados. Carga: nesta fase, os dados são armazenados no banco de dados de destino. Os processos de ETL carregam dados como uma etapa final, para que as ferramentas de geração de relatórios possam usá-los diretamente para gerar relatórios e insights acionáveis. No entanto, no ELT, ainda é preciso transformar os dados extraídos após carregá-los.",
+          "2. Diferenças entre as duas abordagens. Local de transformação e carga: a transformação e a carga ocorrem em locais diferentes e usam processos distintos. O processo ETL transforma dados em um servidor de processamento secundário. Em contraste, o processo ELT carrega dados brutos diretamente no data warehouse de destino. Uma vez lá, é possível transformar os dados sempre que for preciso. Compatibilidade de dados: o ETL é mais adequado para dados estruturados que podem ser representados em tabelas com linhas e colunas. Ele transforma um conjunto de dados estruturados em outro formato estruturado e depois o carrega. Por outro lado, o ELT lida com todos os tipos de dados, incluindo dados não estruturados, como imagens ou documentos, que não podem ser armazenados em formato tabular. Com o ELT, o processo carrega os vários formatos de dados no data warehouse de destino. A partir daí, é possível transformá-lo ainda mais no formato desejado. Velocidade: o ELT é mais rápido que o ETL. O ETL tem uma etapa adicional antes de carregar dados no destino, que é difícil de escalar e desacelera o sistema à medida que o tamanho dos dados aumenta. Em contraste, o ELT carrega os dados diretamente no sistema de destino e os transforma em paralelo. Ele usa o poder de processamento e a paralelização que os data warehouses em nuvem oferecem para fornecer transformação de dados em tempo real ou quase em tempo real para análise. Custos: o processo de ETL exige o envolvimento da análise desde o início. É necessário que os analistas planejem com antecedência os relatórios que desejam gerar e definam estruturas e formatação de dados. O tempo necessário para a configuração aumenta, o que aumenta os custos. Uma infraestrutura adicional de servidor para transformações também pode custar mais. O ELT tem menos sistemas que o ETL, pois todas as transformações ocorrem no data warehouse de destino. Com menos sistemas, há menos para manter, resultando em uma pilha de dados mais simples e menores custos de configuração. Segurança: ao trabalhar com dados pessoais, é necessário cumprir os regulamentos de privacidade de dados. As empresas devem proteger as informações de identificação pessoal (PII) contra acesso não autorizado. No ETL, os desenvolvedores precisam criar soluções personalizadas, como mascarar PII para monitorar e proteger os dados. Por outro lado, as soluções ELT fornecem muitos recursos de segurança, como controle de acesso granular e autenticação multifatorial, diretamente no data warehouse. Pode-se investir mais tempo em análises e menos tempo no atendimento aos requisitos de regulamentação de dados.",
+          "3. Exemplos em que a abordagem ETL é mais indicada que a ELT. Bancos de dados antigos: às vezes, é mais benéfico usar o ETL para integrar bancos de dados legados ou fontes de dados de terceiros com formatos de dados predeterminados. Somente é preciso transformá-lo e carregá-lo uma vez em seu sistema. Depois de transformado, pode-se usá-lo com mais eficiência para todas as análises futuras. Experimentação: em grandes organizações, os engenheiros de dados conduzem experimentos, como descobrir fontes de dados ocultas para análise e testar novas ideias para responder a consultas comerciais. O ETL é útil em experimentos de dados para entender o banco de dados e sua utilidade em um cenário específico. Análise complexa: o ETL e o ELT podem ser usados juntos para análises complexas que usam vários formatos de dados de fontes variadas. Os cientistas de dados podem configurar pipelines de ETL a partir de algumas das fontes e usar o ELT com o resto. Isso melhora a eficiência da análise e aumenta a performance da aplicação em alguns casos. Aplicações de IoT: as aplicações da Internet das Coisas (IoT) que usam fluxos de dados de sensores geralmente se beneficiam do ETL em vez do ELT."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "1. Etapas envolvidas nas duas abordagens. Extração: a extração é a primeira etapa do ETL e do ELT. Esta etapa trata da coleta de dados brutos de diferentes fontes. Podem ser bancos de dados, arquivos, aplicações de software como serviço (SaaS), sensores da Internet das Coisas (IoT) ou eventos de aplicações. Os dados coletados nessa etapa podem ser semiestruturados, estruturados ou não estruturados. Transformação: no processo de ETL, a transformação é a segunda etapa, enquanto no ELT é a terceira. Essa etapa se concentra em transformar os dados brutos de sua estrutura original em um formato que atenda aos requisitos do sistema de destino em que se planeja armazenar os dados para análise. Exemplos de transformação incluem alteração de tipos ou formatos de dados, remoção de dados inconsistentes ou imprecisos, remoção de dados duplicados. Carga: nesta fase, os dados são armazenados no banco de dados de destino. Os processos de ETL carregam dados como uma etapa final, para que as ferramentas de geração de relatórios possam usá-los diretamente para gerar relatórios e insights acionáveis. No entanto, no ELT, ainda é preciso transformar os dados extraídos após carregá-los."
+          },
+          {
+            "kind": "p",
+            "text": "2. Diferenças entre as duas abordagens. Local de transformação e carga: a transformação e a carga ocorrem em locais diferentes e usam processos distintos. O processo ETL transforma dados em um servidor de processamento secundário. Em contraste, o processo ELT carrega dados brutos diretamente no data warehouse de destino. Uma vez lá, é possível transformar os dados sempre que for preciso. Compatibilidade de dados: o ETL é mais adequado para dados estruturados que podem ser representados em tabelas com linhas e colunas. Ele transforma um conjunto de dados estruturados em outro formato estruturado e depois o carrega. Por outro lado, o ELT lida com todos os tipos de dados, incluindo dados não estruturados, como imagens ou documentos, que não podem ser armazenados em formato tabular. Com o ELT, o processo carrega os vários formatos de dados no data warehouse de destino. A partir daí, é possível transformá-lo ainda mais no formato desejado. Velocidade: o ELT é mais rápido que o ETL. O ETL tem uma etapa adicional antes de carregar dados no destino, que é difícil de escalar e desacelera o sistema à medida que o tamanho dos dados aumenta. Em contraste, o ELT carrega os dados diretamente no sistema de destino e os transforma em paralelo. Ele usa o poder de processamento e a paralelização que os data warehouses em nuvem oferecem para fornecer transformação de dados em tempo real ou quase em tempo real para análise. Custos: o processo de ETL exige o envolvimento da análise desde o início. É necessário que os analistas planejem com antecedência os relatórios que desejam gerar e definam estruturas e formatação de dados. O tempo necessário para a configuração aumenta, o que aumenta os custos. Uma infraestrutura adicional de servidor para transformações também pode custar mais. O ELT tem menos sistemas que o ETL, pois todas as transformações ocorrem no data warehouse de destino. Com menos sistemas, há menos para manter, resultando em uma pilha de dados mais simples e menores custos de configuração. Segurança: ao trabalhar com dados pessoais, é necessário cumprir os regulamentos de privacidade de dados. As empresas devem proteger as informações de identificação pessoal (PII) contra acesso não autorizado. No ETL, os desenvolvedores precisam criar soluções personalizadas, como mascarar PII para monitorar e proteger os dados. Por outro lado, as soluções ELT fornecem muitos recursos de segurança, como controle de acesso granular e autenticação multifatorial, diretamente no data warehouse. Pode-se investir mais tempo em análises e menos tempo no atendimento aos requisitos de regulamentação de dados."
+          },
+          {
+            "kind": "p",
+            "text": "3. Exemplos em que a abordagem ETL é mais indicada que a ELT. Bancos de dados antigos: às vezes, é mais benéfico usar o ETL para integrar bancos de dados legados ou fontes de dados de terceiros com formatos de dados predeterminados. Somente é preciso transformá-lo e carregá-lo uma vez em seu sistema. Depois de transformado, pode-se usá-lo com mais eficiência para todas as análises futuras. Experimentação: em grandes organizações, os engenheiros de dados conduzem experimentos, como descobrir fontes de dados ocultas para análise e testar novas ideias para responder a consultas comerciais. O ETL é útil em experimentos de dados para entender o banco de dados e sua utilidade em um cenário específico. Análise complexa: o ETL e o ELT podem ser usados juntos para análises complexas que usam vários formatos de dados de fontes variadas. Os cientistas de dados podem configurar pipelines de ETL a partir de algumas das fontes e usar o ELT com o resto. Isso melhora a eficiência da análise e aumenta a performance da aplicação em alguns casos. Aplicações de IoT: as aplicações da Internet das Coisas (IoT) que usam fluxos de dados de sensores geralmente se beneficiam do ETL em vez do ELT."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-03",
+        "ordem": 203,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #03",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-09",
+        "titulo": "Discursiva Comentada #03 — Finanças Públicas - Funções do Estado - SEFAZ - ES-2022",
+        "subtitulo": "Finanças Públicas • Espelho Selecionado Guruja (Leidi/Meta-09)",
+        "resumo_rua": "A função estabilizadora do governo consiste na utilização de instrumentos de política econômica, especialmente das políticas fiscal e monetária, com o objetivo de reduzir as flutuações da atividade econômica e promover a estabilid…",
+        "tempo_leitura_min": 2,
+        "gatilhos_memoria": [
+          "déficit primário",
+          "déficit nominal",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "redacao_modelo_paragrafos": [
+          "A função estabilizadora do governo consiste na utilização de instrumentos de política econômica, especialmente das políticas fiscal e monetária, com o objetivo de reduzir as flutuações da atividade econômica e promover a estabilidade macroeconômica. Nesse sentido, busca assegurar o crescimento econômico sustentável, a estabilidade do nível geral de preços e a manutenção de elevados níveis de emprego, contribuindo para um ambiente favorável aos investimentos, à produção e ao desenvolvimento nacional.",
+          "Além disso, a política fiscal relaciona-se à função distributiva do governo por meio da utilização da tributação e dos gastos públicos para reduzir as desigualdades de renda e riqueza. Nesse contexto, a adoção de uma tributação progressiva sobre a renda, combinada com políticas de transferências de recursos às famílias de baixa renda, como o Bolsa Família, constitui exemplo de atuação estatal voltada à redistribuição de renda e à promoção da justiça social.",
+          "No que se refere ao esforço fiscal destinado à melhoria das contas públicas, o governo deve utilizar o conceito de déficit primário, caracterizado pela diferença negativa entre as receitas e as despesas primárias, excluídos os encargos com juros da dívida pública. Esse indicador permite avaliar o resultado das decisões fiscais correntes e o esforço governamental na gestão de receitas e despesas, sem a influência direta dos encargos financeiros decorrentes do endividamento anterior, sendo, portanto, adequado para orientar medidas de ajuste fiscal.",
+          "Por outro lado, para analisar a evolução da dívida pública, o conceito mais relevante é o déficit nominal, que considera tanto o resultado primário quanto os juros nominais incidentes sobre a dívida pública. Isso porque os encargos financeiros também contribuem para o aumento do endividamento, mesmo quando o governo apresenta superávit primário. Dessa forma, o resultado nominal permite avaliar de maneira mais abrangente a necessidade de financiamento do setor público e sua relação com a dinâmica da dívida, embora outros fatores, como ajustes patrimoniais e cambiais, também possam influenciar seu estoque."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Sugestão de Resposta:"
+          },
+          {
+            "kind": "p",
+            "text": "A função estabilizadora do governo consiste na utilização de instrumentos de política econômica, especialmente das políticas fiscal e monetária, com o objetivo de reduzir as flutuações da atividade econômica e promover a estabilidade macroeconômica. Nesse sentido, busca assegurar o crescimento econômico sustentável, a estabilidade do nível geral de preços e a manutenção de elevados níveis de emprego, contribuindo para um ambiente favorável aos investimentos, à produção e ao desenvolvimento nacional."
+          },
+          {
+            "kind": "p",
+            "text": "Além disso, a política fiscal relaciona-se à função distributiva do governo por meio da utilização da tributação e dos gastos públicos para reduzir as desigualdades de renda e riqueza. Nesse contexto, a adoção de uma tributação progressiva sobre a renda, combinada com políticas de transferências de recursos às famílias de baixa renda, como o Bolsa Família, constitui exemplo de atuação estatal voltada à redistribuição de renda e à promoção da justiça social."
+          },
+          {
+            "kind": "p",
+            "text": "No que se refere ao esforço fiscal destinado à melhoria das contas públicas, o governo deve utilizar o conceito de déficit primário, caracterizado pela diferença negativa entre as receitas e as despesas primárias, excluídos os encargos com juros da dívida pública. Esse indicador permite avaliar o resultado das decisões fiscais correntes e o esforço governamental na gestão de receitas e despesas, sem a influência direta dos encargos financeiros decorrentes do endividamento anterior, sendo, portanto, adequado para orientar medidas de ajuste fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "Por outro lado, para analisar a evolução da dívida pública, o conceito mais relevante é o déficit nominal, que considera tanto o resultado primário quanto os juros nominais incidentes sobre a dívida pública. Isso porque os encargos financeiros também contribuem para o aumento do endividamento, mesmo quando o governo apresenta superávit primário. Dessa forma, o resultado nominal permite avaliar de maneira mais abrangente a necessidade de financiamento do setor público e sua relação com a dinâmica da dívida, embora outros fatores, como ajustes patrimoniais e cambiais, também possam influenciar seu estoque."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-04",
+        "ordem": 204,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #04",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-05",
+        "titulo": "Discursiva Comentada #04 — Finanças Públicas - Instrumentos de Planejamento - TC - DF-2021",
+        "subtitulo": "Finanças Públicas • Espelho Selecionado Guruja (Leidi/Meta-05)",
+        "resumo_rua": "1 Instrumentos jurídicos que compõem o modelo orçamentário brasileiro, sua vigência e a relação de dependência entre eles",
+        "tempo_leitura_min": 8,
+        "gatilhos_memoria": [
+          "PPA",
+          "LDO",
+          "LOA",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "redacao_modelo_paragrafos": [
+          "1 Instrumentos jurídicos que compõem o modelo orçamentário brasileiro, sua vigência e a relação de dependência entre eles",
+          "O modelo orçamentário brasileiro é definido na Constituição Federal de 1988 (CF). Compõe-se de três instrumentos: o plano plurianual (PPA), com vigências de médio prazo (4 anos); a lei de diretrizes orçamentárias (LDO) e a lei orçamentária anual (LOA), ambas instrumentos de planejamento de curto prazo. com vigência anual. A LOA e a LDO com vigência anual (considerando que sua efetividade só ocorre durante a execução da LOA), ou de 18 meses para a LDO, se considerarmos o período que vai da sua aprovação até o encerramento do exercício seguinte. A LDO, ao identificar no PPA as ações que receberão prioridade no exercício seguinte, torna-se o elo intermediário entre o PPA, que funciona como um plano de médio prazo do governo, e a LOA, que é o instrumento que viabiliza a execução do plano de trabalho do exercício a que se refere.",
+          "2 Conteúdo fundamental do instrumento de planejamento de médio prazo",
+          "O PPA é o instrumento de planejamento de médio prazo e reflete as políticas públicas governamentais, orienta a atuação do governo e define diretrizes, objetivos, metas e programas. Dessa forma, o conteúdo fundamental do PPA é o estabelecimento, de forma regionalizada, das diretrizes, dos objetivos e das metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.",
+          "3 Instrumento de planejamento intermediário e ligação com o planejamento de médio e de curto prazo",
+          "O instrumento de planejamento intermediário tem vigência de um ano e se constitui na LDO. Uma das principais funções da LDO é estabelecer parâmetros necessários à alocação dos recursos no orçamento anual, de forma a garantir, dentro do possível, a realização das metas e dos objetivos contemplados no PPA. É papel da LDO ajustar as ações de governo, previstas no PPA, às reais possibilidades de caixa do Tesouro Nacional e selecionar, dentre os programas incluídos no PPA, aqueles que terão prioridade na execução do orçamento subsequente. A lei de diretrizes orçamentárias compreenderá fundamentalmente as metas e prioridades da administração pública federal (inclusive as despesas de capital para o exercício financeiro subsequente), orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento.",
+          "4 Estrutura do instrumento de planejamento de curto prazo e as partes que o compõem",
+          "A lei orçamentária da União estima receitas e fixa as despesas para um exercício financeiro. De um lado, permite avaliar as fontes de recursos públicos no universo dos contribuintes e, de outro, quem são os beneficiários desses recursos. A lei orçamentária anual é composta fundamentalmente de três partes:I – o orçamento fiscal referente aos poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo poder público;II – o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto;III – o orçamento da seguridade social, abrangendo todas as entidades e os órgãos a ela vinculados, da administração direta ou indireta, bem como os fundos e as fundações instituídos e mantidos pelo poder público.",
+          "5 Classificação orçamentária e as principais classificações da despesa e da receita",
+          "Classificação orçamentária se refere à organização do orçamento segundo critérios que possibilitam a compreensão geral das funções deste instrumento, propiciando informações para a administração, a gerência e a tomada de decisões. No modelo orçamentário brasileiro, são observadas classificações para a despesa e para a receita. Da despesa, as principais são classificação institucional, classificação funcional e programática, de natureza da despesa e por fonte de recursos, Identificador de Uso, Esfera Orçamentária e Identificador de Resultado Primário; da receita, classificação por natureza de receita, e por fonte de recursos e por identificador de recurso primário. A estrutura programática traz a classificação por programa (tema da política pública), objetivos (o que se pretende alcançar), iniciativas (o que será entregue) e ações (o que será desenvolvido).",
+          "6 Créditos orçamentários, créditos adicionais e classificação dos créditos adicionais",
+          "Os créditos orçamentários compreendem o conjunto de categorias classificatórias que especificam as ações constantes do orçamento. O crédito orçamentário é portador de uma dotação e essa é o limite de recurso financeiro autorizado. O crédito orçamentário ordinário é a autorização de despesa solicitada por um governo ao parlamento ou concedida por esse. Já os créditos adicionais são as autorizações de despesas não computadas ou insuficientemente dotadas na Lei de Orçamento. A depender de sua finalidade, classificam-se em: suplementares, especiais e extraordinários. Os suplementares destinam-se ao reforço de uma dotação orçamentária já existente, ao passo que os especiais visam atender a uma necessidade não contemplada no orçamento. Créditos extraordinários, por sua vez, pressupõem uma situação de urgência ou imprevisível, tal como guerra, comoção interna ou calamidade pública. Os créditos suplementares e especiais dependem de autorização legislativa, ao passo que os extraordinários são abertos por decreto do Poder Executivo, que deles dará ciência imediata ao Poder Legislativo. Os créditos adicionais, uma vez aprovados, incorporam-se ao orçamento do exercício.",
+          "QUESITOS AVALIADOS",
+          "2.10 – Não citou nenhum dos três instrumentos (PPA, LDO e LOA), nem abordou a vigência e a relação de dependência entre eles.1 – Citou os três instrumentos (PPA, LDO e LOA), mas não abordou a vigência nem explicitou a relação de dependência entre eles.2 – Citou os três instrumentos (PPA, LDO e LOA) e abordou a vigência, mas não explicitou a relação de dependência entre eles.3 – Citou os três instrumentos (PPA, LDO e LOA), abordou sua vigência e explicitou a relação de dependência entre eles.",
+          "2.20 – Não abordou o aspecto ou apresentou resposta totalmente incorreta.1 – Apresentou o conteúdo do PPA, mas abordou somente as receitas de capital, sem mencionar as receitas de duração continuada.2 – Apresentou o conteúdo do PPA, abordando as receitas de capital e as receitas de duração continuada.",
+          "2.30 – Não definiu/conceituou a LDO nem explicou a ligação entre PPA, LDO e LOA.1 – Citou a LDO, mas relacionou apenas dois conteúdos fundamentais da LDO.2 – Citou a LDO e relacionou ao menos três conteúdos fundamentais da LDO, mas não definiu/conceituou a LDO nem explicou a ligação entre PPA, LDO e LOA.3 – Citou a LDO, relacionou ao menos três conteúdos fundamentais da LDO e explicou a ligação entre PPA, LDO e LOA.",
+          "2.40 – Não abordou o aspecto ou apresentou resposta totalmente incorreta.1 – Abordou a estrutura da LOA, mas citou apenas uma das partes que compõem o instrumento.2 – Abordou a estrutura da LOA, mas citou apenas duas partes que compõem o instrumento.3 – Abordou a estrutura da LOA e citou as três partes que compõem o instrumento.",
+          "2.50 – Não definiu classificação orçamentária nem citou as principais classificações da despesa e da receita.1 – Definiu classificação orçamentária, mas não citou as principais classificações da despesa e da receita;2 – Definiu classificação orçamentária, mas citou parcialmente / forma incompleta as principais classificações da despesa e da receita.3 – Definiu classificação orçamentária e citou as principais classificações da despesa e da receita.",
+          "2.60 – Não definiu créditos orçamentários e créditos adicionais nem classificou os créditos adicionais.1 – Definiu créditos orçamentários e créditos adicionais, mas não classificou /explicou os créditos adicionais.2 – Definiu créditos orçamentários e créditos adicionais, mas classificou /explicou de forma incompleta os créditos adicionais.3 – Definiu créditos orçamentários e créditos adicionais e classificou /explicou de forma completa os créditos adicionais."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "1 Instrumentos jurídicos que compõem o modelo orçamentário brasileiro, sua vigência e a relação de dependência entre eles"
+          },
+          {
+            "kind": "p",
+            "text": "O modelo orçamentário brasileiro é definido na Constituição Federal de 1988 (CF). Compõe-se de três instrumentos: o plano plurianual (PPA), com vigências de médio prazo (4 anos); a lei de diretrizes orçamentárias (LDO) e a lei orçamentária anual (LOA), ambas instrumentos de planejamento de curto prazo. com vigência anual. A LOA e a LDO com vigência anual (considerando que sua efetividade só ocorre durante a execução da LOA), ou de 18 meses para a LDO, se considerarmos o período que vai da sua aprovação até o encerramento do exercício seguinte. A LDO, ao identificar no PPA as ações que receberão prioridade no exercício seguinte, torna-se o elo intermediário entre o PPA, que funciona como um plano de médio prazo do governo, e a LOA, que é o instrumento que viabiliza a execução do plano de trabalho do exercício a que se refere."
+          },
+          {
+            "kind": "p",
+            "text": "2 Conteúdo fundamental do instrumento de planejamento de médio prazo"
+          },
+          {
+            "kind": "p",
+            "text": "O PPA é o instrumento de planejamento de médio prazo e reflete as políticas públicas governamentais, orienta a atuação do governo e define diretrizes, objetivos, metas e programas. Dessa forma, o conteúdo fundamental do PPA é o estabelecimento, de forma regionalizada, das diretrizes, dos objetivos e das metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada."
+          },
+          {
+            "kind": "p",
+            "text": "3 Instrumento de planejamento intermediário e ligação com o planejamento de médio e de curto prazo"
+          },
+          {
+            "kind": "p",
+            "text": "O instrumento de planejamento intermediário tem vigência de um ano e se constitui na LDO. Uma das principais funções da LDO é estabelecer parâmetros necessários à alocação dos recursos no orçamento anual, de forma a garantir, dentro do possível, a realização das metas e dos objetivos contemplados no PPA. É papel da LDO ajustar as ações de governo, previstas no PPA, às reais possibilidades de caixa do Tesouro Nacional e selecionar, dentre os programas incluídos no PPA, aqueles que terão prioridade na execução do orçamento subsequente. A lei de diretrizes orçamentárias compreenderá fundamentalmente as metas e prioridades da administração pública federal (inclusive as despesas de capital para o exercício financeiro subsequente), orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento."
+          },
+          {
+            "kind": "p",
+            "text": "4 Estrutura do instrumento de planejamento de curto prazo e as partes que o compõem"
+          },
+          {
+            "kind": "p",
+            "text": "A lei orçamentária da União estima receitas e fixa as despesas para um exercício financeiro. De um lado, permite avaliar as fontes de recursos públicos no universo dos contribuintes e, de outro, quem são os beneficiários desses recursos. A lei orçamentária anual é composta fundamentalmente de três partes:I – o orçamento fiscal referente aos poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo poder público;II – o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto;III – o orçamento da seguridade social, abrangendo todas as entidades e os órgãos a ela vinculados, da administração direta ou indireta, bem como os fundos e as fundações instituídos e mantidos pelo poder público."
+          },
+          {
+            "kind": "p",
+            "text": "5 Classificação orçamentária e as principais classificações da despesa e da receita"
+          },
+          {
+            "kind": "p",
+            "text": "Classificação orçamentária se refere à organização do orçamento segundo critérios que possibilitam a compreensão geral das funções deste instrumento, propiciando informações para a administração, a gerência e a tomada de decisões. No modelo orçamentário brasileiro, são observadas classificações para a despesa e para a receita. Da despesa, as principais são classificação institucional, classificação funcional e programática, de natureza da despesa e por fonte de recursos, Identificador de Uso, Esfera Orçamentária e Identificador de Resultado Primário; da receita, classificação por natureza de receita, e por fonte de recursos e por identificador de recurso primário. A estrutura programática traz a classificação por programa (tema da política pública), objetivos (o que se pretende alcançar), iniciativas (o que será entregue) e ações (o que será desenvolvido)."
+          },
+          {
+            "kind": "p",
+            "text": "6 Créditos orçamentários, créditos adicionais e classificação dos créditos adicionais"
+          },
+          {
+            "kind": "p",
+            "text": "Os créditos orçamentários compreendem o conjunto de categorias classificatórias que especificam as ações constantes do orçamento. O crédito orçamentário é portador de uma dotação e essa é o limite de recurso financeiro autorizado. O crédito orçamentário ordinário é a autorização de despesa solicitada por um governo ao parlamento ou concedida por esse. Já os créditos adicionais são as autorizações de despesas não computadas ou insuficientemente dotadas na Lei de Orçamento. A depender de sua finalidade, classificam-se em: suplementares, especiais e extraordinários. Os suplementares destinam-se ao reforço de uma dotação orçamentária já existente, ao passo que os especiais visam atender a uma necessidade não contemplada no orçamento. Créditos extraordinários, por sua vez, pressupõem uma situação de urgência ou imprevisível, tal como guerra, comoção interna ou calamidade pública. Os créditos suplementares e especiais dependem de autorização legislativa, ao passo que os extraordinários são abertos por decreto do Poder Executivo, que deles dará ciência imediata ao Poder Legislativo. Os créditos adicionais, uma vez aprovados, incorporam-se ao orçamento do exercício."
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "2.10 – Não citou nenhum dos três instrumentos (PPA, LDO e LOA), nem abordou a vigência e a relação de dependência entre eles.1 – Citou os três instrumentos (PPA, LDO e LOA), mas não abordou a vigência nem explicitou a relação de dependência entre eles.2 – Citou os três instrumentos (PPA, LDO e LOA) e abordou a vigência, mas não explicitou a relação de dependência entre eles.3 – Citou os três instrumentos (PPA, LDO e LOA), abordou sua vigência e explicitou a relação de dependência entre eles."
+          },
+          {
+            "kind": "p",
+            "text": "2.20 – Não abordou o aspecto ou apresentou resposta totalmente incorreta.1 – Apresentou o conteúdo do PPA, mas abordou somente as receitas de capital, sem mencionar as receitas de duração continuada.2 – Apresentou o conteúdo do PPA, abordando as receitas de capital e as receitas de duração continuada."
+          },
+          {
+            "kind": "p",
+            "text": "2.30 – Não definiu/conceituou a LDO nem explicou a ligação entre PPA, LDO e LOA.1 – Citou a LDO, mas relacionou apenas dois conteúdos fundamentais da LDO.2 – Citou a LDO e relacionou ao menos três conteúdos fundamentais da LDO, mas não definiu/conceituou a LDO nem explicou a ligação entre PPA, LDO e LOA.3 – Citou a LDO, relacionou ao menos três conteúdos fundamentais da LDO e explicou a ligação entre PPA, LDO e LOA."
+          },
+          {
+            "kind": "p",
+            "text": "2.40 – Não abordou o aspecto ou apresentou resposta totalmente incorreta.1 – Abordou a estrutura da LOA, mas citou apenas uma das partes que compõem o instrumento.2 – Abordou a estrutura da LOA, mas citou apenas duas partes que compõem o instrumento.3 – Abordou a estrutura da LOA e citou as três partes que compõem o instrumento."
+          },
+          {
+            "kind": "p",
+            "text": "2.50 – Não definiu classificação orçamentária nem citou as principais classificações da despesa e da receita.1 – Definiu classificação orçamentária, mas não citou as principais classificações da despesa e da receita;2 – Definiu classificação orçamentária, mas citou parcialmente / forma incompleta as principais classificações da despesa e da receita.3 – Definiu classificação orçamentária e citou as principais classificações da despesa e da receita."
+          },
+          {
+            "kind": "p",
+            "text": "2.60 – Não definiu créditos orçamentários e créditos adicionais nem classificou os créditos adicionais.1 – Definiu créditos orçamentários e créditos adicionais, mas não classificou /explicou os créditos adicionais.2 – Definiu créditos orçamentários e créditos adicionais, mas classificou /explicou de forma incompleta os créditos adicionais.3 – Definiu créditos orçamentários e créditos adicionais e classificou /explicou de forma completa os créditos adicionais."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-05",
+        "ordem": 205,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #05",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-13",
+        "titulo": "Discursiva Comentada #05 — Finanças Públicas - Lei de Responsabilidade Fiscal (Lei nº 101 - 2000) - TCE - RJ - 2022",
+        "subtitulo": "Finanças Públicas • Espelho Selecionado Guruja (Leidi/Meta-13)",
+        "resumo_rua": "É sabido que a pressão sobre o orçamento aumenta, e muito, ao final das gestões políticas. Afinal, os chefes do Poder Executivo das diferentes instâncias e parlamentares querem reeleger-se ou, ao menos, garantir que seus aliados l…",
+        "tempo_leitura_min": 6,
+        "gatilhos_memoria": [
+          "LRF",
+          "art. 359",
+          "art. 23, § 4",
+          "art. 31, § 3",
+          "art. 31, § 1º",
+          "art. 9º"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "redacao_modelo_paragrafos": [
+          "É sabido que a pressão sobre o orçamento aumenta, e muito, ao final das gestões políticas. Afinal, os chefes do Poder Executivo das diferentes instâncias e parlamentares querem reeleger-se ou, ao menos, garantir que seus aliados lhes sucedam em seus postos de poder. E em um país como o Brasil, de enormes mazelas sociais, agradar a grande massa da população significa oferecer-lhe empregos, bens de primeiríssima necessidade e obras públicas. Com o objetivo de impedir que o Chefe do Poder deixe os cofres públicos sem recursos suficientes para o mandato seguinte do governante que o sucederá, inviabilizando a manutenção do equilíbrio fiscal, a trajetória sustentável do endividamento, bem como a continuidade dos serviços públicos, a LRF impõe limites de gastos em ano eleitoral, sobretudo, no tocante às despesas de pessoal e aos gastos sem cobertura financeira, sob o forte argumento do enquadramento penal (art. 359-C e G do Código Penal).",
+          "De outro lado, o déficit entre receitas e despesas e a dívida pública dele consequente vêm sendo cada vez mais recusados pelo pensamento econômico hoje hegemônico, de maneira que os números do superávit primário e da dívida pública têm sido tão importantes quanto os da inflação, do desemprego e do crescimento da economia.",
+          "Nesse cenário, a Lei de Responsabilidade Fiscal (Lei Complementar n.º 101/2000) impõe limites a gastos em ano eleitoral, sobretudo no tocante às despesas de pessoal e a gastos sem cobertura financeira, sob o forte argumento do enquadramento penal (art. 359-C e G do Código Penal).",
+          "Resta, assim, patente a importância de os dirigentes atentarem, com redobrado rigor, para as despesas vedadas em fim de mandato, conforme exposto a seguir, em ordem temporal de exigência.",
+          "1) Corte das transferências voluntárias Caso a despesa com pessoal exceda os limites no primeiro quadrimestre do último ano de mandato do titular de Poder ou órgão",
+          "Quando o gasto de pessoal ou a dívida de longo prazo (consolidada) ultrapassam seus próprios limites, a Lei de Responsabilidade Fiscal faculta o período de recondução: de dois quadrimestres para o gasto laboral, de três quadrimestres para a dívida consolidada (arts. 23 e 31). Esse prazo de retomada do limite, contudo, não se faculta no último ano de mandato; aqui, as sanções são imediatas, a partir do primeiro quadrimestre do ano de eleição (LRF, art. 23, § 4.º, e art. 31, § 3.º).",
+          "2) Empréstimos e financiamentos Proibição de que a dívida consolidada exceda o limite no primeiro quadrimestre do último ano de mandato do Chefe do Executivo (art. 31, § 1º: proibição de realizar operação de crédito interna ou externa, inclusive por antecipação de receita, ressalvado o refinanciamento do principal atualizado da dívida mobiliária; obrigação de obter resultado primário necessário à recondução da dívida ao limite, promovendo, entre outras medidas, limitação de empenho, na forma do art. 9º)",
+          "No último ano de mandato do presidente da República, de governador ou de prefeito, não se pode contratar operação de crédito por antecipação da receita (ARO), conforme estabelece o art. 38, IV, “b”, da LRF. De curto prazo, tais empréstimos / financiamentos visam cobrir insuficiências de caixa, ou seja, falta de dinheiro para despesas a pagar, do que se conclui, no mais das vezes, má planificação financeira pelo ente federativo.",
+          "3) Despesas dos dois últimos quadrimestres do mandato (a partir de maio) e vedação a novos programas de distribuição gratuita de materiais e serviços (todo o ano eleitoral) Proibição ao titular de Poder ou órgão de contrair obrigação de despesa, nos dois últimos quadrimestres do seu mandato, que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa",
+          "O artigo 42 da LRF veda que o titular de cargo eletivo, nos últimos dois quadrimestres do seu mandato, contraia obrigação de despesa que não possa ser cumprida integralmente dentro do seu mandato. Segundo o teor dessa norma, é necessário que o titular de cada poder estatal quite despesas feitas entre maio e dezembro do último ano de mandato ou, no mínimo, disponibilize recurso para que assim o faça o próximo gestor, de modo que haja dinheiro para restos a pagar contraídos naqueles oito derradeiros meses de gestão.",
+          "4) Proibição de aumento da despesa de com pessoal nos últimos 180 dias (a partir de 5 de julho do último ano do mandato)",
+          "O parágrafo único do art. 21 da LRF determina que, nos derradeiros 180 dias do mandato, de 5 de julho a 31 de dezembro, os chefes de poder não podem editar atos que aumentem a despesa com pessoal, que alcança salários, aposentadorias, pensões, obrigações patronais, horas-extras e indenizações trabalhistas.",
+          "5) Aumento da despesa de pessoal que preveja parcelas a serem implementadas em períodos posteriores ao final do mandato do titular do poder",
+          "O inciso III do artigo 21 assevera que é nulo de pleno direito aquele ato “de que resulte aumento de despesa de pessoal que preveja parcelas a serem implementadas em períodos posteriores ao final do mandato do titular de Poder ou órgão”. Trata-se de limitação polêmica, pois alguns estudiosos entendem que se eventual concessão não implicar na alteração ou na superação do percentual de limite previsto na LRF, não haverá necessidade de qualquer medida que resulte na nulidade do aumento da despesa com pessoal.",
+          "QUESITOS AVALIADOS",
+          "Quesito 2.10 – Não abordou o aspecto.1 – Mencionou o aspecto, mas não o desenvolveu.2 – Desenvolveu o aspecto de forma insuficiente ou desconectada do texto como um todo.3 – Desenvolveu adequadamente o aspecto.",
+          "Quesito 2.20 – Não abordou nenhuma limitação ao gasto público em ano eleitoral imposta pela LRF.1 – Citou limitações impostas pela LRF aos gastos públicos em ano eleitoral, mas não as explicou ou o fez incorretamente.2 – Citou e explicou corretamente somente uma limitação imposta pela LRF aos gastos públicos em ano eleitoral.3 – Citou e explicou corretamente somente duas limitações impostas pela LRF aos gastos públicos em ano eleitoral.4 – Citou e explicou corretamente três limitações impostas pela LRF aos gastos públicos em ano eleitoral."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "É sabido que a pressão sobre o orçamento aumenta, e muito, ao final das gestões políticas. Afinal, os chefes do Poder Executivo das diferentes instâncias e parlamentares querem reeleger-se ou, ao menos, garantir que seus aliados lhes sucedam em seus postos de poder. E em um país como o Brasil, de enormes mazelas sociais, agradar a grande massa da população significa oferecer-lhe empregos, bens de primeiríssima necessidade e obras públicas. Com o objetivo de impedir que o Chefe do Poder deixe os cofres públicos sem recursos suficientes para o mandato seguinte do governante que o sucederá, inviabilizando a manutenção do equilíbrio fiscal, a trajetória sustentável do endividamento, bem como a continuidade dos serviços públicos, a LRF impõe limites de gastos em ano eleitoral, sobretudo, no tocante às despesas de pessoal e aos gastos sem cobertura financeira, sob o forte argumento do enquadramento penal (art. 359-C e G do Código Penal)."
+          },
+          {
+            "kind": "p",
+            "text": "De outro lado, o déficit entre receitas e despesas e a dívida pública dele consequente vêm sendo cada vez mais recusados pelo pensamento econômico hoje hegemônico, de maneira que os números do superávit primário e da dívida pública têm sido tão importantes quanto os da inflação, do desemprego e do crescimento da economia."
+          },
+          {
+            "kind": "p",
+            "text": "Nesse cenário, a Lei de Responsabilidade Fiscal (Lei Complementar n.º 101/2000) impõe limites a gastos em ano eleitoral, sobretudo no tocante às despesas de pessoal e a gastos sem cobertura financeira, sob o forte argumento do enquadramento penal (art. 359-C e G do Código Penal)."
+          },
+          {
+            "kind": "p",
+            "text": "Resta, assim, patente a importância de os dirigentes atentarem, com redobrado rigor, para as despesas vedadas em fim de mandato, conforme exposto a seguir, em ordem temporal de exigência."
+          },
+          {
+            "kind": "p",
+            "text": "1) Corte das transferências voluntárias Caso a despesa com pessoal exceda os limites no primeiro quadrimestre do último ano de mandato do titular de Poder ou órgão"
+          },
+          {
+            "kind": "p",
+            "text": "Quando o gasto de pessoal ou a dívida de longo prazo (consolidada) ultrapassam seus próprios limites, a Lei de Responsabilidade Fiscal faculta o período de recondução: de dois quadrimestres para o gasto laboral, de três quadrimestres para a dívida consolidada (arts. 23 e 31). Esse prazo de retomada do limite, contudo, não se faculta no último ano de mandato; aqui, as sanções são imediatas, a partir do primeiro quadrimestre do ano de eleição (LRF, art. 23, § 4.º, e art. 31, § 3.º)."
+          },
+          {
+            "kind": "p",
+            "text": "2) Empréstimos e financiamentos Proibição de que a dívida consolidada exceda o limite no primeiro quadrimestre do último ano de mandato do Chefe do Executivo (art. 31, § 1º: proibição de realizar operação de crédito interna ou externa, inclusive por antecipação de receita, ressalvado o refinanciamento do principal atualizado da dívida mobiliária; obrigação de obter resultado primário necessário à recondução da dívida ao limite, promovendo, entre outras medidas, limitação de empenho, na forma do art. 9º)"
+          },
+          {
+            "kind": "p",
+            "text": "No último ano de mandato do presidente da República, de governador ou de prefeito, não se pode contratar operação de crédito por antecipação da receita (ARO), conforme estabelece o art. 38, IV, “b”, da LRF. De curto prazo, tais empréstimos / financiamentos visam cobrir insuficiências de caixa, ou seja, falta de dinheiro para despesas a pagar, do que se conclui, no mais das vezes, má planificação financeira pelo ente federativo."
+          },
+          {
+            "kind": "p",
+            "text": "3) Despesas dos dois últimos quadrimestres do mandato (a partir de maio) e vedação a novos programas de distribuição gratuita de materiais e serviços (todo o ano eleitoral) Proibição ao titular de Poder ou órgão de contrair obrigação de despesa, nos dois últimos quadrimestres do seu mandato, que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa"
+          },
+          {
+            "kind": "p",
+            "text": "O artigo 42 da LRF veda que o titular de cargo eletivo, nos últimos dois quadrimestres do seu mandato, contraia obrigação de despesa que não possa ser cumprida integralmente dentro do seu mandato. Segundo o teor dessa norma, é necessário que o titular de cada poder estatal quite despesas feitas entre maio e dezembro do último ano de mandato ou, no mínimo, disponibilize recurso para que assim o faça o próximo gestor, de modo que haja dinheiro para restos a pagar contraídos naqueles oito derradeiros meses de gestão."
+          },
+          {
+            "kind": "p",
+            "text": "4) Proibição de aumento da despesa de com pessoal nos últimos 180 dias (a partir de 5 de julho do último ano do mandato)"
+          },
+          {
+            "kind": "p",
+            "text": "O parágrafo único do art. 21 da LRF determina que, nos derradeiros 180 dias do mandato, de 5 de julho a 31 de dezembro, os chefes de poder não podem editar atos que aumentem a despesa com pessoal, que alcança salários, aposentadorias, pensões, obrigações patronais, horas-extras e indenizações trabalhistas."
+          },
+          {
+            "kind": "p",
+            "text": "5) Aumento da despesa de pessoal que preveja parcelas a serem implementadas em períodos posteriores ao final do mandato do titular do poder"
+          },
+          {
+            "kind": "p",
+            "text": "O inciso III do artigo 21 assevera que é nulo de pleno direito aquele ato “de que resulte aumento de despesa de pessoal que preveja parcelas a serem implementadas em períodos posteriores ao final do mandato do titular de Poder ou órgão”. Trata-se de limitação polêmica, pois alguns estudiosos entendem que se eventual concessão não implicar na alteração ou na superação do percentual de limite previsto na LRF, não haverá necessidade de qualquer medida que resulte na nulidade do aumento da despesa com pessoal."
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.10 – Não abordou o aspecto.1 – Mencionou o aspecto, mas não o desenvolveu.2 – Desenvolveu o aspecto de forma insuficiente ou desconectada do texto como um todo.3 – Desenvolveu adequadamente o aspecto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.20 – Não abordou nenhuma limitação ao gasto público em ano eleitoral imposta pela LRF.1 – Citou limitações impostas pela LRF aos gastos públicos em ano eleitoral, mas não as explicou ou o fez incorretamente.2 – Citou e explicou corretamente somente uma limitação imposta pela LRF aos gastos públicos em ano eleitoral.3 – Citou e explicou corretamente somente duas limitações impostas pela LRF aos gastos públicos em ano eleitoral.4 – Citou e explicou corretamente três limitações impostas pela LRF aos gastos públicos em ano eleitoral."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-06",
+        "ordem": 206,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #06",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Leidi/Meta-02",
+        "titulo": "Discursiva Comentada #06 — Finanças Públicas - Receitas - SEPLAN - RR - 2023",
+        "subtitulo": "Finanças Públicas • Espelho Selecionado Guruja (Leidi/Meta-02)",
+        "resumo_rua": "Item 1: Descrição de cada uma das etapas da receita orçamentária consideradas em sua ordem sistemática",
+        "tempo_leitura_min": 3,
+        "gatilhos_memoria": [
+          "LRF",
+          "art. 142",
+          "art. 58",
+          "PLAR",
+          "LOA",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "",
+        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "redacao_modelo_paragrafos": [
+          "Item 1: Descrição de cada uma das etapas da receita orçamentária consideradas em sua ordem sistemática",
+          "1.1 Etapas da receita orçamentária em sua ordem sistemática",
+          "As etapas da receita orçamentária podem ser resumidas em: previsão, lançamento, arrecadação e recolhimento.",
+          "1.2 Descrição de cada uma das etapas da receita orçamentária (BIZU: PLAR)",
+          "A Previsão compreende a previsão de arrecadação da receita orçamentária constante da Lei Orçamentária Anual (LOA), resultante de metodologias de projeção usualmente adotadas, observadas as disposições constantes na Lei de Responsabilidade Fiscal (LRF). A previsão implica planejar e estimar a arrecadação das receitas orçamentárias que constarão na proposta orçamentária.",
+          "O Lançamento, como ato da repartição competente, verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta. Para o art. 142 do CTN, lançamento é o procedimento administrativo que verifica a ocorrência do fato gerador da obrigação correspondente, determina a matéria tributável, calcula o montante do tributo devido, identifica o sujeito passivo e, sendo o caso, propõe a aplicação da penalidade cabível.",
+          "A Arrecadação corresponde à entrega dos recursos devidos ao Tesouro pelos contribuintes ou devedores, por meio dos agentes arrecadadores ou das instituições financeiras autorizadas pelo ente.",
+          "O Recolhimento é a transferência dos valores arrecadados à conta específica do Tesouro, responsável pela administração, pelo controle da arrecadação e pela programação financeira, observando-se o princípio da unidade de tesouraria ou de caixa.",
+          "Item 2: Descrição de cada um dos estágios de execução da despesa orçamentária considerados em sua ordem sistemática",
+          "2.1 Estágios de execução da despesa orçamentária em sua ordem sistemática",
+          "A execução da despesa orçamentária se dá em três estágios, na forma prevista na Lei n.º 4.320/1964: empenho, liquidação e pagamento.",
+          "2.2 Descrição de cada um dos estágios de execução da despesa orçamentária",
+          "Segundo o art. 58 da Lei n.º 4.320/1964, empenho é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição. Consiste na reserva de dotação orçamentária para um fim específico.",
+          "A liquidação consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e os documentos comprobatórios do respectivo crédito e tem por objetivo apurar o seguinte.",
+          "§ 1.º Essa verificação tem por fim apurar:I – a origem e o objeto do que se deve pagar;II – a importância exata a pagar;III – a quem se deve pagar a importância para extinguir a obrigação.",
+          "O pagamento consiste na entrega de numerário ao credor por meio de cheque nominativo, ordem de pagamento ou crédito em conta e só pode ser efetuado após a regular liquidação da despesa.",
+          "Sobre os estágios da Despesa Pública, basta se lembrar daquele famigerado e consagrado nadador americano🏊: Michael Phelps, passando para o sobrenome para o português: FELPs, ou seja:",
+          "F: Fixação",
+          "E: Empenho",
+          "L: Liquidação",
+          "P: Pagamento",
+          "Como a discursiva pediu apenas a fase de execução, use apenas o ELP."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Item 1: Descrição de cada uma das etapas da receita orçamentária consideradas em sua ordem sistemática"
+          },
+          {
+            "kind": "p",
+            "text": "1.1 Etapas da receita orçamentária em sua ordem sistemática"
+          },
+          {
+            "kind": "p",
+            "text": "As etapas da receita orçamentária podem ser resumidas em: previsão, lançamento, arrecadação e recolhimento."
+          },
+          {
+            "kind": "p",
+            "text": "1.2 Descrição de cada uma das etapas da receita orçamentária (BIZU: PLAR)"
+          },
+          {
+            "kind": "p",
+            "text": "A Previsão compreende a previsão de arrecadação da receita orçamentária constante da Lei Orçamentária Anual (LOA), resultante de metodologias de projeção usualmente adotadas, observadas as disposições constantes na Lei de Responsabilidade Fiscal (LRF). A previsão implica planejar e estimar a arrecadação das receitas orçamentárias que constarão na proposta orçamentária."
+          },
+          {
+            "kind": "p",
+            "text": "O Lançamento, como ato da repartição competente, verifica a procedência do crédito fiscal e a pessoa que lhe é devedora e inscreve o débito desta. Para o art. 142 do CTN, lançamento é o procedimento administrativo que verifica a ocorrência do fato gerador da obrigação correspondente, determina a matéria tributável, calcula o montante do tributo devido, identifica o sujeito passivo e, sendo o caso, propõe a aplicação da penalidade cabível."
+          },
+          {
+            "kind": "p",
+            "text": "A Arrecadação corresponde à entrega dos recursos devidos ao Tesouro pelos contribuintes ou devedores, por meio dos agentes arrecadadores ou das instituições financeiras autorizadas pelo ente."
+          },
+          {
+            "kind": "p",
+            "text": "O Recolhimento é a transferência dos valores arrecadados à conta específica do Tesouro, responsável pela administração, pelo controle da arrecadação e pela programação financeira, observando-se o princípio da unidade de tesouraria ou de caixa."
+          },
+          {
+            "kind": "p",
+            "text": "Item 2: Descrição de cada um dos estágios de execução da despesa orçamentária considerados em sua ordem sistemática"
+          },
+          {
+            "kind": "p",
+            "text": "2.1 Estágios de execução da despesa orçamentária em sua ordem sistemática"
+          },
+          {
+            "kind": "p",
+            "text": "A execução da despesa orçamentária se dá em três estágios, na forma prevista na Lei n.º 4.320/1964: empenho, liquidação e pagamento."
+          },
+          {
+            "kind": "p",
+            "text": "2.2 Descrição de cada um dos estágios de execução da despesa orçamentária"
+          },
+          {
+            "kind": "p",
+            "text": "Segundo o art. 58 da Lei n.º 4.320/1964, empenho é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição. Consiste na reserva de dotação orçamentária para um fim específico."
+          },
+          {
+            "kind": "p",
+            "text": "A liquidação consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e os documentos comprobatórios do respectivo crédito e tem por objetivo apurar o seguinte."
+          },
+          {
+            "kind": "p",
+            "text": "§ 1.º Essa verificação tem por fim apurar:I – a origem e o objeto do que se deve pagar;II – a importância exata a pagar;III – a quem se deve pagar a importância para extinguir a obrigação."
+          },
+          {
+            "kind": "p",
+            "text": "O pagamento consiste na entrega de numerário ao credor por meio de cheque nominativo, ordem de pagamento ou crédito em conta e só pode ser efetuado após a regular liquidação da despesa."
+          },
+          {
+            "kind": "p",
+            "text": "Sobre os estágios da Despesa Pública, basta se lembrar daquele famigerado e consagrado nadador americano🏊: Michael Phelps, passando para o sobrenome para o português: FELPs, ou seja:"
+          },
+          {
+            "kind": "p",
+            "text": "F: Fixação"
+          },
+          {
+            "kind": "p",
+            "text": "E: Empenho"
+          },
+          {
+            "kind": "p",
+            "text": "L: Liquidação"
+          },
+          {
+            "kind": "p",
+            "text": "P: Pagamento"
+          },
+          {
+            "kind": "p",
+            "text": "Como a discursiva pediu apenas a fase de execução, use apenas o ELP."
+          }
+        ]
       }
     ]
   },
