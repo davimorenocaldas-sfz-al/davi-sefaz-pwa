@@ -1,14 +1,452 @@
 // Auto-gerado por publish_pwa_pages.py (Modo Discursiva P3 de Rua — Public Build)
 window.DAVI_P3_DB = {
-  "schema_version": "p3-discursiva-rua-v1.0",
+  "schema_version": "p3-discursiva-rua-v1.1",
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-20T23:13:39.972025+00:00",
+  "gerado_em": "2026-12-21T02:16:32.832403+00:00",
   "total_casos_30l": 24,
   "total_ineditas_p3": 160,
   "total_arsenal_curado_0tok": 80,
   "total_questoes": 240,
+  "distribuicao_niveis_1a5": {
+    "1": 11,
+    "2": 31,
+    "3": 103,
+    "4": 75,
+    "5": 20
+  },
+  "regua_10provas_cebraspe": {
+    "schema_version": "omega-discursiva-10provas-cebraspe-v1.0",
+    "titulo": "Régua Psicométrica Empírica 1–5 — Últimas 10 Provas Discursivas Fisco Cebraspe (Estadual + Municipal > 200 mil hab.)",
+    "escala_dificuldade_1_a_5": {
+      "1": {
+        "nivel_num": 1,
+        "nivel_label": "Muito Fácil",
+        "badge_curto": "1/5 — Muito Fácil",
+        "papel_no_espelho_cebraspe": "Conceito Basal de Abertura (Conceito 1 do Barema)",
+        "taxa_acerto_estimada_pct": "86%–98%",
+        "tempo_rua_alvo_seg": "10–18s",
+        "criterio_emp_10_provas": "Definição canônica direta, classificação primária ou caput expresso de 1 único diploma/conceito cobrado na linha de abertura de quesitos conceituais (ex.: SEFAZ/RJ 2025 Q2.1.2/Q2.2.1; SEFAZ/AC 2024 abertura). Zero cálculo multi-etapa e zero norma infralegal fina 2026.",
+        "travas_duras": [
+          "Zero cálculo multi-passo",
+          "Vedada Camada 3 infralegal (Res. CGIBS 6 e 13/2026)",
+          "Sem exceção cumulativa"
+        ]
+      },
+      "2": {
+        "nivel_num": 2,
+        "nivel_label": "Fácil",
+        "badge_curto": "2/5 — Fácil",
+        "papel_no_espelho_cebraspe": "Distinção Binária Clássica de Quesito a)",
+        "taxa_acerto_estimada_pct": "72%–85%",
+        "tempo_rua_alvo_seg": "18–32s",
+        "criterio_emp_10_provas": "Contraste binário clássico e recorrente nos espelhos do Cebraspe (Conceito A vs. Conceito B) ou regra legal direta de Camada 1/2 sem dupla exceção (ex.: SQL vs. NoSQL em SEFAZ/RJ 2025; Alíquota Zero vs. Isenção; Mercado Primário vs. Secundário; Overfitting em árvore sem poda).",
+        "travas_duras": [
+          "No máximo 1 operação direta",
+          "Vedada Camada 3 infralegal complexa (DeRE/NFAg/Res. 13/2026)"
+        ]
+      },
+      "3": {
+        "nivel_num": 3,
+        "nivel_label": "Médio",
+        "badge_curto": "3/5 — Médio",
+        "papel_no_espelho_cebraspe": "Situação-Problema Padrão de 30 Linhas (Mediana Fisco)",
+        "taxa_acerto_estimada_pct": "54%–71%",
+        "tempo_rua_alvo_seg": "33–55s",
+        "criterio_emp_10_provas": "Mediana real dos quesitos intermediários das 10 discursivas (ISS Fortaleza 2023, SEFAZ/AC 2024, SEFAZ/SE 2022, ISS Porto Velho 2026): aplicação situacional de regra principal + 1 exceção/condição expressa ou sequência técnica de registros/fases (CRISP-DM, EFD Blocos C/E/H, SIAFI, LRF).",
+        "travas_duras": [
+          "Exige contextualização técnica ou distinção de 3+ elementos"
+        ]
+      },
+      "4": {
+        "nivel_num": 4,
+        "nivel_label": "Difícil",
+        "badge_curto": "4/5 — Difícil",
+        "papel_no_espelho_cebraspe": "Cruzamento Multi-Norma / Perícia Técnica (Corte das Vagas)",
+        "taxa_acerto_estimada_pct": "36%–53%",
+        "tempo_rua_alvo_seg": "56–90s",
+        "criterio_emp_10_provas": "Quesito diferenciador de nota 8,5→10,0 em SEFAZ/RJ 2025, SEFAZ/SE 2025, SEFAZ/AL 2021 e SEFAZ/CE 2021: síntese de 2+ diplomas/subsistemas (XML × EFD C197/E111/1601/CIAP, LC 214 + LC 227 + Res. CGIBS 6/2026, Lei 4.320 × LRF art. 42 por fonte, SQL JOIN/WHERE/NOT EXISTS/Window, Leakage em k-fold, Derivativos B3).",
+        "travas_duras": [
+          "Proibido gabarito ERRADO com erro caricato/extralegal",
+          "Piso mínimo obrigatório p/ Camada 3 fina Res. CGIBS 6 e 13/2026"
+        ]
+      },
+      "5": {
+        "nivel_num": 5,
+        "nivel_label": "Muito Difícil",
+        "badge_curto": "5/5 — Muito Difícil",
+        "papel_no_espelho_cebraspe": "Ápice Multi-Camada / Exceção Fina & Perícia Quantitativa",
+        "taxa_acerto_estimada_pct": "18%–35%",
+        "tempo_rua_alvo_seg": "90–130s",
+        "criterio_emp_10_provas": "Topo psicométrico dos estudos de caso mais seletivos (SEEC/DF 2021 60L, SEFAZ/CE 2021 45L, SEFAZ/SE 2025 20L, SEFAZ/AL 2021): integração simultânea de 3+ camadas normativas/algébricas, apuração pericial anti-bis in idem (recomposição diária c/ suprimento ficto, estoque 0220 + H010 IND_PROP + K235/K280 pós-ação fiscal, Split Simplificado vs. Padrão, quóruns duplos/renúncia tácita LC 227, Fisher VPL×TIR + Δd).",
+        "travas_duras": [
+          "Reservado estritamente à elite multi-camada ou cálculo/trace pericial de 3+ passos"
+        ]
+      }
+    },
+    "provas_discursivas_10_cebraspe": [
+      {
+        "ordem_cronologica": 1,
+        "exam_id": "ISS_PORTO_VELHO_2026_AFRM",
+        "orgao": "SEMEC Porto Velho/RO",
+        "esfera": "MUNICIPAL",
+        "uf": "RO",
+        "municipio": "Porto Velho",
+        "pop_ibge": 460434,
+        "cargo": "Auditor Fiscal da Receita Municipal (Cargo 2)",
+        "ano_aplicacao": 2026,
+        "data_aplicacao": "2026-07-19",
+        "edital_ref": "Edital nº 3 – SEMEC/Porto Velho, de 27/04/2026",
+        "formato_discursiva": "1 questão dissertativa de situação-problema (parecer técnico fiscal) em até 45 linhas",
+        "qtd_questoes": 1,
+        "linhas_por_questao": [
+          45
+        ],
+        "pontuacao_total": 30.0,
+        "minimo_eliminatorio": 15.0,
+        "formula_gramatical": "NPD = NC - 6 * (NE / TL)",
+        "eixos_cobrados": [
+          "DTRIB",
+          "AUD",
+          "RETRI",
+          "FINP"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4
+        ],
+        "sintese_padrao_banca": "Situação-problema exigindo parecer técnico de constituição de crédito tributário, processo administrativo fiscal e conformidade cadastral/eletrônica, com penalidade gramatical severa (fator 6)."
+      },
+      {
+        "ordem_cronologica": 2,
+        "exam_id": "SEFAZ_SE_2025_AFT",
+        "orgao": "SEFAZ/SE",
+        "esfera": "ESTADUAL",
+        "uf": "SE",
+        "municipio": null,
+        "pop_ibge": null,
+        "cargo": "Auditor Fiscal Tributário (Geral, TI e Tributação)",
+        "ano_aplicacao": 2025,
+        "data_aplicacao": "2025-09-28",
+        "edital_ref": "Edital nº 1 – SEFAZ/SE 2025 (Prova P4)",
+        "formato_discursiva": "2 questões discursivas de situação-problema de conhecimentos específicos em até 20 linhas cada",
+        "qtd_questoes": 2,
+        "linhas_por_questao": [
+          20,
+          20
+        ],
+        "pontuacao_total": 80.0,
+        "minimo_eliminatorio": 40.0,
+        "formula_gramatical": "NPD = NC - 4 * (NE / TL)",
+        "eixos_cobrados": [
+          "AUD",
+          "CD",
+          "RETRI",
+          "DTRIB"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4,
+          5
+        ],
+        "sintese_padrao_banca": "Altíssima densidade técnica comprimida em 20 linhas: Q1 sobre consulta tributária de ICMS e efeitos antes de ação fiscal; Q2 sobre auditoria em alto volume de NF-e, fluxos financeiros/caixa e créditos indevidos (e pipeline de dados/TI na especialidade TI)."
+      },
+      {
+        "ordem_cronologica": 3,
+        "exam_id": "SEFAZ_RJ_2025_AFRE",
+        "orgao": "SEFAZ/RJ",
+        "esfera": "ESTADUAL",
+        "uf": "RJ",
+        "municipio": null,
+        "pop_ibge": null,
+        "cargo": "Auditor Fiscal da Receita Estadual (3ª Categoria)",
+        "ano_aplicacao": 2025,
+        "data_aplicacao": "2025-05-04",
+        "edital_ref": "Edital nº 1/2025 – SEFAZ/RJ (Prova Discursiva P3)",
+        "formato_discursiva": "2 questões dissertativas/estudos de caso de conhecimentos específicos em até 30 linhas cada (2 × 25,00 pts)",
+        "qtd_questoes": 2,
+        "linhas_por_questao": [
+          30,
+          30
+        ],
+        "pontuacao_total": 50.0,
+        "minimo_eliminatorio": 25.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "CD",
+          "AUD",
+          "RETRI",
+          "FINP"
+        ],
+        "complexidade_predominante_1a5": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "sintese_padrao_banca": "Molde gêmeo da P3 SEFAZ/AL 2026 (30 linhas, espelho fatiado em Conceitos 0 a 4/5): Q1 Tributário/Auditoria/Finanças e Q2 Ciência de Dados no Controle Fiscal (Governança de Dados, data ownership, catálogo de metadados, SQL JOIN/VIEW/integridade referencial e NoSQL)."
+      },
+      {
+        "ordem_cronologica": 4,
+        "exam_id": "SEFAZ_AC_2024_ARE",
+        "orgao": "SEFAZ/AC",
+        "esfera": "ESTADUAL",
+        "uf": "AC",
+        "municipio": null,
+        "pop_ibge": null,
+        "cargo": "Auditor da Receita Estadual (Cargo 1)",
+        "ano_aplicacao": 2024,
+        "data_aplicacao": "2024-06-02",
+        "edital_ref": "Edital nº 1/2023 – SEAD/SEFAZ-AC",
+        "formato_discursiva": "1 questão discursiva de conhecimentos específicos em até 30 linhas (exclusiva para Auditor)",
+        "qtd_questoes": 1,
+        "linhas_por_questao": [
+          30
+        ],
+        "pontuacao_total": 30.0,
+        "minimo_eliminatorio": 15.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "AUD",
+          "FINP"
+        ],
+        "complexidade_predominante_1a5": [
+          2,
+          3,
+          4
+        ],
+        "sintese_padrao_banca": "Questão de 30 linhas combinando quesito conceitual de abertura (ceticismo e julgamento técnico na auditoria) com identificação prática de fraudes e evidências na escrita contábil-fiscal."
+      },
+      {
+        "ordem_cronologica": 5,
+        "exam_id": "ISS_FORTALEZA_2023_ATM",
+        "orgao": "SEFIN Fortaleza/CE",
+        "esfera": "MUNICIPAL",
+        "uf": "CE",
+        "municipio": "Fortaleza",
+        "pop_ibge": 2428708,
+        "cargo": "Auditor do Tesouro Municipal (Cargo 9)",
+        "ano_aplicacao": 2023,
+        "data_aplicacao": "2023-07-16",
+        "edital_ref": "Edital nº 1 – SEFIN/Fortaleza, de 31/03/2023 (Prova P3)",
+        "formato_discursiva": "1 questão dissertativa sobre situação-problema de conhecimentos específicos em até 30 linhas",
+        "qtd_questoes": 1,
+        "linhas_por_questao": [
+          30
+        ],
+        "pontuacao_total": 30.0,
+        "minimo_eliminatorio": 15.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "AUD",
+          "FINP",
+          "CD",
+          "DTRIB"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4
+        ],
+        "sintese_padrao_banca": "Situação-problema de capital de grande porte (2,43M hab.) em 30 linhas articulando fiscalização tributária digital, LRF/responsabilidade fiscal e garantias do crédito tributário."
+      },
+      {
+        "ordem_cronologica": 6,
+        "exam_id": "SEFAZ_SE_2022_ATT",
+        "orgao": "SEFAZ/SE",
+        "esfera": "ESTADUAL",
+        "uf": "SE",
+        "municipio": null,
+        "pop_ibge": null,
+        "cargo": "Auditor Técnico de Tributos (Cargo 1)",
+        "ano_aplicacao": 2022,
+        "data_aplicacao": "2022-04-03",
+        "edital_ref": "Edital nº 1/2021 – SEFAZ/SE (667_SEFAZ_SE_DISC001.PDF)",
+        "formato_discursiva": "1 Estudo de Caso de até 30 linhas (20,00 pts) + 1 dissertação de até 20 linhas (10,00 pts)",
+        "qtd_questoes": 2,
+        "linhas_por_questao": [
+          30,
+          20
+        ],
+        "pontuacao_total": 30.0,
+        "minimo_eliminatorio": 15.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "AUD",
+          "CTBG"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4
+        ],
+        "sintese_padrao_banca": "Estudo de caso clássico de 30 linhas sobre auditoria contábil-fiscal do Patrimônio Líquido: aumento expressivo de capital social parte em imóveis e parte em espécie sem lastro na capacidade financeira dos sócios (suprimento/omissão de receitas)."
+      },
+      {
+        "ordem_cronologica": 7,
+        "exam_id": "SEFAZ_AL_2021_AFRE_AFFE",
+        "orgao": "SEFAZ/AL",
+        "esfera": "ESTADUAL",
+        "uf": "AL",
+        "municipio": null,
+        "pop_ibge": null,
+        "cargo": "Auditor Fiscal da Receita Estadual (Cargo 2) e Auditor de Finanças e Controle (Cargo 1)",
+        "ano_aplicacao": 2021,
+        "data_aplicacao": "2021-10-24",
+        "edital_ref": "Edital nº 1/2021 – SEFAZ/AL",
+        "formato_discursiva": "2 Estudos de Caso de conhecimentos específicos de até 30 linhas cada",
+        "qtd_questoes": 2,
+        "linhas_por_questao": [
+          30,
+          30
+        ],
+        "pontuacao_total": 50.0,
+        "minimo_eliminatorio": 25.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "AUD",
+          "FINP",
+          "CD",
+          "LTE"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4,
+          5
+        ],
+        "sintese_padrao_banca": "Prova-mãe do próprio órgão (SEFAZ/AL): 2 estudos de caso de 30 linhas cobrando fraude fiscal, inidoneidade documental, comprovação de responsabilidade e tipificação na Lei AL nº 5.900/1996 (AFRE), além de execução orçamentário-financeira, LRF e controle/dados (AFFE)."
+      },
+      {
+        "ordem_cronologica": 8,
+        "exam_id": "ISS_ARACAJU_2021_ATM",
+        "orgao": "Prefeitura de Aracaju/SE (SEMFAZ)",
+        "esfera": "MUNICIPAL",
+        "uf": "SE",
+        "municipio": "Aracaju",
+        "pop_ibge": 602757,
+        "cargo": "Auditor de Tributos Municipais (Cargos 1 e 2: Geral e TI)",
+        "ano_aplicacao": 2021,
+        "data_aplicacao": "2021-09-12",
+        "edital_ref": "Edital nº 1/2020 – Prefeitura de Aracaju (Padrão Definitivo out/2021)",
+        "formato_discursiva": "2 questões discursivas de situação-problema de conhecimentos específicos em até 30 linhas",
+        "qtd_questoes": 2,
+        "linhas_por_questao": [
+          30,
+          30
+        ],
+        "pontuacao_total": 40.0,
+        "minimo_eliminatorio": 20.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "DTRIB",
+          "FINP",
+          "CD"
+        ],
+        "complexidade_predominante_1a5": [
+          2,
+          3,
+          4
+        ],
+        "sintese_padrao_banca": "Barema escalonado 0..4 exigindo diferenciar nuance tributária (permuta com torna: não incidência sobre a parcela em dinheiro, mas reflexo na apuração do valor venal; prazos judiciais vs. extrajudiciais) e execução orçamentária/vigência de créditos."
+      },
+      {
+        "ordem_cronologica": 9,
+        "exam_id": "SEFAZ_CE_2021_AFRE",
+        "orgao": "SEFAZ/CE",
+        "esfera": "ESTADUAL",
+        "uf": "CE",
+        "municipio": null,
+        "pop_ibge": null,
+        "cargo": "Auditor Fiscal da Receita Estadual (Cargos 1 a 4: Geral, Contábil-Financeiro, Jurídico e TI)",
+        "ano_aplicacao": 2021,
+        "data_aplicacao": "2021-08-15",
+        "edital_ref": "Edital nº 1/2021 – SEFAZ/CE",
+        "formato_discursiva": "2 questões discursivas de até 20 linhas (2 × 2,50 pts) + 1 Estudo de Caso de até 45 linhas (5,00 pts)",
+        "qtd_questoes": 3,
+        "linhas_por_questao": [
+          20,
+          20,
+          45
+        ],
+        "pontuacao_total": 10.0,
+        "minimo_eliminatorio": 5.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "AUD",
+          "FINP",
+          "CD",
+          "DTRIB"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4,
+          5
+        ],
+        "sintese_padrao_banca": "Separação nítida entre questões curtas de 20L (N2–N3) e Estudo de Caso profundo de 45L (N4–N5: restituição de ICMS-ST por fato gerador presumido não realizado, avaliação de estoque pelo valor real, emissão de NF-e de suporte e creditamento após 90 dias com atualização; TI/Dados no Cargo 4)."
+      },
+      {
+        "ordem_cronologica": 10,
+        "exam_id": "SEEC_DF_2021_AFRE",
+        "orgao": "SEEC/DF (SEFAZ/DF)",
+        "esfera": "ESTADUAL",
+        "uf": "DF",
+        "municipio": "Brasília",
+        "pop_ibge": 2817381,
+        "cargo": "Auditor-Fiscal da Receita do Distrito Federal",
+        "ano_aplicacao": 2021,
+        "data_aplicacao": "2021-06-20",
+        "edital_ref": "Edital nº 1/2019 – SEEC/DF (2ª Etapa Discursiva aplicada em jun/2021; paridade histórica com SEFAZ/AL fev/2020)",
+        "formato_discursiva": "2 questões discursivas de até 20 linhas + 1 Estudo de Caso / Dissertação de até 60 linhas",
+        "qtd_questoes": 3,
+        "linhas_por_questao": [
+          20,
+          20,
+          60
+        ],
+        "pontuacao_total": 10.0,
+        "minimo_eliminatorio": 5.0,
+        "formula_gramatical": "NPD = NC - 2 * (NE / TL)",
+        "eixos_cobrados": [
+          "FINP",
+          "AUD",
+          "DTRIB"
+        ],
+        "complexidade_predominante_1a5": [
+          3,
+          4,
+          5
+        ],
+        "sintese_padrao_banca": "Ápice técnico do Cebraspe: Q1 Finanças Públicas/CF (competência legislativa e limites da dívida pública/LRF em 20L); Q2 Processo Administrativo Fiscal e ICMS (20L); Estudo de Caso de 60L confrontando Remissão, Isenção e Anistia, convênios CONFAZ e art. 14 da LRF."
+      }
+    ],
+    "certames_cebraspe_auditados_expurgados": [
+      {
+        "orgao": "SEFAZ/RN",
+        "ano": 2026,
+        "cargo": "Auditor Fiscal de Receitas Estaduais (AFTE)",
+        "motivo_expurgo": "Edital nº 5 – SEAD/SEFAZ/RN (aplicação mar/2026) composto exclusivamente por 3 provas objetivas (P1, P2 e P3 = 240 pts), sem etapa de prova discursiva."
+      },
+      {
+        "orgao": "Prefeitura de Mossoró/RN (SEFAZ)",
+        "ano": 2024,
+        "pop_ibge": 264577,
+        "cargo": "Auditor Fiscal de Tributos Municipais (Cargos 3 a 7)",
+        "motivo_expurgo": "Embora Mossoró tenha > 200 mil hab., o Edital nº 05/2024 aplicou prova discursiva exclusivamente ao Cargo 8 (Procurador do Município); Auditor Fiscal não teve discursiva."
+      },
+      {
+        "orgao": "Prefeitura de Camaçari/BA (SEFAZ)",
+        "ano": 2024,
+        "pop_ibge": 300372,
+        "cargo": "Técnico Fazendário",
+        "motivo_expurgo": "Certame não ofertou o cargo de Auditor Fiscal (apenas Técnico Fazendário) e cobrou redação geral de atualidades em Língua Portuguesa."
+      },
+      {
+        "orgao": "SEFAZ/RR",
+        "ano": 2021,
+        "cargo": "Auditor Fiscal de Tributos Estaduais (AFTE)",
+        "motivo_expurgo": "Edital nº 1/2021 – SEFAZ/RR composto apenas por provas objetivas e curso de formação, sem prova discursiva."
+      }
+    ]
+  },
   "disciplinas_p3": [
     {
       "cod": "CD",
@@ -90,7 +528,12 @@ window.DAVI_P3_DB = {
         "Padronização Z-score sem leakage: $z_i = (x_i - \\mu_{\\text{treino}}) / \\sigma_{\\text{treino}}$",
         "Hastie, Tibshirani & Friedman (ESL) — Validação Cruzada $k$-fold com pré-processamento interno aos $k-1$ folds",
         "Lei Estadual AL nº 5.900/1996 — Priorização objetiva de ações fiscais contra omissão de saídas de ICMS"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-02",
@@ -145,7 +588,12 @@ window.DAVI_P3_DB = {
         "Codd (Modelo Relacional) — 2FN (sem dependência parcial) vs. 3FN (sem dependência transitiva)",
         "CTN, art. 144 (regra da contemporaneidade da legislação aplicável à data do fato gerador — exige SCD Tipo 2)",
         "Classificação de medidas em tabelas fato: Aditivas, Semiaditivas (saldos) e Não Aditivas (razões/alíquotas)"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 60,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-03",
@@ -200,7 +648,12 @@ window.DAVI_P3_DB = {
         "Lógica Trivalorada SQL: $x \\notin \\{a, \\text{NULL}\\} \\equiv (x \\neq a) \\land \\text{UNKNOWN} = \\text{UNKNOWN}$",
         "Semântica do quantificador existencial: `EXISTS (SELECT NULL ...)` avalia cardinalidade $> 0$, ignorando projeção",
         "Lei Estadual AL nº 5.900/1996 e PAT/AL (Lei nº 6.771/2006) — Presunção legal por falta de escrituração de notas de entrada"
-      ]
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "CD-CASO-04",
@@ -256,7 +709,12 @@ window.DAVI_P3_DB = {
         "Ester et al. (1996) — DBSCAN ($\\varepsilon$, `MinPts`): pontos centrais (*core*), de borda (*border*) e ruído (*outliers*)",
         "Agrawal & Srikant (1994) — Apriori: $\\text{Lift}(X \\Rightarrow Y) = \\frac{P(X \\cap Y)}{P(X)P(Y)}$ ($>1$ associação positiva)",
         "PAT/AL (Lei Estadual nº 6.771/2006) e Lei nº 5.900/1996 — Documentação fiscal inidônea e glosa de créditos fictícios"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 72,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)."
     },
     {
       "caso_id": "CD-CASO-05",
@@ -311,7 +769,12 @@ window.DAVI_P3_DB = {
         "Saito & Rehmsmeier (2015) — Superioridade da PR-AUC sobre ROC-AUC em bases fortemente desbalanceadas",
         "Breiman (2001) — Random Forest: Bagging + subamostragem aleatória de preditores reduz variância sem inflar viés",
         "Desigualdade de Cauchy-Schwarz / Jensen em regressão: $\\text{RMSE} = \\sqrt{\\frac{1}{n}\\sum e_i^2} \\ge \\text{MAE} = \\frac{1}{n}\\sum |e_i|$"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 56,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)."
     },
     {
       "caso_id": "CD-CASO-06",
@@ -367,7 +830,12 @@ window.DAVI_P3_DB = {
         "DAMA-DMBOK v2 — Governança de Metadados (Técnicos, de Negócio e Operacionais), Linhagem e Dimensões de Qualidade",
         "CTN, art. 198 (Sigilo Fiscal sobre situação econômica/financeira e natureza/estado dos negócios, salvo § 3º)",
         "LGPD (Lei nº 13.709/2018, arts. 12 e 13, § 4º) e LAI (Lei nº 12.527/2011, art. 8º, § 3º — Dados Abertos)"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 55,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 1 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)."
     },
     {
       "caso_id": "AUD-CASO-01",
@@ -427,7 +895,12 @@ window.DAVI_P3_DB = {
         "Ajuste SINIEF nº 02/2009 (obrigatoriedade e regras estruturais de escrituração da EFD ICMS/IPI)",
         "Lei Estadual AL nº 5.900/1996 (ICMS/AL — apuração, vedação de crédito em duplicidade e penalidades)",
         "Lei Estadual AL nº 6.771/2006 (PAT/AL — lançamento de ofício mediante Auto de Infração)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-02",
@@ -486,7 +959,12 @@ window.DAVI_P3_DB = {
         "Lei Estadual AL nº 6.771/2006 (PAT/AL — lançamento de ofício, contraditório e inversão do ônus probatório)",
         "Art. 281 do RIR/2018 e Resolução CGIBS nº 6/2026, art. 578 (paradigmas nacionais de saldo credor, suprimento e passivo fictício)",
         "Técnica Pericial de Recomposição Cronológica Diária do Caixa com Suprimento Ficto (vedação ao bis in idem)"
-      ]
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 86,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-03",
@@ -544,7 +1022,12 @@ window.DAVI_P3_DB = {
         "Lei Complementar nº 87/1996, art. 21, IV (obrigatoriedade de estorno de crédito em perecimento, deterioração ou extravio)",
         "Lei Estadual AL nº 5.900/1996, art. 56-A e art. 96, § 3º (presunções em levantamento quantitativo e limite da espontaneidade)",
         "Ajuste SINIEF nº 02/2009, Cláusula 13ª, c/c art. 138, parágrafo único, do CTN (ineficácia de retificação/K280 sob ação fiscal)"
-      ]
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-04",
@@ -602,7 +1085,12 @@ window.DAVI_P3_DB = {
         "Guia Prático da EFD ICMS/IPI v3.2.2 (Bloco G — Registros G110 e G125; Bloco E — Registro E115)",
         "MOC NF-e/NFC-e v7.0 e Tabela cBenef (regras de validação cruzada entre CST de desoneração e código de benefício fiscal)",
         "Lei Estadual AL nº 5.900/1996 (regime de não cumulatividade, estornos e controle de benefícios fiscais em Alagoas)"
-      ]
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 82,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 5 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-05",
@@ -659,7 +1147,12 @@ window.DAVI_P3_DB = {
         "Ajuste SINIEF nº 43/2023 e Nota Técnica 2024.001 (eliminação da denegação na NF-e mod. 55 e migração para rejeição)",
         "Eventos de Manifestação do Destinatário: 210210 (não conclusivo) vs. 210200, 210220 e 210240 (conclusivos)",
         "Lei Estadual AL nº 5.900/1996, art. 56-A (presunção de omissão de receitas por falta de escrituração de NF-e de entrada)"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 59,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "AUD-CASO-06",
@@ -714,7 +1207,12 @@ window.DAVI_P3_DB = {
         "MOC CT-e/CT-e OS v4.0 e Ajustes SINIEF nº 09/2007, nº 36/2019 e nº 31/2022 (modelos 57, 67 c/ GTV-e 64 e BP-e 63; rito 45d/60d; Rej. 523)",
         "MOC MDF-e v3.0b e Ajuste SINIEF nº 21/2010 (vedação de CC-e, cancelamento em 24h sem trânsito, Encerramento 110112 e Rej. 686)",
         "Lei Estadual AL nº 5.900/1996 (infrações relativas à documentação fiscal no transporte e falta de encerramento de MDF-e)"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)."
     },
     {
       "caso_id": "RETRI-CASO-01",
@@ -775,7 +1273,12 @@ window.DAVI_P3_DB = {
         "CF/88 (EC nº 132/2023), art. 156-A, § 1º, VIII, e § 7º, I e II (não cumulatividade plena e anulação de crédito na isenção/imunidade, salvo exportação)",
         "LC nº 214/2025, arts. 27, 32, 33, 47, 51 a 53 e 57 (extinção do débito, Split Payment, alíquota zero vs. isenção e uso ou consumo pessoal)",
         "Resolução CGIBS nº 6/2026 (RIBS), art. 5º, art. 29 e art. 30, § 7º, II (uniformes/EPIs, Split Payment padrão e vedação de crédito regular no Split simplificado B2C)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 74,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-02",
@@ -835,7 +1338,12 @@ window.DAVI_P3_DB = {
         "CF/88 (EC nº 132/2023), art. 156-B, §§ 3º e 4º, I e II (Conselho Superior 27 E/DF + 27 M/DF e quórum duplo cumulativo com trava populacional > 50%)",
         "LC nº 227/2026, art. 2º, § 4º, art. 5º e arts. 90, 95, IV, 100 e 101 (PAT do IBS em 20 dias úteis, 1ª instância fiscal vs. 2ª paritária, mandato bienal, renúncia tácita vs. perda de mandato e dívida ativa pelas Procuradorias)",
         "LC nº 214/2025, arts. 319 a 321, e Resolução CGIBS nº 6/2026, arts. 445 e 453 (Comitê das Administrações Tributárias por maioria absoluta vs. Fórum das Procuradorias por unanimidade)"
-      ]
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-03",
@@ -895,7 +1403,12 @@ window.DAVI_P3_DB = {
         "CF/88 (EC nº 132/2023), art. 149-B, parágrafo único, art. 156-A, § 1º, VII, e § 5º, VIII, e art. 173, § 1º, II (compras governamentais e cashback constitucional)",
         "LC nº 214/2025, arts. 118, 127, 157 e 285 (cashback 100%/20% + autonomia para lei específica superior, redução de 30% em profissões regulamentadas e transporte coletivo)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 233 e 396 (isenção no transporte coletivo urbano/metropolitano vs. redução de 40% no transporte regional)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 66,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-04",
@@ -955,7 +1468,12 @@ window.DAVI_P3_DB = {
         "LC nº 214/2025, arts. 59, § 1º, I, 60, 251 a 265 (CPF como cadastro único da PF, dever de emitir DF-e nas desonerações, enquadramento imobiliário cumulativo > R$ 240 mil e > 3 imóveis, Redutor de Ajuste/Social e CIB/Sinter)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 104, 114, I a III, 139 e 382 (CIB/Sinter, instituição de NFAg mod. 75, DeRE e NF-e ABI mod. 77, e ausência de contingência/chave padrão na DeRE)",
         "Resolução CGIBS nº 13, de 22/07/2026 — alteração do art. 617 do RIBS (adiamento para 01/01/2027 do CNPJ/DF-e de PF contribuinte e produtor rural, sem equiparação da PF a PJ)"
-      ]
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 91,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-05",
@@ -1016,7 +1534,12 @@ window.DAVI_P3_DB = {
         "CF/88 (EC nº 132/2023), art. 153, § 6º, I e VII, art. 156-A, § 6º, I, e ADCT arts. 40, 92-A e 92-B (IS sem exportação e teto de 1% na extração, combustíveis monofásicos ad rem e garantias ZFM/ALC)",
         "LC nº 214/2025, arts. 64, 69, § 2º, 168, 169, 180 e 410 a 417 (base do IBS/CBS na importação, cCredPres rural vs. TAC PF, crédito no consumo de combustível e IS por fora)",
         "Resolução CGIBS nº 6/2026 (RIBS), arts. 79, 253, 254 e 266 (inclusão de II+IS+Siscomex+AFRMM na importação, vedação de ressarcimento em espécie no cCredPres de TAC e crédito de combustível-insumo)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 72,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "RETRI-CASO-06",
@@ -1076,7 +1599,12 @@ window.DAVI_P3_DB = {
         "EC nº 132/2023, art. 12, e ADCT, arts. 125 a 134 (cronograma 2026–2033, Fundo de Compensação de Benefícios Fiscais de R$ 160 bi até 2032, transição federativa 2029–2077 e saldos credores de ICMS em 240 parcelas pelo IPCA)",
         "LC nº 214/2025, Livro III — Disposições Transitórias (ano-teste 2026 com dispensa condicionada a obrigações acessórias e transição das alíquotas de referência)",
         "LC nº 227/2026, arts. 104 a 134 (regras de distribuição federativa pelo CGIBS, protocolo em 5 anos, homologação tácita em 24 meses e cessão de saldos credores de ICMS restrita à compensação) + Ponte Lei AL nº 5.900/1996 (regime atual de créditos e ativo 1/48)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 67,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)."
     },
     {
       "caso_id": "FINP-CASO-01",
@@ -1164,7 +1692,12 @@ window.DAVI_P3_DB = {
         "LC nº 101/2000 (LRF), arts. 16 e 17, §§ 1º a 6º (DOCC: despesa corrente > 2 exercícios e compensação permanente)",
         "LC nº 101/2000 (LRF), art. 42 c/c art. 8º, parágrafo único, e art. 50, I (Restos a Pagar nos 2 últimos quadrimestres por fonte vinculada)",
         "CF/1988, art. 150, § 6º, art. 155, § 2º, XII, 'g', e LC nº 24/1975 (Lei específica e Convênio CONFAZ no ICMS)"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-02",
@@ -1246,7 +1779,12 @@ window.DAVI_P3_DB = {
         "Lei nº 4.320/1964, arts. 36 e 37 c/c Decreto nº 93.872/1986, art. 22 (Restos a Pagar Processados/Não Processados vs. 3 hipóteses de DEA)",
         "Lei nº 4.320/1964, arts. 68 e 69 (Regime de Adiantamento/Suprimento de Fundos: servidor em alcance e responsável por 2 suprimentos)",
         "Lei nº 4.320/1964, arts. 92 e 98 c/c LRF, art. 29, I e § 3º, e art. 38 (Dívida Flutuante e ARO vs. Dívida Fundada/Consolidada)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 65,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-03",
@@ -1330,7 +1868,12 @@ window.DAVI_P3_DB = {
         "Lei nº 4.320/1964, arts. 40 a 46 (Créditos Suplementares, Especiais e Extraordinários e apuração de Superávit/Excesso no art. 43, §§ 1º a 4º)",
         "CF/1988, art. 165, § 8º, e art. 167, V, §§ 2º e 3º (Exceções à exclusividade e reabertura nos últimos 4 meses)",
         "CF/1988, art. 167, III (Regra de Ouro e ressalva por maioria absoluta mediante créditos suplementares ou especiais com finalidade precisa)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 2 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-04",
@@ -1410,7 +1953,12 @@ window.DAVI_P3_DB = {
         "Manual SIAFI / STN (Implantação em 1987, Tabela de Eventos + PCASP e modalidades de Uso Total vs. Uso Parcial)",
         "Documentos Operacionais SIAFI: NE (Empenho), NL (Lançamento manual), NS (Sistema/automática), PF (Programação Financeira) e OB (Pagamento)",
         "Subsistema CPR (Contas a Pagar e a Receber: Documentos Hábeis — DH, liquidação, retenções DARF/GRU e programação de desembolso)"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 55,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 3 referenciais normativos/técnicos) calibrado pelo molde SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)."
     },
     {
       "caso_id": "FINP-CASO-05",
@@ -1488,7 +2036,12 @@ window.DAVI_P3_DB = {
         "Mercado de Capitais: Mercado Primário (underwriting / funding direto ao caixa do emissor) vs. Mercado Secundário (liquidez entre investidores na B3)",
         "Derivativos B3: Contrato a Termo (liquidação no vencimento, sem ajuste diário padrão) vs. Contrato Futuro (padronização, clearing, margem e ajuste diário)",
         "Mercado de Opções e Gestão de Riscos: Call vs. Put, assimetria Titular (prêmio -> direito) vs. Lançador (prêmio -> obrigação) e Hedge vs. Especulação vs. Arbitragem"
-      ]
+      ],
+      "nivel_num": 3,
+      "nivel_label": "Médio",
+      "nivel_score_100": 60,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     },
     {
       "caso_id": "FINP-CASO-06",
@@ -1568,7 +2121,12 @@ window.DAVI_P3_DB = {
         "Richard Musgrave & Wallace Oates (Teoria das Finanças Públicas e Federalismo Fiscal: Funções Alocativa, Distributiva e Estabilizadora)",
         "Sustentabilidade da Dívida Pública: Δd = [(r - g) / (1 + g)] · d_{t-1} - s_t (Resultado Primário vs. Resultado Nominal)",
         "Macroeconomia Aberta (BPM6/FMI e Trilema de Mundell-Fleming / Impossible Trinity: Câmbio Flutuante + Mobilidade de Capitais -> Autonomia Monetária)"
-      ]
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Estudo de Caso 30L (3 quesitos, 0 referenciais normativos/técnicos, com cálculo/trace pericial) calibrado pelo molde SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)."
     }
   ],
   "questoes": [
@@ -1579,7 +2137,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.1 Modelo de referência CRISP-DM (6 fases e artefatos)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "CD-CASO-01",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -1620,6 +2178,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Mantenha paralelismo nominal ao enumerar as seis fases (substantivos: Entendimento, Preparação, Modelagem, Avaliação e Implantação), evitando misturar substantivos com verbos no infinitivo."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Malha Fiscal Preditiva no Ciclo CRISP-DM e Prevenção de Data Leakage",
       "caso_comando_30l": "A Superintendência Especial da Receita Estadual da SEFAZ/AL instituiu projeto de ciência de dados para priorizar auditorias de contribuintes atacadistas com indícios de omissão de saídas tributadas pelo ICMS (Lei Estadual nº 5.900/1996). Na condução do experimento, a equipe técnica: (i) iniciou os trabalhos diretamente pela extração de tabelas do SPED, sem formalizar critérios mensuráveis de sucesso do negócio fiscal; (ii) calculou média e desvio-padrão para padronização Z-score, medianas de imputação de valores ausentes e autovetores da Análise de Componentes Principais (PCA) sobre a integralidade da base histórica antes de particioná-la em conjuntos de treinamento e de teste; e (iii) propôs homologar a entrada do classificador em produção com base exclusivamente na métrica técnica apurada ao término da modelagem.\n\nConsiderando o guia de referência CRISP-DM 1.0 e as boas práticas de pré-processamento estatístico, redija um texto dissertativo, de até 30 linhas, atendendo ao que se pede a seguir:\na) descreva as seis fases encadeadas e iterativas do modelo CRISP-DM, diferenciando o exame técnico realizado na fase de Modelagem da validação estratégica executada na fase de Avaliação [3,50 pontos];\nb) diagnostique a falha de vazamento de dados (data leakage) cometida no escalonamento, na imputação e no PCA, especificando o protocolo correto de ajuste (fit) e transformação (transform) tanto em divisão simples treino/teste quanto em validação cruzada k-fold [3,50 pontos];\nc) explicite os entregáveis obrigatórios da fase de Implantação (Deployment) e justifique a governança contínua contra degradação preditiva (data drift e concept drift) na malha fiscal [3,00 pontos]."
     },
@@ -1665,6 +2227,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Com verbo pronominal transitivo direto na voz passiva sintética ('recalculando-se os parâmetros'), o verbo concorda obrigatoriamente no plural com o sujeito paciente ('os parâmetros')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Malha Fiscal Preditiva no Ciclo CRISP-DM e Prevenção de Data Leakage",
       "caso_comando_30l": "A Superintendência Especial da Receita Estadual da SEFAZ/AL instituiu projeto de ciência de dados para priorizar auditorias de contribuintes atacadistas com indícios de omissão de saídas tributadas pelo ICMS (Lei Estadual nº 5.900/1996). Na condução do experimento, a equipe técnica: (i) iniciou os trabalhos diretamente pela extração de tabelas do SPED, sem formalizar critérios mensuráveis de sucesso do negócio fiscal; (ii) calculou média e desvio-padrão para padronização Z-score, medianas de imputação de valores ausentes e autovetores da Análise de Componentes Principais (PCA) sobre a integralidade da base histórica antes de particioná-la em conjuntos de treinamento e de teste; e (iii) propôs homologar a entrada do classificador em produção com base exclusivamente na métrica técnica apurada ao término da modelagem.\n\nConsiderando o guia de referência CRISP-DM 1.0 e as boas práticas de pré-processamento estatístico, redija um texto dissertativo, de até 30 linhas, atendendo ao que se pede a seguir:\na) descreva as seis fases encadeadas e iterativas do modelo CRISP-DM, diferenciando o exame técnico realizado na fase de Modelagem da validação estratégica executada na fase de Avaliação [3,50 pontos];\nb) diagnostique a falha de vazamento de dados (data leakage) cometida no escalonamento, na imputação e no PCA, especificando o protocolo correto de ajuste (fit) e transformação (transform) tanto em divisão simples treino/teste quanto em validação cruzada k-fold [3,50 pontos];\nc) explicite os entregáveis obrigatórios da fase de Implantação (Deployment) e justifique a governança contínua contra degradação preditiva (data drift e concept drift) na malha fiscal [3,00 pontos]."
     },
@@ -1716,6 +2282,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use crase obrigatória em 'ida à produção' e 'aplicação à partição de teste', mas nunca antes de verbos ('passa a integrar') ou pronomes indefinidos ('aplicada a qualquer partição')."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 96,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Malha Fiscal Preditiva no Ciclo CRISP-DM e Prevenção de Data Leakage",
       "caso_comando_30l": "A Superintendência Especial da Receita Estadual da SEFAZ/AL instituiu projeto de ciência de dados para priorizar auditorias de contribuintes atacadistas com indícios de omissão de saídas tributadas pelo ICMS (Lei Estadual nº 5.900/1996). Na condução do experimento, a equipe técnica: (i) iniciou os trabalhos diretamente pela extração de tabelas do SPED, sem formalizar critérios mensuráveis de sucesso do negócio fiscal; (ii) calculou média e desvio-padrão para padronização Z-score, medianas de imputação de valores ausentes e autovetores da Análise de Componentes Principais (PCA) sobre a integralidade da base histórica antes de particioná-la em conjuntos de treinamento e de teste; e (iii) propôs homologar a entrada do classificador em produção com base exclusivamente na métrica técnica apurada ao término da modelagem.\n\nConsiderando o guia de referência CRISP-DM 1.0 e as boas práticas de pré-processamento estatístico, redija um texto dissertativo, de até 30 linhas, atendendo ao que se pede a seguir:\na) descreva as seis fases encadeadas e iterativas do modelo CRISP-DM, diferenciando o exame técnico realizado na fase de Modelagem da validação estratégica executada na fase de Avaliação [3,50 pontos];\nb) diagnostique a falha de vazamento de dados (data leakage) cometida no escalonamento, na imputação e no PCA, especificando o protocolo correto de ajuste (fit) e transformação (transform) tanto em divisão simples treino/teste quanto em validação cruzada k-fold [3,50 pontos];\nc) explicite os entregáveis obrigatórios da fase de Implantação (Deployment) e justifique a governança contínua contra degradação preditiva (data drift e concept drift) na malha fiscal [3,00 pontos]."
     },
@@ -1761,6 +2331,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Ao empregar o par correlativo 'tanto... quanto...', não insira vírgula antes de 'quanto' se a estrutura for curta, ou isole por vírgulas o termo intercalado com simetria perfeita."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Malha Fiscal Preditiva no Ciclo CRISP-DM e Prevenção de Data Leakage",
       "caso_comando_30l": "A Superintendência Especial da Receita Estadual da SEFAZ/AL instituiu projeto de ciência de dados para priorizar auditorias de contribuintes atacadistas com indícios de omissão de saídas tributadas pelo ICMS (Lei Estadual nº 5.900/1996). Na condução do experimento, a equipe técnica: (i) iniciou os trabalhos diretamente pela extração de tabelas do SPED, sem formalizar critérios mensuráveis de sucesso do negócio fiscal; (ii) calculou média e desvio-padrão para padronização Z-score, medianas de imputação de valores ausentes e autovetores da Análise de Componentes Principais (PCA) sobre a integralidade da base histórica antes de particioná-la em conjuntos de treinamento e de teste; e (iii) propôs homologar a entrada do classificador em produção com base exclusivamente na métrica técnica apurada ao término da modelagem.\n\nConsiderando o guia de referência CRISP-DM 1.0 e as boas práticas de pré-processamento estatístico, redija um texto dissertativo, de até 30 linhas, atendendo ao que se pede a seguir:\na) descreva as seis fases encadeadas e iterativas do modelo CRISP-DM, diferenciando o exame técnico realizado na fase de Modelagem da validação estratégica executada na fase de Avaliação [3,50 pontos];\nb) diagnostique a falha de vazamento de dados (data leakage) cometida no escalonamento, na imputação e no PCA, especificando o protocolo correto de ajuste (fit) e transformação (transform) tanto em divisão simples treino/teste quanto em validação cruzada k-fold [3,50 pontos];\nc) explicite os entregáveis obrigatórios da fase de Implantação (Deployment) e justifique a governança contínua contra degradação preditiva (data drift e concept drift) na malha fiscal [3,00 pontos]."
     },
@@ -1771,7 +2345,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "4.1 Normalização (1FN, 2FN, 3FN, BCNF) vs. Desnormalização",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "CD-CASO-02",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -1811,6 +2385,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A expressão 'à custa de' grafa-se no singular e com crase ('à custa de maior complexidade'); evite a forma coloquial incorreta 'às custas de' fora do sentido jurídico de despesas processuais."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Data Warehouse Tributário: Esquema Estrela, Granularidade, Surrogate Keys e SCD Tipo 2",
       "caso_comando_30l": "A Coordenadoria de Inteligência Fiscal da SEFAZ/AL projeta um Data Warehouse (DW) corporativo para integrar notas fiscais eletrônicas (NF-e modelo 55) e apurações mensais da EFD ICMS/IPI. Durante a concepção arquitetural, surgiram três controvérsias técnicas: (i) manter as dimensões estritamente normalizadas em Terceira Forma Normal (3FN), como nos sistemas transacionais OLTP, ou desnormalizá-las em esquema Estrela; (ii) definir o grão da tabela fato pelo resumo mensal por UF, somando indistintamente ao longo do ano tanto o valor das operações quanto o saldo credor acumulado de ICMS e as alíquotas efetivas; e (iii) utilizar o próprio CNPJ como chave primária da dimensão Contribuinte, sobrescrevendo a coluna de regime tributário sempre que a empresa migrar do Simples Nacional para o regime normal.\n\nÀ luz da teoria relacional e da modelagem dimensional de Kimball, elabore texto dissertativo, de até 30 linhas, contemplando os seguintes aspectos:\na) diferencie a 2FN da 3FN em bancos OLTP e compare os esquemas Estrela (Star Schema) e Floco de Neve (Snowflake) quanto à normalização, complexidade de junções e desempenho analítico [3,50 pontos];\nb) justifique a adoção da granularidade atômica na tabela fato, classificando as medidas citadas em aditivas, semiaditivas e não aditivas, e demonstre por que chaves substitutas (surrogate keys) aliadas à SCD Tipo 2 são indispensáveis para auditorias retroativas [4,00 pontos];\nc) exemplifique o uso das operações OLAP de Roll-up, Drill-down, Slice e Dice sobre o cubo tributário estadual [2,50 pontos]."
     },
@@ -1821,7 +2399,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "4.2 Data Warehouse, Esquema Estrela/Floco de Neve, Fatos, Dimensões (SCD) e OLAP",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "CD-CASO-02",
       "caso_ordem": 2,
       "quesito_foco": "Quesito b — Fronteira / Exceção",
@@ -1856,6 +2434,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use ponto e vírgula (;) para separar orações coordenadas extensas de uma enumeração tripartida quando ao menos uma delas já contiver vírgulas internas."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Data Warehouse Tributário: Esquema Estrela, Granularidade, Surrogate Keys e SCD Tipo 2",
       "caso_comando_30l": "A Coordenadoria de Inteligência Fiscal da SEFAZ/AL projeta um Data Warehouse (DW) corporativo para integrar notas fiscais eletrônicas (NF-e modelo 55) e apurações mensais da EFD ICMS/IPI. Durante a concepção arquitetural, surgiram três controvérsias técnicas: (i) manter as dimensões estritamente normalizadas em Terceira Forma Normal (3FN), como nos sistemas transacionais OLTP, ou desnormalizá-las em esquema Estrela; (ii) definir o grão da tabela fato pelo resumo mensal por UF, somando indistintamente ao longo do ano tanto o valor das operações quanto o saldo credor acumulado de ICMS e as alíquotas efetivas; e (iii) utilizar o próprio CNPJ como chave primária da dimensão Contribuinte, sobrescrevendo a coluna de regime tributário sempre que a empresa migrar do Simples Nacional para o regime normal.\n\nÀ luz da teoria relacional e da modelagem dimensional de Kimball, elabore texto dissertativo, de até 30 linhas, contemplando os seguintes aspectos:\na) diferencie a 2FN da 3FN em bancos OLTP e compare os esquemas Estrela (Star Schema) e Floco de Neve (Snowflake) quanto à normalização, complexidade de junções e desempenho analítico [3,50 pontos];\nb) justifique a adoção da granularidade atômica na tabela fato, classificando as medidas citadas em aditivas, semiaditivas e não aditivas, e demonstre por que chaves substitutas (surrogate keys) aliadas à SCD Tipo 2 são indispensáveis para auditorias retroativas [4,00 pontos];\nc) exemplifique o uso das operações OLAP de Roll-up, Drill-down, Slice e Dice sobre o cubo tributário estadual [2,50 pontos]."
     },
@@ -1866,7 +2448,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "4.2 Data Warehouse, Esquema Estrela/Floco de Neve, Fatos, Dimensões (SCD) e OLAP",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "CD-CASO-02",
       "caso_ordem": 3,
       "quesito_foco": "Quesito b/c — Fundamentação & Técnica",
@@ -1906,6 +2488,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Atenção à crase na locução adverbial feminina 'à época de cada operação' e na regência 'aliadas à SCD Tipo 2' (a dimensão, substantivo feminino subentendido)."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Data Warehouse Tributário: Esquema Estrela, Granularidade, Surrogate Keys e SCD Tipo 2",
       "caso_comando_30l": "A Coordenadoria de Inteligência Fiscal da SEFAZ/AL projeta um Data Warehouse (DW) corporativo para integrar notas fiscais eletrônicas (NF-e modelo 55) e apurações mensais da EFD ICMS/IPI. Durante a concepção arquitetural, surgiram três controvérsias técnicas: (i) manter as dimensões estritamente normalizadas em Terceira Forma Normal (3FN), como nos sistemas transacionais OLTP, ou desnormalizá-las em esquema Estrela; (ii) definir o grão da tabela fato pelo resumo mensal por UF, somando indistintamente ao longo do ano tanto o valor das operações quanto o saldo credor acumulado de ICMS e as alíquotas efetivas; e (iii) utilizar o próprio CNPJ como chave primária da dimensão Contribuinte, sobrescrevendo a coluna de regime tributário sempre que a empresa migrar do Simples Nacional para o regime normal.\n\nÀ luz da teoria relacional e da modelagem dimensional de Kimball, elabore texto dissertativo, de até 30 linhas, contemplando os seguintes aspectos:\na) diferencie a 2FN da 3FN em bancos OLTP e compare os esquemas Estrela (Star Schema) e Floco de Neve (Snowflake) quanto à normalização, complexidade de junções e desempenho analítico [3,50 pontos];\nb) justifique a adoção da granularidade atômica na tabela fato, classificando as medidas citadas em aditivas, semiaditivas e não aditivas, e demonstre por que chaves substitutas (surrogate keys) aliadas à SCD Tipo 2 são indispensáveis para auditorias retroativas [4,00 pontos];\nc) exemplifique o uso das operações OLAP de Roll-up, Drill-down, Slice e Dice sobre o cubo tributário estadual [2,50 pontos]."
     },
@@ -1916,7 +2502,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "4.2 Data Warehouse, Esquema Estrela/Floco de Neve, Fatos, Dimensões (SCD) e OLAP",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "CD-CASO-02",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Decisão",
@@ -1950,6 +2536,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Verifique a regência de 'consistir': no sentido técnico de compor-se, é transitivo indireto com preposição 'em' ('O Slice consiste em fixar um valor', e nunca 'consiste de' ou sem preposição)."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Distinção binária clássica de Quesito a) em Ciência de Dados (molde SEFAZ/RJ 2025 Q2 e SEFAZ/CE 2021 Cargo 4).",
       "caso_titulo": "Data Warehouse Tributário: Esquema Estrela, Granularidade, Surrogate Keys e SCD Tipo 2",
       "caso_comando_30l": "A Coordenadoria de Inteligência Fiscal da SEFAZ/AL projeta um Data Warehouse (DW) corporativo para integrar notas fiscais eletrônicas (NF-e modelo 55) e apurações mensais da EFD ICMS/IPI. Durante a concepção arquitetural, surgiram três controvérsias técnicas: (i) manter as dimensões estritamente normalizadas em Terceira Forma Normal (3FN), como nos sistemas transacionais OLTP, ou desnormalizá-las em esquema Estrela; (ii) definir o grão da tabela fato pelo resumo mensal por UF, somando indistintamente ao longo do ano tanto o valor das operações quanto o saldo credor acumulado de ICMS e as alíquotas efetivas; e (iii) utilizar o próprio CNPJ como chave primária da dimensão Contribuinte, sobrescrevendo a coluna de regime tributário sempre que a empresa migrar do Simples Nacional para o regime normal.\n\nÀ luz da teoria relacional e da modelagem dimensional de Kimball, elabore texto dissertativo, de até 30 linhas, contemplando os seguintes aspectos:\na) diferencie a 2FN da 3FN em bancos OLTP e compare os esquemas Estrela (Star Schema) e Floco de Neve (Snowflake) quanto à normalização, complexidade de junções e desempenho analítico [3,50 pontos];\nb) justifique a adoção da granularidade atômica na tabela fato, classificando as medidas citadas em aditivas, semiaditivas e não aditivas, e demonstre por que chaves substitutas (surrogate keys) aliadas à SCD Tipo 2 são indispensáveis para auditorias retroativas [4,00 pontos];\nc) exemplifique o uso das operações OLAP de Roll-up, Drill-down, Slice e Dice sobre o cubo tributário estadual [2,50 pontos]."
     },
@@ -2000,6 +2590,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite iniciar período com gerúndio solto; prefira particípio reduzido concordando com o sujeito ('Alocado no WHERE, todavia, esse predicado avalia...') com vírgulas simétricas no conectivo."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Auditoria em SQL Analítico sobre Bases DF-e e EFD: Junções Externas, Anti-Joins e Lógica Trivalorada",
       "caso_comando_30l": "Em malha eletrônica de omissão de entradas (Lei Estadual nº 5.900/1996), um Auditor Fiscal da SEFAZ/AL cruza a tabela de notas fiscais destinadas `NFE_DEST` (chave `chv_nfe` `NOT NULL`) com a tabela de documentos escriturados no Registro C100 da EFD `EFD_C100` (cuja coluna `chv_nfe` admite `NULL` em lançamentos de documentos legados/avulsos e possui a coluna `cod_sit` indicando situação regular `'00'`). Duas consultas preliminares apresentaram falhas graves: a Consulta I utilizou `FROM NFE_DEST n LEFT JOIN EFD_C100 e ON n.chv_nfe = e.chv_nfe WHERE e.cod_sit = '00'`, suprimindo todas as notas não escrituradas que pretendia auditar; a Consulta II empregou `SELECT n.chv_nfe FROM NFE_DEST n WHERE n.chv_nfe NOT IN (SELECT e.chv_nfe FROM EFD_C100 e)` e retornou conjunto vazio (zero linhas), embora existam milhares de notas fiscais efetivamente omitidas na EFD.\n\nCom fundamento no padrão ANSI SQL, redija texto técnico dissertativo, de até 30 linhas, respondendo aos itens seguintes:\na) explique o mecanismo pelo qual o predicado na cláusula `WHERE` da Consulta I degenerou o `LEFT JOIN`, diferenciando tecnicamente filtros posicionados em `ON` versus `WHERE` [3,50 pontos];\nb) demonstre, pela lógica trivalorada do SQL (`TRUE`, `FALSE`, `UNKNOWN`), a causa do retorno vazio do operador `NOT IN` na Consulta II e justifique o emprego do anti-join `NOT EXISTS (SELECT NULL ...)` [4,00 pontos];\nc) estruture a estratégia de consolidação dos indícios por contribuinte usando `CTE` (`WITH`), função de janela `ROW_NUMBER()` para deduplicar EFD retificadora e filtragem de materialidade com `HAVING` [2,50 pontos]."
     },
@@ -2010,7 +2604,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "5.1 SQL: Consultas, JOINs, Agregações (GROUP BY/HAVING), Subconsultas e CTEs",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 5,
       "caso_id": "CD-CASO-03",
       "caso_ordem": 2,
       "quesito_foco": "Quesito b — Fronteira / Exceção",
@@ -2044,6 +2638,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Travessões duplos ('— tornando SELECT NULL equivalente a SELECT 1 —') são excelentes na redação Cebraspe para isolar aposto explicativo técnico sem sobrecarregar o período de vírgulas."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 84,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria em SQL Analítico sobre Bases DF-e e EFD: Junções Externas, Anti-Joins e Lógica Trivalorada",
       "caso_comando_30l": "Em malha eletrônica de omissão de entradas (Lei Estadual nº 5.900/1996), um Auditor Fiscal da SEFAZ/AL cruza a tabela de notas fiscais destinadas `NFE_DEST` (chave `chv_nfe` `NOT NULL`) com a tabela de documentos escriturados no Registro C100 da EFD `EFD_C100` (cuja coluna `chv_nfe` admite `NULL` em lançamentos de documentos legados/avulsos e possui a coluna `cod_sit` indicando situação regular `'00'`). Duas consultas preliminares apresentaram falhas graves: a Consulta I utilizou `FROM NFE_DEST n LEFT JOIN EFD_C100 e ON n.chv_nfe = e.chv_nfe WHERE e.cod_sit = '00'`, suprimindo todas as notas não escrituradas que pretendia auditar; a Consulta II empregou `SELECT n.chv_nfe FROM NFE_DEST n WHERE n.chv_nfe NOT IN (SELECT e.chv_nfe FROM EFD_C100 e)` e retornou conjunto vazio (zero linhas), embora existam milhares de notas fiscais efetivamente omitidas na EFD.\n\nCom fundamento no padrão ANSI SQL, redija texto técnico dissertativo, de até 30 linhas, respondendo aos itens seguintes:\na) explique o mecanismo pelo qual o predicado na cláusula `WHERE` da Consulta I degenerou o `LEFT JOIN`, diferenciando tecnicamente filtros posicionados em `ON` versus `WHERE` [3,50 pontos];\nb) demonstre, pela lógica trivalorada do SQL (`TRUE`, `FALSE`, `UNKNOWN`), a causa do retorno vazio do operador `NOT IN` na Consulta II e justifique o emprego do anti-join `NOT EXISTS (SELECT NULL ...)` [4,00 pontos];\nc) estruture a estratégia de consolidação dos indícios por contribuinte usando `CTE` (`WITH`), função de janela `ROW_NUMBER()` para deduplicar EFD retificadora e filtragem de materialidade com `HAVING` [2,50 pontos]."
     },
@@ -2094,6 +2692,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Cuidado com 'mesmo': como advérbio concessivo ('mesmo diante de milhares de omissões'), é invariável; jamais use 'o mesmo' como pronome substantivo anafórico ('substituindo o mesmo'), erro clássico penalizado."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 96,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria em SQL Analítico sobre Bases DF-e e EFD: Junções Externas, Anti-Joins e Lógica Trivalorada",
       "caso_comando_30l": "Em malha eletrônica de omissão de entradas (Lei Estadual nº 5.900/1996), um Auditor Fiscal da SEFAZ/AL cruza a tabela de notas fiscais destinadas `NFE_DEST` (chave `chv_nfe` `NOT NULL`) com a tabela de documentos escriturados no Registro C100 da EFD `EFD_C100` (cuja coluna `chv_nfe` admite `NULL` em lançamentos de documentos legados/avulsos e possui a coluna `cod_sit` indicando situação regular `'00'`). Duas consultas preliminares apresentaram falhas graves: a Consulta I utilizou `FROM NFE_DEST n LEFT JOIN EFD_C100 e ON n.chv_nfe = e.chv_nfe WHERE e.cod_sit = '00'`, suprimindo todas as notas não escrituradas que pretendia auditar; a Consulta II empregou `SELECT n.chv_nfe FROM NFE_DEST n WHERE n.chv_nfe NOT IN (SELECT e.chv_nfe FROM EFD_C100 e)` e retornou conjunto vazio (zero linhas), embora existam milhares de notas fiscais efetivamente omitidas na EFD.\n\nCom fundamento no padrão ANSI SQL, redija texto técnico dissertativo, de até 30 linhas, respondendo aos itens seguintes:\na) explique o mecanismo pelo qual o predicado na cláusula `WHERE` da Consulta I degenerou o `LEFT JOIN`, diferenciando tecnicamente filtros posicionados em `ON` versus `WHERE` [3,50 pontos];\nb) demonstre, pela lógica trivalorada do SQL (`TRUE`, `FALSE`, `UNKNOWN`), a causa do retorno vazio do operador `NOT IN` na Consulta II e justifique o emprego do anti-join `NOT EXISTS (SELECT NULL ...)` [4,00 pontos];\nc) estruture a estratégia de consolidação dos indícios por contribuinte usando `CTE` (`WITH`), função de janela `ROW_NUMBER()` para deduplicar EFD retificadora e filtragem de materialidade com `HAVING` [2,50 pontos]."
     },
@@ -2104,7 +2706,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "5.1 SQL: Consultas, JOINs, Agregações (GROUP BY/HAVING), Subconsultas e CTEs",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 5,
       "caso_id": "CD-CASO-03",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Decisão",
@@ -2138,6 +2740,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A locução causal 'haja vista' permanece invariável ('haja vista as funções' ou 'haja vista funções serem...'); nunca escreva 'hajam vistas'!"
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 91,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria em SQL Analítico sobre Bases DF-e e EFD: Junções Externas, Anti-Joins e Lógica Trivalorada",
       "caso_comando_30l": "Em malha eletrônica de omissão de entradas (Lei Estadual nº 5.900/1996), um Auditor Fiscal da SEFAZ/AL cruza a tabela de notas fiscais destinadas `NFE_DEST` (chave `chv_nfe` `NOT NULL`) com a tabela de documentos escriturados no Registro C100 da EFD `EFD_C100` (cuja coluna `chv_nfe` admite `NULL` em lançamentos de documentos legados/avulsos e possui a coluna `cod_sit` indicando situação regular `'00'`). Duas consultas preliminares apresentaram falhas graves: a Consulta I utilizou `FROM NFE_DEST n LEFT JOIN EFD_C100 e ON n.chv_nfe = e.chv_nfe WHERE e.cod_sit = '00'`, suprimindo todas as notas não escrituradas que pretendia auditar; a Consulta II empregou `SELECT n.chv_nfe FROM NFE_DEST n WHERE n.chv_nfe NOT IN (SELECT e.chv_nfe FROM EFD_C100 e)` e retornou conjunto vazio (zero linhas), embora existam milhares de notas fiscais efetivamente omitidas na EFD.\n\nCom fundamento no padrão ANSI SQL, redija texto técnico dissertativo, de até 30 linhas, respondendo aos itens seguintes:\na) explique o mecanismo pelo qual o predicado na cláusula `WHERE` da Consulta I degenerou o `LEFT JOIN`, diferenciando tecnicamente filtros posicionados em `ON` versus `WHERE` [3,50 pontos];\nb) demonstre, pela lógica trivalorada do SQL (`TRUE`, `FALSE`, `UNKNOWN`), a causa do retorno vazio do operador `NOT IN` na Consulta II e justifique o emprego do anti-join `NOT EXISTS (SELECT NULL ...)` [4,00 pontos];\nc) estruture a estratégia de consolidação dos indícios por contribuinte usando `CTE` (`WITH`), função de janela `ROW_NUMBER()` para deduplicar EFD retificadora e filtragem de materialidade com `HAVING` [2,50 pontos]."
     },
@@ -2148,7 +2754,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.5 Detecção de Anomalias / Fraudes Fiscais (Isolation Forest, LOF, Z-Score)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "CD-CASO-04",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -2188,6 +2794,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O adjetivo 'suscetíveis' rege preposição 'a' ('suscetíveis a isolamento rápido' ou 'de isolamento'); quando seguido de substantivo masculino ('isolamento'), jamais ocorre crase."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Detecção Não Supervisionada de Fraudes Fiscais: Isolation Forest, DBSCAN e Regras de Associação",
       "caso_comando_30l": "A Força-Tarefa de Combate a Fraudes Estruturadas da SEFAZ/AL investiga empresas de fachada ('noteiras') que emitem elevado volume de NF-e para transferir créditos fictícios de ICMS a grupos recorrentes de destinatários. Como novos esquemas surgem sem rótulos prévios na base histórica, a equipe de Ciência de Dados desenhou uma arquitetura não supervisionada em três camadas: (i) ranqueamento de emitentes atípicos via algoritmo `Isolation Forest`; (ii) agrupamento comportamental por `DBSCAN`, descartando proposta anterior que aplicava `K-Means` diretamente sobre variáveis brutas de faturamento (em milhões de reais) e tempo de atividade (em meses); e (iii) mineração de regras de associação `{Emitente_X} => {Destinatário_Y}` para mapear redes de conluio, na qual um analista sugeriu autuar todo par com Confiança superior a `85%`, independentemente do valor do `Lift`.\n\nConsiderando os fundamentos de mineração de dados não supervisionada, redija texto dissertativo, de até 30 linhas, atendendo aos quesitos abaixo:\na) explicite o funcionamento do `Isolation Forest`, relacionando comprimento médio de caminho (average path length), escore de anomalia e custo computacional frente a métodos baseados em distância [3,50 pontos];\nb) contraste `DBSCAN` e `K-Means` quanto à definição prévia de $k$, formato geométrico dos clusters, sensibilidade à escala das variáveis e tratamento explícito de outliers [3,50 pontos];\nc) formule e interprete Suporte, Confiança e Lift, demonstrando por que alta Confiança com $\\text{Lift} \\le 1$ gera falsos indícios na auditoria de redes fiscais [3,00 pontos]."
     },
@@ -2233,6 +2843,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Pela reforma ortográfica, 'autoavaliação' e 'semiestruturado' grafam-se sem hífen, mas 'pré-requisito' e 'pós-processamento' levam hífen porque os prefixos 'pré-' e 'pós-' são tônicos e autônomos."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Detecção Não Supervisionada de Fraudes Fiscais: Isolation Forest, DBSCAN e Regras de Associação",
       "caso_comando_30l": "A Força-Tarefa de Combate a Fraudes Estruturadas da SEFAZ/AL investiga empresas de fachada ('noteiras') que emitem elevado volume de NF-e para transferir créditos fictícios de ICMS a grupos recorrentes de destinatários. Como novos esquemas surgem sem rótulos prévios na base histórica, a equipe de Ciência de Dados desenhou uma arquitetura não supervisionada em três camadas: (i) ranqueamento de emitentes atípicos via algoritmo `Isolation Forest`; (ii) agrupamento comportamental por `DBSCAN`, descartando proposta anterior que aplicava `K-Means` diretamente sobre variáveis brutas de faturamento (em milhões de reais) e tempo de atividade (em meses); e (iii) mineração de regras de associação `{Emitente_X} => {Destinatário_Y}` para mapear redes de conluio, na qual um analista sugeriu autuar todo par com Confiança superior a `85%`, independentemente do valor do `Lift`.\n\nConsiderando os fundamentos de mineração de dados não supervisionada, redija texto dissertativo, de até 30 linhas, atendendo aos quesitos abaixo:\na) explicite o funcionamento do `Isolation Forest`, relacionando comprimento médio de caminho (average path length), escore de anomalia e custo computacional frente a métodos baseados em distância [3,50 pontos];\nb) contraste `DBSCAN` e `K-Means` quanto à definição prévia de $k$, formato geométrico dos clusters, sensibilidade à escala das variáveis e tratamento explícito de outliers [3,50 pontos];\nc) formule e interprete Suporte, Confiança e Lift, demonstrando por que alta Confiança com $\\text{Lift} \\le 1$ gera falsos indícios na auditoria de redes fiscais [3,00 pontos]."
     },
@@ -2283,6 +2897,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Com a conjunção condicional 'caso', empregue obrigatoriamente o verbo no presente do subjuntivo ('caso o destinatário seja', e nunca 'caso o destinatário é' ou 'for')."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 97,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Detecção Não Supervisionada de Fraudes Fiscais: Isolation Forest, DBSCAN e Regras de Associação",
       "caso_comando_30l": "A Força-Tarefa de Combate a Fraudes Estruturadas da SEFAZ/AL investiga empresas de fachada ('noteiras') que emitem elevado volume de NF-e para transferir créditos fictícios de ICMS a grupos recorrentes de destinatários. Como novos esquemas surgem sem rótulos prévios na base histórica, a equipe de Ciência de Dados desenhou uma arquitetura não supervisionada em três camadas: (i) ranqueamento de emitentes atípicos via algoritmo `Isolation Forest`; (ii) agrupamento comportamental por `DBSCAN`, descartando proposta anterior que aplicava `K-Means` diretamente sobre variáveis brutas de faturamento (em milhões de reais) e tempo de atividade (em meses); e (iii) mineração de regras de associação `{Emitente_X} => {Destinatário_Y}` para mapear redes de conluio, na qual um analista sugeriu autuar todo par com Confiança superior a `85%`, independentemente do valor do `Lift`.\n\nConsiderando os fundamentos de mineração de dados não supervisionada, redija texto dissertativo, de até 30 linhas, atendendo aos quesitos abaixo:\na) explicite o funcionamento do `Isolation Forest`, relacionando comprimento médio de caminho (average path length), escore de anomalia e custo computacional frente a métodos baseados em distância [3,50 pontos];\nb) contraste `DBSCAN` e `K-Means` quanto à definição prévia de $k$, formato geométrico dos clusters, sensibilidade à escala das variáveis e tratamento explícito de outliers [3,50 pontos];\nc) formule e interprete Suporte, Confiança e Lift, demonstrando por que alta Confiança com $\\text{Lift} \\le 1$ gera falsos indícios na auditoria de redes fiscais [3,00 pontos]."
     },
@@ -2293,7 +2911,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.2 Regras de Associação (Apriori, FP-Growth, Suporte, Confiança e Lift)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "CD-CASO-04",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Decisão",
@@ -2327,6 +2945,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A locução prepositiva 'graças a' exige crase diante de substantivo feminino determinado ('graças à propriedade antimonotônica do Suporte')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Detecção Não Supervisionada de Fraudes Fiscais: Isolation Forest, DBSCAN e Regras de Associação",
       "caso_comando_30l": "A Força-Tarefa de Combate a Fraudes Estruturadas da SEFAZ/AL investiga empresas de fachada ('noteiras') que emitem elevado volume de NF-e para transferir créditos fictícios de ICMS a grupos recorrentes de destinatários. Como novos esquemas surgem sem rótulos prévios na base histórica, a equipe de Ciência de Dados desenhou uma arquitetura não supervisionada em três camadas: (i) ranqueamento de emitentes atípicos via algoritmo `Isolation Forest`; (ii) agrupamento comportamental por `DBSCAN`, descartando proposta anterior que aplicava `K-Means` diretamente sobre variáveis brutas de faturamento (em milhões de reais) e tempo de atividade (em meses); e (iii) mineração de regras de associação `{Emitente_X} => {Destinatário_Y}` para mapear redes de conluio, na qual um analista sugeriu autuar todo par com Confiança superior a `85%`, independentemente do valor do `Lift`.\n\nConsiderando os fundamentos de mineração de dados não supervisionada, redija texto dissertativo, de até 30 linhas, atendendo aos quesitos abaixo:\na) explicite o funcionamento do `Isolation Forest`, relacionando comprimento médio de caminho (average path length), escore de anomalia e custo computacional frente a métodos baseados em distância [3,50 pontos];\nb) contraste `DBSCAN` e `K-Means` quanto à definição prévia de $k$, formato geométrico dos clusters, sensibilidade à escala das variáveis e tratamento explícito de outliers [3,50 pontos];\nc) formule e interprete Suporte, Confiança e Lift, demonstrando por que alta Confiança com $\\text{Lift} \\le 1$ gera falsos indícios na auditoria de redes fiscais [3,00 pontos]."
     },
@@ -2377,6 +2999,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A conjunção 'pois' posposta ao verbo e isolada entre vírgulas ('Deve-se, pois, calibrar...') assume valor conclusivo elegante ('portanto'), muito valorizado na prosa técnica Cebraspe."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Avaliação de Modelos Fiscais Desbalanceados, Trade-off Viés-Variância e Métricas de Regressão",
       "caso_comando_30l": "O Núcleo de Modelagem Preditiva da SEFAZ/AL conduz dois projetos de aprendizado supervisionado: (1) um classificador binário de fraude estruturada em universo com `99,2%` de contribuintes regulares e apenas `0,8%` de fraudadores confirmados, no qual o Modelo Alfa (classificador trivial majoritário) alcançou `99,2%` de acurácia global e outro modelo candidato exibiu `ROC-AUC` de `0,94` mas baixíssima precisão operacional, enquanto uma árvore de decisão profunda sem poda acertou `99,9%` no treino e falhou severamente na validação; e (2) um modelo de regressão para estimar o valor monetário de ICMS omitido em malha, surgindo dúvida entre priorizar a minimização do `MAE` ou do `RMSE` quando o objetivo estratégico é penalizar fortemente erros graves sobre grandes devedores.\n\nCom base na teoria de aprendizado de máquina e avaliação de modelos, redija texto dissertativo, de até 30 linhas, abordando:\na) a insuficiência da Acurácia e o otimismo da `ROC-AUC` sob desbalanceamento severo, diferenciando Precisão, Recall, `F1-Score` (como média harmônica) e `PR-AUC` na gestão da capacidade de auditoria [4,00 pontos];\nb) o diagnóstico da árvore sem poda segundo o trade-off viés-variância (overfitting vs. underfitting) e as técnicas de regularização, poda e ensemble (`Random Forest`) aplicáveis [3,00 pontos];\nc) a comparação algébrica e decisória entre `MAE` e `RMSE` na estimativa monetária do crédito tributário omitido [3,00 pontos]."
     },
@@ -2387,7 +3013,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.6 Modelagem Preditiva, Validação Cruzada e Trade-off Viés-Variância",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "CD-CASO-05",
       "caso_ordem": 2,
       "quesito_foco": "Quesito b — Fronteira / Exceção",
@@ -2421,6 +3047,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na passiva sintética 'impõem-se poda, limitação e uso de comitês', o verbo 'impor' vai ao plural com acento diferencial obrigatório do presente ('impõem', 3ª pessoa do plural, vs. 'impõe', singular)."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Distinção binária clássica de Quesito a) em Ciência de Dados (molde SEFAZ/RJ 2025 Q2 e SEFAZ/CE 2021 Cargo 4).",
       "caso_titulo": "Avaliação de Modelos Fiscais Desbalanceados, Trade-off Viés-Variância e Métricas de Regressão",
       "caso_comando_30l": "O Núcleo de Modelagem Preditiva da SEFAZ/AL conduz dois projetos de aprendizado supervisionado: (1) um classificador binário de fraude estruturada em universo com `99,2%` de contribuintes regulares e apenas `0,8%` de fraudadores confirmados, no qual o Modelo Alfa (classificador trivial majoritário) alcançou `99,2%` de acurácia global e outro modelo candidato exibiu `ROC-AUC` de `0,94` mas baixíssima precisão operacional, enquanto uma árvore de decisão profunda sem poda acertou `99,9%` no treino e falhou severamente na validação; e (2) um modelo de regressão para estimar o valor monetário de ICMS omitido em malha, surgindo dúvida entre priorizar a minimização do `MAE` ou do `RMSE` quando o objetivo estratégico é penalizar fortemente erros graves sobre grandes devedores.\n\nCom base na teoria de aprendizado de máquina e avaliação de modelos, redija texto dissertativo, de até 30 linhas, abordando:\na) a insuficiência da Acurácia e o otimismo da `ROC-AUC` sob desbalanceamento severo, diferenciando Precisão, Recall, `F1-Score` (como média harmônica) e `PR-AUC` na gestão da capacidade de auditoria [4,00 pontos];\nb) o diagnóstico da árvore sem poda segundo o trade-off viés-variância (overfitting vs. underfitting) e as técnicas de regularização, poda e ensemble (`Random Forest`) aplicáveis [3,00 pontos];\nc) a comparação algébrica e decisória entre `MAE` e `RMSE` na estimativa monetária do crédito tributário omitido [3,00 pontos]."
     },
@@ -2470,6 +3100,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'recorrer' no sentido de valer-se de algo é transitivo indireto com preposição 'a', exigindo crase antes de palavra feminina ('recorre-se à poda por custo-complexidade')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Avaliação de Modelos Fiscais Desbalanceados, Trade-off Viés-Variância e Métricas de Regressão",
       "caso_comando_30l": "O Núcleo de Modelagem Preditiva da SEFAZ/AL conduz dois projetos de aprendizado supervisionado: (1) um classificador binário de fraude estruturada em universo com `99,2%` de contribuintes regulares e apenas `0,8%` de fraudadores confirmados, no qual o Modelo Alfa (classificador trivial majoritário) alcançou `99,2%` de acurácia global e outro modelo candidato exibiu `ROC-AUC` de `0,94` mas baixíssima precisão operacional, enquanto uma árvore de decisão profunda sem poda acertou `99,9%` no treino e falhou severamente na validação; e (2) um modelo de regressão para estimar o valor monetário de ICMS omitido em malha, surgindo dúvida entre priorizar a minimização do `MAE` ou do `RMSE` quando o objetivo estratégico é penalizar fortemente erros graves sobre grandes devedores.\n\nCom base na teoria de aprendizado de máquina e avaliação de modelos, redija texto dissertativo, de até 30 linhas, abordando:\na) a insuficiência da Acurácia e o otimismo da `ROC-AUC` sob desbalanceamento severo, diferenciando Precisão, Recall, `F1-Score` (como média harmônica) e `PR-AUC` na gestão da capacidade de auditoria [4,00 pontos];\nb) o diagnóstico da árvore sem poda segundo o trade-off viés-variância (overfitting vs. underfitting) e as técnicas de regularização, poda e ensemble (`Random Forest`) aplicáveis [3,00 pontos];\nc) a comparação algébrica e decisória entre `MAE` e `RMSE` na estimativa monetária do crédito tributário omitido [3,00 pontos]."
     },
@@ -2480,7 +3114,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "9.2 Métricas (Matriz de Confusão, Precisão, Recall, F1-Score, ROC-AUC, PR-AUC, RMSE, MAE, R²)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "CD-CASO-05",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Decisão",
@@ -2515,6 +3149,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Ao usar 'ao contrário de' ou 'diferentemente de', garanta contraste real; jamais escreva 'diferente do MSE, o RMSE...' (adjetivo solto), preferindo o advérbio 'diferentemente do MSE, o RMSE...'."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Avaliação de Modelos Fiscais Desbalanceados, Trade-off Viés-Variância e Métricas de Regressão",
       "caso_comando_30l": "O Núcleo de Modelagem Preditiva da SEFAZ/AL conduz dois projetos de aprendizado supervisionado: (1) um classificador binário de fraude estruturada em universo com `99,2%` de contribuintes regulares e apenas `0,8%` de fraudadores confirmados, no qual o Modelo Alfa (classificador trivial majoritário) alcançou `99,2%` de acurácia global e outro modelo candidato exibiu `ROC-AUC` de `0,94` mas baixíssima precisão operacional, enquanto uma árvore de decisão profunda sem poda acertou `99,9%` no treino e falhou severamente na validação; e (2) um modelo de regressão para estimar o valor monetário de ICMS omitido em malha, surgindo dúvida entre priorizar a minimização do `MAE` ou do `RMSE` quando o objetivo estratégico é penalizar fortemente erros graves sobre grandes devedores.\n\nCom base na teoria de aprendizado de máquina e avaliação de modelos, redija texto dissertativo, de até 30 linhas, abordando:\na) a insuficiência da Acurácia e o otimismo da `ROC-AUC` sob desbalanceamento severo, diferenciando Precisão, Recall, `F1-Score` (como média harmônica) e `PR-AUC` na gestão da capacidade de auditoria [4,00 pontos];\nb) o diagnóstico da árvore sem poda segundo o trade-off viés-variância (overfitting vs. underfitting) e as técnicas de regularização, poda e ensemble (`Random Forest`) aplicáveis [3,00 pontos];\nc) a comparação algébrica e decisória entre `MAE` e `RMSE` na estimativa monetária do crédito tributário omitido [3,00 pontos]."
     },
@@ -2525,7 +3163,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "2.1 Pipelines ETL vs. ELT, Data Lake e Schema-on-Read",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "CD-CASO-06",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -2565,6 +3203,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'prover' (abastecer/dotar) conjuga-se no gerúndio 'provendo' e no presente 'provê/proveem' (sem acento circunflexo em 'proveem' pelo Novo Acordo Ortográfico); não confunda com 'provir'."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Distinção binária clássica de Quesito a) em Ciência de Dados (molde SEFAZ/RJ 2025 Q2 e SEFAZ/CE 2021 Cargo 4).",
       "caso_titulo": "Arquitetura Moderna de Dados na SEFAZ/AL: ELT, Data Lakehouse, Governança e Dados Abertos sob Sigilo Fiscal",
       "caso_comando_30l": "A Secretaria da Fazenda de Alagoas moderniza sua plataforma corporativa de Big Data e Business Intelligence (BI) para processar continuamente milhões de arquivos XML de NF-e/NFC-e/CT-e (dados semiestruturados), peças processuais digitalizadas do PAT/AL (não estruturados) e cadastros tributários (estruturados). O antigo Data Lake tornou-se um pântano de dados (Data Swamp), sem controle transacional nem rastreabilidade de linhagem, gerando divergências nos painéis executivos de arrecadação. Paralelamente, para atender à política de Dados Abertos, sugeriu-se publicar na internet os microdados das notas fiscais substituindo-se apenas o CNPJ por um código hash reversível interno (pseudonimização).\n\nConsiderando engenharia de pipelines, arquiteturas modernas de dados e governança jurídico-tributária, redija texto dissertativo, de até 30 linhas, contemplando:\na) a comparação entre pipelines `ETL` (Schema-on-Write) e `ELT` (Schema-on-Read) e o modo como a arquitetura `Data Lakehouse` em camadas Medallion (Bronze, Silver e Gold) viabiliza transações `ACID` sobre armazenamento escalável [4,00 pontos];\nb) o papel do catálogo de metadados (técnicos, de negócio e operacionais) e das dimensões de qualidade de dados na prevenção do `Data Swamp` e sustentação confiável do `BI` [3,00 pontos];\nc) os princípios dos Dados Abertos governamentais e a ilegalidade da publicação de microdados fiscais meramente pseudonimizados frente ao art. 198 do CTN e à LGPD (Lei nº 13.709/2018) [3,00 pontos]."
     },
@@ -2609,6 +3251,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Quando 'assim' ou 'portanto' vier intercalado logo após um gerúndio ou verbo, isole-o sempre entre duas vírgulas ('assegurando, assim, fonte única de verdade')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Arquitetura Moderna de Dados na SEFAZ/AL: ELT, Data Lakehouse, Governança e Dados Abertos sob Sigilo Fiscal",
       "caso_comando_30l": "A Secretaria da Fazenda de Alagoas moderniza sua plataforma corporativa de Big Data e Business Intelligence (BI) para processar continuamente milhões de arquivos XML de NF-e/NFC-e/CT-e (dados semiestruturados), peças processuais digitalizadas do PAT/AL (não estruturados) e cadastros tributários (estruturados). O antigo Data Lake tornou-se um pântano de dados (Data Swamp), sem controle transacional nem rastreabilidade de linhagem, gerando divergências nos painéis executivos de arrecadação. Paralelamente, para atender à política de Dados Abertos, sugeriu-se publicar na internet os microdados das notas fiscais substituindo-se apenas o CNPJ por um código hash reversível interno (pseudonimização).\n\nConsiderando engenharia de pipelines, arquiteturas modernas de dados e governança jurídico-tributária, redija texto dissertativo, de até 30 linhas, contemplando:\na) a comparação entre pipelines `ETL` (Schema-on-Write) e `ELT` (Schema-on-Read) e o modo como a arquitetura `Data Lakehouse` em camadas Medallion (Bronze, Silver e Gold) viabiliza transações `ACID` sobre armazenamento escalável [4,00 pontos];\nb) o papel do catálogo de metadados (técnicos, de negócio e operacionais) e das dimensões de qualidade de dados na prevenção do `Data Swamp` e sustentação confiável do `BI` [3,00 pontos];\nc) os princípios dos Dados Abertos governamentais e a ilegalidade da publicação de microdados fiscais meramente pseudonimizados frente ao art. 198 do CTN e à LGPD (Lei nº 13.709/2018) [3,00 pontos]."
     },
@@ -2659,6 +3305,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A expressão 'ponta a ponta' não leva crase ('linhagem ponta a ponta'), pois a repetição de palavras idênticas rejeita o artigo feminino ('cara a cara', 'gota a gota', 'ponta a ponta')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Arquitetura Moderna de Dados na SEFAZ/AL: ELT, Data Lakehouse, Governança e Dados Abertos sob Sigilo Fiscal",
       "caso_comando_30l": "A Secretaria da Fazenda de Alagoas moderniza sua plataforma corporativa de Big Data e Business Intelligence (BI) para processar continuamente milhões de arquivos XML de NF-e/NFC-e/CT-e (dados semiestruturados), peças processuais digitalizadas do PAT/AL (não estruturados) e cadastros tributários (estruturados). O antigo Data Lake tornou-se um pântano de dados (Data Swamp), sem controle transacional nem rastreabilidade de linhagem, gerando divergências nos painéis executivos de arrecadação. Paralelamente, para atender à política de Dados Abertos, sugeriu-se publicar na internet os microdados das notas fiscais substituindo-se apenas o CNPJ por um código hash reversível interno (pseudonimização).\n\nConsiderando engenharia de pipelines, arquiteturas modernas de dados e governança jurídico-tributária, redija texto dissertativo, de até 30 linhas, contemplando:\na) a comparação entre pipelines `ETL` (Schema-on-Write) e `ELT` (Schema-on-Read) e o modo como a arquitetura `Data Lakehouse` em camadas Medallion (Bronze, Silver e Gold) viabiliza transações `ACID` sobre armazenamento escalável [4,00 pontos];\nb) o papel do catálogo de metadados (técnicos, de negócio e operacionais) e das dimensões de qualidade de dados na prevenção do `Data Swamp` e sustentação confiável do `BI` [3,00 pontos];\nc) os princípios dos Dados Abertos governamentais e a ilegalidade da publicação de microdados fiscais meramente pseudonimizados frente ao art. 198 do CTN e à LGPD (Lei nº 13.709/2018) [3,00 pontos]."
     },
@@ -2705,6 +3355,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'subordinar-se' exige complemento com preposição 'a' ('subordina-se ao sigilo fiscal e à LGPD'); mantenha a crase no segundo núcleo feminino coordenado ('à LGPD')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Arquitetura Moderna de Dados na SEFAZ/AL: ELT, Data Lakehouse, Governança e Dados Abertos sob Sigilo Fiscal",
       "caso_comando_30l": "A Secretaria da Fazenda de Alagoas moderniza sua plataforma corporativa de Big Data e Business Intelligence (BI) para processar continuamente milhões de arquivos XML de NF-e/NFC-e/CT-e (dados semiestruturados), peças processuais digitalizadas do PAT/AL (não estruturados) e cadastros tributários (estruturados). O antigo Data Lake tornou-se um pântano de dados (Data Swamp), sem controle transacional nem rastreabilidade de linhagem, gerando divergências nos painéis executivos de arrecadação. Paralelamente, para atender à política de Dados Abertos, sugeriu-se publicar na internet os microdados das notas fiscais substituindo-se apenas o CNPJ por um código hash reversível interno (pseudonimização).\n\nConsiderando engenharia de pipelines, arquiteturas modernas de dados e governança jurídico-tributária, redija texto dissertativo, de até 30 linhas, contemplando:\na) a comparação entre pipelines `ETL` (Schema-on-Write) e `ELT` (Schema-on-Read) e o modo como a arquitetura `Data Lakehouse` em camadas Medallion (Bronze, Silver e Gold) viabiliza transações `ACID` sobre armazenamento escalável [4,00 pontos];\nb) o papel do catálogo de metadados (técnicos, de negócio e operacionais) e das dimensões de qualidade de dados na prevenção do `Data Swamp` e sustentação confiável do `BI` [3,00 pontos];\nc) os princípios dos Dados Abertos governamentais e a ilegalidade da publicação de microdados fiscais meramente pseudonimizados frente ao art. 198 do CTN e à LGPD (Lei nº 13.709/2018) [3,00 pontos]."
     },
@@ -2715,7 +3369,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "1.1 Dados estruturados, semiestruturados e não estruturados",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -2754,6 +3408,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Lembre-se: 'semiestruturado' e 'autodescritivo' grafam-se juntos, sem hífen, pois o segundo elemento não se inicia por 'h' nem pela mesma vogal final do prefixo."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 37,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -2764,7 +3422,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "3.1 Conceitos, arquitetura ANSI/SPARC, ACID e SGBDs",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -2798,6 +3456,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite 'a nível de' (vício coloquial); escreva sempre 'no nível interno' ou 'em nível conceitual'."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 31,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Distinção binária clássica de Quesito a) em Ciência de Dados (molde SEFAZ/RJ 2025 Q2 e SEFAZ/CE 2021 Cargo 4).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -2808,7 +3470,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "3.2 Metadados, tabelas, visões, índices (B-Tree/Hash), chaves (PK/FK) e relacionamentos",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -2847,6 +3509,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'restringem-se a predicados', não há crase antes de substantivo masculino plural; atenção à próclise caso haja palavra atrativa ('não se restringem')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -2857,7 +3523,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "4.1 Normalização (1FN, 2FN, 3FN, BCNF) vs. Desnormalização",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -2891,6 +3557,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A conjunção 'porquanto' (equivalente formal a 'porque/visto que') escreve-se numa única palavra e eleva o registro formal sem risco de ambiguidade."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -2901,7 +3571,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "5.2 SQL: DML, DDL, DCL e TCL",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -2940,6 +3610,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Mantenha concordância verbal estrita no singular em 'distingue-se o comando DELETE da instrução TRUNCATE' (sujeito paciente singular: 'o comando DELETE')."
       },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 12,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Conceito basal de abertura (classificação primária de dados/SQL/BI sem cálculo — molde Conceito 1 SEFAZ/RJ 2025 Q2).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -2950,7 +3624,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "5.3 Planilhas eletrônicas (referências, funções lógicas/busca e tabelas dinâmicas)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -2984,6 +3658,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite 'através de' para indicar instrumento técnico; prefira sempre 'por meio de', 'mediante' ou 'com o emprego de referências mistas'."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 25,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Distinção binária clássica de Quesito a) em Ciência de Dados (molde SEFAZ/RJ 2025 Q2 e SEFAZ/CE 2021 Cargo 4).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -2994,7 +3672,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.2 Pré-processamento (limpeza, imputação, normalização/padronização, encoding, leakage e PCA)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3034,6 +3712,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "A conjunção concessiva 'embora' exige obrigatoriamente verbo no modo subjuntivo ('embora elimine', jamais 'embora elimina')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3078,6 +3760,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Particípio absoluto no início da frase concorda em gênero e número com o núcleo substantivo que o acompanha ('Dada a acentuada assimetria' / 'Dados os valores discrepantes')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3088,7 +3774,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.1 Classificação (Árvores, Random Forest, Boosting, SVM, k-NN, Naive Bayes)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3127,6 +3813,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Os dois-pontos (:) após 'distinguem-se dois paradigmas:' introduzem explicação enumerativa limpa, separando-se os dois blocos contrastivos por ponto e vírgula (;)."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 44,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3137,7 +3827,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.1 Classificação (Árvores, Random Forest, Boosting, SVM, k-NN, Naive Bayes)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3171,6 +3861,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Advérbios terminados em '-mente' derivados de adjetivos com acento perdem o acento gráfico original ('intrinsecamente', 'monotonamente', 'simultaneamente')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3181,7 +3875,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.3 Regressão em Mineração/ML (Linear, Logística, Ridge/Lasso)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3220,6 +3914,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Nunca separe sujeito e predicado por vírgula ('a Regressão Logística destaca-se...'), ainda que o sujeito seja longo."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 44,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3230,7 +3928,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8.4 Análise de Agrupamentos / Clusterização (K-Means, DBSCAN, Hierárquico, Silhueta)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3264,6 +3962,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Pela regra do hífen, 'intra-cluster' / 'inter-cluster' com estrangeirismo ou 'intraestadual' / 'interestadual' em vernáculo seguem coesão: prefira formas vernáculas 'intragrupo' e 'intergrupos' (sem hífen) na folha oficial se tiver dúvida."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 43,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3274,7 +3976,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "9.1 Paradigmas (Supervisionado, Não Supervisionado, Semissupervisionado e Reforço)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3313,6 +4015,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na expressão 'frente a centenas de milhares', não há crase antes de numeral/substantivo plural sem artigo definido ('a centenas', e nunca 'à centenas')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3323,7 +4029,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "9.2 Métricas (Matriz de Confusão, Precisão, Recall, F1-Score, ROC-AUC, PR-AUC, RMSE, MAE, R²)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3357,6 +4063,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na norma culta contemporânea aceita pelo Cebraspe, 'visando maximizar' (sem preposição antes de infinitivo) ou 'visando a maximizar' são aceitos, mas 'a fim de maximizar' (separado, ideia de finalidade) evita qualquer polêmica de regência."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3367,7 +4077,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "10.1 5 Vs, Ecossistema Distribuído (Hadoop/HDFS, Spark) e Aplicações Fiscais",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3407,6 +4117,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Nunca confundir 'afim' (junto = adjetivo de afinidade: 'áreas afins') com 'a fim de' (separado = locução final: 'a fim de eliminar gargalos')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3417,7 +4131,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "11.1 Arquitetura de BI, Dashboards, KPIs e Analytics",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -3451,6 +4165,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use 'dessa maneira' / 'desse modo' (com 'ss', anafórico, retomando o que já foi exposto no texto) e reserve 'desta maneira' apenas para o que ainda será apresentado a seguir (catafórico)."
       },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 16,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Cargo 4 TI • 20L/45L • DW, OLAP & Mineração)",
+      "nivel_motivo": "Conceito basal de abertura (classificação primária de dados/SQL/BI sem cálculo — molde Conceito 1 SEFAZ/RJ 2025 Q2).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -3461,7 +4179,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Registros C100, C170 e C190",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-01",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -3502,6 +4220,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Mantenha paralelismo preposicional em 'nas NF-e de emissão própria e nas de emissão de terceiros' e trate 'o Registro C170' no masculino singular."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Cruzamento XML NF-e/CT-e × EFD ICMS/IPI v3.2.2: C100/C170/C190, Consolidação E110 e Validação no PVA",
       "caso_comando_30l": "Em auditoria digital conduzida pela SEFAZ/AL sobre sociedade atacadista do regime normal em Maceió/AL, o cruzamento eletrônico entre a base nacional de arquivos XML autorizados (cStat 100) de NF-e (modelo 55) e CT-e (modelo 57) e a Escrituração Fiscal Digital (EFD ICMS/IPI v3.2.2) revelou três achados: (i) ausência do Registro C170 nas NF-e de saída de emissão própria, acompanhada também da supressão do C170 em todas as NF-e de entrada emitidas por fornecedores terceiros, nas quais o contribuinte escriturou apenas C100 e C190; (ii) divergência na conciliação do Bloco E, pois o sujeito passivo lançou crédito de ajuste vinculado a documento fiscal no Registro C197 (R$ 10.000,00) e o replicou manualmente no Registro E111, elevando o total de créditos do E110 acima da soma legítima de C190 (R$ 120.000,00), D190 (R$ 15.000,00) e C197; e (iii) alegação defensiva de que a validação do arquivo sem erros ou advertências no Programa Validador e Assinador (PVA) e o recibo de recepção do SPED configurariam homologação tácita da apuração.\n\nConsiderando o Decreto nº 6.022/2007, o Guia Prático da EFD ICMS/IPI (versão 3.2.2) e as Leis Estaduais de Alagoas nº 5.900/1996 e nº 6.771/2006 (PAT/AL), redija texto dissertativo atendendo ao que se pede:\na) distinga a regra de obrigatoriedade do Registro C170 nas NF-e de emissão própria e de emissão de terceiros e explicite a chave tripla de agregação analítica do Registro C190 [3,50 pontos];\nb) explique a alimentação do Registro E110 pelos registros analíticos dos Blocos C e D e diferencie os ajustes via C197 e via E111, indicando o valor a ser glosado na apuração [3,50 pontos];\nc) avalie juridicamente a tese defensiva amparada na ausência de crítica do PVA e no recibo do SPED, indicando a providência administrativa cabível pela fiscalização alagoana [3,00 pontos]."
     },
@@ -3512,7 +4234,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Registros C197, D190, E110 e E111",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-01",
       "caso_ordem": 2,
       "quesito_foco": "Quesito b — Fronteira / Exceção",
@@ -3548,6 +4270,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'acarretar' e o verbo 'implicar' (no sentido de produzir consequência) são transitivos diretos: escreva 'acarreta duplicidade' e 'implica glosa', nunca 'implica em glosa'."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Cruzamento XML NF-e/CT-e × EFD ICMS/IPI v3.2.2: C100/C170/C190, Consolidação E110 e Validação no PVA",
       "caso_comando_30l": "Em auditoria digital conduzida pela SEFAZ/AL sobre sociedade atacadista do regime normal em Maceió/AL, o cruzamento eletrônico entre a base nacional de arquivos XML autorizados (cStat 100) de NF-e (modelo 55) e CT-e (modelo 57) e a Escrituração Fiscal Digital (EFD ICMS/IPI v3.2.2) revelou três achados: (i) ausência do Registro C170 nas NF-e de saída de emissão própria, acompanhada também da supressão do C170 em todas as NF-e de entrada emitidas por fornecedores terceiros, nas quais o contribuinte escriturou apenas C100 e C190; (ii) divergência na conciliação do Bloco E, pois o sujeito passivo lançou crédito de ajuste vinculado a documento fiscal no Registro C197 (R$ 10.000,00) e o replicou manualmente no Registro E111, elevando o total de créditos do E110 acima da soma legítima de C190 (R$ 120.000,00), D190 (R$ 15.000,00) e C197; e (iii) alegação defensiva de que a validação do arquivo sem erros ou advertências no Programa Validador e Assinador (PVA) e o recibo de recepção do SPED configurariam homologação tácita da apuração.\n\nConsiderando o Decreto nº 6.022/2007, o Guia Prático da EFD ICMS/IPI (versão 3.2.2) e as Leis Estaduais de Alagoas nº 5.900/1996 e nº 6.771/2006 (PAT/AL), redija texto dissertativo atendendo ao que se pede:\na) distinga a regra de obrigatoriedade do Registro C170 nas NF-e de emissão própria e de emissão de terceiros e explicite a chave tripla de agregação analítica do Registro C190 [3,50 pontos];\nb) explique a alimentação do Registro E110 pelos registros analíticos dos Blocos C e D e diferencie os ajustes via C197 e via E111, indicando o valor a ser glosado na apuração [3,50 pontos];\nc) avalie juridicamente a tese defensiva amparada na ausência de crítica do PVA e no recibo do SPED, indicando a providência administrativa cabível pela fiscalização alagoana [3,00 pontos]."
     },
@@ -3558,7 +4284,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) e 7. Conciliação C190 + D190 -> E110",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 5,
       "caso_id": "AUD-CASO-01",
       "caso_ordem": 3,
       "quesito_foco": "Quesito b/c — Fundamentação & Cálculo",
@@ -3598,6 +4324,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Padronize valores monetários sempre com símbolo e centavos ('R$ 145.000,00') e concorde 'referentes' no plural com 'R$ 10.000,00'."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 91,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Cruzamento XML NF-e/CT-e × EFD ICMS/IPI v3.2.2: C100/C170/C190, Consolidação E110 e Validação no PVA",
       "caso_comando_30l": "Em auditoria digital conduzida pela SEFAZ/AL sobre sociedade atacadista do regime normal em Maceió/AL, o cruzamento eletrônico entre a base nacional de arquivos XML autorizados (cStat 100) de NF-e (modelo 55) e CT-e (modelo 57) e a Escrituração Fiscal Digital (EFD ICMS/IPI v3.2.2) revelou três achados: (i) ausência do Registro C170 nas NF-e de saída de emissão própria, acompanhada também da supressão do C170 em todas as NF-e de entrada emitidas por fornecedores terceiros, nas quais o contribuinte escriturou apenas C100 e C190; (ii) divergência na conciliação do Bloco E, pois o sujeito passivo lançou crédito de ajuste vinculado a documento fiscal no Registro C197 (R$ 10.000,00) e o replicou manualmente no Registro E111, elevando o total de créditos do E110 acima da soma legítima de C190 (R$ 120.000,00), D190 (R$ 15.000,00) e C197; e (iii) alegação defensiva de que a validação do arquivo sem erros ou advertências no Programa Validador e Assinador (PVA) e o recibo de recepção do SPED configurariam homologação tácita da apuração.\n\nConsiderando o Decreto nº 6.022/2007, o Guia Prático da EFD ICMS/IPI (versão 3.2.2) e as Leis Estaduais de Alagoas nº 5.900/1996 e nº 6.771/2006 (PAT/AL), redija texto dissertativo atendendo ao que se pede:\na) distinga a regra de obrigatoriedade do Registro C170 nas NF-e de emissão própria e de emissão de terceiros e explicite a chave tripla de agregação analítica do Registro C190 [3,50 pontos];\nb) explique a alimentação do Registro E110 pelos registros analíticos dos Blocos C e D e diferencie os ajustes via C197 e via E111, indicando o valor a ser glosado na apuração [3,50 pontos];\nc) avalie juridicamente a tese defensiva amparada na ausência de crítica do PVA e no recibo do SPED, indicando a providência administrativa cabível pela fiscalização alagoana [3,00 pontos]."
     },
@@ -3608,7 +4338,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "1. SPED (Decreto nº 6.022/2007) e 3. Guia Prático EFD v3.2.2 (Validação PVA × Obrigação Legal)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "AUD-CASO-01",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Estrutura",
@@ -3644,6 +4374,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use crase em 'cabe à fiscalização' e evite gerundismo no fechamento ('impondo-se a lavratura' ou 'cabe lavrar', nunca 'estando cabendo autuar')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 68,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Cruzamento XML NF-e/CT-e × EFD ICMS/IPI v3.2.2: C100/C170/C190, Consolidação E110 e Validação no PVA",
       "caso_comando_30l": "Em auditoria digital conduzida pela SEFAZ/AL sobre sociedade atacadista do regime normal em Maceió/AL, o cruzamento eletrônico entre a base nacional de arquivos XML autorizados (cStat 100) de NF-e (modelo 55) e CT-e (modelo 57) e a Escrituração Fiscal Digital (EFD ICMS/IPI v3.2.2) revelou três achados: (i) ausência do Registro C170 nas NF-e de saída de emissão própria, acompanhada também da supressão do C170 em todas as NF-e de entrada emitidas por fornecedores terceiros, nas quais o contribuinte escriturou apenas C100 e C190; (ii) divergência na conciliação do Bloco E, pois o sujeito passivo lançou crédito de ajuste vinculado a documento fiscal no Registro C197 (R$ 10.000,00) e o replicou manualmente no Registro E111, elevando o total de créditos do E110 acima da soma legítima de C190 (R$ 120.000,00), D190 (R$ 15.000,00) e C197; e (iii) alegação defensiva de que a validação do arquivo sem erros ou advertências no Programa Validador e Assinador (PVA) e o recibo de recepção do SPED configurariam homologação tácita da apuração.\n\nConsiderando o Decreto nº 6.022/2007, o Guia Prático da EFD ICMS/IPI (versão 3.2.2) e as Leis Estaduais de Alagoas nº 5.900/1996 e nº 6.771/2006 (PAT/AL), redija texto dissertativo atendendo ao que se pede:\na) distinga a regra de obrigatoriedade do Registro C170 nas NF-e de emissão própria e de emissão de terceiros e explicite a chave tripla de agregação analítica do Registro C190 [3,50 pontos];\nb) explique a alimentação do Registro E110 pelos registros analíticos dos Blocos C e D e diferencie os ajustes via C197 e via E111, indicando o valor a ser glosado na apuração [3,50 pontos];\nc) avalie juridicamente a tese defensiva amparada na ausência de crítica do PVA e no recibo do SPED, indicando a providência administrativa cabível pela fiscalização alagoana [3,00 pontos]."
     },
@@ -3695,6 +4429,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Grafar 'bis in idem' de forma limpa (sem hífen) e usar 'a fim de zerar' separado (finalidade), reservando 'afim' junto apenas para parentesco/semelhança."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 94,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Roteiro Pericial de Omissão de Receitas: Saldo Credor de Caixa, Suprimento por Sócio, Passivo Fictício e Ativo Oculto",
       "caso_comando_30l": "Durante auditoria contábil-fiscal em distribuidora atacadista sediada em Arapiraca/AL, o Auditor Fiscal da SEFAZ/AL confrontou o Livro Diário (ECD), os extratos bancários e a EFD ICMS/IPI, apurando três ocorrências no mês de junho: (i) embora a conta Caixa apresentasse saldo final devedor em 30/06, a recomposição cronológica diária revelou saldo credor (estouro de caixa) de R$ 70.000,00 no dia 12/06 e, após novos pagamentos sem ingresso tributado intermediário, pico credor acumulado de R$ 110.000,00 no dia 26/06; (ii) contabilização de suprimento de caixa efetuado por sócio no valor de R$ 150.000,00, instruído pela defesa apenas com contrato particular de mútuo registrado em cartório e DIRPF do sócio declarando moeda em espécie, sem comprovante bancário da transferência; e (iii) manutenção, na conta Fornecedores do Passivo Circulante, de R$ 90.000,00 em duplicatas comprovadamente quitadas em abril, além da localização física de caminhão utilitário adquirido em nome da sociedade por R$ 200.000,00 e omitido na escrituração do Ativo.\n\nCom base na técnica de auditoria contábil-fiscal e nas Leis Estaduais de Alagoas nº 5.900/1996 (art. 56-A) e nº 6.771/2006 (PAT/AL), elabore texto dissertativo respondendo aos quesitos:\na) fundamente a presunção de omissão de receitas decorrente do saldo credor diário na conta Caixa e calcule o valor exato a ser tributado nesse item em junho, evitando bis in idem [3,50 pontos];\nb) exponha os requisitos probatórios cumulativos exigidos no suprimento de caixa por sócio e avalie a suficiência da documentação exibida pelo contribuinte [3,50 pontos];\nc) classifique tecnicamente as anomalias relativas às duplicatas quitadas não baixadas e ao caminhão não contabilizado, indicando a natureza da presunção legal e a distribuição do ônus da prova no PAT/AL [3,00 pontos]."
     },
@@ -3741,6 +4479,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Cuidado com a regência de 'incumbir': 'incumbe ao contribuinte comprovar' (objeto indireto de pessoa + objeto direto oracional)."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Roteiro Pericial de Omissão de Receitas: Saldo Credor de Caixa, Suprimento por Sócio, Passivo Fictício e Ativo Oculto",
       "caso_comando_30l": "Durante auditoria contábil-fiscal em distribuidora atacadista sediada em Arapiraca/AL, o Auditor Fiscal da SEFAZ/AL confrontou o Livro Diário (ECD), os extratos bancários e a EFD ICMS/IPI, apurando três ocorrências no mês de junho: (i) embora a conta Caixa apresentasse saldo final devedor em 30/06, a recomposição cronológica diária revelou saldo credor (estouro de caixa) de R$ 70.000,00 no dia 12/06 e, após novos pagamentos sem ingresso tributado intermediário, pico credor acumulado de R$ 110.000,00 no dia 26/06; (ii) contabilização de suprimento de caixa efetuado por sócio no valor de R$ 150.000,00, instruído pela defesa apenas com contrato particular de mútuo registrado em cartório e DIRPF do sócio declarando moeda em espécie, sem comprovante bancário da transferência; e (iii) manutenção, na conta Fornecedores do Passivo Circulante, de R$ 90.000,00 em duplicatas comprovadamente quitadas em abril, além da localização física de caminhão utilitário adquirido em nome da sociedade por R$ 200.000,00 e omitido na escrituração do Ativo.\n\nCom base na técnica de auditoria contábil-fiscal e nas Leis Estaduais de Alagoas nº 5.900/1996 (art. 56-A) e nº 6.771/2006 (PAT/AL), elabore texto dissertativo respondendo aos quesitos:\na) fundamente a presunção de omissão de receitas decorrente do saldo credor diário na conta Caixa e calcule o valor exato a ser tributado nesse item em junho, evitando bis in idem [3,50 pontos];\nb) exponha os requisitos probatórios cumulativos exigidos no suprimento de caixa por sócio e avalie a suficiência da documentação exibida pelo contribuinte [3,50 pontos];\nc) classifique tecnicamente as anomalias relativas às duplicatas quitadas não baixadas e ao caminhão não contabilizado, indicando a natureza da presunção legal e a distribuição do ônus da prova no PAT/AL [3,00 pontos]."
     },
@@ -3791,6 +4533,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'subtraídas à tributação' (no sentido de ocultadas/furtadas a), ocorre crase obrigatória pela fusão da preposição exigida pelo particípio com o artigo feminino."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Roteiro Pericial de Omissão de Receitas: Saldo Credor de Caixa, Suprimento por Sócio, Passivo Fictício e Ativo Oculto",
       "caso_comando_30l": "Durante auditoria contábil-fiscal em distribuidora atacadista sediada em Arapiraca/AL, o Auditor Fiscal da SEFAZ/AL confrontou o Livro Diário (ECD), os extratos bancários e a EFD ICMS/IPI, apurando três ocorrências no mês de junho: (i) embora a conta Caixa apresentasse saldo final devedor em 30/06, a recomposição cronológica diária revelou saldo credor (estouro de caixa) de R$ 70.000,00 no dia 12/06 e, após novos pagamentos sem ingresso tributado intermediário, pico credor acumulado de R$ 110.000,00 no dia 26/06; (ii) contabilização de suprimento de caixa efetuado por sócio no valor de R$ 150.000,00, instruído pela defesa apenas com contrato particular de mútuo registrado em cartório e DIRPF do sócio declarando moeda em espécie, sem comprovante bancário da transferência; e (iii) manutenção, na conta Fornecedores do Passivo Circulante, de R$ 90.000,00 em duplicatas comprovadamente quitadas em abril, além da localização física de caminhão utilitário adquirido em nome da sociedade por R$ 200.000,00 e omitido na escrituração do Ativo.\n\nCom base na técnica de auditoria contábil-fiscal e nas Leis Estaduais de Alagoas nº 5.900/1996 (art. 56-A) e nº 6.771/2006 (PAT/AL), elabore texto dissertativo respondendo aos quesitos:\na) fundamente a presunção de omissão de receitas decorrente do saldo credor diário na conta Caixa e calcule o valor exato a ser tributado nesse item em junho, evitando bis in idem [3,50 pontos];\nb) exponha os requisitos probatórios cumulativos exigidos no suprimento de caixa por sócio e avalie a suficiência da documentação exibida pelo contribuinte [3,50 pontos];\nc) classifique tecnicamente as anomalias relativas às duplicatas quitadas não baixadas e ao caminhão não contabilizado, indicando a natureza da presunção legal e a distribuição do ônus da prova no PAT/AL [3,00 pontos]."
     },
@@ -3837,6 +4583,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use pronome relativo com preposição correta: 'sujeito passivo, a quem se assegura demonstrar' (quem assegura, assegura algo A alguém)."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 62,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Roteiro Pericial de Omissão de Receitas: Saldo Credor de Caixa, Suprimento por Sócio, Passivo Fictício e Ativo Oculto",
       "caso_comando_30l": "Durante auditoria contábil-fiscal em distribuidora atacadista sediada em Arapiraca/AL, o Auditor Fiscal da SEFAZ/AL confrontou o Livro Diário (ECD), os extratos bancários e a EFD ICMS/IPI, apurando três ocorrências no mês de junho: (i) embora a conta Caixa apresentasse saldo final devedor em 30/06, a recomposição cronológica diária revelou saldo credor (estouro de caixa) de R$ 70.000,00 no dia 12/06 e, após novos pagamentos sem ingresso tributado intermediário, pico credor acumulado de R$ 110.000,00 no dia 26/06; (ii) contabilização de suprimento de caixa efetuado por sócio no valor de R$ 150.000,00, instruído pela defesa apenas com contrato particular de mútuo registrado em cartório e DIRPF do sócio declarando moeda em espécie, sem comprovante bancário da transferência; e (iii) manutenção, na conta Fornecedores do Passivo Circulante, de R$ 90.000,00 em duplicatas comprovadamente quitadas em abril, além da localização física de caminhão utilitário adquirido em nome da sociedade por R$ 200.000,00 e omitido na escrituração do Ativo.\n\nCom base na técnica de auditoria contábil-fiscal e nas Leis Estaduais de Alagoas nº 5.900/1996 (art. 56-A) e nº 6.771/2006 (PAT/AL), elabore texto dissertativo respondendo aos quesitos:\na) fundamente a presunção de omissão de receitas decorrente do saldo credor diário na conta Caixa e calcule o valor exato a ser tributado nesse item em junho, evitando bis in idem [3,50 pontos];\nb) exponha os requisitos probatórios cumulativos exigidos no suprimento de caixa por sócio e avalie a suficiência da documentação exibida pelo contribuinte [3,50 pontos];\nc) classifique tecnicamente as anomalias relativas às duplicatas quitadas não baixadas e ao caminhão não contabilizado, indicando a natureza da presunção legal e a distribuição do ônus da prova no PAT/AL [3,00 pontos]."
     },
@@ -3847,7 +4597,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Registros 0220 e H010 (IND_PROP)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 5,
       "caso_id": "AUD-CASO-03",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -3888,6 +4638,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na reforma ortográfica, 'apoia-se' (verbo apoiar) NÃO leva acento agudo no ditongo aberto 'oi' de palavras paroxítonas!"
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 83,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Caso 45L • Auditoria de Estoques, NF-e & Créditos)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Levantamento Quantitativo por Espécie de Mercadorias & Estoques SPED (Blocos 0, H e K × NF-e)",
       "caso_comando_30l": "Em auditoria de estoques sobre estabelecimento industrial e atacadista de bebidas em Maceió/AL, a equipe da SEFAZ/AL aplicou o Levantamento Quantitativo por Espécie cruzando XMLs de NF-e/NFC-e com os Blocos 0, H e K da EFD ICMS/IPI (v3.2.2). Para a mercadoria de revenda Alfa: o estoque inicial próprio (H010, IND_PROP = 0) era de 2.000 unidades; foram adquiridas por NF-e 300 caixas com fator de conversão de 12 unidades por caixa (Registro 0220); as vendas acobertadas somaram 4.500 unidades, com 200 unidades devolvidas por NF-e regular e baixa documentada por perecimento no estoque (CFOP 5.927) de 100 unidades. Na contagem final, apuraram-se no galpão 1.350 unidades, sendo 300 pertencentes a terceiros em depósito (IND_PROP = 2), além de existirem 50 unidades próprias remetidas para exposição externa (IND_PROP = 1). Paralelamente, na linha fabril da bebida Beta (Bloco K), o consumo escriturado do insumo exclusivo malte no Registro K235 superou em 30% o padrão técnico compatível com a produção acabada declarada no K230, sem perda documentada, tendo a empresa transmitido ajuste no Registro K280 após a ciência do Termo de Início de Fiscalização.\n\nÀ luz do Guia Prático da EFD ICMS/IPI (v3.2.2), da LC nº 87/1996 e da Lei Estadual nº 5.900/1996, responda:\na) exponha a equação fundamental de auditoria de estoques, a função do Registro 0220 e a tripartição do campo IND_PROP (0, 1 e 2) no Registro H010 [3,00 pontos];\nb) demonstre numericamente a diferença física do item Alfa, qualifique a presunção fiscal resultante (entrada ou saída desacobertada) e indique o dever quanto ao crédito do lote perecido sob CFOP 5.927 [4,00 pontos];\nc) diagnostique o ilícito fiscal revelado pelo confronto K235 × K230 no item Beta e avalie a eficácia jurídica do Registro K280 enviado após o início da ação fiscal [3,00 pontos]."
     },
@@ -3898,7 +4652,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "7. Cruzamento de Estoques e 8. Baixa por Perecimento (CFOP 5.927) e Estorno de Crédito",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-03",
       "caso_ordem": 2,
       "quesito_foco": "Quesito b — Fronteira / Exceção",
@@ -3933,6 +4687,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Após 'embora', empregue obrigatoriamente o modo subjuntivo ('embora a baixa deduza', nunca 'embora deduz')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Levantamento Quantitativo por Espécie de Mercadorias & Estoques SPED (Blocos 0, H e K × NF-e)",
       "caso_comando_30l": "Em auditoria de estoques sobre estabelecimento industrial e atacadista de bebidas em Maceió/AL, a equipe da SEFAZ/AL aplicou o Levantamento Quantitativo por Espécie cruzando XMLs de NF-e/NFC-e com os Blocos 0, H e K da EFD ICMS/IPI (v3.2.2). Para a mercadoria de revenda Alfa: o estoque inicial próprio (H010, IND_PROP = 0) era de 2.000 unidades; foram adquiridas por NF-e 300 caixas com fator de conversão de 12 unidades por caixa (Registro 0220); as vendas acobertadas somaram 4.500 unidades, com 200 unidades devolvidas por NF-e regular e baixa documentada por perecimento no estoque (CFOP 5.927) de 100 unidades. Na contagem final, apuraram-se no galpão 1.350 unidades, sendo 300 pertencentes a terceiros em depósito (IND_PROP = 2), além de existirem 50 unidades próprias remetidas para exposição externa (IND_PROP = 1). Paralelamente, na linha fabril da bebida Beta (Bloco K), o consumo escriturado do insumo exclusivo malte no Registro K235 superou em 30% o padrão técnico compatível com a produção acabada declarada no K230, sem perda documentada, tendo a empresa transmitido ajuste no Registro K280 após a ciência do Termo de Início de Fiscalização.\n\nÀ luz do Guia Prático da EFD ICMS/IPI (v3.2.2), da LC nº 87/1996 e da Lei Estadual nº 5.900/1996, responda:\na) exponha a equação fundamental de auditoria de estoques, a função do Registro 0220 e a tripartição do campo IND_PROP (0, 1 e 2) no Registro H010 [3,00 pontos];\nb) demonstre numericamente a diferença física do item Alfa, qualifique a presunção fiscal resultante (entrada ou saída desacobertada) e indique o dever quanto ao crédito do lote perecido sob CFOP 5.927 [4,00 pontos];\nc) diagnostique o ilícito fiscal revelado pelo confronto K235 × K230 no item Beta e avalie a eficácia jurídica do Registro K280 enviado após o início da ação fiscal [3,00 pontos]."
     },
@@ -3943,7 +4701,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "7. Levantamento Quantitativo por Espécie (0220 + C170 + H010)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "AUD-CASO-03",
       "caso_ordem": 3,
       "quesito_foco": "Quesito b/c — Fundamentação & Cálculo",
@@ -3984,6 +4742,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use colchetes e parênteses limpos para isolar expressões aritméticas dentro da prosa sem quebrar a concordância verbal ('atinge 1.200 unidades')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Levantamento Quantitativo por Espécie de Mercadorias & Estoques SPED (Blocos 0, H e K × NF-e)",
       "caso_comando_30l": "Em auditoria de estoques sobre estabelecimento industrial e atacadista de bebidas em Maceió/AL, a equipe da SEFAZ/AL aplicou o Levantamento Quantitativo por Espécie cruzando XMLs de NF-e/NFC-e com os Blocos 0, H e K da EFD ICMS/IPI (v3.2.2). Para a mercadoria de revenda Alfa: o estoque inicial próprio (H010, IND_PROP = 0) era de 2.000 unidades; foram adquiridas por NF-e 300 caixas com fator de conversão de 12 unidades por caixa (Registro 0220); as vendas acobertadas somaram 4.500 unidades, com 200 unidades devolvidas por NF-e regular e baixa documentada por perecimento no estoque (CFOP 5.927) de 100 unidades. Na contagem final, apuraram-se no galpão 1.350 unidades, sendo 300 pertencentes a terceiros em depósito (IND_PROP = 2), além de existirem 50 unidades próprias remetidas para exposição externa (IND_PROP = 1). Paralelamente, na linha fabril da bebida Beta (Bloco K), o consumo escriturado do insumo exclusivo malte no Registro K235 superou em 30% o padrão técnico compatível com a produção acabada declarada no K230, sem perda documentada, tendo a empresa transmitido ajuste no Registro K280 após a ciência do Termo de Início de Fiscalização.\n\nÀ luz do Guia Prático da EFD ICMS/IPI (v3.2.2), da LC nº 87/1996 e da Lei Estadual nº 5.900/1996, responda:\na) exponha a equação fundamental de auditoria de estoques, a função do Registro 0220 e a tripartição do campo IND_PROP (0, 1 e 2) no Registro H010 [3,00 pontos];\nb) demonstre numericamente a diferença física do item Alfa, qualifique a presunção fiscal resultante (entrada ou saída desacobertada) e indique o dever quanto ao crédito do lote perecido sob CFOP 5.927 [4,00 pontos];\nc) diagnostique o ilícito fiscal revelado pelo confronto K235 × K230 no item Beta e avalie a eficácia jurídica do Registro K280 enviado após o início da ação fiscal [3,00 pontos]."
     },
@@ -3994,7 +4756,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Bloco K (K200, K230, K235 e K280)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "AUD-CASO-03",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Estrutura",
@@ -4030,6 +4792,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe a regência de 'perante' (sem preposição adicional: 'perante a produção', sem crase) e a ênclise após vírgula ('tornando-se')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Levantamento Quantitativo por Espécie de Mercadorias & Estoques SPED (Blocos 0, H e K × NF-e)",
       "caso_comando_30l": "Em auditoria de estoques sobre estabelecimento industrial e atacadista de bebidas em Maceió/AL, a equipe da SEFAZ/AL aplicou o Levantamento Quantitativo por Espécie cruzando XMLs de NF-e/NFC-e com os Blocos 0, H e K da EFD ICMS/IPI (v3.2.2). Para a mercadoria de revenda Alfa: o estoque inicial próprio (H010, IND_PROP = 0) era de 2.000 unidades; foram adquiridas por NF-e 300 caixas com fator de conversão de 12 unidades por caixa (Registro 0220); as vendas acobertadas somaram 4.500 unidades, com 200 unidades devolvidas por NF-e regular e baixa documentada por perecimento no estoque (CFOP 5.927) de 100 unidades. Na contagem final, apuraram-se no galpão 1.350 unidades, sendo 300 pertencentes a terceiros em depósito (IND_PROP = 2), além de existirem 50 unidades próprias remetidas para exposição externa (IND_PROP = 1). Paralelamente, na linha fabril da bebida Beta (Bloco K), o consumo escriturado do insumo exclusivo malte no Registro K235 superou em 30% o padrão técnico compatível com a produção acabada declarada no K230, sem perda documentada, tendo a empresa transmitido ajuste no Registro K280 após a ciência do Termo de Início de Fiscalização.\n\nÀ luz do Guia Prático da EFD ICMS/IPI (v3.2.2), da LC nº 87/1996 e da Lei Estadual nº 5.900/1996, responda:\na) exponha a equação fundamental de auditoria de estoques, a função do Registro 0220 e a tripartição do campo IND_PROP (0, 1 e 2) no Registro H010 [3,00 pontos];\nb) demonstre numericamente a diferença física do item Alfa, qualifique a presunção fiscal resultante (entrada ou saída desacobertada) e indique o dever quanto ao crédito do lote perecido sob CFOP 5.927 [4,00 pontos];\nc) diagnostique o ilícito fiscal revelado pelo confronto K235 × K230 no item Beta e avalie a eficácia jurídica do Registro K280 enviado após o início da ação fiscal [3,00 pontos]."
     },
@@ -4040,7 +4806,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Bloco G (CIAP: G110 e G125)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 5,
       "caso_id": "AUD-CASO-04",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -4081,6 +4847,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'à razão de 1/48 por mês', o acento grave indicativo de crase é obrigatório por se tratar de locução prepositiva feminina ('à razão de')."
       },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 93,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Auditoria de Créditos de ICMS, Ativo Permanente no CIAP (Bloco G) e Controle de Benefícios Fiscais (cBenef)",
       "caso_comando_30l": "Em auditoria de créditos de ICMS executada pela SEFAZ/AL em indústria química instalada em Marechal Deodoro/AL, apuraram-se na competência de maio de 2026 os seguintes fatos: (i) aquisição e imediata entrada no estabelecimento de reator industrial integrado ao ativo imobilizado produtivo, com ICMS regularmente destacado de R$ 96.000,00, tendo o contribuinte apropriado a integralidade dos R$ 96.000,00 de uma só vez no Registro C190; (ii) no referido mês, o estabelecimento realizou saídas tributadas internas e interestaduais de R$ 1.000.000,00, exportações diretas para o exterior de R$ 500.000,00 e saídas internas isentas sem manutenção legal de crédito de R$ 500.000,00; (iii) apropriação de R$ 18.000,00 de crédito de ICMS sobre materiais de uso e consumo administrativo (CFOP 1.556) e peças de automóvel de uso pessoal dos diretores, além de emissão de NF-e com redução de base de cálculo (CST 020) sem preenchimento da tag cBenef no XML e sem declaração no Registro E115 da EFD.\n\nCom suporte na CF/1988, na LC nº 87/1996, na Lei Estadual nº 5.900/1996, no Guia Prático da EFD ICMS/IPI (v3.2.2) e no MOC NF-e v7.0, redija texto dissertativo atendendo aos quesitos:\na) descreva a sistemática legal de apropriação de créditos do ativo permanente nos Registros G110 e G125 (CIAP), explicando o tratamento das exportações no coeficiente mensal [3,50 pontos];\nb) calcule o índice de participação, o crédito mensal legítimo de CIAP em maio, o destino da fração mensal remanescente e o valor total de créditos a serem glosados nos achados (i) e (iii) [3,50 pontos];\nc) explicite a finalidade auditável do código cBenef no XML da NF-e articulado ao Registro E115 (e C197) na fiscalização de benefícios e renúncias fiscais pela SEFAZ/AL [3,00 pontos]."
     },
@@ -4126,6 +4896,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Prefira voz passiva sintética ou analítica impessoal ('Ressalte-se que', 'extingue-se definitivamente') em vez de 1ª pessoa ('Ressaltamos que')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria de Créditos de ICMS, Ativo Permanente no CIAP (Bloco G) e Controle de Benefícios Fiscais (cBenef)",
       "caso_comando_30l": "Em auditoria de créditos de ICMS executada pela SEFAZ/AL em indústria química instalada em Marechal Deodoro/AL, apuraram-se na competência de maio de 2026 os seguintes fatos: (i) aquisição e imediata entrada no estabelecimento de reator industrial integrado ao ativo imobilizado produtivo, com ICMS regularmente destacado de R$ 96.000,00, tendo o contribuinte apropriado a integralidade dos R$ 96.000,00 de uma só vez no Registro C190; (ii) no referido mês, o estabelecimento realizou saídas tributadas internas e interestaduais de R$ 1.000.000,00, exportações diretas para o exterior de R$ 500.000,00 e saídas internas isentas sem manutenção legal de crédito de R$ 500.000,00; (iii) apropriação de R$ 18.000,00 de crédito de ICMS sobre materiais de uso e consumo administrativo (CFOP 1.556) e peças de automóvel de uso pessoal dos diretores, além de emissão de NF-e com redução de base de cálculo (CST 020) sem preenchimento da tag cBenef no XML e sem declaração no Registro E115 da EFD.\n\nCom suporte na CF/1988, na LC nº 87/1996, na Lei Estadual nº 5.900/1996, no Guia Prático da EFD ICMS/IPI (v3.2.2) e no MOC NF-e v7.0, redija texto dissertativo atendendo aos quesitos:\na) descreva a sistemática legal de apropriação de créditos do ativo permanente nos Registros G110 e G125 (CIAP), explicando o tratamento das exportações no coeficiente mensal [3,50 pontos];\nb) calcule o índice de participação, o crédito mensal legítimo de CIAP em maio, o destino da fração mensal remanescente e o valor total de créditos a serem glosados nos achados (i) e (iii) [3,50 pontos];\nc) explicite a finalidade auditável do código cBenef no XML da NF-e articulado ao Registro E115 (e C197) na fiscalização de benefícios e renúncias fiscais pela SEFAZ/AL [3,00 pontos]."
     },
@@ -4136,7 +4910,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Bloco G (CIAP) e 8. Cálculo de Glosa de Créditos Indevidos (Ativo, Uso/Consumo e Bens Alheios)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "AUD-CASO-04",
       "caso_ordem": 3,
       "quesito_foco": "Quesito b/c — Fundamentação & Cálculo",
@@ -4177,6 +4951,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Atenção à crase em 'veículo alheio à atividade-fim' (adjetivo 'alheio' rege preposição 'a' + artigo feminino 'a') e ao hífen em 'atividade-fim'."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 71,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria de Créditos de ICMS, Ativo Permanente no CIAP (Bloco G) e Controle de Benefícios Fiscais (cBenef)",
       "caso_comando_30l": "Em auditoria de créditos de ICMS executada pela SEFAZ/AL em indústria química instalada em Marechal Deodoro/AL, apuraram-se na competência de maio de 2026 os seguintes fatos: (i) aquisição e imediata entrada no estabelecimento de reator industrial integrado ao ativo imobilizado produtivo, com ICMS regularmente destacado de R$ 96.000,00, tendo o contribuinte apropriado a integralidade dos R$ 96.000,00 de uma só vez no Registro C190; (ii) no referido mês, o estabelecimento realizou saídas tributadas internas e interestaduais de R$ 1.000.000,00, exportações diretas para o exterior de R$ 500.000,00 e saídas internas isentas sem manutenção legal de crédito de R$ 500.000,00; (iii) apropriação de R$ 18.000,00 de crédito de ICMS sobre materiais de uso e consumo administrativo (CFOP 1.556) e peças de automóvel de uso pessoal dos diretores, além de emissão de NF-e com redução de base de cálculo (CST 020) sem preenchimento da tag cBenef no XML e sem declaração no Registro E115 da EFD.\n\nCom suporte na CF/1988, na LC nº 87/1996, na Lei Estadual nº 5.900/1996, no Guia Prático da EFD ICMS/IPI (v3.2.2) e no MOC NF-e v7.0, redija texto dissertativo atendendo aos quesitos:\na) descreva a sistemática legal de apropriação de créditos do ativo permanente nos Registros G110 e G125 (CIAP), explicando o tratamento das exportações no coeficiente mensal [3,50 pontos];\nb) calcule o índice de participação, o crédito mensal legítimo de CIAP em maio, o destino da fração mensal remanescente e o valor total de créditos a serem glosados nos achados (i) e (iii) [3,50 pontos];\nc) explicite a finalidade auditável do código cBenef no XML da NF-e articulado ao Registro E115 (e C197) na fiscalização de benefícios e renúncias fiscais pela SEFAZ/AL [3,00 pontos]."
     },
@@ -4223,6 +5001,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use crase em 'permite à SEFAZ/AL' (permitir algo A alguém + artigo 'a' antes de SEFAZ) e mantenha 'tag cBenef' entre aspas ou destacada com clareza."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 62,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria de Créditos de ICMS, Ativo Permanente no CIAP (Bloco G) e Controle de Benefícios Fiscais (cBenef)",
       "caso_comando_30l": "Em auditoria de créditos de ICMS executada pela SEFAZ/AL em indústria química instalada em Marechal Deodoro/AL, apuraram-se na competência de maio de 2026 os seguintes fatos: (i) aquisição e imediata entrada no estabelecimento de reator industrial integrado ao ativo imobilizado produtivo, com ICMS regularmente destacado de R$ 96.000,00, tendo o contribuinte apropriado a integralidade dos R$ 96.000,00 de uma só vez no Registro C190; (ii) no referido mês, o estabelecimento realizou saídas tributadas internas e interestaduais de R$ 1.000.000,00, exportações diretas para o exterior de R$ 500.000,00 e saídas internas isentas sem manutenção legal de crédito de R$ 500.000,00; (iii) apropriação de R$ 18.000,00 de crédito de ICMS sobre materiais de uso e consumo administrativo (CFOP 1.556) e peças de automóvel de uso pessoal dos diretores, além de emissão de NF-e com redução de base de cálculo (CST 020) sem preenchimento da tag cBenef no XML e sem declaração no Registro E115 da EFD.\n\nCom suporte na CF/1988, na LC nº 87/1996, na Lei Estadual nº 5.900/1996, no Guia Prático da EFD ICMS/IPI (v3.2.2) e no MOC NF-e v7.0, redija texto dissertativo atendendo aos quesitos:\na) descreva a sistemática legal de apropriação de créditos do ativo permanente nos Registros G110 e G125 (CIAP), explicando o tratamento das exportações no coeficiente mensal [3,50 pontos];\nb) calcule o índice de participação, o crédito mensal legítimo de CIAP em maio, o destino da fração mensal remanescente e o valor total de créditos a serem glosados nos achados (i) e (iii) [3,50 pontos];\nc) explicite a finalidade auditável do código cBenef no XML da NF-e articulado ao Registro E115 (e C197) na fiscalização de benefícios e renúncias fiscais pela SEFAZ/AL [3,00 pontos]."
     },
@@ -4233,7 +5015,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "2. MOC NF-e e NFC-e (versão 7.0) — Contingências (SVC, FS-DA, EPEC 168h vs. Off-line NFC-e)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-05",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -4274,6 +5056,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe a crase em 'vedada à NF-e' (vedada A + A nota fiscal eletrônica) e a regência 'incorreram em ilegalidade'."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "MOC NF-e/NFC-e v7.0: Rejeição Cadastral (Fim da Denegação), Contingências, CC-e e Manifestação do Destinatário",
       "caso_comando_30l": "Em auditoria eletrônica sobre rede atacadista e varejista em Maceió/AL, a fiscalização da SEFAZ/AL examinou os registros de autorização e eventos do MOC NF-e/NFC-e (versão 7.0), constatando quatro ocorrências em 2026: (i) durante falha de link na matriz atacadista, foram emitidas NF-e (modelo 55) sob alegada 'contingência off-line (tpEmis = 9)' para transmissão no dia útil seguinte, enquanto outra filial registrou Evento Prévio de Emissão em Contingência (EPEC) de NF-e, mas só transmitiu o XML completo 240 horas após o evento; (ii) ao transmitir NF-e (modelo 55) para destinatário com inscrição estadual irregular, o autorizador retornou rejeição cadastral (pós-Ajuste SINIEF nº 43/2023), tendo o emitente protocolado pedido de inutilização do número sob argumento de 'uso denegado'; (iii) transmissão de uma 3ª Carta de Correção Eletrônica (CC-e) em NF-e omitindo retificação constante da 1ª CC-e e tentando reduzir o valor do ICMS; e (iv) existência de 40 NF-e emitidas por terceiros contra o CNPJ da empresa nas quais consta apenas Ciência da Emissão (210210) há mais de 210 dias, sem escrituração no Bloco C e sem evento conclusivo.\n\nCom base no MOC NF-e/NFC-e (v7.0), nos Ajustes SINIEF nº 07/2005, nº 19/2016 e nº 43/2023 e na Lei Estadual nº 5.900/1996, responda fundamentadamente:\na) aponte as infrações nas contingências adotadas na NF-e modelo 55, contrastando-as com a contingência off-line da NFC-e modelo 65 e com o prazo regulamentar do EPEC [3,50 pontos];\nb) explique os efeitos do Ajuste SINIEF nº 43/2023 sobre a antiga denegação e a numeração da NF-e, bem como o caráter substitutivo e os limites materiais da CC-e [3,50 pontos];\nc) distinga o evento 210210 dos eventos conclusivos de Manifestação do Destinatário (210200, 210220 e 210240) e indique a consequência fiscal das NF-e de entrada omitidas sem desconhecimento [3,00 pontos]."
     },
@@ -4320,6 +5106,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use travessões duplos ('— exigindo consolidação integral —') para intercalar explicação técnica sem sobrecarregar o período de vírgulas."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "MOC NF-e/NFC-e v7.0: Rejeição Cadastral (Fim da Denegação), Contingências, CC-e e Manifestação do Destinatário",
       "caso_comando_30l": "Em auditoria eletrônica sobre rede atacadista e varejista em Maceió/AL, a fiscalização da SEFAZ/AL examinou os registros de autorização e eventos do MOC NF-e/NFC-e (versão 7.0), constatando quatro ocorrências em 2026: (i) durante falha de link na matriz atacadista, foram emitidas NF-e (modelo 55) sob alegada 'contingência off-line (tpEmis = 9)' para transmissão no dia útil seguinte, enquanto outra filial registrou Evento Prévio de Emissão em Contingência (EPEC) de NF-e, mas só transmitiu o XML completo 240 horas após o evento; (ii) ao transmitir NF-e (modelo 55) para destinatário com inscrição estadual irregular, o autorizador retornou rejeição cadastral (pós-Ajuste SINIEF nº 43/2023), tendo o emitente protocolado pedido de inutilização do número sob argumento de 'uso denegado'; (iii) transmissão de uma 3ª Carta de Correção Eletrônica (CC-e) em NF-e omitindo retificação constante da 1ª CC-e e tentando reduzir o valor do ICMS; e (iv) existência de 40 NF-e emitidas por terceiros contra o CNPJ da empresa nas quais consta apenas Ciência da Emissão (210210) há mais de 210 dias, sem escrituração no Bloco C e sem evento conclusivo.\n\nCom base no MOC NF-e/NFC-e (v7.0), nos Ajustes SINIEF nº 07/2005, nº 19/2016 e nº 43/2023 e na Lei Estadual nº 5.900/1996, responda fundamentadamente:\na) aponte as infrações nas contingências adotadas na NF-e modelo 55, contrastando-as com a contingência off-line da NFC-e modelo 65 e com o prazo regulamentar do EPEC [3,50 pontos];\nb) explique os efeitos do Ajuste SINIEF nº 43/2023 sobre a antiga denegação e a numeração da NF-e, bem como o caráter substitutivo e os limites materiais da CC-e [3,50 pontos];\nc) distinga o evento 210210 dos eventos conclusivos de Manifestação do Destinatário (210200, 210220 e 210240) e indique a consequência fiscal das NF-e de entrada omitidas sem desconhecimento [3,00 pontos]."
     },
@@ -4371,6 +5161,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Mantenha paralelismo nominal ao listar os três eventos conclusivos ('por meio dos eventos conclusivos de Confirmação..., Desconhecimento... ou Operação Não Realizada')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "MOC NF-e/NFC-e v7.0: Rejeição Cadastral (Fim da Denegação), Contingências, CC-e e Manifestação do Destinatário",
       "caso_comando_30l": "Em auditoria eletrônica sobre rede atacadista e varejista em Maceió/AL, a fiscalização da SEFAZ/AL examinou os registros de autorização e eventos do MOC NF-e/NFC-e (versão 7.0), constatando quatro ocorrências em 2026: (i) durante falha de link na matriz atacadista, foram emitidas NF-e (modelo 55) sob alegada 'contingência off-line (tpEmis = 9)' para transmissão no dia útil seguinte, enquanto outra filial registrou Evento Prévio de Emissão em Contingência (EPEC) de NF-e, mas só transmitiu o XML completo 240 horas após o evento; (ii) ao transmitir NF-e (modelo 55) para destinatário com inscrição estadual irregular, o autorizador retornou rejeição cadastral (pós-Ajuste SINIEF nº 43/2023), tendo o emitente protocolado pedido de inutilização do número sob argumento de 'uso denegado'; (iii) transmissão de uma 3ª Carta de Correção Eletrônica (CC-e) em NF-e omitindo retificação constante da 1ª CC-e e tentando reduzir o valor do ICMS; e (iv) existência de 40 NF-e emitidas por terceiros contra o CNPJ da empresa nas quais consta apenas Ciência da Emissão (210210) há mais de 210 dias, sem escrituração no Bloco C e sem evento conclusivo.\n\nCom base no MOC NF-e/NFC-e (v7.0), nos Ajustes SINIEF nº 07/2005, nº 19/2016 e nº 43/2023 e na Lei Estadual nº 5.900/1996, responda fundamentadamente:\na) aponte as infrações nas contingências adotadas na NF-e modelo 55, contrastando-as com a contingência off-line da NFC-e modelo 65 e com o prazo regulamentar do EPEC [3,50 pontos];\nb) explique os efeitos do Ajuste SINIEF nº 43/2023 sobre a antiga denegação e a numeração da NF-e, bem como o caráter substitutivo e os limites materiais da CC-e [3,50 pontos];\nc) distinga o evento 210210 dos eventos conclusivos de Manifestação do Destinatário (210200, 210220 e 210240) e indique a consequência fiscal das NF-e de entrada omitidas sem desconhecimento [3,00 pontos]."
     },
@@ -4381,7 +5175,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "7. Cruzamento XML de Terceiros × Bloco C da EFD e 8. Presunção por Omissão de Entrada",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-05",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Estrutura",
@@ -4417,6 +5211,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use 'nas quais houve Ciência' (concordando com 'quarenta NF-e', feminino plural) e o verbo 'haver' impessoal no singular ('houve', 'há mais de 210 dias')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "MOC NF-e/NFC-e v7.0: Rejeição Cadastral (Fim da Denegação), Contingências, CC-e e Manifestação do Destinatário",
       "caso_comando_30l": "Em auditoria eletrônica sobre rede atacadista e varejista em Maceió/AL, a fiscalização da SEFAZ/AL examinou os registros de autorização e eventos do MOC NF-e/NFC-e (versão 7.0), constatando quatro ocorrências em 2026: (i) durante falha de link na matriz atacadista, foram emitidas NF-e (modelo 55) sob alegada 'contingência off-line (tpEmis = 9)' para transmissão no dia útil seguinte, enquanto outra filial registrou Evento Prévio de Emissão em Contingência (EPEC) de NF-e, mas só transmitiu o XML completo 240 horas após o evento; (ii) ao transmitir NF-e (modelo 55) para destinatário com inscrição estadual irregular, o autorizador retornou rejeição cadastral (pós-Ajuste SINIEF nº 43/2023), tendo o emitente protocolado pedido de inutilização do número sob argumento de 'uso denegado'; (iii) transmissão de uma 3ª Carta de Correção Eletrônica (CC-e) em NF-e omitindo retificação constante da 1ª CC-e e tentando reduzir o valor do ICMS; e (iv) existência de 40 NF-e emitidas por terceiros contra o CNPJ da empresa nas quais consta apenas Ciência da Emissão (210210) há mais de 210 dias, sem escrituração no Bloco C e sem evento conclusivo.\n\nCom base no MOC NF-e/NFC-e (v7.0), nos Ajustes SINIEF nº 07/2005, nº 19/2016 e nº 43/2023 e na Lei Estadual nº 5.900/1996, responda fundamentadamente:\na) aponte as infrações nas contingências adotadas na NF-e modelo 55, contrastando-as com a contingência off-line da NFC-e modelo 65 e com o prazo regulamentar do EPEC [3,50 pontos];\nb) explique os efeitos do Ajuste SINIEF nº 43/2023 sobre a antiga denegação e a numeração da NF-e, bem como o caráter substitutivo e os limites materiais da CC-e [3,50 pontos];\nc) distinga o evento 210210 dos eventos conclusivos de Manifestação do Destinatário (210200, 210220 e 210240) e indique a consequência fiscal das NF-e de entrada omitidas sem desconhecimento [3,00 pontos]."
     },
@@ -4427,7 +5225,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "4. MOC CT-e e CT-e OS (versão 4.0) — Partição Modelos 57, 67 (c/ GTV-e 64) e BP-e 63",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-06",
       "caso_ordem": 1,
       "quesito_foco": "Quesito a — Tese Central",
@@ -4468,6 +5266,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe a regência de 'restringir-se a': 'restringe-se taxativamente ao fretamento..., ao excesso de bagagem e ao transporte de valores' (paralelismo com 'ao')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "Auditoria do Transporte de Cargas, Valores e Passageiros: MOC CT-e/CT-e OS v4.0 e MOC MDF-e v3.0b",
       "caso_comando_30l": "Em fiscalização de trânsito e sistemas no Posto Fiscal de Porto Real do Colégio/AL, Auditores Fiscais da SEFAZ/AL auditaram conglomerado de transporte sob o MOC CT-e/CT-e OS (versão 4.0) e o MOC MDF-e (versão 3.0b), detectando três grupos de desconformidades: (i) a empresa utilizava CT-e OS (modelo 67) de forma indiscriminada para fretamento turístico, transporte de carros-fortes (sem emitir GTV-e), linhas regulares intermunicipais de ônibus com venda individual de passagens e transporte rodoviário de cargas fracionadas; (ii) para corrigir frete destacado a maior há 20 dias em CT-e (modelo 57), tentou emitir 'CT-e de Anulação', além de ter tido rejeitado o pedido de cancelamento (feito em 96 horas e antes da saída do caminhão) de outro CT-e no qual já havia registrado Carta de Correção Eletrônica; e (iii) no MDF-e (modelo 58), tentou retificar dados por CC-e, solicitou cancelamento de manifesto 30 horas após a autorização e sofreu bloqueio sistêmico de emissão em toda a frota por manter MDF-e não encerrado há 45 dias em um único caminhão.\n\nÀ luz do MOC CT-e/CT-e OS (v4.0), do MOC MDF-e (v3.0b) e da Lei Estadual nº 5.900/1996, responda:\na) delimite a partição exata de competência documental entre CT-e (modelo 57), CT-e OS (modelo 67, incluindo a GTV-e modelo 64) e BP-e (modelo 63), apontando os erros cometidos [3,50 pontos];\nb) descreva o procedimento vigente no MOC CT-e v4.0 para sanar valor destacado a maior (atores, eventos e prazos) e justifique tecnicamente a rejeição do cancelamento do segundo CT-e [3,50 pontos];\nc) analise, segundo o MOC MDF-e v3.0b, a admissibilidade de CC-e, os requisitos de cancelamento do MDF-e e o alcance e forma de saneamento do bloqueio por manifesto não encerrado há mais de 30 dias [3,00 pontos]."
     },
@@ -4478,7 +5280,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "4. MOC CT-e v4.0 — Rito de Substituição (Desacordo 45d / Substituto 60d) e Bloqueio de Cancelamento por CC-e",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "AUD-CASO-06",
       "caso_ordem": 2,
       "quesito_foco": "Quesito b — Fronteira / Exceção",
@@ -4514,6 +5316,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'sanear' conjuga-se como 'frear/passear' nas formas rizotônicas: escreva 'saneia-se' (com 'ei'), nunca 'sana-se' se o verbo escolhido for 'sanear' (ou use 'sana-se' do verbo 'sanar')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria do Transporte de Cargas, Valores e Passageiros: MOC CT-e/CT-e OS v4.0 e MOC MDF-e v3.0b",
       "caso_comando_30l": "Em fiscalização de trânsito e sistemas no Posto Fiscal de Porto Real do Colégio/AL, Auditores Fiscais da SEFAZ/AL auditaram conglomerado de transporte sob o MOC CT-e/CT-e OS (versão 4.0) e o MOC MDF-e (versão 3.0b), detectando três grupos de desconformidades: (i) a empresa utilizava CT-e OS (modelo 67) de forma indiscriminada para fretamento turístico, transporte de carros-fortes (sem emitir GTV-e), linhas regulares intermunicipais de ônibus com venda individual de passagens e transporte rodoviário de cargas fracionadas; (ii) para corrigir frete destacado a maior há 20 dias em CT-e (modelo 57), tentou emitir 'CT-e de Anulação', além de ter tido rejeitado o pedido de cancelamento (feito em 96 horas e antes da saída do caminhão) de outro CT-e no qual já havia registrado Carta de Correção Eletrônica; e (iii) no MDF-e (modelo 58), tentou retificar dados por CC-e, solicitou cancelamento de manifesto 30 horas após a autorização e sofreu bloqueio sistêmico de emissão em toda a frota por manter MDF-e não encerrado há 45 dias em um único caminhão.\n\nÀ luz do MOC CT-e/CT-e OS (v4.0), do MOC MDF-e (v3.0b) e da Lei Estadual nº 5.900/1996, responda:\na) delimite a partição exata de competência documental entre CT-e (modelo 57), CT-e OS (modelo 67, incluindo a GTV-e modelo 64) e BP-e (modelo 63), apontando os erros cometidos [3,50 pontos];\nb) descreva o procedimento vigente no MOC CT-e v4.0 para sanar valor destacado a maior (atores, eventos e prazos) e justifique tecnicamente a rejeição do cancelamento do segundo CT-e [3,50 pontos];\nc) analise, segundo o MOC MDF-e v3.0b, a admissibilidade de CC-e, os requisitos de cancelamento do MDF-e e o alcance e forma de saneamento do bloqueio por manifesto não encerrado há mais de 30 dias [3,00 pontos]."
     },
@@ -4565,6 +5371,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Atenção à regência de 'subordinar-se a': 'subordina-se ao prazo máximo de 24 horas' (e se vier palavra feminina, 'subordina-se à ausência de trânsito', com crase)."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria do Transporte de Cargas, Valores e Passageiros: MOC CT-e/CT-e OS v4.0 e MOC MDF-e v3.0b",
       "caso_comando_30l": "Em fiscalização de trânsito e sistemas no Posto Fiscal de Porto Real do Colégio/AL, Auditores Fiscais da SEFAZ/AL auditaram conglomerado de transporte sob o MOC CT-e/CT-e OS (versão 4.0) e o MOC MDF-e (versão 3.0b), detectando três grupos de desconformidades: (i) a empresa utilizava CT-e OS (modelo 67) de forma indiscriminada para fretamento turístico, transporte de carros-fortes (sem emitir GTV-e), linhas regulares intermunicipais de ônibus com venda individual de passagens e transporte rodoviário de cargas fracionadas; (ii) para corrigir frete destacado a maior há 20 dias em CT-e (modelo 57), tentou emitir 'CT-e de Anulação', além de ter tido rejeitado o pedido de cancelamento (feito em 96 horas e antes da saída do caminhão) de outro CT-e no qual já havia registrado Carta de Correção Eletrônica; e (iii) no MDF-e (modelo 58), tentou retificar dados por CC-e, solicitou cancelamento de manifesto 30 horas após a autorização e sofreu bloqueio sistêmico de emissão em toda a frota por manter MDF-e não encerrado há 45 dias em um único caminhão.\n\nÀ luz do MOC CT-e/CT-e OS (v4.0), do MOC MDF-e (v3.0b) e da Lei Estadual nº 5.900/1996, responda:\na) delimite a partição exata de competência documental entre CT-e (modelo 57), CT-e OS (modelo 67, incluindo a GTV-e modelo 64) e BP-e (modelo 63), apontando os erros cometidos [3,50 pontos];\nb) descreva o procedimento vigente no MOC CT-e v4.0 para sanar valor destacado a maior (atores, eventos e prazos) e justifique tecnicamente a rejeição do cancelamento do segundo CT-e [3,50 pontos];\nc) analise, segundo o MOC MDF-e v3.0b, a admissibilidade de CC-e, os requisitos de cancelamento do MDF-e e o alcance e forma de saneamento do bloqueio por manifesto não encerrado há mais de 30 dias [3,00 pontos]."
     },
@@ -4575,7 +5385,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "5. MOC MDF-e (versão 3.0b) — Eventos em Trânsito: Troca de Motorista (110114) vs. Troca de Veículo (110112)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "AUD-CASO-06",
       "caso_ordem": 4,
       "quesito_foco": "Quesito c — Fechamento & Estrutura",
@@ -4610,6 +5420,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Sujeito composto com núcleos no singular ligados por 'ou' inclusivo ('o transbordo ou a substituição... impõem') admite e recomenda o plural quando a regra se aplica a ambos."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas.",
       "caso_titulo": "Auditoria do Transporte de Cargas, Valores e Passageiros: MOC CT-e/CT-e OS v4.0 e MOC MDF-e v3.0b",
       "caso_comando_30l": "Em fiscalização de trânsito e sistemas no Posto Fiscal de Porto Real do Colégio/AL, Auditores Fiscais da SEFAZ/AL auditaram conglomerado de transporte sob o MOC CT-e/CT-e OS (versão 4.0) e o MOC MDF-e (versão 3.0b), detectando três grupos de desconformidades: (i) a empresa utilizava CT-e OS (modelo 67) de forma indiscriminada para fretamento turístico, transporte de carros-fortes (sem emitir GTV-e), linhas regulares intermunicipais de ônibus com venda individual de passagens e transporte rodoviário de cargas fracionadas; (ii) para corrigir frete destacado a maior há 20 dias em CT-e (modelo 57), tentou emitir 'CT-e de Anulação', além de ter tido rejeitado o pedido de cancelamento (feito em 96 horas e antes da saída do caminhão) de outro CT-e no qual já havia registrado Carta de Correção Eletrônica; e (iii) no MDF-e (modelo 58), tentou retificar dados por CC-e, solicitou cancelamento de manifesto 30 horas após a autorização e sofreu bloqueio sistêmico de emissão em toda a frota por manter MDF-e não encerrado há 45 dias em um único caminhão.\n\nÀ luz do MOC CT-e/CT-e OS (v4.0), do MOC MDF-e (v3.0b) e da Lei Estadual nº 5.900/1996, responda:\na) delimite a partição exata de competência documental entre CT-e (modelo 57), CT-e OS (modelo 67, incluindo a GTV-e modelo 64) e BP-e (modelo 63), apontando os erros cometidos [3,50 pontos];\nb) descreva o procedimento vigente no MOC CT-e v4.0 para sanar valor destacado a maior (atores, eventos e prazos) e justifique tecnicamente a rejeição do cancelamento do segundo CT-e [3,50 pontos];\nc) analise, segundo o MOC MDF-e v3.0b, a admissibilidade de CC-e, os requisitos de cancelamento do MDF-e e o alcance e forma de saneamento do bloqueio por manifesto não encerrado há mais de 30 dias [3,00 pontos]."
     },
@@ -4620,7 +5434,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "1. Sistema Público de Escrituração Digital (SPED — Decreto nº 6.022/2007)",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -4661,6 +5475,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use 'vincular a' com preposição: 'certificado vinculado ao CNPJ base' (masculino) e 'vinculado à inscrição estadual' (com crase)."
       },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 17,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Regra basal de abertura do SPED/CFOP/DF-e (identificação primária direta — molde abertura SEFAZ/AC 2024).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4671,7 +5489,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Fronteira entre Bloco B e Bloco D",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -4706,6 +5524,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Concordância: 'os serviços de transporte e comunicação sujeitos ao ICMS... escrituram-se' (verbo no plural concordando com o sujeito paciente plural)."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 27,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 (Discursiva 30L • Evidências & Conformidade SPED)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4716,7 +5538,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Prazos e Efeitos da Retificação (Ajuste SINIEF 02/2009)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -4757,6 +5579,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'carecer' no sentido jurídico de 'não ter / faltar' rege preposição 'de': 'carecendo de efeitos jurídicos'."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 32,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Regra operacional direta / par contrastivo clássico de ICMS/DF-e/EFD (molde Quesito a SEFAZ/AL 2021 e SEFAZ/AC 2024).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4803,6 +5629,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use hífen no adjetivo composto 'financeiro-fiscal' (primeiro elemento invariável 'financeiro-' + segundo elemento 'fiscal')."
       },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4813,7 +5643,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "2. MOC NF-e e NFC-e (versão 7.0) — Regime Específico da NFC-e (Modelo 65)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -4854,6 +5684,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Mantenha 'inexiste Carta de Correção' no singular; se houver núcleo composto posposto ('inexistem carta de correção e inutilização...'), flexione no plural."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 32,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 (Discursiva 30L • Evidências & Conformidade SPED)",
+      "nivel_motivo": "Regra operacional direta / par contrastivo clássico de ICMS/DF-e/EFD (molde Quesito a SEFAZ/AL 2021 e SEFAZ/AC 2024).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4864,7 +5698,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "6. Tabelas Nacionais — CSOSN no Simples Nacional (101 vs. 102 e 500)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -4900,6 +5734,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Crase obrigatória em 'restringem o creditamento... às operações sob CSOSN 101' (restringir algo A + AS operações)."
       },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 31,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Regra operacional direta / par contrastivo clássico de ICMS/DF-e/EFD (molde Quesito a SEFAZ/AL 2021 e SEFAZ/AC 2024).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4951,6 +5789,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Prefira escrever por extenso 'três pontos percentuais' ao distinguir diferença de alíquotas (7% - 4% = 3 p.p., tecnicamente mais preciso que '3%')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 45,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Regra operacional direta / par contrastivo clássico de ICMS/DF-e/EFD (molde Quesito a SEFAZ/AL 2021 e SEFAZ/AC 2024).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -4961,7 +5803,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "6. Tabela Nacional CFOP — Estrutura do 1º Dígito (Operações Internas, Interestaduais e Exterior)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -4996,6 +5838,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Crase obrigatória em 'correspondendo às importações' e 'reservando-se às exportações' (regência com preposição 'a' + artigo feminino plural 'as')."
       },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 11,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 (Discursiva 30L • Evidências & Conformidade SPED)",
+      "nivel_motivo": "Regra basal de abertura do SPED/CFOP/DF-e (identificação primária direta — molde abertura SEFAZ/AC 2024).",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5006,7 +5852,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "4. MOC CT-e e CT-e OS (versão 4.0) — Subcontratação, Redespacho e Redespacho Intermediário",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5046,6 +5892,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use ponto e vírgula antes de 'diversamente,' quando unir duas orações coordenadas extensas que já possuem vírgulas internas."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 44,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5056,7 +5906,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "4. MOC CT-e v4.0 — CT-e Complementar vs. CT-e Simplificado (Ajuste SINIEF 04/2026)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5091,6 +5941,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Não confunda 'sana-se' (verbo sanar, correto e conciso) com 'saneia-se' (verbo sanear, também correto); apenas evite a forma inexistente 'sanea-se'."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5101,7 +5955,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "5. MOC MDF-e (versão 3.0b) — Hipóteses de Obrigatoriedade, Sincronicidade e CIOT (Ajuste SINIEF 03/2026)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5142,6 +5996,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Correlação aditiva clássica Cebraspe: 'tanto ao transportador... quanto ao remetente' (repetindo a preposição 'ao' nos dois termos correlatos)."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 44,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5188,6 +6046,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite confundir 'distinto de' ('distinto do número sequencial') com 'diferente que' (coloquialismo proibido; use sempre 'diferente de' ou 'distinto de')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 43,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5198,7 +6060,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "3. Guia Prático da EFD ICMS/IPI (v3.2.2) — Segregação do Bloco E e Controle Estrutural do Bloco 9",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5239,6 +6101,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'entre a apuração... , a apuração... e a apuração...', mantenha o artigo definido em todos os membros enumerados para preservar o paralelismo sintático."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 44,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5249,7 +6115,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "8. Confronto ECD × EFD e Base de Cálculo do ICMS (Descontos Condicionais e Frete Próprio)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5284,6 +6150,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na correlação 'tanto os descontos condicionais... quanto o valor do frete', o verbo anteposto no plural ('devendo integrar... tanto X quanto Y') é elegante e imune a erro."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 43,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5294,7 +6164,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "8. Auditoria de Créditos Indevidos — Nota Inidônea (Súmula 509/STJ) vs. Sinistros em Estoque",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5335,6 +6205,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "No particípio absoluto com sujeito composto ('desde que comprovadas a efetiva tradição e a liquidação financeira'), flexione 'comprovadas' no feminino plural."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 55,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5345,7 +6219,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "1. SPED e 8. Ponte de Ação Fiscal com Lei AL nº 5.900/1996 (Art. 60-A) e PAT/AL (Lei AL nº 6.771/2006)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Tiro Rápido — Repertório de Bolso",
@@ -5381,6 +6255,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use a sigla atualizada 'TATE/AL' (Tribunal Administrativo de Tributos Estaduais, Lei AL nº 9.127/2023) no masculino ('pelo TATE/AL')."
       },
+      "nivel_label": "Médio",
+      "nivel_score_100": 60,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas.",
       "caso_titulo": "",
       "caso_comando_30l": ""
     },
@@ -5433,7 +6311,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, impõe-se a glosa do creditamento pretendido,"
         ],
         "alerta_gramatical": "Grafia estrangeira: 'Split Payment' deve vir com iniciais maiúsculas ou entre aspas na folha manuscrita; lembre-se de que 'vedar' no sentido de proibir é transitivo direto ('veda a apropriação', e não 'veda à apropriação')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 75,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_retri_c01_q2",
@@ -5478,7 +6360,11 @@ window.DAVI_P3_DB = {
           "Desse modo, legitima-se o aproveitamento integral do crédito,"
         ],
         "alerta_gramatical": "Atenção à concordância e regência de 'assegurar': 'assegurando à indústria o creditamento integral' (com crase em 'à indústria', objeto indireto feminino, e objeto direto 'o creditamento')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c01_q3",
@@ -5528,7 +6414,11 @@ window.DAVI_P3_DB = {
           "Ressalvam-se, por imperativo constitucional, as operações de exportação."
         ],
         "alerta_gramatical": "Crase obrigatória em 'submetidas à alíquota zero' e 'à luz do art. 156-A'; atenção ao particípio concordando com o substantivo feminino plural em 'ressalvadas as exportações'."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 88,
+      "nivel_ancora_prova": "SEEC/DF 2021 (Caso 60L • Desonerações, Não Cumulatividade & LRF)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c01_q4",
@@ -5573,7 +6463,11 @@ window.DAVI_P3_DB = {
           "Faculta-se ao sujeito passivo, por conseguinte,"
         ],
         "alerta_gramatical": "Regência de 'observar' / 'observância': o substantivo 'observância' rege preposição 'a' ('em observância à autonomia', com crase), enquanto o verbo 'observar' é transitivo direto ('observando a autonomia', sem crase)."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Tributação, Créditos & Transição)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c02_q1",
@@ -5582,7 +6476,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Conselho Superior do CGIBS (27+27) e Quórum Duplo Cumulativo (CF Art. 156-B, § 4º)",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "RETRI-CASO-02",
       "caso_ordem": 1,
       "caso_titulo": "Governança do CGIBS, PAT do IBS e Harmonização IBS/CBS na LC nº 227/2026",
@@ -5623,7 +6517,11 @@ window.DAVI_P3_DB = {
           "Assim, procede a preliminar de invalidade formal,"
         ],
         "alerta_gramatical": "Uso culto de 'malgrado' / 'embora': 'embora' exige verbo no subjuntivo ou oração reduzida de particípio ('embora superadas as maiorias'), sempre isolada por vírgulas quando intercalada."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_retri_c02_q2",
@@ -5668,7 +6566,11 @@ window.DAVI_P3_DB = {
           "Reserva-se a paridade representativa, por expressa dicção legal,"
         ],
         "alerta_gramatical": "Emprego correto do pronome relativo 'cujo': concorda em gênero e número com o consequente e nunca admite artigo depois ('cujo prazo impugnatório é de 20 dias úteis', jamais 'cujo o prazo')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c02_q3",
@@ -5718,7 +6620,11 @@ window.DAVI_P3_DB = {
           "Enseja a sanção de perda de mandato, por seu turno,"
         ],
         "alerta_gramatical": "Paralelismo preposicional com 'a': 'ausência injustificada a 3 sessões consecutivas ou a 5 alternadas'; o verbo 'ensejar' é transitivo direto ('enseja a sanção', sem preposição 'em')."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 96,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c02_q4",
@@ -5763,7 +6669,11 @@ window.DAVI_P3_DB = {
           "Ademais, exaurida a cobrança administrativa,"
         ],
         "alerta_gramatical": "Regência de 'incumbir': 'incumbem às Procuradorias dos entes federativos' (sujeito composto 'a inscrição e o ajuizamento' leva o verbo ao plural, e o objeto indireto feminino plural recebe crase 'às Procuradorias')."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 96,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c03_q1",
@@ -5772,7 +6682,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Regimes Diferenciados: 60% vs. 30% (Profissões Regulamentadas) e Transporte Coletivo Urbano vs. Regional",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "RETRI-CASO-03",
       "caso_ordem": 1,
       "caso_titulo": "Regimes Diferenciados (60%, 30% e Transporte Coletivo), Cashback (Art. 118) e Compras Governamentais",
@@ -5814,7 +6724,11 @@ window.DAVI_P3_DB = {
           "Submetem-se as linhas regionais intermunicipais, em contrapartida,"
         ],
         "alerta_gramatical": "Pontuação e crase: 'Quanto à concessionária' leva crase obrigatória (locução prepositiva 'quanto a' + artigo 'a') e vírgula após o adjunto deslocado."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_retri_c03_q2",
@@ -5823,7 +6737,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Cashback Obrigatório (Art. 118 da LC nº 214/2025) e Autonomia Subnacional para Majoração",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "RETRI-CASO-03",
       "caso_ordem": 2,
       "caso_titulo": "Regimes Diferenciados (60%, 30% e Transporte Coletivo), Cashback (Art. 118) e Compras Governamentais",
@@ -5859,7 +6773,11 @@ window.DAVI_P3_DB = {
           "Porquanto a norma complementar faculta expressamente aos entes,"
         ],
         "alerta_gramatical": "Regência de 'facultar': 'faculta aos Estados, ao DF e aos Municípios fixar...' (mantenha o paralelismo da preposição 'a' diante dos três núcleos coordenados: 'aos..., ao... e aos...')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c03_q3",
@@ -5907,7 +6825,11 @@ window.DAVI_P3_DB = {
           "Em consonância com a seletividade extrafiscal,"
         ],
         "alerta_gramatical": "Concordância verbal com percentuais: 'incidem sobre a fatura 100% de restituição' (o verbo concorda com o numeral plural '100%') ou 'incide a alíquota de 100%' (concordando com 'alíquota')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c03_q4",
@@ -5952,7 +6874,11 @@ window.DAVI_P3_DB = {
           "Impõe-se, portanto, o indeferimento do pleito,"
         ],
         "alerta_gramatical": "Uso de travessões duplos para intercalar explicação técnica ('— que opera mediante... —'): substitui vírgulas com elegância no padrão Cebraspe, mas exige fechamento obrigatório do segundo travessão antes do verbo principal ('abrange')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c04_q1",
@@ -6002,7 +6928,11 @@ window.DAVI_P3_DB = {
           "Devendo a operação, por imperativo regulamentar, ser acobertada por"
         ],
         "alerta_gramatical": "Voz passiva sintética no plural: 'deduzem-se da base de cálculo o Redutor de Ajuste e o Redutor Social' (sujeito paciente composto exige verbo 'deduzem-se' na 3ª pessoa do plural)."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 75,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_retri_c04_q2",
@@ -6048,7 +6978,11 @@ window.DAVI_P3_DB = {
           "Segundo, a Resolução CGIBS n.º 13/2026 alterou o art. 617..."
         ],
         "alerta_gramatical": "Estrutura enumerativa limpa ('Primeiro, ... Segundo, ...'): mantenha vírgula após cada ordenador e use '1.º/01/2027' com ordinal no dia 1º, conforme padrão oficial de redação legislativa."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 98,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c04_q3",
@@ -6057,7 +6991,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Novos DF-e do Regulamento do IBS (Art. 114): NFAg (Mod. 75), DeRE (Art. 139) e NF-e ABI (Mod. 77)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "RETRI-CASO-04",
       "caso_ordem": 3,
       "caso_titulo": "Imóveis, Sinter/CIB, Cadastro de PF Contribuinte e Novos DF-e (Resoluções CGIBS nº 6 e nº 13/2026)",
@@ -6098,7 +7032,11 @@ window.DAVI_P3_DB = {
           "Ressalte-se, ainda, a persistência do dever instrumental..."
         ],
         "alerta_gramatical": "Pontuação em enumerações complexas: quando os itens já contêm vírgulas internas explicativas, separe os três membros principais com ponto e vírgula (';'), evitando ambiguidade sintática."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c04_q4",
@@ -6142,7 +7080,11 @@ window.DAVI_P3_DB = {
           "Permanecem exigíveis os deveres instrumentais, ainda que..."
         ],
         "alerta_gramatical": "Correlação 'tanto... quanto...': exige sujeito composto com verbo no plural ('tanto a emissão quanto a entrega permanecem obrigatórias') e crase em 'redução à alíquota zero'."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c05_q1",
@@ -6192,7 +7134,11 @@ window.DAVI_P3_DB = {
           "Em contrapartida, assegura-se o crédito ao contribuinte regular..."
         ],
         "alerta_gramatical": "Expressão latina 'ad rem': por ser locução estrangeira não aportuguesada, destaque-a entre aspas ou sublinhe discretamente caso deseje rigor editorial, lembrando que 'submeter-se a' exige crase antes de palavra feminina ('submetem-se à tributação')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 62,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_retri_c05_q2",
@@ -6201,7 +7147,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Créditos Presumidos (cCredPres): TAC PF Não Contribuinte (Art. 169) vs. Produtor Rural (Art. 168)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "RETRI-CASO-05",
       "caso_ordem": 2,
       "caso_titulo": "Combustíveis Monofásicos, Créditos Presumidos (cCredPres), Base na Importação, ZFM/ALC e Imposto Seletivo",
@@ -6237,7 +7183,11 @@ window.DAVI_P3_DB = {
           "Destina-se o crédito de TAC, exclusivamente, à compensação..."
         ],
         "alerta_gramatical": "Conjunção concessiva 'conquanto': equivale a 'embora' e exige subjuntivo ('conquanto sejam legítimas'); crase obrigatória em 'destina-se exclusivamente à compensação'."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c05_q3",
@@ -6285,7 +7235,11 @@ window.DAVI_P3_DB = {
           "Mostrando-se regular, tão somente, a exclusão de..."
         ],
         "alerta_gramatical": "Concordância verbal com sujeito posposto: 'integram a base o valor aduaneiro acrescido de...' (se o núcleo for só 'o valor aduaneiro', use singular 'integra a base o valor aduaneiro acrescido de...'; se enumerar 'o valor aduaneiro, o II e o IS', use plural 'integram')."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 82,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c05_q4",
@@ -6330,7 +7284,11 @@ window.DAVI_P3_DB = {
           "Submete-se o gravame extrativo, ademais, à alíquota máxima de 1%."
         ],
         "alerta_gramatical": "Paralelismo de crase: 'assegurado à Zona Franca de Manaus até 2073 e às Áreas de Livre Comércio até 2050' (ambos os complementos femininos determinados recebem crase: 'à... e às...')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c06_q1",
@@ -6339,7 +7297,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Cronograma da Transição dos Tributos (2026–2033): Ano-Teste, Extinção PIS/Cofins e Redução ICMS/ISS",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "RETRI-CASO-06",
       "caso_ordem": 1,
       "caso_titulo": "Dupla Transição da Reforma Tributária: Tributos (2026–2033), Saldos Credores de ICMS (240 Parcelas) e Partilha Federativa (2029–2077)",
@@ -6380,7 +7338,11 @@ window.DAVI_P3_DB = {
           "Entre 2029 e 2032, reduzem-se gradualmente..."
         ],
         "alerta_gramatical": "Atenção ao hífen e à regência: escreve-se 'cobrança-teste' / 'alíquotas-teste' (substantivo + substantivo apositivo) e 'reduzem-se a 90%' (sem crase antes de numeral cardinal!)."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_retri_c06_q2",
@@ -6389,7 +7351,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Saldos Credores de ICMS em 31/12/2032: Prazo de 5 Anos, Homologação Tácita em 24 Meses e 240 Parcelas IPCA",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "RETRI-CASO-06",
       "caso_ordem": 2,
       "caso_titulo": "Dupla Transição da Reforma Tributária: Tributos (2026–2033), Saldos Credores de ICMS (240 Parcelas) e Partilha Federativa (2029–2077)",
@@ -6425,7 +7387,11 @@ window.DAVI_P3_DB = {
           "Ressalvados, por expressa exceção constitucional, os créditos..."
         ],
         "alerta_gramatical": "Colocação pronominal: em início de período ou após pausa de oração reduzida ('Reconhecido o saldo, o aproveitamento faz-se...'), prefira a ênclise ('faz-se') com verbo no presente sem palavra atrativa."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c06_q3",
@@ -6434,7 +7400,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Cessão de Saldos Credores de ICMS a Terceiros e Transição Federativa da Receita do IBS (2029–2077)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "RETRI-CASO-06",
       "caso_ordem": 3,
       "caso_titulo": "Dupla Transição da Reforma Tributária: Tributos (2026–2033), Saldos Credores de ICMS (240 Parcelas) e Partilha Federativa (2029–2077)",
@@ -6475,7 +7441,11 @@ window.DAVI_P3_DB = {
           "Até a plena consolidação do princípio do destino em 2078."
         ],
         "alerta_gramatical": "Regência de 'restringir': 'restringe o aproveitamento à compensação' (transitivo direto e indireto: restringe algo A alguma coisa -> crase obrigatória diante de 'a compensação')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_c06_q4",
@@ -6484,7 +7454,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Fundo de Compensação de Benefícios Fiscais de ICMS (2025–2032) vs. FNDR e Transição Federativa",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "RETRI-CASO-06",
       "caso_ordem": 4,
       "caso_titulo": "Dupla Transição da Reforma Tributária: Tributos (2026–2033), Saldos Credores de ICMS (240 Parcelas) e Partilha Federativa (2029–2077)",
@@ -6520,7 +7490,11 @@ window.DAVI_P3_DB = {
           "Destinados a compensar contribuintes titulares de incentivos onerosos..."
         ],
         "alerta_gramatical": "Uso de 'o qual': excelente para evitar ambiguidade quando há dois substantivos antecedentes de gêneros diferentes ('transição federativa' feminina vs. 'Fundo de Compensação' masculino -> 'o qual vigora')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Tributação, Créditos & Transição)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_retri_fast_q01",
@@ -6569,7 +7543,11 @@ window.DAVI_P3_DB = {
           "Em virtude da aplicação de percentual pré-fixado B2C,"
         ],
         "alerta_gramatical": "Evite pleonasmos viciosos na folha de 30 linhas (escreva 'habilitar o crédito', nunca 'habilitar previamente de antemão')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q02",
@@ -6578,7 +7556,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Alíquota Zero (Mantém Crédito) vs. Isenção e Imunidade (Anulam Crédito Anterior, Salvo Exportação)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -6613,7 +7591,11 @@ window.DAVI_P3_DB = {
           "Ressalvam-se, por expresso comando constitucional,"
         ],
         "alerta_gramatical": "Crase obrigatória na locução prepositiva feminina 'À luz do...' e em 'sujeitas à alíquota zero'."
-      }
+      },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 16,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Tributação, Créditos & Transição)",
+      "nivel_motivo": "Regra constitucional/legal basal de Camada 1 da Reforma Tributária (art. 156-A CF/88 / LC 214/2025 caput direto, calibrada c/ perfil Davi)."
     },
     {
       "id_unico": "p3_retri_fast_q03",
@@ -6662,7 +7644,11 @@ window.DAVI_P3_DB = {
           "Verificada a ausência da trava demográfica, portanto,"
         ],
         "alerta_gramatical": "Isolamento por vírgulas do advérbio intercalado 'cumulativamente' ('exigindo-se, cumulativamente, maioria absoluta')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q04",
@@ -6706,7 +7692,11 @@ window.DAVI_P3_DB = {
           "Vinculando-se as administrações tributárias das três esferas,"
         ],
         "alerta_gramatical": "Concordância do particípio adjetivo: 'integrado por...' concorda com 'Comitê' (masculino singular); 'composto por...' concorda com 'Fórum' (masculino singular)."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 83,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q05",
@@ -6755,7 +7745,11 @@ window.DAVI_P3_DB = {
           "E em perda punitiva do mandato quando comprovada..."
         ],
         "alerta_gramatical": "Regência de 'incorrer': exige preposição 'em' ('incorrer em renúncia tácita e em perda punitiva' — repita 'em' para paralelismo perfeito)."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 83,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q06",
@@ -6799,7 +7793,11 @@ window.DAVI_P3_DB = {
           "Tendo sua exigibilidade sido postergada para 1.º/01/2027."
         ],
         "alerta_gramatical": "Sem crase em 'nem a equipara a pessoa jurídica' (o primeiro 'a' é pronome oblíquo direto; o segundo antecede 'pessoa jurídica' em sentido indeterminado/genérico, sem artigo)."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q07",
@@ -6808,7 +7806,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Cashback Obrigatório (Art. 118 da LC nº 214/2025): Percentuais e Autonomia de E/DF/M",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -6848,7 +7846,11 @@ window.DAVI_P3_DB = {
           "Mediante edição de lei ordinária específica."
         ],
         "alerta_gramatical": "Sem crase em 'devolução personalizada a famílias de baixa renda' (preposição 'a' no singular + substantivo 'famílias' no plural!)."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 33,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Contraste legal direto de Camada 1/2 da Reforma Tributária (Alíquota Zero vs. Isenção / Cashback padrão LC 214/2025)."
     },
     {
       "id_unico": "p3_retri_fast_q08",
@@ -6857,7 +7859,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Compras Governamentais (CF Art. 149-B): Exclusão de Empresas Públicas e Sociedades de Economia Mista Econômicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -6892,7 +7894,11 @@ window.DAVI_P3_DB = {
           "Não alcançando estatais exploradoras de atividade econômica."
         ],
         "alerta_gramatical": "Paralelismo de crase nos três objetos indiretos femininos: 'restringe-se à Administração Direta, às autarquias e às fundações públicas'."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_retri_fast_q09",
@@ -6901,7 +7907,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Novos DF-e Instituídos pela Resolução CGIBS nº 6/2026 (Art. 114 e Art. 139)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -6941,7 +7947,11 @@ window.DAVI_P3_DB = {
           "De modo a alimentar a apuração assistida nacional,"
         ],
         "alerta_gramatical": "Crase em 'destinada ao setor' (masculino = 'ao') vs. 'aplicável à alienação' (feminino = 'à' com crase)."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q10",
@@ -6985,7 +7995,11 @@ window.DAVI_P3_DB = {
           "Quando consumido como insumo na atividade operacional."
         ],
         "alerta_gramatical": "Conjunção adversativa 'contudo' posposta ao gerúndio deve vir sempre entre vírgulas ('preservando-se, contudo, o direito')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 66,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q11",
@@ -6994,7 +8008,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Base de Cálculo do IBS e da CBS na Importação de Bens Materiais (Arts. 64 e 69 da LC nº 214/2025)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -7034,7 +8048,11 @@ window.DAVI_P3_DB = {
           "Excluindo-se expressamente, por cálculo por fora,"
         ],
         "alerta_gramatical": "Paralelismo de artigo na preposição 'de': 'acrescido do Imposto de Importação, do Imposto Seletivo, da Taxa Siscomex e do AFRMM'."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 37,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_retri_fast_q12",
@@ -7043,7 +8061,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Crédito Presumido (cCredPres) na Contratação de TAC PF Não Contribuinte (Art. 169 da LC 214/2025)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -7079,7 +8097,11 @@ window.DAVI_P3_DB = {
           "Sendo expressamente vedado o ressarcimento em espécie."
         ],
         "alerta_gramatical": "Em orações iniciadas por 'cujo' (pronome relativo), a norma culta rigorosa prefere próclise ('cujo aproveitamento se limita à compensação')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q13",
@@ -7088,7 +8110,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Escada de Prazos de Ressarcimento de Saldos Credores de IBS/CBS (30 / 60 / 180 Dias)",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -7128,7 +8150,11 @@ window.DAVI_P3_DB = {
           "Garantindo-se a neutralidade econômica dos investimentos."
         ],
         "alerta_gramatical": "Mantenha a preposição 'em' nos três membros da série temporal ('em até 30 dias..., em até 60 dias... e em até 180 dias')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 66,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q14",
@@ -7137,7 +8163,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Apuração Assistida (Dias 15/20 e Último Dia Útil), UPF-IBS (R$ 200,00) e REF (Duplicação da Multa)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -7172,7 +8198,11 @@ window.DAVI_P3_DB = {
           "Calculando-se as penalidades acessórias com base na UPF-IBS."
         ],
         "alerta_gramatical": "Particípio absoluto em abertura de frase ('Constatada contumácia fiscal, a submissão...'): concorda em gênero e número com 'contumácia' e exige vírgula obrigatória ao fim da oração reduzida."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 68,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_retri_fast_q15",
@@ -7181,7 +8211,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "Revenda de Bens Usados Adquiridos de Não Contribuinte (Art. 171 LC 214 e Art. 258 RIBS) e Bonificações",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -7221,7 +8251,11 @@ window.DAVI_P3_DB = {
           "Excepcionados os veículos automotores controlados via RENAVAM."
         ],
         "alerta_gramatical": "Evite repetir o mesmo radical na mesma linha ('presumido... presumindo-se' -> alterne para 'assegura-se crédito ficto/presumido..., estimando-se relativamente em 50%')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 43,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_retri_fast_q16",
@@ -7265,7 +8299,11 @@ window.DAVI_P3_DB = {
           "Tributando-se como doação apenas a renúncia translativa."
         ],
         "alerta_gramatical": "Sem crase em 'limitar a 1%' (antes de numeral cardinal sem artigo feminino explícito não ocorre crase)."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 68,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_finp_c01_q1",
@@ -7273,7 +8311,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-01",
       "caso_ordem": 1,
       "caso_titulo": "LRF em Ação Fiscal — Renúncia de Receita (Art. 14), DOCC (Arts. 16 e 17) e Restos a Pagar em Final de Mandato (Art. 42)",
@@ -7315,7 +8353,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Grafar 'entrará em vigor' (sem crase) e atentar à regência de 'atendimento ao disposto na LDO' (com crase em 'à LDO', substantivo feminino)."
       },
-      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato."
+      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato.",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_c01_q2",
@@ -7323,7 +8365,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "FINP-CASO-01",
       "caso_ordem": 2,
       "caso_titulo": "LRF em Ação Fiscal — Renúncia de Receita (Art. 14), DOCC (Arts. 16 e 17) e Restos a Pagar em Final de Mandato (Art. 42)",
@@ -7359,7 +8401,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'submeter-se' exige preposição 'a'; diante de substantivo feminino determinado ('à exigência'), o acento grave indicativo de crase é obrigatório."
       },
-      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato."
+      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 62,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c01_q3",
@@ -7408,7 +8454,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Usar paralelismo preposicional em enumerações: 'não se aplica às alterações das alíquotas... nem ao cancelamento de débito...' ('às... ao...')."
       },
-      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato."
+      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c01_q4",
@@ -7452,7 +8502,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evitar gerundismo ('estando vedando'); preferir construções nominais ou verbos finitos diretos ('veda-se', 'é ilícito compensar')."
       },
-      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato."
+      "topico_edital": "Item 7 e 8 — Lei de Responsabilidade Fiscal (LC nº 101/2000): renúncia de receita, geração de despesa obrigatória de caráter continuado e restrições de final de mandato.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c02_q1",
@@ -7460,7 +8514,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "FINP-CASO-02",
       "caso_ordem": 1,
       "caso_titulo": "Execução da Despesa na Lei nº 4.320/1964 e MCASP 11ª ed. — Investimentos vs. Inversões, RP, DEA, Suprimento e Dívida Flutuante",
@@ -7501,7 +8555,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Atenção à crase antes de pronomes possessivos femininos ('necessários à sua execução' é facultativa, mas 'necessários à execução' é obrigatória; na dúvida na prova, prefira 'necessários à execução destas')."
       },
-      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada."
+      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada.",
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "ISS Aracaju/SE 2021 (30L • 603k hab. • Execução Orçamentária & Créditos)",
+      "nivel_motivo": "Distinção binária clássica de Direito Financeiro / Mercado de Capitais (molde Quesito a ISS Aracaju 2021 e SEFAZ/AL 2021)."
     },
     {
       "id_unico": "p3_finp_c02_q2",
@@ -7509,7 +8567,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-02",
       "caso_ordem": 2,
       "caso_titulo": "Execução da Despesa na Lei nº 4.320/1964 e MCASP 11ª ed. — Investimentos vs. Inversões, RP, DEA, Suprimento e Dívida Flutuante",
@@ -7545,7 +8603,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Cuidado com 'prescindir' (= dispensar, não precisar de) vs. 'imprescindível' (= indispensável). Trocar 'prescinde de' por 'exige' zera ambiguidade."
       },
-      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada."
+      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada.",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c02_q3",
@@ -7594,7 +8656,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'cujo direito do credor subsista', lembre-se: NUNCA use artigo após 'cujo/cuja/cujos/cujas' (jamais escreva 'cujo o direito')."
       },
-      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada."
+      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c02_q4",
@@ -7638,7 +8704,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe a concordância verbal no sujeito composto posposto ou anteposto: 'Restos a Pagar, depósitos e débitos de tesouraria COMPÕEM' (plural sem acento circunflexo!)."
       },
-      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada."
+      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: classificação e estágios da despesa, Restos a Pagar, DEA, Suprimento de Fundos, Dívida Flutuante e Fundada.",
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 82,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c03_q1",
@@ -7687,7 +8757,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use 'respectivamente' isolado entre vírgulas quando correlacionar termos em ordem estrita ('as demandas (i), (ii) e (iii) exigem, respectivamente, crédito suplementar, especial e extraordinário')."
       },
-      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional."
+      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 62,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_c03_q2",
@@ -7730,7 +8804,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Grafar 'superávit' com acento agudo no português formal contemporâneo (plural 'superávits') e manter concordância passiva ('deduzem-se os créditos')."
       },
-      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional."
+      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c03_q3",
@@ -7778,7 +8856,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Com numerais acompanhados de 'milhão/milhões', o verbo concorda no plural ('resultam R$ 25 milhões' ou 'o superávit resulta em R$ 25 milhões')."
       },
-      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional."
+      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • LRF & Gestão Fiscal)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c03_q4",
@@ -7786,7 +8868,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-03",
       "caso_ordem": 4,
       "caso_titulo": "Ciclo Orçamentário (PPA/LDO/LOA), Princípios do Art. 2º, Créditos Adicionais e Regra de Ouro (CF Art. 167, III)",
@@ -7822,7 +8904,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Atenção à regência de 'excedente a': 'operações excedentes ÀS despesas de capital' (preposição 'a' + artigo 'as' = crase obrigatória)."
       },
-      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional."
+      "topico_edital": "Item 3 e 4 — Ciclo e princípios orçamentários (PPA, LDO e LOA), créditos adicionais (espécies, fontes e vigência) e Regra de Ouro constitucional.",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c04_q1",
@@ -7830,7 +8916,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-04",
       "caso_ordem": 1,
       "caso_titulo": "SIAFI e Conta Única do Tesouro — Arquitetura, Modalidades de Uso, Documentos (NE/NL/NS/OB/PF), Subsistema CPR e CF Art. 164, § 3º",
@@ -7871,7 +8957,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'valendo-se da Tabela de Eventos', o sujeito do gerúndio deve coincidir com o sujeito da oração principal ('o SIAFI') para evitar sujeito deslocado."
       },
-      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro."
+      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro.",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_c04_q2",
@@ -7879,7 +8969,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-04",
       "caso_ordem": 2,
       "caso_titulo": "SIAFI e Conta Única do Tesouro — Arquitetura, Modalidades de Uso, Documentos (NE/NL/NS/OB/PF), Subsistema CPR e CF Art. 164, § 3º",
@@ -7915,7 +9005,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O adjetivo 'afeto a' (= relacionado/vinculado a) rege preposição 'a'; diante de plural masculino ('afeta a créditos'), não ocorre crase."
       },
-      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro."
+      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro.",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c04_q3",
@@ -7965,7 +9059,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Ao encadear etapas complexas, separe orações coordenadas extensas com ponto e vírgula (';') para preservar clareza sintática e evitar vírgulas incorretas."
       },
-      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro."
+      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c04_q4",
@@ -7973,7 +9071,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 2,
       "caso_id": "FINP-CASO-04",
       "caso_ordem": 4,
       "caso_titulo": "SIAFI e Conta Única do Tesouro — Arquitetura, Modalidades de Uso, Documentos (NE/NL/NS/OB/PF), Subsistema CPR e CF Art. 164, § 3º",
@@ -8009,7 +9107,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'as dos Estados' ('as [disponibilidades] dos Estados'), o pronome demonstrativo plural 'as' retoma 'disponibilidades' com elegância e concisão."
       },
-      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro."
+      "topico_edital": "Item 9 — SIAFI (conceito, objetivos, modalidades de utilização, documentos, Tabela de Eventos e subsistema CPR) e Conta Única do Tesouro.",
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • LRF & Gestão Fiscal)",
+      "nivel_motivo": "Distinção binária clássica de Direito Financeiro / Mercado de Capitais (molde Quesito a ISS Aracaju 2021 e SEFAZ/AL 2021)."
     },
     {
       "id_unico": "p3_finp_c05_q1",
@@ -8017,7 +9119,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-05",
       "caso_ordem": 1,
       "caso_titulo": "Mercado Financeiro Brasileiro e Derivativos — SFN, Mercado Primário vs. Secundário, Termo vs. Futuro e Hedge com Opções",
@@ -8058,7 +9160,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe o paralelismo de regência com elipse: 'competindo a supervisão de valores mobiliários à CVM e a [supervisão] monetária ao BACEN' ('à... ao...')."
       },
-      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções)."
+      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções).",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_c05_q2",
@@ -8102,7 +9208,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na locução adverbial feminina 'à vista', o acento grave indicativo de crase é obrigatório; já em 'a termo' ('termo' é masculino), NUNCA há crase!"
       },
-      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções)."
+      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções).",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c05_q3",
@@ -8110,7 +9220,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "FINP-CASO-05",
       "caso_ordem": 3,
       "caso_titulo": "Mercado Financeiro Brasileiro e Derivativos — SFN, Mercado Primário vs. Secundário, Termo vs. Futuro e Hedge com Opções",
@@ -8151,7 +9261,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Termos estrangeiros não aportuguesados (*hedge*, *call*, *put*, *strike*, *clearing*, *underwriting*) devem na folha manuscrita vir entre aspas (\"hedge\", \"call\")."
       },
-      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções)."
+      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções).",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c05_q4",
@@ -8159,7 +9273,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "FINP-CASO-05",
       "caso_ordem": 4,
       "caso_titulo": "Mercado Financeiro Brasileiro e Derivativos — SFN, Mercado Primário vs. Secundário, Termo vs. Futuro e Hedge com Opções",
@@ -8193,7 +9307,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Atenção à crase em 'frente à volatilidade' / 'exposição à volatilidade' (regência nominal com preposição 'a' + artigo 'a')."
       },
-      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções)."
+      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional (CMN, BACEN, CVM) e Mercado Financeiro Brasileiro (primário/secundário, vista, termo, futuros e opções).",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c06_q1",
@@ -8201,7 +9319,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 5,
       "caso_id": "FINP-CASO-06",
       "caso_ordem": 1,
       "caso_titulo": "Avaliação de Projetos (VPL vs. TIR), Funções de Musgrave, Trilema Cambial e Sustentabilidade da Dívida Pública (r vs. g)",
@@ -8243,7 +9361,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Grafar 'aquém de' (abaixo de) e 'além de' (acima de) sempre com acento agudo e preposição 'de' ('situada aquém da Taxa de Fisher')."
       },
-      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio."
+      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio.",
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 94,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_c06_q2",
@@ -8251,7 +9373,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "FINP-CASO-06",
       "caso_ordem": 2,
       "caso_titulo": "Avaliação de Projetos (VPL vs. TIR), Funções de Musgrave, Trilema Cambial e Sustentabilidade da Dívida Pública (r vs. g)",
@@ -8287,7 +9409,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "De acordo com o Novo Acordo Ortográfico, 'não rivais' e 'não excludentes' grafam-se SEM hífen ('não' funciona como prefixo/advérbio sem hífen)."
       },
-      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio."
+      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio.",
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 22,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • LRF & Gestão Fiscal)",
+      "nivel_motivo": "Conceito orçamentário/SIAFI basal de abertura (classificação primária de estágios/documentos — molde Conceito 1 Cebraspe)."
     },
     {
       "id_unico": "p3_finp_c06_q3",
@@ -8295,7 +9421,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "FINP-CASO-06",
       "caso_ordem": 3,
       "caso_titulo": "Avaliação de Projetos (VPL vs. TIR), Funções de Musgrave, Trilema Cambial e Sustentabilidade da Dívida Pública (r vs. g)",
@@ -8336,7 +9462,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Ao usar 'por este' vs. 'por aquele': 'este' retoma o termo mais próximo recém-citado ('Nominal'), enquanto 'aquele' retoma o mais distante ('Primário')."
       },
-      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio."
+      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_c06_q4",
@@ -8344,7 +9474,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "FINP-CASO-06",
       "caso_ordem": 4,
       "caso_titulo": "Avaliação de Projetos (VPL vs. TIR), Funções de Musgrave, Trilema Cambial e Sustentabilidade da Dívida Pública (r vs. g)",
@@ -8380,7 +9510,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'conciliar' é transitivo direto ('conciliar A, B e C') ou transitivo direto e indireto ('conciliar A com B'); mantenha uniformidade nos complementos."
       },
-      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio."
+      "topico_edital": "Item 1, 2, 10 e 11 — Funções do Estado (Musgrave), política fiscal e sustentabilidade da dívida, fluxo de caixa descontado (VPL/TIR) e setor externo/câmbio.",
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Síntese situacional de Quesito b/c vinculada a estudo de caso de 30 linhas."
     },
     {
       "id_unico": "p3_finp_fast_q01",
@@ -8388,7 +9522,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8429,7 +9563,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite abreviar siglas na primeira ocorrência da redação: escreva o nome por extenso seguido da sigla entre parênteses."
       },
-      "topico_edital": "Item 9 — SIAFI: documentos operacionais (NC, PF, NE e OB)"
+      "topico_edital": "Item 9 — SIAFI: documentos operacionais (NC, PF, NE e OB)",
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 5,
+      "nivel_ancora_prova": "ISS Aracaju/SE 2021 (30L • 603k hab. • Execução Orçamentária & Créditos)",
+      "nivel_motivo": "Conceito orçamentário/SIAFI basal de abertura (classificação primária de estágios/documentos — molde Conceito 1 Cebraspe)."
     },
     {
       "id_unico": "p3_finp_fast_q02",
@@ -8437,7 +9575,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8473,7 +9611,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite 'junto a' com sentido meramente locativo ('mantida junto ao BACEN'); na redação Nota 10, escreva 'mantida no Banco Central'."
       },
-      "topico_edital": "Item 9 — Conta Única do Tesouro e disponibilidades de caixa (CF art. 164, § 3º)"
+      "topico_edital": "Item 9 — Conta Única do Tesouro e disponibilidades de caixa (CF art. 164, § 3º)",
+      "nivel_label": "Fácil",
+      "nivel_score_100": 26,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • LRF & Gestão Fiscal)",
+      "nivel_motivo": "Distinção binária clássica de Direito Financeiro / Mercado de Capitais (molde Quesito a ISS Aracaju 2021 e SEFAZ/AL 2021)."
     },
     {
       "id_unico": "p3_finp_fast_q03",
@@ -8522,7 +9664,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Travessões duplos ('— mas não a obrigação —') destacam apostos ou ressalvas intercaladas com máxima clareza para o corretor."
       },
-      "topico_edital": "Item 12 — Mercado Financeiro Brasileiro: mercado de opções (Put — titular vs. lançador)"
+      "topico_edital": "Item 12 — Mercado Financeiro Brasileiro: mercado de opções (Put — titular vs. lançador)",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 68,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_fast_q04",
@@ -8530,7 +9676,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8566,7 +9712,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'negociam entre si', o pronome reflexivo 'si' exige sujeito de 3ª pessoa explícito ('os investidores') — construção exemplar."
       },
-      "topico_edital": "Item 12 — Mercado Financeiro Brasileiro: mercado primário vs. mercado secundário"
+      "topico_edital": "Item 12 — Mercado Financeiro Brasileiro: mercado primário vs. mercado secundário",
+      "nivel_label": "Fácil",
+      "nivel_score_100": 31,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Distinção binária clássica de Direito Financeiro / Mercado de Capitais (molde Quesito a ISS Aracaju 2021 e SEFAZ/AL 2021)."
     },
     {
       "id_unico": "p3_finp_fast_q05",
@@ -8574,7 +9724,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8615,7 +9765,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'repartidos em 49%...', o particípio concorda no masculino plural com os pontos percentuais implícitos de '60%'."
       },
-      "topico_edital": "Item 7 e 8 — LRF (LC nº 101/2000): limites de Despesa Total com Pessoal nos Estados"
+      "topico_edital": "Item 7 e 8 — LRF (LC nº 101/2000): limites de Despesa Total com Pessoal nos Estados",
+      "nivel_label": "Fácil",
+      "nivel_score_100": 26,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • LRF & Gestão Fiscal)",
+      "nivel_motivo": "Distinção binária clássica de Direito Financeiro / Mercado de Capitais (molde Quesito a ISS Aracaju 2021 e SEFAZ/AL 2021)."
     },
     {
       "id_unico": "p3_finp_fast_q06",
@@ -8623,7 +9777,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8659,7 +9813,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Diferencie 'perante os agentes' (sem preposição 'a' após 'perante'!) de 'junto aos'. Jamais escreva 'perante aos'!"
       },
-      "topico_edital": "Item 4 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: estágios da receita orçamentária"
+      "topico_edital": "Item 4 e 6 — Lei nº 4.320/1964 e MCASP 11ª ed.: estágios da receita orçamentária",
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 16,
+      "nivel_ancora_prova": "ISS Aracaju/SE 2021 (30L • 603k hab. • Execução Orçamentária & Créditos)",
+      "nivel_motivo": "Conceito orçamentário/SIAFI basal de abertura (classificação primária de estágios/documentos — molde Conceito 1 Cebraspe)."
     },
     {
       "id_unico": "p3_finp_fast_q07",
@@ -8708,7 +9866,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use dois-pontos (':') antes de explicitar a mecânica direta de uma regra enunciada ('entre posições compradas e vendidas: elevando-se...')."
       },
-      "topico_edital": "Item 12 — Mercado Financeiro Brasileiro: mercado futuro, margem de garantia e ajuste diário"
+      "topico_edital": "Item 12 — Mercado Financeiro Brasileiro: mercado futuro, margem de garantia e ajuste diário",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_finp_fast_q08",
@@ -8751,7 +9913,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Ênclise obrigatória após pausa/vírgula quando não houver palavra atrativa: 'o sistema converte-o' (ou 'o converte', ambos aceitos com sujeito expresso)."
       },
-      "topico_edital": "Item 9 — SIAFI: Tabela de Eventos, PCASP e subsistema Contas a Pagar e a Receber (CPR)"
+      "topico_edital": "Item 9 — SIAFI: Tabela de Eventos, PCASP e subsistema Contas a Pagar e a Receber (CPR)",
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_finp_fast_q09",
@@ -8759,7 +9925,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 5,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8798,7 +9964,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'visar' no sentido de 'ter por objetivo/almejar' admite na norma culta 'visar a objetivos' (transitivo indireto — preferido pelo Cebraspe!)."
       },
-      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 (art. 12, §§ 4º e 5º): Investimentos vs. Inversões Financeiras"
+      "topico_edital": "Item 5 e 6 — Lei nº 4.320/1964 (art. 12, §§ 4º e 5º): Investimentos vs. Inversões Financeiras",
+      "nivel_label": "Médio",
+      "nivel_score_100": 44,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_fast_q10",
@@ -8841,7 +10011,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Prefira escrever datas e números pequenos relevantes por extenso na prosa discursiva ('décimo dia', 'dez de dezembro')."
       },
-      "topico_edital": "Item 7 e 8 — LRF (LC nº 101/2000, art. 38): Operações de Crédito por ARO"
+      "topico_edital": "Item 7 e 8 — LRF (LC nº 101/2000, art. 38): Operações de Crédito por ARO",
+      "nivel_label": "Médio",
+      "nivel_score_100": 55,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_finp_fast_q11",
@@ -8849,7 +10023,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8889,7 +10063,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use 'um período a menos' (invariável: 'menos', jamais a palavra inexistente 'menas'!)."
       },
-      "topico_edital": "Item 10 — Fluxo de Caixa Descontado: VPL = 0, TIR e séries antecipadas vs. postecipadas"
+      "topico_edital": "Item 10 — Fluxo de Caixa Descontado: VPL = 0, TIR e séries antecipadas vs. postecipadas",
+      "nivel_label": "Médio",
+      "nivel_score_100": 55,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Múltipla escolha densa com distratores técnicos paralelos."
     },
     {
       "id_unico": "p3_finp_fast_q12",
@@ -8933,7 +10111,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Mantenha paralelismo infinitivo nos complementos de 'caber': 'cabendo ao BACEN fixar..., emitir... e operar...'."
       },
-      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional: competências do CMN vs. BACEN/COPOM"
+      "topico_edital": "Item 10 e 12 — Sistema Financeiro Nacional: competências do CMN vs. BACEN/COPOM",
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_finp_fast_q13",
@@ -8941,7 +10123,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -8981,7 +10163,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na correlação negativa 'não... nem...', dispense vírgula antes de 'nem' quando ligar termos curtos de mesma função ('ao ICMS nem à CIDE')."
       },
-      "topico_edital": "Item 7 e 8 — LRF (LC nº 101/2000, art. 14, § 3º, I): exceções à renúncia de receita"
+      "topico_edital": "Item 7 e 8 — LRF (LC nº 101/2000, art. 14, § 3º, I): exceções à renúncia de receita",
+      "nivel_label": "Médio",
+      "nivel_score_100": 42,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_finp_fast_q14",
@@ -9025,7 +10211,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Lembre-se: crase antes de pronome possessivo feminino singular ('à sua renda' ou 'a sua renda') é facultativa, mas mantenha padrão único em todo o texto."
       },
-      "topico_edital": "Item 1 e 2 — Funções do Estado (Musgrave) e incidência tributária: regressividade vs. progressividade"
+      "topico_edital": "Item 1 e 2 — Funções do Estado (Musgrave) e incidência tributária: regressividade vs. progressividade",
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_finp_fast_q15",
@@ -9033,7 +10223,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -9073,7 +10263,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use ponto e vírgula (';') entre itens de enumeração que já contenham vírgulas internas explicativas (como nos três instrumentos acima!)."
       },
-      "topico_edital": "Item 2 e 10 — Política Monetária e instrumentos clássicos do Banco Central do Brasil"
+      "topico_edital": "Item 2 e 10 — Política Monetária e instrumentos clássicos do Banco Central do Brasil",
+      "nivel_label": "Fácil",
+      "nivel_score_100": 37,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • LRF & Gestão Fiscal)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_finp_fast_q16",
@@ -9081,7 +10275,7 @@ window.DAVI_P3_DB = {
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "caso_titulo": "",
@@ -9117,7 +10311,11 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na construção alternativa 'sejam processados... ou não processados' / 'quer..., quer...', mantenha simetria participial."
       },
-      "topico_edital": "Item 3, 5 e 6 — Lei nº 4.320/1964 (arts. 36, 45 e 60): Restos a Pagar e vigência de créditos adicionais"
+      "topico_edital": "Item 3, 5 e 6 — Lei nº 4.320/1964 (arts. 36, 45 e 60): Restos a Pagar e vigência de créditos adicionais",
+      "nivel_label": "Médio",
+      "nivel_score_100": 48,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • AFFE Execução Orçamentária, LRF & Controle)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_01_spoilers2_guruja_ti_reforma_",
@@ -9159,7 +10357,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 56,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Exige conciliação numérica, fórmula algébrica ou trace lógico de SQL/registros."
     },
     {
       "id_unico": "p3_cur_cd_02_spoilers2_guruja_ti_reforma_",
@@ -9201,7 +10403,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_cd_03_calibracao10_hiperenfase_n1a",
@@ -9244,7 +10450,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 35,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_cd_04_calibracao1_acervo_ouro_40q_",
@@ -9286,7 +10496,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Malha Analítica & Alto Volume NF-e)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_cd_05_calibracao1_acervo_ouro_40q_",
@@ -9329,7 +10543,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_cd_06_calibracao12_hiperenfase_n1a",
@@ -9371,7 +10589,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 35,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_cd_07_calibracao1_acervo_ouro_40q_",
@@ -9413,7 +10635,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 16,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Conceito basal de abertura (classificação primária de dados/SQL/BI sem cálculo — molde Conceito 1 SEFAZ/RJ 2025 Q2)."
     },
     {
       "id_unico": "p3_cur_cd_08_calibracao4_clone_sefaz_al_n",
@@ -9457,7 +10683,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 46,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_09_calibracao4_clone_sefaz_al_n",
@@ -9467,7 +10697,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6 — Pré-Processamento: *One-Hot Encoding* em Categóricas Nominais",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [⚪ Vacina de Item Deixado em Branco no PWA]",
@@ -9499,7 +10729,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_10_calibracao4_clone_sefaz_al_n",
@@ -9509,7 +10743,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "4 — Modelagem Dimensional: `SCD Tipo 2` (Histórico por Nova Linha)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [⚪ Vacina de Item Deixado em Branco no PWA]",
@@ -9541,7 +10775,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_11_calibracao12_hiperenfase_n1a",
@@ -9583,7 +10821,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 35,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_cd_12_calibracao1_acervo_ouro_40q_",
@@ -9626,7 +10868,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_13_calibracao10_hiperenfase_n1a",
@@ -9636,7 +10882,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "8 — Detecção de Anomalias — Mecânica do *Isolation Forest* `[🔴 Notion Card 6 (TI & Dados)]`",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [⚪ Vacina de Item Deixado em Branco no PWA]",
@@ -9668,7 +10914,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 57,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_14_lulu1_marcadores_ouro_parte1",
@@ -9710,7 +10960,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_15_destbizus2_guruja_ti_dados_p",
@@ -9752,7 +11006,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_16_lulu1_marcadores_ouro_parte1",
@@ -9794,7 +11052,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_17_motor5_ti_cd_ia_dev_infra_40",
@@ -9837,7 +11099,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "ISS Fortaleza/CE 2023 (P3 • 30L • 2,43M hab. • Analytics Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_18_spoilers3_guruja_aud_dados_i",
@@ -9879,7 +11145,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_19_calibracao8_hiperenfase_n1a3",
@@ -9921,7 +11191,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 46,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_cd_20_calibracao2_erros2026_n1a4_p",
@@ -9963,7 +11237,11 @@ window.DAVI_P3_DB = {
           "Por conseguinte, conclui-se que a malha fiscal preditiva deve priorizar"
         ],
         "alerta_gramatical": "Evite estrangeirismos sem aspas ou explicação contextual e mantenha paralelismo verbal ao enumerar fases do CRISP-DM (ex.: 'coletar, higienizar e modelar', nunca misturando substantivos e infinitivos). Escreva 28–30 linhas para diluir 2×NE/TL."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_01_spoilers1_guruja_p2_fisco_50",
@@ -10008,7 +11286,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_02_spoilers1_guruja_p2_fisco_50",
@@ -10055,7 +11337,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/SE 2022 (Caso 30L • Auditoria Contábil-Fiscal PL & Sócios)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_03_opus55_guruja_bizus_ineditos",
@@ -10101,7 +11387,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_04_calibracao2_erros2026_n1a4_p",
@@ -10111,7 +11401,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "2 — Evento `210210` (Ciência da Operação) é Não Conclusivo",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -10144,7 +11434,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_05_spoilers3_guruja_aud_dados_i",
@@ -10187,7 +11481,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 (Discursiva 30L • Evidências & Conformidade SPED)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_aud_06_motor6_reforma_auditoria_lte",
@@ -10230,7 +11528,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Caso 45L • Auditoria de Estoques, NF-e & Créditos)",
+      "nivel_motivo": "Cruzamento multi-norma/subsistema de corte competitivo nas discursivas estaduais e municipais >200k."
     },
     {
       "id_unico": "p3_cur_aud_07_calibracao4_clone_sefaz_al_n",
@@ -10240,7 +11542,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "5 — `MOC MDF-e v3.0b`: Vedação Expressa de Carta de Correção no MDF-e",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -10274,7 +11576,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_08_spoilers1_guruja_p2_fisco_50",
@@ -10320,7 +11626,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 84,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Caso 45L • Auditoria de Estoques, NF-e & Créditos)",
+      "nivel_motivo": "Exige conciliação numérica, fórmula algébrica ou trace lógico de SQL/registros."
     },
     {
       "id_unico": "p3_cur_aud_09_aud1_sped_dfe_ouro_50q_q32",
@@ -10330,7 +11640,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "4 — MOC CT-e v4.00: Abrangência dos Modelos 57, 67 e 63 no Transporte `[📑 MOC CT-e/CT-e OS v4.00]`",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -10363,7 +11673,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 70,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Cruzamento multi-norma/subsistema de corte competitivo nas discursivas estaduais e municipais >200k."
     },
     {
       "id_unico": "p3_cur_aud_10_calibracao6_notion_red_roi_n",
@@ -10407,7 +11721,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_11_spoilers3_guruja_aud_dados_i",
@@ -10451,7 +11769,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_12_spoilers1_guruja_p2_fisco_50",
@@ -10496,7 +11818,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (Caso 45L • Auditoria de Estoques, NF-e & Créditos)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_13_aud1_sped_dfe_ouro_50q_q06",
@@ -10539,7 +11865,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_14_calibracao2_erros2026_n1a4_p",
@@ -10549,7 +11879,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "7 — Registro `1601` da `EFD v3.2.2` (Meios de Pagamento Eletrônicos)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [⚪ Vacina de Item Deixado em Branco no PWA]",
@@ -10583,7 +11913,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/SE 2022 (Caso 30L • Auditoria Contábil-Fiscal PL & Sócios)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_15_destbizus1_guruja_p2_fisco_r",
@@ -10626,7 +11960,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 63,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Cruzamento multi-norma/subsistema de corte competitivo nas discursivas estaduais e municipais >200k."
     },
     {
       "id_unico": "p3_cur_aud_16_aud1_sped_dfe_ouro_50q_q18",
@@ -10671,7 +12009,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_17_calibracao4_clone_sefaz_al_n",
@@ -10718,7 +12060,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 (Caso 30L • Fraude Fiscal, EFD & Lei AL 5.900/96)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_18_calibracao8_hiperenfase_n1a3",
@@ -10763,7 +12109,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2022 (Caso 30L • Auditoria Contábil-Fiscal PL & Sócios)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_19_aud1_sped_dfe_ouro_50q_q29",
@@ -10808,7 +12158,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_aud_20_calibracao2_erros2026_n1a4_p",
@@ -10851,7 +12205,11 @@ window.DAVI_P3_DB = {
           "Dessa forma, resta configurada a presunção legal relativa (juris tantum) de omissão de receitas,"
         ],
         "alerta_gramatical": "Atenção à concordância com siglas técnicas ('a NF-e emitida', 'o registro C170', 'os blocos H e K') e à regência de 'implicar' (no sentido de acarretar é transitivo direto: 'implica glosa do crédito', sem 'em')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P4 • 20L • Cruzamento Massivo NF-e × Fluxo Fiscal)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_01_calibracao2_erros2026_n1a4_p",
@@ -10896,7 +12254,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_02_calibracao12_hiperenfase_n1a",
@@ -10943,7 +12305,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 46,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_03_spoilers10_guruja_fusao_p2_5",
@@ -10989,7 +12355,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Cruzamento multi-norma/subsistema de corte competitivo nas discursivas estaduais e municipais >200k."
     },
     {
       "id_unico": "p3_cur_retri_04_motor6_reforma_auditoria_lte",
@@ -10999,7 +12369,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "11 — Regimes Diferenciados: Redução de $60\\%$ (Saúde/Educação/Agro) vs. $30\\%$ (Profissões)",
       "modalidade": "CE",
-      "nivel_num": 2,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -11033,7 +12403,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 42,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_05_motor1_reforma_auditoria_40q",
@@ -11080,7 +12454,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_06_destbizus1_guruja_p2_fisco_r",
@@ -11090,7 +12468,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "12 — Elegibilidade de Projetos Industriais Incentivados na ZFM e ALC (LC 214/2025) `[🖍️ Destaques Bizus: Leidi Meta-05 • LC 214 - Regimes Diferenciados da… (Pegadinha/Alta Cobrança)]`",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -11125,7 +12503,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_07_calibracao10_hiperenfase_n1a",
@@ -11135,7 +12517,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "12 — Regimes Diferenciados — Transporte Público Coletivo Urbano `[🔴 Notion Card 5 (Tributário/CF)]`",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -11172,7 +12554,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 22,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Regra constitucional/legal basal de Camada 1 da Reforma Tributária (art. 156-A CF/88 / LC 214/2025 caput direto, calibrada c/ perfil Davi)."
     },
     {
       "id_unico": "p3_cur_retri_08_calibracao2_erros2026_n1a4_p",
@@ -11182,7 +12568,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "12 — Exclusão da `CIDE` da Base do IBS/CBS na Importação (`Vacina QC Q4082734 ANSA 2026`)",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -11217,7 +12603,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_09_calibracao2_erros2026_n1a4_p",
@@ -11262,7 +12652,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 66,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_10_calibracao10_hiperenfase_n1a",
@@ -11309,7 +12703,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 46,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_11_motor6_reforma_auditoria_lte",
@@ -11353,7 +12751,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 69,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_12_calibracao6_notion_red_roi_n",
@@ -11363,7 +12765,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "8 — Uso ou Consumo Pessoal — Uniformes Operacionais e EPIs `[⚠️ Notion Pulado Card 5]`",
       "modalidade": "CE",
-      "nivel_num": 4,
+      "nivel_num": 3,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -11396,7 +12798,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 61,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_13_calibracao4_clone_sefaz_al_n",
@@ -11441,7 +12847,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_retri_14_calibracao1_acervo_ouro_40q_",
@@ -11451,7 +12861,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "19 — CIB no Sinter e Novos DF-e Instituídos (`NFAg` 75, `DeRE`, `NF-e ABI` 77 — Arts. 104, 114 e 139 Res. CGIBS 6/2026)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [🔴 Vacina de Erro Anterior seu no PWA]",
@@ -11488,7 +12898,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_15_spoilers1_guruja_p2_fisco_50",
@@ -11535,7 +12949,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 64,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Cruzamento multi-norma/subsistema de corte competitivo nas discursivas estaduais e municipais >200k."
     },
     {
       "id_unico": "p3_cur_retri_16_spoilers2_guruja_ti_reforma_",
@@ -11579,7 +12997,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 68,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_17_spoilers2_guruja_ti_reforma_",
@@ -11623,7 +13045,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 66,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_18_calibracao2_erros2026_n1a4_p",
@@ -11633,7 +13059,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "20 — Crédito Presumido de `TAC` Veda Ressarcimento em Espécie (`Art. 254 Res. CGIBS 6/2026`)",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [⚪ Vacina de Item Deixado em Branco no PWA]",
@@ -11668,7 +13094,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_retri_19_motor1_reforma_auditoria_40q",
@@ -11678,7 +13108,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "19 — Regime Específico de Bens Imóveis: CIB/Sinter, Redutor de Ajuste e Redutor Social",
       "modalidade": "CE",
-      "nivel_num": 5,
+      "nivel_num": 4,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3 [⚪ Vacina de Item Deixado em Branco no PWA]",
@@ -11712,7 +13142,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Difícil",
+      "nivel_score_100": 73,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 (P3 • 45L • 460k hab. • Parecer Tributário & IBS)",
+      "nivel_motivo": "Cruzamento multi-norma/subsistema de corte competitivo nas discursivas estaduais e municipais >200k."
     },
     {
       "id_unico": "p3_cur_retri_20_spoilers11_guruja_fusao_p2_5",
@@ -11722,7 +13156,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Reforma Tributária",
       "topico_edital": "2 — Efeitos da consulta tributária e repartição da competência fiscalizatória no IBS e na CBS `[🎯 Spoilers Guruja: Reforma • LC 214 - Administração do IBS e da CBS… (#3+4.E)]`",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 1,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3",
@@ -11755,7 +13189,11 @@ window.DAVI_P3_DB = {
           "Logo, sob o prisma da não cumulatividade plena e do princípio do destino, verifica-se que"
         ],
         "alerta_gramatical": "Cuidado com a crase antes de expressões jurídicas ('sujeito à alíquota zero', mas 'operações a prazo' sem crase) e use numeração oficial limpa ('Lei Complementar n.º 214/2025', 'art. 29, § 7.º, II')."
-      }
+      },
+      "nivel_label": "Muito Fácil",
+      "nivel_score_100": 22,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q1 Tributação & Novo Modelo IVA Dual)",
+      "nivel_motivo": "Regra constitucional/legal basal de Camada 1 da Reforma Tributária (art. 156-A CF/88 / LC 214/2025 caput direto, calibrada c/ perfil Davi)."
     },
     {
       "id_unico": "p3_cur_finp_01_spoilers1_guruja_p2_fisco_50",
@@ -11799,7 +13237,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_02_spoilers1_guruja_p2_fisco_50",
@@ -11844,7 +13286,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_finp_03_motor2_financas_contpub_lte_",
@@ -11886,7 +13332,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_04_calibracao2_erros2026_n1a4_p",
@@ -11929,7 +13379,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_05_calibracao2_erros2026_n1a4_p",
@@ -11972,7 +13426,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_06_calibracao2_erros2026_n1a4_p",
@@ -12014,7 +13472,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_07_opus55_guruja_bizus_ineditos",
@@ -12061,7 +13523,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 52,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_08_opus55_guruja_bizus_ineditos",
@@ -12107,7 +13573,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_09_opus55_guruja_bizus_ineditos",
@@ -12152,7 +13622,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_10_opus55_guruja_bizus_ineditos",
@@ -12197,7 +13671,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_11_calibracao8_hiperenfase_n1a3",
@@ -12239,7 +13717,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 46,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_12_calibracao6_notion_red_roi_n",
@@ -12281,7 +13763,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 56,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Finanças Públicas, Dívida & Mercado Financeiro)",
+      "nivel_motivo": "Fronteira competitiva (Camada 3 infralegal 2026 ou cruzamento pericial SPED/SQL/LRF/Derivativos)."
     },
     {
       "id_unico": "p3_cur_finp_13_motor7_financas_contpub_p1_4",
@@ -12324,7 +13810,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 53,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_14_calibracao10_hiperenfase_n1a",
@@ -12367,7 +13857,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 35,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_finp_15_calibracao2_erros2026_n1a4_p",
@@ -12411,7 +13905,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_finp_16_calibracao6_notion_red_roi_n",
@@ -12421,7 +13919,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4 — Créditos Adicionais — Regra Constitucional de Reabertura `[🔴 Notion Card 7 (Dir. Adm./AFO)]`",
       "modalidade": "CE",
-      "nivel_num": 1,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3",
@@ -12454,7 +13952,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 29,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_finp_17_lulu1_marcadores_ouro_parte1",
@@ -12464,7 +13966,7 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4 — Plano Plurianual (PPA) — Vigência, Mandato e Prazo de Envio [🗺️ Lulu: AFO • p.06]",
       "modalidade": "CE",
-      "nivel_num": 1,
+      "nivel_num": 2,
       "caso_id": "",
       "caso_ordem": 0,
       "quesito_foco": "Arsenal Curado P2→P3",
@@ -12497,7 +13999,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 29,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_finp_18_opus55_guruja_bizus_ineditos",
@@ -12541,7 +14047,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Médio",
+      "nivel_score_100": 50,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Aplicação situacional intermediária (regra + condição operacional) na mediana das discursivas de 30 linhas."
     },
     {
       "id_unico": "p3_cur_finp_19_lulu1_marcadores_ouro_parte1",
@@ -12583,7 +14093,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "SEEC/DF 2021 (20L/60L • Limites da Dívida, LRF & Renúncia de Receita)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     },
     {
       "id_unico": "p3_cur_finp_20_calibracao2_erros2026_n1a4_p",
@@ -12625,7 +14139,11 @@ window.DAVI_P3_DB = {
           "Portanto, impõe-se reconhecer a regularidade/vedação da operação em face do equilíbrio intertemporal,"
         ],
         "alerta_gramatical": "Atenção à regência de 'visar' e 'obedecer' ('obedece ao princípio da unidade e ao art. 42 da LRF') e evite períodos acima de 4 linhas sem ponto-final para impedir truncamento sintático."
-      }
+      },
+      "nivel_label": "Fácil",
+      "nivel_score_100": 39,
+      "nivel_ancora_prova": "ISS Aracaju/SE 2021 (30L • 603k hab. • Execução Orçamentária & Créditos)",
+      "nivel_motivo": "Distinção binária clássica ou regra normativa direta típica de Quesito a) nas discursivas fiscais."
     }
   ]
 };

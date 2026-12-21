@@ -5,7 +5,7 @@
  * "davi-sefaz-interior-*" do PWA principal para coexistência sem interferência).
  * ============================================================================ */
 
-const CACHE_NAME = "futuroafe-p3-v1-b5bdc629";
+const CACHE_NAME = "futuroafe-p3-v1-864a7504";
 
 const CORE_ASSETS = [
   "./",
