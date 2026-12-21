@@ -550,6 +550,68 @@
       color: var(--p3-gold);
       box-shadow: inset 0 0 0 1px var(--p3-gold);
     }
+    .quick-nivel-strip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 4px;
+      margin-top: 8px;
+    }
+    .quick-nivel-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 2px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 800;
+      line-height: 1.15;
+      cursor: pointer;
+      min-width: 0;
+      transition: all 0.14s ease;
+    }
+    .quick-nivel-btn .qn-cnt {
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+    .quick-nivel-btn.active {
+      border-color: var(--p3-gold);
+      background: var(--p3-gold-soft);
+      color: var(--p3-gold);
+      box-shadow: inset 0 0 0 1px var(--p3-gold);
+    }
+    .quick-nivel-btn.active .qn-cnt {
+      color: var(--p3-gold);
+    }
+    .active-filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+    .active-filter-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 800;
+      border: 1px solid var(--p3-gold-border);
+      background: var(--p3-gold-soft);
+      color: var(--p3-gold);
+      cursor: pointer;
+      max-width: 100%;
+    }
+    .case-step-pill.outside-nivel {
+      opacity: 0.48;
+      border-style: dashed;
+    }
     .q-actions {
       display: flex;
       align-items: center;
@@ -1025,7 +1087,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-21T02:16:32.832403+00:00",
+  "gerado_em": "2026-12-21T12:40:27.848233+00:00",
   "total_casos_30l": 24,
   "total_ineditas_p3": 160,
   "total_arsenal_curado_0tok": 80,
@@ -15217,6 +15279,9 @@ window.DAVI_P3_DB = {
           <span id="lblFilterArrow">▲ Recolher</span>
         </button>
 
+        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"></div>
+        <div class="active-filter-chips hidden" id="p3ActiveFilterChips"></div>
+
         <div id="p3FilterBody">
           <div class="filter-grid">
             <div class="form-group">
@@ -15632,6 +15697,9 @@ window.DAVI_P3_DB = {
     let p3DraftChoice = null;
     let p3ElimDrawerOpenFor = "";
     let p3BlindRedoDoneSession = {};
+    let p3VisitedBySig = {};
+    let p3RecentVisitedQids = [];
+    const P3_HEAL_V12_KEY = "DAVI_SEFAZ_P3_HEAL_V12";
     let p3CaseCmdExpanded = false;
     let p3FiltersCollapsed = false;
     let p3ActiveTab = "treino";
@@ -15768,6 +15836,7 @@ window.DAVI_P3_DB = {
       const curQ = p3Filtered[p3CurrentIndex];
       const nivEl = document.getElementById("fltNivel");
       return {
+        schema_ver: "1.2",
         updated_at: new Date().toISOString(),
         escopo: document.getElementById("fltEscopo").value,
         formato: document.getElementById("fltFormato").value,
@@ -16120,6 +16189,7 @@ window.DAVI_P3_DB = {
           FAIXA_1_2: "⚡ Faixa 1–2 (Base Rápida)",
           FAIXA_4_5: "🔥 Faixa 4–5 (Corte & Ápice)"
         };
+        const quickCounts = {};
         for (const opt of nivEl.options) {
           let cnt = 0;
           for (const q of p3Db.questoes) {
@@ -16127,13 +16197,128 @@ window.DAVI_P3_DB = {
             if (!matchesNivelP3(q, opt.value)) continue;
             if (matchesStatusP3(evalQuestionFlagsP3(q), curSt)) cnt++;
           }
+          quickCounts[opt.value] = cnt;
           opt.textContent = `${nivLabels[opt.value] || opt.value} (${cnt})`;
         }
+        renderQuickNivelAndActiveChipsP3(quickCounts);
       }
     }
 
-    function applyP3Filters(preserveCurrentQid = "") {
-      updateFilterOptionCountsP3();
+    function renderQuickNivelAndActiveChipsP3(quickCounts) {
+      const stripEl = document.getElementById("p3QuickNivelStrip");
+      const nivEl = document.getElementById("fltNivel");
+      const curNiv = nivEl ? nivEl.value : "ALL";
+      if (stripEl) {
+        const items = [
+          { val: "ALL", lbl: "⚖️ Todos" },
+          { val: "1", lbl: "🟢 N1" },
+          { val: "2", lbl: "🩵 N2" },
+          { val: "3", lbl: "🟡 N3" },
+          { val: "4", lbl: "🟠 N4" },
+          { val: "5", lbl: "🔴 N5" }
+        ];
+        stripEl.innerHTML = items.map((it) => {
+          const isAct = curNiv === it.val
+            || (curNiv === "FAIXA_1_2" && (it.val === "1" || it.val === "2"))
+            || (curNiv === "FAIXA_4_5" && (it.val === "4" || it.val === "5"));
+          const cnt = (quickCounts && typeof quickCounts[it.val] === "number") ? quickCounts[it.val] : "";
+          return `<button type="button" class="quick-nivel-btn ${isAct ? "active" : ""}" data-quick-nivel="${it.val}" onclick="setQuickNivelFilterP3('${it.val}')"><span>${it.lbl}</span><span class="qn-cnt">(${cnt})</span></button>`;
+        }).join("");
+      }
+
+      const chipsEl = document.getElementById("p3ActiveFilterChips");
+      if (!chipsEl) return;
+      const chips = [];
+      const escopo = document.getElementById("fltEscopo").value;
+      const fmt = document.getElementById("fltFormato").value;
+      const disc = document.getElementById("fltDisciplina").value;
+      const mod = document.getElementById("fltModalidade").value;
+      const caso = document.getElementById("fltCaso").value;
+      const st = document.getElementById("fltStatus").value;
+      const srch = document.getElementById("inpSearchP3").value.trim();
+
+      const nivChipNames = {
+        "1": "🟢 Nível 1/5", "2": "🩵 Nível 2/5", "3": "🟡 Nível 3/5",
+        "4": "🟠 Nível 4/5", "5": "🔴 Nível 5/5",
+        FAIXA_1_2: "⚡ Faixa 1–2", FAIXA_4_5: "🔥 Faixa 4–5"
+      };
+      const stChipNames = {
+        ALL: "📚 Status: Todas (inclui resolvidas)",
+        ERRORS: "❌ Só Erros",
+        ERRORS_2PLUS: "🔁 Errou 2x+",
+        FSRS_DUE: "🧠 Fila FSRS",
+        LOW_RECALL: "🔴 Falta Citar",
+        FAV: "⭐ Favoritas",
+        HITS: "✅ Acertadas",
+        ELIMINATED: "🗑️ Eliminadas"
+      };
+
+      if (curNiv !== "ALL") chips.push({ key: "nivel", txt: nivChipNames[curNiv] || `Nível ${curNiv}` });
+      if (disc !== "ALL") chips.push({ key: "disc", txt: `${(DISC_META_P3[disc] || {}).icon || "📘"} ${disc}` });
+      if (caso !== "ALL") chips.push({ key: "caso", txt: `📄 ${caso}` });
+      if (fmt !== "ALL") chips.push({ key: "formato", txt: fmt === "CASO" ? "📄 Só Casos" : "🏃 Tiro Rápido" });
+      if (mod !== "ALL") chips.push({ key: "mod", txt: mod === "MC" ? "🅰️ Múlt. Escolha" : "⚖️ C/E" });
+      if (escopo !== "INEDITAS_160") chips.push({ key: "escopo", txt: escopo === "ALL_240" ? "🌐 240q" : "🔥 Curadas 80q" });
+      if (st !== "UNSOLVED") chips.push({ key: "status", txt: stChipNames[st] || st });
+      if (srch) chips.push({ key: "search", txt: `🔍 “${srch.slice(0, 18)}”` });
+
+      if (!chips.length) {
+        chipsEl.innerHTML = "";
+        chipsEl.classList.add("hidden");
+      } else {
+        chipsEl.classList.remove("hidden");
+        chipsEl.innerHTML = chips.map((c) =>
+          `<button type="button" class="active-filter-chip" onclick="clearSingleP3Filter('${c.key}')" title="Toque para remover este filtro">${dmEscapeHtml(c.txt)} <span>✕</span></button>`
+        ).join("");
+      }
+    }
+
+    function setQuickNivelFilterP3(val) {
+      const nivEl = document.getElementById("fltNivel");
+      if (!nivEl) return;
+      const nextVal = (nivEl.value === val && val !== "ALL") ? "ALL" : val;
+      nivEl.value = nextVal;
+      onP3FilterChange(true);
+    }
+
+    function clearSingleP3Filter(key) {
+      if (key === "nivel") { const el = document.getElementById("fltNivel"); if (el) el.value = "ALL"; }
+      else if (key === "disc") { document.getElementById("fltDisciplina").value = "ALL"; populateCasosDropdownP3(); }
+      else if (key === "caso") document.getElementById("fltCaso").value = "ALL";
+      else if (key === "formato") document.getElementById("fltFormato").value = "ALL";
+      else if (key === "mod") document.getElementById("fltModalidade").value = "ALL";
+      else if (key === "escopo") document.getElementById("fltEscopo").value = "INEDITAS_160";
+      else if (key === "status") document.getElementById("fltStatus").value = "UNSOLVED";
+      else if (key === "search") document.getElementById("inpSearchP3").value = "";
+      onP3FilterChange(true);
+    }
+
+    function getCurrentFilterSigP3() {
+      const escopo = document.getElementById("fltEscopo").value;
+      const fmt = document.getElementById("fltFormato").value;
+      const disc = document.getElementById("fltDisciplina").value;
+      const mod = document.getElementById("fltModalidade").value;
+      const nivEl = document.getElementById("fltNivel");
+      const niv = nivEl ? nivEl.value : "ALL";
+      const caso = document.getElementById("fltCaso").value;
+      const st = document.getElementById("fltStatus").value;
+      const srch = normalizeSearchStr(document.getElementById("inpSearchP3").value);
+      return `${escopo}|${fmt}|${disc}|${mod}|${niv}|${caso}|${st}|${srch}`;
+    }
+
+    function markQuestionVisitedP3(qid) {
+      if (!qid) return;
+      const sig = getCurrentFilterSigP3();
+      if (!p3VisitedBySig[sig]) p3VisitedBySig[sig] = new Set();
+      p3VisitedBySig[sig].add(qid);
+      p3RecentVisitedQids = p3RecentVisitedQids.filter((id) => id !== qid);
+      p3RecentVisitedQids.push(qid);
+      if (p3RecentVisitedQids.length > 80) {
+        p3RecentVisitedQids = p3RecentVisitedQids.slice(-80);
+      }
+    }
+
+    function buildFilteredListP3() {
       const escopo = document.getElementById("fltEscopo").value;
       const fmt = document.getElementById("fltFormato").value;
       const disc = document.getElementById("fltDisciplina").value;
@@ -16144,7 +16329,7 @@ window.DAVI_P3_DB = {
       const st = document.getElementById("fltStatus").value;
       const qTokens = normalizeSearchStr(document.getElementById("inpSearchP3").value).split(" ").filter(Boolean);
 
-      p3Filtered = p3Db.questoes.filter((q) => {
+      return p3Db.questoes.filter((q) => {
         if (!matchesEscopoP3(q, escopo)) return false;
         if (!matchesFormatoP3(q, fmt)) return false;
         if (disc !== "ALL" && q.disciplina_cod !== disc) return false;
@@ -16157,13 +16342,64 @@ window.DAVI_P3_DB = {
         }
         return matchesStatusP3(evalQuestionFlagsP3(q), st);
       });
+    }
+
+    function pickBestNextIndexP3(list, sig, excludeQid = "", preferRandom = false, startFromIdx = 0) {
+      if (!list || list.length <= 1) return 0;
+      if (!p3VisitedBySig[sig]) p3VisitedBySig[sig] = new Set();
+      let visited = p3VisitedBySig[sig];
+      const recentWindow = Math.min(80, Math.max(1, list.length - 1));
+      const recentSet = new Set(p3RecentVisitedQids.slice(-recentWindow));
+
+      let strictPool = [];
+      let cyclePool = [];
+      for (let i = 0; i < list.length; i++) {
+        const qid = list[i].id_unico;
+        if (excludeQid && qid === excludeQid) continue;
+        if (!visited.has(qid)) {
+          cyclePool.push(i);
+          if (!recentSet.has(qid)) strictPool.push(i);
+        }
+      }
+
+      if (cyclePool.length === 0) {
+        // Completou 100% das questões deste filtro sem repetição: inicia novo ciclo excluindo a questão imediatamente anterior
+        p3VisitedBySig[sig] = new Set(excludeQid ? [excludeQid] : []);
+        visited = p3VisitedBySig[sig];
+        for (let i = 0; i < list.length; i++) {
+          const qid = list[i].id_unico;
+          if (excludeQid && qid === excludeQid) continue;
+          cyclePool.push(i);
+          if (!recentSet.has(qid)) strictPool.push(i);
+        }
+      }
+
+      const pool = strictPool.length > 0 ? strictPool : cyclePool;
+      if (!pool.length) return 0;
+      if (preferRandom) {
+        return pool[Math.floor(Math.random() * pool.length)];
+      }
+      const normStart = ((startFromIdx % list.length) + list.length) % list.length;
+      for (const idx of pool) {
+        if (idx >= normStart) return idx;
+      }
+      return pool[0];
+    }
+
+    function applyP3Filters(preserveCurrentQid = "", excludePrevQid = "") {
+      updateFilterOptionCountsP3();
+      const sig = getCurrentFilterSigP3();
+      p3Filtered = buildFilteredListP3();
 
       if (preserveCurrentQid) {
         const idx = p3Filtered.findIndex((q) => q.id_unico === preserveCurrentQid);
-        if (idx >= 0) p3CurrentIndex = idx;
-        else p3CurrentIndex = Math.min(p3CurrentIndex, Math.max(0, p3Filtered.length - 1));
+        if (idx >= 0) {
+          p3CurrentIndex = idx;
+        } else {
+          p3CurrentIndex = pickBestNextIndexP3(p3Filtered, sig, excludePrevQid || preserveCurrentQid, false, p3CurrentIndex);
+        }
       } else {
-        p3CurrentIndex = 0;
+        p3CurrentIndex = pickBestNextIndexP3(p3Filtered, sig, excludePrevQid, false, 0);
       }
 
       p3DraftChoice = null;
@@ -16179,9 +16415,10 @@ window.DAVI_P3_DB = {
     }
 
     function onP3FilterChange(resetCursor) {
-      const curQ = (!resetCursor && p3Filtered[p3CurrentIndex]) ? p3Filtered[p3CurrentIndex].id_unico : "";
+      const prevShownQid = (p3Filtered[p3CurrentIndex] && p3Filtered[p3CurrentIndex].id_unico) ? p3Filtered[p3CurrentIndex].id_unico : "";
+      const curQ = (!resetCursor && prevShownQid) ? prevShownQid : "";
       p3BlindRedoDoneSession = {};
-      applyP3Filters(curQ);
+      applyP3Filters(curQ, resetCursor ? prevShownQid : "");
     }
 
     function onTouchModeChange() {
@@ -16208,6 +16445,8 @@ window.DAVI_P3_DB = {
       document.getElementById("inpSearchP3").value = "";
       p3PrevStatusBeforeQuickFsrs = "";
       p3BlindRedoDoneSession = {};
+      p3VisitedBySig = {};
+      p3RecentVisitedQids = [];
       applyP3Filters("");
       showP3Toast("🧹 Filtros restaurados para o padrão de rua (Inéditas P3 Não Resolvidas).");
     }
@@ -16265,7 +16504,9 @@ window.DAVI_P3_DB = {
 
       const isFsrs = document.getElementById("fltStatus").value === "FSRS_DUE";
       document.getElementById("btnQuickFsrsNav").classList.toggle("fsrs-active", isFsrs);
-      document.getElementById("lblFilterSummary").textContent = `🔍 Filtros P3 (${p3Filtered.length} na fila)`;
+      const nivVal = (document.getElementById("fltNivel") || {}).value || "ALL";
+      const nivTag = nivVal !== "ALL" ? ` • Nível ${nivVal.replace("FAIXA_", "").replace("_", "–")}` : "";
+      document.getElementById("lblFilterSummary").textContent = `🔍 Filtros P3 (${p3Filtered.length} na fila${nivTag})`;
     }
 
     /* ==================== RENDERIZAÇÃO DA QUESTÃO ATUAL ==================== */
@@ -16293,10 +16534,12 @@ window.DAVI_P3_DB = {
 
       if (p3CurrentIndex < 0 || p3CurrentIndex >= p3Filtered.length) p3CurrentIndex = 0;
       const q = p3Filtered[p3CurrentIndex];
+      markQuestionVisitedP3(q.id_unico);
       const fl = evalQuestionFlagsP3(q);
       const r = fl.r;
       const blindPending = isBlindUnansweredInSession(q.id_unico);
       const isRevealed = fl.hasAnswer && !blindPending;
+      const activeNivFilter = (document.getElementById("fltNivel") || {}).value || "ALL";
 
       // 1) Renderizar Banner de Trilha de Estudo de Caso (quando q.caso_id existir)
       if (q.caso_id && p3CasoById[q.caso_id]) {
@@ -16307,11 +16550,14 @@ window.DAVI_P3_DB = {
         const stepLabels = ["1/4 Quesito a", "2/4 Fronteira b", "3/4 Fundamento", "4/4 Fechamento"];
         const stepsHtml = caseQs.map((cq, idx) => {
           const cfl = evalQuestionFlagsP3(cq);
+          const cqNiv = getEffectiveNivelP3(cq).num;
           const isCur = cq.id_unico === q.id_unico;
+          const outsideNivel = !isCur && activeNivFilter !== "ALL" && !matchesNivelP3(cq, activeNivFilter);
           let cls = "case-step-pill";
           if (isCur) cls += " current";
           else if (!isBlindRedoModeP3() && cfl.hasAnswer) cls += cfl.isHit ? " done-hit" : " done-miss";
-          return `<button type="button" class="${cls}" onclick="jumpToP3QuestionId('${cq.id_unico}')">${stepLabels[idx] || `${idx + 1}/4`}</button>`;
+          if (outsideNivel) cls += " outside-nivel";
+          return `<button type="button" class="${cls}" onclick="jumpToP3QuestionId('${cq.id_unico}')" title="Passo ${idx + 1}/4 • Nível ${cqNiv}/5">${stepLabels[idx] || `${idx + 1}/4`} [N${cqNiv}]</button>`;
         }).join("");
 
         caseBox.innerHTML = `
@@ -16499,10 +16745,11 @@ window.DAVI_P3_DB = {
             <!-- RÉGUA PSICOMÉTRICA 1–5 (10 DISCURSIVAS CEBRASPE) & CALIBRAÇÃO EM 1 TOQUE -->
             <div class="p3-mod-box" id="p3NivelCalibratorBox">
               <div class="p3-mod-title">
-                <span>⚖️ Nível ${effNiv.num}/5 (${dmEscapeHtml(effNiv.label)})${effNiv.isCustom ? " • Ajustado por você" : ""}</span>
+                <span>⚖️ Nível desta questão: ${effNiv.num}/5 (${dmEscapeHtml(effNiv.label)})${effNiv.isCustom ? " • Ajustado por você" : ""}</span>
                 <span style="font-size:0.71rem; color:var(--text-muted);">🏛️ ${dmEscapeHtml(effNiv.ancora)}</span>
               </div>
               ${effNiv.motivo ? `<div style="font-size:0.77rem; color:var(--text-secondary);">${dmEscapeHtml(effNiv.motivo)}</div>` : ""}
+              <div style="font-size:0.72rem; color:var(--text-muted); margin-top:4px;">Discorda da dificuldade deste item? Toque p/ recalibrar esta questão (para filtrar a fila inteira use os botões <strong>N1–N5</strong> no topo):</div>
               <div class="nivel-calibrator-row">${calButtonsHtml}${resetNivBtnHtml}</div>
             </div>
 
@@ -16712,65 +16959,144 @@ window.DAVI_P3_DB = {
     }
 
     function prevP3Question() {
-      if (!p3Filtered.length) return;
-      p3CurrentIndex = (p3CurrentIndex - 1 + p3Filtered.length) % p3Filtered.length;
+      const prevQ = p3Filtered[p3CurrentIndex];
+      const prevQid = prevQ ? prevQ.id_unico : "";
+      const prevIdx = p3CurrentIndex;
+      updateFilterOptionCountsP3();
+      p3Filtered = buildFilteredListP3();
+      if (!p3Filtered.length) {
+        renderHeaderKpisP3();
+        renderCurrentP3Question();
+        persistP3FiltersState();
+        return;
+      }
+      const stillIdx = prevQid ? p3Filtered.findIndex((q) => q.id_unico === prevQid) : -1;
+      p3CurrentIndex = stillIdx >= 0
+        ? (stillIdx - 1 + p3Filtered.length) % p3Filtered.length
+        : (prevIdx - 1 + p3Filtered.length) % p3Filtered.length;
       p3DraftChoice = null;
+      renderHeaderKpisP3();
       renderCurrentP3Question();
       scrollQuestionTopIfNeededP3();
       persistP3FiltersState();
     }
 
     function nextP3Question() {
-      if (!p3Filtered.length) return;
-      p3CurrentIndex = (p3CurrentIndex + 1) % p3Filtered.length;
+      const prevQ = p3Filtered[p3CurrentIndex];
+      const prevQid = prevQ ? prevQ.id_unico : "";
+      const prevIdx = p3CurrentIndex;
+      updateFilterOptionCountsP3();
+      p3Filtered = buildFilteredListP3();
+      if (!p3Filtered.length) {
+        renderHeaderKpisP3();
+        renderCurrentP3Question();
+        persistP3FiltersState();
+        return;
+      }
+      const stillIdx = prevQid ? p3Filtered.findIndex((q) => q.id_unico === prevQid) : -1;
+      p3CurrentIndex = stillIdx >= 0
+        ? (stillIdx + 1) % p3Filtered.length
+        : (prevIdx % p3Filtered.length);
       p3DraftChoice = null;
+      renderHeaderKpisP3();
       renderCurrentP3Question();
       scrollQuestionTopIfNeededP3();
       persistP3FiltersState();
     }
 
     function nextUnsolvedP3Question() {
-      if (!p3Filtered.length) return;
+      const prevQ = p3Filtered[p3CurrentIndex];
+      const prevQid = prevQ ? prevQ.id_unico : "";
+      const prevIdx = p3CurrentIndex;
       const bm = isBlindRedoModeP3();
-      // Se estiver em filtro UNSOLVED, recarrega para remover a recém-respondida e cair direto na próxima!
-      if (document.getElementById("fltStatus").value === "UNSOLVED") {
-        const prevIdx = p3CurrentIndex;
-        applyP3Filters("");
-        p3CurrentIndex = Math.min(prevIdx, Math.max(0, p3Filtered.length - 1));
+      const st = document.getElementById("fltStatus").value;
+
+      updateFilterOptionCountsP3();
+      const sig = getCurrentFilterSigP3();
+      p3Filtered = buildFilteredListP3();
+
+      if (!p3Filtered.length) {
+        renderHeaderKpisP3();
+        renderCurrentP3Question();
+        persistP3FiltersState();
+        return;
+      }
+
+      const stillIdx = prevQid ? p3Filtered.findIndex((q) => q.id_unico === prevQid) : -1;
+      const startFrom = stillIdx >= 0
+        ? (stillIdx + 1) % p3Filtered.length
+        : (prevIdx % p3Filtered.length);
+
+      if (st === "UNSOLVED") {
+        p3CurrentIndex = pickBestNextIndexP3(p3Filtered, sig, prevQid, false, startFrom);
+        p3DraftChoice = null;
+        renderHeaderKpisP3();
         renderCurrentP3Question();
         scrollQuestionTopIfNeededP3();
         persistP3FiltersState();
         return;
       }
-      for (let step = 1; step <= p3Filtered.length; step++) {
-        const idx = (p3CurrentIndex + step) % p3Filtered.length;
+
+      // Em outros cadernos (ex.: ALL, FSRS_DUE, ERRORS_2PLUS), prioriza itens ainda não respondidos / não visitados
+      const visited = p3VisitedBySig[sig] || new Set();
+      let fallbackUnsolvedIdx = -1;
+      for (let step = 0; step < p3Filtered.length; step++) {
+        const idx = (startFrom + step) % p3Filtered.length;
         const q = p3Filtered[idx];
+        if (p3Filtered.length > 1 && q.id_unico === prevQid) continue;
         const fl = evalQuestionFlagsP3(q);
-        if (bm ? !p3BlindRedoDoneSession[`${bm}:${q.id_unico}`] : !fl.hasAnswer) {
-          p3CurrentIndex = idx;
-          p3DraftChoice = null;
-          renderCurrentP3Question();
-          scrollQuestionTopIfNeededP3();
-          persistP3FiltersState();
-          return;
+        const isPending = bm ? !p3BlindRedoDoneSession[`${bm}:${q.id_unico}`] : !fl.hasAnswer;
+        if (isPending) {
+          if (fallbackUnsolvedIdx < 0) fallbackUnsolvedIdx = idx;
+          if (!visited.has(q.id_unico)) {
+            p3CurrentIndex = idx;
+            p3DraftChoice = null;
+            renderHeaderKpisP3();
+            renderCurrentP3Question();
+            scrollQuestionTopIfNeededP3();
+            persistP3FiltersState();
+            return;
+          }
         }
       }
+      if (fallbackUnsolvedIdx >= 0) {
+        p3CurrentIndex = fallbackUnsolvedIdx;
+        p3DraftChoice = null;
+        renderHeaderKpisP3();
+        renderCurrentP3Question();
+        scrollQuestionTopIfNeededP3();
+        persistP3FiltersState();
+        return;
+      }
       if (bm === "FSRS_DUE") {
-        applyP3Filters("");
+        applyP3Filters("", prevQid);
         scrollQuestionTopIfNeededP3();
         return;
       }
-      nextP3Question();
+      p3CurrentIndex = pickBestNextIndexP3(p3Filtered, sig, prevQid, false, startFrom);
+      p3DraftChoice = null;
+      renderHeaderKpisP3();
+      renderCurrentP3Question();
+      scrollQuestionTopIfNeededP3();
+      persistP3FiltersState();
     }
 
     function randomP3Question() {
-      if (p3Filtered.length <= 1) return;
-      let nextIdx = p3CurrentIndex;
-      for (let t = 0; t < 8 && nextIdx === p3CurrentIndex; t++) {
-        nextIdx = Math.floor(Math.random() * p3Filtered.length);
+      const prevQ = p3Filtered[p3CurrentIndex];
+      const prevQid = prevQ ? prevQ.id_unico : "";
+      updateFilterOptionCountsP3();
+      const sig = getCurrentFilterSigP3();
+      p3Filtered = buildFilteredListP3();
+      if (p3Filtered.length <= 1) {
+        p3CurrentIndex = 0;
+        renderHeaderKpisP3();
+        renderCurrentP3Question();
+        persistP3FiltersState();
+        return;
       }
-      p3CurrentIndex = nextIdx;
+      p3CurrentIndex = pickBestNextIndexP3(p3Filtered, sig, prevQid, true, 0);
       p3DraftChoice = null;
+      renderHeaderKpisP3();
       renderCurrentP3Question();
       scrollQuestionTopIfNeededP3();
       persistP3FiltersState();
@@ -16778,24 +17104,71 @@ window.DAVI_P3_DB = {
 
     function getNextCaseQuestionId(q) {
       if (!q || !q.caso_id) return "";
-      const nextOrder = (q.caso_ordem || 0) + 1;
-      const nxt = p3Db.questoes.find((item) => item.caso_id === q.caso_id && item.caso_ordem === nextOrder);
-      return nxt ? nxt.id_unico : "";
+      const niv = (document.getElementById("fltNivel") || {}).value || "ALL";
+      const mod = document.getElementById("fltModalidade").value;
+      const st = document.getElementById("fltStatus").value;
+      const siblings = p3Db.questoes
+        .filter((item) => item.caso_id === q.caso_id && (item.caso_ordem || 0) > (q.caso_ordem || 0))
+        .sort((a, b) => (a.caso_ordem || 0) - (b.caso_ordem || 0));
+      for (const nxt of siblings) {
+        if (!matchesNivelP3(nxt, niv)) continue;
+        if (mod !== "ALL" && nxt.modalidade !== mod) continue;
+        if (!matchesStatusP3(evalQuestionFlagsP3(nxt), st)) continue;
+        return nxt.id_unico;
+      }
+      return "";
     }
 
     function jumpToP3QuestionId(qid) {
       switchP3Tab("treino");
+      updateFilterOptionCountsP3();
+      p3Filtered = buildFilteredListP3();
       let idx = p3Filtered.findIndex((q) => q.id_unico === qid);
-      if (idx < 0) {
-        document.getElementById("fltStatus").value = "ALL";
-        document.getElementById("fltModalidade").value = "ALL";
-        applyP3Filters(qid);
+      if (idx >= 0) {
+        p3CurrentIndex = idx;
+        p3DraftChoice = null;
+        renderHeaderKpisP3();
+        renderCurrentP3Question();
+        scrollQuestionTopIfNeededP3();
+        persistP3FiltersState();
         return;
       }
-      p3CurrentIndex = idx;
-      p3DraftChoice = null;
-      renderCurrentP3Question();
-      persistP3FiltersState();
+      const targetQ = p3QuestionById[qid];
+      if (!targetQ) return;
+
+      const escopoEl = document.getElementById("fltEscopo");
+      const fmtEl = document.getElementById("fltFormato");
+      const discEl = document.getElementById("fltDisciplina");
+      const modEl = document.getElementById("fltModalidade");
+      const nivEl = document.getElementById("fltNivel");
+      const casoEl = document.getElementById("fltCaso");
+      const stEl = document.getElementById("fltStatus");
+      let widenedNivel = false;
+
+      if (!matchesEscopoP3(targetQ, escopoEl.value)) escopoEl.value = "ALL_240";
+      if (!matchesFormatoP3(targetQ, fmtEl.value)) fmtEl.value = "ALL";
+      if (discEl.value !== "ALL" && targetQ.disciplina_cod !== discEl.value) {
+        discEl.value = targetQ.disciplina_cod;
+        populateCasosDropdownP3();
+      }
+      if (casoEl.value !== "ALL" && targetQ.caso_id !== casoEl.value) casoEl.value = "ALL";
+      if (modEl.value !== "ALL" && targetQ.modalidade !== modEl.value) modEl.value = "ALL";
+      if (nivEl && !matchesNivelP3(targetQ, nivEl.value)) {
+        nivEl.value = "ALL";
+        widenedNivel = true;
+      }
+      if (!matchesStatusP3(evalQuestionFlagsP3(targetQ), stEl.value)) {
+        stEl.value = "ALL";
+      }
+      if (document.getElementById("inpSearchP3").value.trim()) {
+        document.getElementById("inpSearchP3").value = "";
+      }
+      applyP3Filters(qid);
+      scrollQuestionTopIfNeededP3();
+      if (widenedNivel) {
+        const tNiv = getEffectiveNivelP3(targetQ).num;
+        showP3Toast(`ℹ️ Filtro de nível aberto p/ Todos para abrir este passo do caso (Nível ${tNiv}/5).`);
+      }
     }
 
     function toggleCaseComandoBox() {
@@ -16814,7 +17187,14 @@ window.DAVI_P3_DB = {
       populateCasosDropdownP3();
       document.getElementById("fltCaso").value = casoId;
       document.getElementById("fltModalidade").value = "ALL";
-      document.getElementById("fltStatus").value = "ALL";
+      const nivEl = document.getElementById("fltNivel");
+      if (nivEl) nivEl.value = "ALL";
+      const hasUnsolvedInCase = p3Db.questoes.some((q) => {
+        if (q.caso_id !== casoId) return false;
+        const fl = evalQuestionFlagsP3(q);
+        return !fl.isEliminated && !fl.hasAnswer;
+      });
+      document.getElementById("fltStatus").value = hasUnsolvedInCase ? "UNSOLVED" : "ALL";
       document.getElementById("inpSearchP3").value = "";
       p3CaseCmdExpanded = true;
       closeP3Modal();
@@ -17082,24 +17462,31 @@ window.DAVI_P3_DB = {
     }
 
     function jumpToDiscTrainP3(cod, statusVal) {
+      const prevQid = (p3Filtered[p3CurrentIndex] || {}).id_unico || "";
       switchP3Tab("treino");
+      document.getElementById("fltFormato").value = "ALL";
       document.getElementById("fltDisciplina").value = cod;
       populateCasosDropdownP3();
       document.getElementById("fltCaso").value = "ALL";
       document.getElementById("fltStatus").value = statusVal;
-      applyP3Filters("");
+      document.getElementById("inpSearchP3").value = "";
+      applyP3Filters("", prevQid);
     }
 
     function jumpToNivelTrainP3(nivelVal) {
+      const prevQid = (p3Filtered[p3CurrentIndex] || {}).id_unico || "";
       switchP3Tab("treino");
       document.getElementById("fltEscopo").value = "ALL_240";
+      document.getElementById("fltFormato").value = "ALL";
       document.getElementById("fltDisciplina").value = "ALL";
+      document.getElementById("fltModalidade").value = "ALL";
       populateCasosDropdownP3();
       document.getElementById("fltCaso").value = "ALL";
       const nivEl = document.getElementById("fltNivel");
       if (nivEl) nivEl.value = String(nivelVal);
       document.getElementById("fltStatus").value = "UNSOLVED";
-      applyP3Filters("");
+      document.getElementById("inpSearchP3").value = "";
+      applyP3Filters("", prevQid);
     }
 
     /* ==================== ABA 4: KITS DE CITAÇÃO & COESÃO ==================== */
@@ -17378,6 +17765,22 @@ window.DAVI_P3_DB = {
       const params = new URLSearchParams(window.location.search);
       let restoredQid = "";
       if (savedFlt && !params.has("disc") && !params.has("caso") && !params.has("nivel")) {
+        // Auto-cura única de snapshots v1.0/v1.1 onde jumpToP3QuestionId/trainFullCaseTrack forçavam status='ALL' ou travavam 1 caso
+        let needLegacyHeal = savedFlt.schema_ver !== "1.2";
+        try {
+          if (localStorage.getItem(P3_HEAL_V12_KEY) === "1") needLegacyHeal = false;
+        } catch (_) {}
+        if (needLegacyHeal) {
+          if (savedFlt.status === "ALL") savedFlt.status = "UNSOLVED";
+          if (savedFlt.caso && savedFlt.caso !== "ALL") {
+            savedFlt.caso = "ALL";
+            if (savedFlt.formato === "CASO") savedFlt.formato = "ALL";
+          }
+          savedFlt.currentQid = "";
+          savedFlt.currentIndex = 0;
+          try { localStorage.setItem(P3_HEAL_V12_KEY, "1"); } catch (_) {}
+        }
+
         const setIfValid = (id, val) => {
           const el = document.getElementById(id);
           if (el && val && [...el.options].some((o) => o.value === val)) el.value = val;
@@ -17397,6 +17800,7 @@ window.DAVI_P3_DB = {
         p3PrevStatusBeforeQuickFsrs = savedFlt.prevStatusBeforeQuickFsrs || "";
         restoredQid = savedFlt.currentQid || "";
       } else {
+        try { localStorage.setItem(P3_HEAL_V12_KEY, "1"); } catch (_) {}
         if (typeof window.innerWidth === "number" && window.innerWidth <= 820) {
           p3FiltersCollapsed = true;
         }
@@ -17427,7 +17831,7 @@ window.DAVI_P3_DB = {
       p3FilterPersistenceReady = true;
       persistP3FiltersState();
 
-      // 4) Registrar Service Worker isolado de /p3/ com auto-update imediato
+      // 4) Registrar Service Worker isolado de /p3/ com auto-update imediato (sem cache HTTP de SW)
       if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
         const hadController = !!navigator.serviceWorker.controller;
         if (typeof navigator.serviceWorker.addEventListener === "function") {
@@ -17439,7 +17843,7 @@ window.DAVI_P3_DB = {
             }
           });
         }
-        navigator.serviceWorker.register("./sw_p3.js", { scope: "./" })
+        navigator.serviceWorker.register("./sw_p3.js", { scope: "./", updateViaCache: "none" })
           .then((reg) => {
             if (reg && typeof reg.update === "function") reg.update().catch(() => {});
           })

@@ -5,7 +5,7 @@
  * "davi-sefaz-interior-*" do PWA principal para coexistência sem interferência).
  * ============================================================================ */
 
-const CACHE_NAME = "futuroafe-p3-v1-864a7504";
+const CACHE_NAME = "futuroafe-p3-v1-5e6888a9";
 
 const CORE_ASSETS = [
   "./",
@@ -46,6 +46,10 @@ self.addEventListener("activate", (event) => {
         })
       );
       await self.clients.claim();
+      const allClients = await self.clients.matchAll({ type: "window" });
+      for (const client of allClients) {
+        client.postMessage({ type: "P3_SW_ACTIVATED", cacheName: CACHE_NAME });
+      }
     })()
   );
 });
@@ -87,7 +91,7 @@ self.addEventListener("fetch", (event) => {
       }
 
       const fetchFresh = () =>
-        fetch(req, { cache: "no-cache" })
+        fetch(req, { cache: "no-store" })
           .then((netRes) => {
             if (netRes && netRes.ok && netRes.type === "basic") {
               const cacheKey = isNav && urlObj.search ? urlObj.origin + urlObj.pathname : req;
@@ -98,12 +102,16 @@ self.addEventListener("fetch", (event) => {
           .catch(() => null);
 
       if (isNav) {
+        const freshPromise = fetchFresh();
         const netOrTimeout = await Promise.race([
-          fetchFresh(),
-          new Promise((resolve) => setTimeout(() => resolve(null), 2200))
+          freshPromise,
+          new Promise((resolve) => setTimeout(() => resolve(null), 5500))
         ]);
         if (netOrTimeout) return netOrTimeout;
-        if (cached) return cached;
+        if (cached) {
+          event.waitUntil(freshPromise);
+          return cached;
+        }
       }
 
       if (cached) {
