@@ -252,6 +252,11 @@
       color: var(--purple);
       border-color: rgba(169, 136, 184, 0.35);
     }
+    .kpi-pill.contested {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: var(--danger);
+    }
 
     .nav-tabs-wrap {
       max-width: 1120px;
@@ -665,6 +670,73 @@
       gap: 6px;
       flex-wrap: wrap;
       margin-top: 6px;
+    }
+
+    /* Inline Contest Drawer & Status Banner (All P3 Discursive Resources) */
+    .badge.contested {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: var(--danger);
+      font-weight: 800;
+    }
+    .btn-contest-p3.open {
+      border-color: var(--warning);
+      color: var(--warning);
+      background: var(--warning-bg);
+    }
+    .btn-contest-p3.is-contested {
+      border-color: var(--danger);
+      color: var(--danger);
+      background: var(--danger-bg);
+    }
+    .contest-drawer {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning);
+      border-radius: 8px;
+      padding: 9px 10px;
+      margin: 8px 0 10px;
+    }
+    .contest-chips-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .contest-chip-btn {
+      padding: 5px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .contest-chip-btn:hover,
+    .contest-chip-btn.active {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+    .contest-status-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: var(--danger-bg);
+      border: 1px solid var(--danger);
+      border-radius: 8px;
+      padding: 7px 10px;
+      margin: 7px 0 10px;
+      font-size: 0.79rem;
+    }
+    .contest-audit-item {
+      border: 1px solid rgba(217, 108, 108, 0.42);
+      background: var(--bg-subtle);
+      border-radius: 8px;
+      padding: 9px 10px;
+      margin-bottom: 7px;
     }
 
     /* Multiple Choice Options (A-D) */
@@ -1332,7 +1404,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-21T22:44:20.556415+00:00",
+  "gerado_em": "2026-12-22T20:51:45.145394+00:00",
   "total_casos_30l": 62,
   "total_ineditas_p3": 312,
   "total_arsenal_curado_0tok": 80,
@@ -31462,6 +31534,7 @@ window.DAVI_P3_DB = {
         <span class="kpi-pill fsrs" id="pillFsrsP3" onclick="toggleQuickFsrsP3()" title="Abrir Fila de Revisão às Cegas de Evocação Ativa (FSRS P3)">🧠 Evocação: 0</span>
         <span class="kpi-pill gold" id="pillCasaReadyP3" onclick="openFilaEscritaCasaP3()" title="Fila de Discursivas Preparadas na Rua p/ Redigir à Mão em Casa">🏠 Casa: 0 prontas • 0 escritas</span>
         <span class="kpi-pill" id="pillGurujaP3" onclick="switchP3Tab('guruja')" title="Guia de Dicas Estratégicas &amp; Importador Guruja">🦉 Guruja: 0/32</span>
+        <span class="kpi-pill contested hidden" id="pillContestedP3" onclick="openContestedAuditCenterP3()" title="Recursos P3 marcados com suspeita de erro para revisão e reauditoria">🚨 Contestadas: 0</span>
         <span class="kpi-pill" id="pillTodayP3" title="Questões estudadas hoje no Modo P3">🔥 Hoje: 0</span>
         <button type="button" class="kpi-pill gold hidden" id="btnInstallP3Pwa" onclick="triggerInstallP3Pwa()">📲 Instalar App P3</button>
         <button type="button" class="kpi-pill" id="btnOfflineInfoP3" onclick="openP3OfflineModal()" title="Status Offline, Instalação de 2º Ícone e Backup">📡 Offline &amp; Sync</button>
@@ -31575,6 +31648,7 @@ window.DAVI_P3_DB = {
                 <option value="LOW_RECALL">🔴 Falta Citar de Cabeça</option>
                 <option value="FAV">⭐ Favoritas</option>
                 <option value="HITS">✅ Acertadas</option>
+                <option value="CONTEST">🚨 Contestadas</option>
                 <option value="ELIMINATED">🗑️ Eliminadas</option>
               </select>
             </div>
@@ -31599,6 +31673,7 @@ window.DAVI_P3_DB = {
           <div class="toolbar-utility-row">
             <button type="button" class="btn-sm" id="btnResetFiltersP3" onclick="resetAllP3Filters()">🧹 Limpar Filtros</button>
             <button type="button" class="btn-sm gold" onclick="exportP3NotebookLmPack()">📦 Pack Erros P3 (.md)</button>
+            <button type="button" class="btn-sm btn-contest-p3" id="btnExportContestedP3" onclick="exportP3ContestedMarkdown()">🚨 Contestadas (.md)</button>
             <button type="button" class="btn-sm" onclick="exportP3BackupJson()">⬇️ Backup JSON</button>
             <button type="button" class="btn-sm" onclick="document.getElementById('inpImportP3Json').click()">⬆️ Importar</button>
             <input type="file" id="inpImportP3Json" accept=".json" class="hidden" onchange="importP3BackupJson(event)" />
@@ -31670,6 +31745,7 @@ window.DAVI_P3_DB = {
               <option value="DOMINIO_RUA">✨ Domínio Rua (≥3/4 ou Barema ≥7,5)</option>
               <option value="RUA">📱 Em Preparo na Rua</option>
               <option value="ESCRITA_MAO">✍️ Já Redigidas à Mão (30L)</option>
+              <option value="CONTEST">🚨 Contestadas (erro/revisão)</option>
             </select>
           </div>
           <div class="form-group">
@@ -32025,6 +32101,7 @@ window.DAVI_P3_DB = {
     let p3CurrentIndex = 0;
     let p3DraftChoice = null;
     let p3ElimDrawerOpenFor = "";
+    let p3ContestDrawerOpenKey = "";
     let p3QuestionNivelDrawerOpenFor = "";
     let p3CaseNivelDrawerOpenFor = "";
     let p3CaseBannerNivelOpenFor = "";
@@ -32042,6 +32119,7 @@ window.DAVI_P3_DB = {
     let p3FlashcardFlipped = false;
     let p3FlashcardDisc = "ALL";
     let p3FlashcardFonte = "ALL";
+    let p3FlashcardOnlyContested = false;
     let p3FormulaSim = { nc: 9.0, ne: 3, tl: 29 };
     let p3GurujaFilter = "ALL";
     let p3GurujaSearch = "";
@@ -32062,6 +32140,7 @@ window.DAVI_P3_DB = {
         respostas: {},
         treino_casos: {},
         historico_eliminacoes: [],
+        historico_contestacoes: [],
         guruja_lidas: {},
         guruja_custom_cards: [],
         guruja_font_pct: 100
@@ -32296,6 +32375,25 @@ window.DAVI_P3_DB = {
           win.nivel_usuario = nivSrc.nivel_usuario;
           win.nivel_usuario_updated_at = nivSrc.nivel_usuario_updated_at || "";
         }
+        const raHasContest = (ra.contestada !== undefined) || Boolean(ra.contestada_updated_at);
+        const rbHasContest = (rb.contestada !== undefined) || Boolean(rb.contestada_updated_at);
+        if (raHasContest || rbHasContest) {
+          let contestSrc = rb;
+          if (rbHasContest && !raHasContest) contestSrc = rb;
+          else if (raHasContest && !rbHasContest) contestSrc = ra;
+          else {
+            const cTsA = String(ra.contestada_updated_at || ra.contestada_em || ra.updated_at || "");
+            const cTsB = String(rb.contestada_updated_at || rb.contestada_em || rb.updated_at || "");
+            contestSrc = cTsB >= cTsA ? rb : ra;
+          }
+          win.contestada = !!contestSrc.contestada;
+          win.contestacao_alvo = win.contestada ? (contestSrc.contestacao_alvo || "") : "";
+          win.contestacao_categoria = win.contestada ? (contestSrc.contestacao_categoria || "") : "";
+          win.contestacao_detalhe = win.contestada ? (contestSrc.contestacao_detalhe || "") : "";
+          win.contestacao_motivo = win.contestada ? (contestSrc.contestacao_motivo || "") : "";
+          if (contestSrc.contestada_em) win.contestada_em = contestSrc.contestada_em;
+          win.contestada_updated_at = contestSrc.contestada_updated_at || contestSrc.contestada_em || "";
+        }
         const hMap = new Map();
         for (const h of [...(ra.historico || []), ...(rb.historico || [])]) {
           if (h && h.ts) hMap.set(h.ts, h);
@@ -32323,6 +32421,12 @@ window.DAVI_P3_DB = {
         if (ev && ev.ts) eMap.set(`${ev.qid}_${ev.ts}`, ev);
       }
       out.historico_eliminacoes = [...eMap.values()].slice(-1000);
+
+      const hcMap = new Map();
+      for (const ev of [...(a.historico_contestacoes || []), ...(b.historico_contestacoes || [])]) {
+        if (ev && ev.ts) hcMap.set(`${ev.key || ev.id || ""}_${ev.ts}`, ev);
+      }
+      out.historico_contestacoes = [...hcMap.values()].slice(-1000);
 
       const glA = a.guruja_lidas || {};
       const glB = b.guruja_lidas || {};
@@ -32444,6 +32548,7 @@ window.DAVI_P3_DB = {
     function evalQuestionFlagsP3(q) {
       const r = p3Progress.respostas[q.id_unico] || null;
       const isEliminated = !!(r && r.eliminada);
+      const isContested = !isEliminated && !!(r && r.contestada);
       const hasAnswer = !!(r && r.escolha);
       const isHit = hasAnswer && r.escolha !== "PULAR" && !!r.acertou;
       const isMiss = hasAnswer && (r.escolha === "PULAR" || !r.acertou);
@@ -32452,7 +32557,7 @@ window.DAVI_P3_DB = {
       const isFav = !!(r && r.favorita);
       const isFsrsDue = isFsrsDueP3(q, r);
       const isLowRecall = hasAnswer && (r.evocacao === "RECONHECI" || !r.acertou || r.escolha === "PULAR");
-      return { r, isEliminated, hasAnswer, isHit, isMiss, isMiss2Plus, isFav, isFsrsDue, isLowRecall, stats };
+      return { r, isEliminated, isContested, hasAnswer, isHit, isMiss, isMiss2Plus, isFav, isFsrsDue, isLowRecall, stats };
     }
 
     function matchesFonteP3(item, fonteFilter) {
@@ -32483,6 +32588,7 @@ window.DAVI_P3_DB = {
     function matchesStatusP3(flags, st) {
       if (st === "ELIMINATED") return flags.isEliminated;
       if (flags.isEliminated) return false;
+      if (st === "CONTEST") return flags.isContested;
       if (st === "UNSOLVED") return !flags.hasAnswer;
       if (st === "ALL") return true;
       if (st === "ERRORS") return flags.isMiss;
@@ -32634,6 +32740,7 @@ window.DAVI_P3_DB = {
         LOW_RECALL: "🔴 Falta Citar de Cabeça",
         FAV: "⭐ Favoritas",
         HITS: "✅ Acertadas",
+        CONTEST: "🚨 Contestadas",
         ELIMINATED: "🗑️ Eliminadas"
       };
       for (const opt of stSel.options) {
@@ -32792,6 +32899,7 @@ window.DAVI_P3_DB = {
         LOW_RECALL: "🔴 Falta Citar",
         FAV: "⭐ Favoritas",
         HITS: "✅ Acertadas",
+        CONTEST: "🚨 Contestadas",
         ELIMINATED: "🗑️ Eliminadas"
       };
 
@@ -32952,6 +33060,7 @@ window.DAVI_P3_DB = {
 
       p3DraftChoice = null;
       p3ElimDrawerOpenFor = "";
+      p3ContestDrawerOpenKey = "";
       renderHeaderKpisP3();
       renderCurrentP3Question();
       persistP3FiltersState();
@@ -33086,6 +33195,18 @@ window.DAVI_P3_DB = {
         pillGurujaEl.textContent = `🦉 Guruja: ${gRead}/${allGCards.length}`;
       }
 
+      const contestedInfo = countAllContestedP3();
+      const pillContestEl = document.getElementById("pillContestedP3");
+      if (pillContestEl) {
+        pillContestEl.textContent = `🚨 Contestadas: ${contestedInfo.total}`;
+        pillContestEl.classList.toggle("hidden", contestedInfo.total === 0);
+      }
+      const btnExpContestEl = document.getElementById("btnExportContestedP3");
+      if (btnExpContestEl) {
+        btnExpContestEl.textContent = contestedInfo.total > 0 ? `🚨 Contestadas (${contestedInfo.total}) .md` : "🚨 Contestadas (.md)";
+        btnExpContestEl.classList.toggle("is-contested", contestedInfo.total > 0);
+      }
+
       const npdInfo = computeEstimatedNpd40();
       document.getElementById("pillNpdEstimate").textContent = npdInfo.anySolved
         ? `🏆 NPD: ${npdInfo.totalNpd.toFixed(1).replace(".", ",")} / 40`
@@ -33154,6 +33275,8 @@ window.DAVI_P3_DB = {
         const effBannerCaseNiv = getEffectiveCaseNivelP3(c);
         const bannerCaseNivelOpen = p3CaseBannerNivelOpenFor === c.caso_id;
         const cRec = getCaseStreetRecordP3(c.caso_id);
+        const cContest = getContestStateP3("CASO", c.caso_id);
+        const cBannerDrawerOpen = p3ContestDrawerOpenKey === `CASO_BANNER:${c.caso_id}`;
         const hwMiniBadge = cRec.status_escrita === "ESCRITA_MAO"
           ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Redigida à Mão</span>`
           : cRec.status_escrita === "PRONTA_CASA"
@@ -33167,11 +33290,13 @@ window.DAVI_P3_DB = {
                   ${renderFonteBadgeHtmlP3(c)}
                   ${hwMiniBadge}
                   ${typeof cRec.barema_nc10 === "number" ? `<span class="badge">🎯 Barema: ${cRec.barema_nc10.toFixed(2).replace(".", ",")}/10</span>` : ""}
+                  ${cContest.contestada ? `<span class="badge contested">🚨 Caso Contestado</span>` : ""}
                 </div>
                 <div class="case-banner-title">📄 ${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</div>
               </div>
               <div style="display:flex; gap:5px; flex-wrap:wrap;">
                 <button type="button" class="btn-sm" onclick="toggleCaseNivelBannerDrawerP3('${c.caso_id}')" title="Alterar nível desta questão discursiva de 30 linhas">⚖️ Caso N${effBannerCaseNiv.num}/5 ▾</button>
+                <button type="button" class="btn-sm btn-contest-p3 ${cContest.contestada ? "is-contested" : ""} ${cBannerDrawerOpen ? "open" : ""}" onclick="toggleContestDrawerP3('CASO_BANNER','CASO','${c.caso_id}')" title="Contestar erro no comando, barema ou espelho desta questão discursiva">${cContest.contestada ? "🚨 Caso Contestado" : "🚨 Contestar Caso"}</button>
                 <button type="button" class="btn-sm" onclick="toggleCaseComandoBox()">${p3CaseCmdExpanded ? "▲ Ocultar Comando" : "▼ Comando 30L"}</button>
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
                 <button type="button" class="btn-sm gold" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Espelho 30L</button>
@@ -33185,6 +33310,7 @@ window.DAVI_P3_DB = {
                 </div>
                 <div class="nivel-calibrator-row">${renderCaseNivelButtonsHtmlP3(c.caso_id, effBannerCaseNiv, false)}</div>
               </div>` : ""}
+            ${renderContestWidgetHtmlP3("CASO_BANNER", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true)}
             <div class="case-steps-row">${stepsHtml}</div>
             ${p3CaseCmdExpanded ? `<div class="case-comando-box">${formatRichText(c.comando_30l)}</div>` : ""}
           </div>`;
@@ -33375,12 +33501,15 @@ window.DAVI_P3_DB = {
               <button type="button" class="btn-sm primary" onclick="nextUnsolvedP3Question()">→☐ Próx. Não Resolvida (N)</button>
               ${q.caso_id ? `<button type="button" class="btn-sm" onclick="openStreetPrepLabModal('${q.caso_id}')">🧠 Lab Rua &amp; Barema</button>` : ""}
               ${q.caso_id ? `<button type="button" class="btn-sm" onclick="openFullCaseEspelhoModal('${q.caso_id}')">📖 Ver Redação 30L Completa</button>` : ""}
+              <button type="button" class="btn-sm btn-contest-p3 ${fl.isContested ? "is-contested" : ""} ${p3ContestDrawerOpenKey === `QUESTAO_POST:${q.id_unico}` ? "open" : ""}" id="btnContestQuestionPostP3" onclick="toggleContestDrawerP3('QUESTAO_POST','QUESTAO','${q.id_unico}')" title="Encontrou erro no gabarito, mini-espelho, kit de citação ou parágrafo-modelo? Conteste aqui">${fl.isContested ? "🚨 Item Contestado" : "🚨 Contestar Espelho / Item"}</button>
             </div>
+            ${renderContestWidgetHtmlP3("QUESTAO_POST", "QUESTAO", q.id_unico, `Questão / Espelho ${q.id_unico}`, false)}
           </div>`;
       }
 
       const effHeaderNiv = getEffectiveNivelP3(q);
       const qNivelDrawerOpen = p3QuestionNivelDrawerOpenFor === q.id_unico;
+      const qTopContestOpen = p3ContestDrawerOpenKey === `QUESTAO:${q.id_unico}`;
       const preNivelDrawerHtml = qNivelDrawerOpen ? `
         <div class="inline-nivel-drawer" id="p3PreAnswerNivelDrawer">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
@@ -33394,6 +33523,9 @@ window.DAVI_P3_DB = {
             ${effHeaderNiv.isCustom ? `<button type="button" class="nivel-cal-btn" onclick="setUserNivelP3('${q.id_unico}', 0)">↺ Base (${effHeaderNiv.baseNum}/5)</button>` : ""}
           </div>
         </div>` : "";
+      const contestQuestionHtml = !fl.isEliminated
+        ? renderContestWidgetHtmlP3("QUESTAO", "QUESTAO", q.id_unico, `Questão ${q.id_unico}`, true)
+        : "";
 
       qBox.innerHTML = `
         <article class="card" id="p3QuestionArticle" data-qid="${dmEscapeHtml(q.id_unico)}" data-fonte="${dmEscapeHtml(q.fonte_p3 || "ANTIGRAVITY")}" data-nivel="${effHeaderNiv.num}">
@@ -33405,17 +33537,22 @@ window.DAVI_P3_DB = {
               <span class="badge ${q.modalidade === "MC" ? "mod-mc" : "mod-ce"}">${q.modalidade === "MC" ? "🅰️ Múltipla Escolha" : "⚖️ Certo/Errado"}</span>
               <button type="button" class="badge badge-btn-nivel lvl-${effHeaderNiv.num}" id="btnHeaderNivelBadgeP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Toque para alterar o nível desta questão (${dmEscapeHtml(effHeaderNiv.ancora)})">${effHeaderNiv.isCustom ? "⚖️ " : ""}Nível ${effHeaderNiv.num}/5 — ${dmEscapeHtml(effHeaderNiv.label)} ▾</button>
               <span class="badge">${dmEscapeHtml(q.quesito_foco || "")}</span>
+              ${fl.isContested ? `<span class="badge contested">🚨 Contestada</span>` : ""}
             </div>
             <div class="q-actions">
               <button type="button" class="btn-sm" id="btnQuickAlterNivelP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Alterar nível da questão (1 a 5)">⚖️ Nível</button>
               <button type="button" class="btn-sm" onclick="toggleFavoriteP3('${q.id_unico}')" title="Favoritar questão">${fl.isFav ? "⭐" : "☆"}</button>
               <button type="button" class="btn-sm" onclick="copyCurrentP3Question()" title="Copiar enunciado">📋</button>
               ${!fl.isEliminated
+                ? `<button type="button" class="btn-sm btn-contest-p3 ${fl.isContested ? "is-contested" : ""} ${qTopContestOpen ? "open" : ""}" id="btnContestQuestionP3" onclick="toggleContestDrawerP3('QUESTAO','QUESTAO','${q.id_unico}')" title="Suspeita de erro no enunciado, gabarito, dispositivo legal ou espelho? Marque para revisão e reauditoria">${fl.isContested ? "🚨 Contestada" : "🚨 Contestar"}</button>`
+                : ""}
+              ${!fl.isEliminated
                 ? `<button type="button" class="btn-sm" id="btnEliminateP3" onclick="toggleElimDrawerP3('${q.id_unico}')" title="Eliminar questão ruim">🗑️ Eliminar</button>`
                 : `<button type="button" class="btn-sm primary" onclick="restoreEliminatedP3('${q.id_unico}')">↺ Restaurar</button>`}
             </div>
           </div>
           ${preNivelDrawerHtml}
+          ${contestQuestionHtml}
           ${elimBannerHtml}
           <div class="q-topico-line">📌 ${dmEscapeHtml(q.topico_edital || "")} • 🏛️ ${dmEscapeHtml(effHeaderNiv.ancora)}</div>
           <div class="q-enunciado">${formatRichText(q.enunciado)}</div>
@@ -33573,6 +33710,7 @@ window.DAVI_P3_DB = {
     }
 
     function toggleElimDrawerP3(qid) {
+      p3ContestDrawerOpenKey = "";
       p3ElimDrawerOpenFor = (p3ElimDrawerOpenFor === qid) ? "" : qid;
       renderCurrentP3Question();
     }
@@ -33618,6 +33756,353 @@ window.DAVI_P3_DB = {
       renderCurrentP3Question();
       persistP3FiltersState();
       showP3Toast("↺ Questão restaurada aos cadernos P3.");
+    }
+
+    /* ==================== MOTOR UNIFICADO DE CONTESTAÇÃO DE RECURSOS P3 ==================== */
+    const CONTEST_CATEGORIES_P3 = {
+      QUESTAO: [
+        { cod: "GABARITO_ENUNCIADO", label: "🎯 Gabarito / Enunciado", short: "Gabarito / Enunciado" },
+        { cod: "LEI_DESATUALIZADA", label: "📜 Lei / Jurisprudência (Corte 25/08)", short: "Lei / Corte 25/08" },
+        { cod: "ESPELHO_CITACAO", label: "📋 Mini-Espelho / Kit Citação", short: "Mini-Espelho / Citação" },
+        { cod: "MAPA30_PORTUGUES", label: "✍️ Parágrafo 30L / Português", short: "Parágrafo 30L / Port." }
+      ],
+      CASO: [
+        { cod: "COMANDO_CASO", label: "📄 Comando / Cenário 30L", short: "Comando / Cenário 30L" },
+        { cod: "BAREMA_QUESITOS", label: "🎯 Barema / Pontuação (10 pts)", short: "Barema / Pontuação" },
+        { cod: "LEI_DESATUALIZADA", label: "📜 Lei / Kit Citação (Corte 25/08)", short: "Lei / Kit Citação" },
+        { cod: "REDACAO_MODELO", label: "✍️ Redação-Modelo 30L / Armadilha", short: "Redação-Modelo 30L" }
+      ],
+      GURUJA: [
+        { cod: "TRANSCRICAO_REDACAO", label: "📝 Transcrição / Redação-Modelo", short: "Transcrição / Redação" },
+        { cod: "LEI_DESATUALIZADA", label: "📜 Lei / Norma Desatualizada", short: "Lei / Norma" },
+        { cod: "BIZU_IMPRECISO", label: "🎯 Bizu / Espelho Impreciso", short: "Bizu / Espelho" }
+      ]
+    };
+
+    function sanitizeContestIdP3(rawId) {
+      return String(rawId || "").trim().replace(/[^A-Za-z0-9_.:-]/g, "_").replace(/_+/g, "_").slice(0, 96);
+    }
+
+    function getContestSafeIdP3(alvo, rawId) {
+      return alvo === "GURUJA" ? sanitizeGurujaCardIdP3(rawId) : sanitizeContestIdP3(rawId);
+    }
+
+    function getContestStorageKeyP3(alvo, rawId) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      if (!safeId) return "";
+      if (alvo === "CASO") return `__caso__${safeId}`;
+      if (alvo === "GURUJA") return `__guruja__${safeId}`;
+      return safeId;
+    }
+
+    function getContestDomSuffixP3(scope, safeId) {
+      return `${scope}_${safeId}`.replace(/[^A-Za-z0-9_-]/g, "_");
+    }
+
+    function getContestStateP3(alvo, rawId) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      const key = getContestStorageKeyP3(alvo, safeId);
+      const r = (key && p3Progress && p3Progress.respostas && p3Progress.respostas[key]) || null;
+      const isActive = !!(r && r.contestada && !r.eliminada);
+      return {
+        key,
+        safeId,
+        contestada: isActive,
+        categoria: isActive ? String(r.contestacao_categoria || "") : "",
+        detalhe: isActive ? String(r.contestacao_detalhe || "") : "",
+        motivo: isActive ? String(r.contestacao_motivo || "") : "",
+        contestada_em: (r && r.contestada_em) || "",
+        contestada_updated_at: (r && r.contestada_updated_at) || ""
+      };
+    }
+
+    function isQuestionContestedP3(qid) {
+      return getContestStateP3("QUESTAO", qid).contestada;
+    }
+
+    function isCaseContestedP3(casoId) {
+      return getContestStateP3("CASO", casoId).contestada;
+    }
+
+    function isGurujaCardContestedP3(cardId) {
+      return getContestStateP3("GURUJA", cardId).contestada;
+    }
+
+    function countAllContestedP3() {
+      const questoes = [];
+      const casos = [];
+      const guruja = [];
+      for (const q of (p3Db.questoes || [])) {
+        const st = getContestStateP3("QUESTAO", q.id_unico);
+        if (st.contestada) questoes.push({ item: q, state: st });
+      }
+      for (const c of (p3Db.casos || [])) {
+        const st = getContestStateP3("CASO", c.caso_id);
+        if (st.contestada) casos.push({ item: c, state: st });
+      }
+      for (const gc of getAllGurujaCardsP3()) {
+        const st = getContestStateP3("GURUJA", gc.id);
+        if (st.contestada) guruja.push({ item: gc, state: st });
+      }
+      return { questoes, casos, guruja, total: questoes.length + casos.length + guruja.length };
+    }
+
+    function renderContestWidgetHtmlP3(scope, alvo, rawId, resourceLabel, showBannerWhenClosed = true) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      if (!safeId) return "";
+      const st = getContestStateP3(alvo, safeId);
+      const drawerKey = `${scope}:${safeId}`;
+      const domSuffix = getContestDomSuffixP3(scope, safeId);
+      const cats = CONTEST_CATEGORIES_P3[alvo] || CONTEST_CATEGORIES_P3.QUESTAO;
+
+      if (p3ContestDrawerOpenKey === drawerKey) {
+        const chipsHtml = cats.map((cat) =>
+          `<button type="button" class="contest-chip-btn ${st.categoria === cat.cod ? "active" : ""}" data-contest-chip="${cat.cod}" onclick="confirmContestP3('${scope}','${alvo}','${safeId}','${cat.cod}')">${dmEscapeHtml(cat.label)}</button>`
+        ).join("");
+        const defaultCat = st.categoria || "OUTRO";
+        return `
+          <div class="contest-drawer" id="p3ContestDrawer_${domSuffix}" onclick="event.stopPropagation()">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+              <span style="font-size:0.78rem; font-weight:800; color:var(--text-main);">🚨 Contestar erro em ${dmEscapeHtml(resourceLabel)}:</span>
+              <button type="button" class="btn-sm" onclick="toggleContestDrawerP3('${scope}','${alvo}','${safeId}')">✕</button>
+            </div>
+            <div style="font-size:0.72rem; color:var(--text-secondary); margin-top:2px;">Toque em um motivo p/ marcar na hora (ou descreva o erro abaixo antes de confirmar):</div>
+            <div class="contest-chips-row">${chipsHtml}</div>
+            <div class="search-row" style="margin-top:7px;">
+              <input type="text" id="p3ContestInp_${domSuffix}" class="form-control" maxlength="240" value="${dmEscapeHtml(st.detalhe)}" placeholder="Opcional: descreva o erro (ex.: artigo, prazo, barema, gabarito)..." onkeydown="if(event.key==='Enter')confirmContestP3('${scope}','${alvo}','${safeId}','${defaultCat}',this.value)" />
+              <button type="button" class="btn-sm btn-contest-p3 is-contested" onclick="confirmContestP3('${scope}','${alvo}','${safeId}','${defaultCat}')">🚨 Salvar</button>
+              ${st.contestada ? `<button type="button" class="btn-sm" onclick="clearContestP3('${scope}','${alvo}','${safeId}')">✓ Retirar</button>` : ""}
+            </div>
+          </div>`;
+      }
+
+      if (st.contestada && showBannerWhenClosed) {
+        return `
+          <div class="contest-status-banner" data-contested-banner="${dmEscapeHtml(safeId)}" onclick="event.stopPropagation()">
+            <span style="font-weight:800; color:var(--danger); min-width:0; overflow-wrap:anywhere;">🚨 CONTESTADA — ${dmEscapeHtml(st.motivo || "Suspeita de erro marcada p/ reauditoria")}</span>
+            <div style="display:flex; gap:5px; flex-wrap:wrap;">
+              <button type="button" class="btn-sm" onclick="toggleContestDrawerP3('${scope}','${alvo}','${safeId}')">✏️ Editar</button>
+              <button type="button" class="btn-sm" onclick="clearContestP3('${scope}','${alvo}','${safeId}')">✓ Retirar</button>
+            </div>
+          </div>`;
+      }
+      return "";
+    }
+
+    function refreshActiveViewsAfterContestP3(scope, wasUncontest = false) {
+      updateFilterOptionCountsP3();
+      renderHeaderKpisP3();
+      if (scope === "CASO_MODAL" && p3ActiveModalCasoId) {
+        renderCaseModalHtmlP3(p3ActiveModalCasoId);
+      }
+      if (p3ActiveTab === "treino") {
+        if (wasUncontest && document.getElementById("fltStatus").value === "CONTEST") {
+          const prevIdx = p3CurrentIndex;
+          p3Filtered = buildFilteredListP3();
+          p3CurrentIndex = Math.min(prevIdx, Math.max(0, p3Filtered.length - 1));
+        }
+        renderCurrentP3Question();
+        persistP3FiltersState();
+      } else if (p3ActiveTab === "casos") {
+        renderCasosTab();
+      } else if (p3ActiveTab === "painel") {
+        renderPainelP3();
+      } else if (p3ActiveTab === "kits") {
+        renderKitsP3();
+      } else if (p3ActiveTab === "guruja") {
+        renderGurujaP3();
+      }
+    }
+
+    function toggleContestDrawerP3(scope, alvo, rawId) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      if (!safeId) return;
+      p3ElimDrawerOpenFor = "";
+      const targetKey = `${scope}:${safeId}`;
+      p3ContestDrawerOpenKey = (p3ContestDrawerOpenKey === targetKey) ? "" : targetKey;
+      refreshActiveViewsAfterContestP3(scope, false);
+    }
+
+    function confirmContestP3(scope, alvo, rawId, categoriaCod, explicitDetail) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      const storageKey = getContestStorageKeyP3(alvo, safeId);
+      if (!storageKey) return;
+      const nowIso = new Date().toISOString();
+      const prev = p3Progress.respostas[storageKey] || {};
+      const domSuffix = getContestDomSuffixP3(scope, safeId);
+      const inpEl = document.getElementById(`p3ContestInp_${domSuffix}`);
+      const detalhe = explicitDetail !== undefined
+        ? String(explicitDetail || "").trim()
+        : (inpEl ? String(inpEl.value || "").trim() : String(prev.contestacao_detalhe || "").trim());
+
+      const cats = CONTEST_CATEGORIES_P3[alvo] || CONTEST_CATEGORIES_P3.QUESTAO;
+      const catCod = categoriaCod || prev.contestacao_categoria || "OUTRO";
+      const catMeta = cats.find((c) => c.cod === catCod) || null;
+      const catShort = catMeta ? catMeta.short : (catCod !== "OUTRO" ? catCod : "");
+      const motivoFinal = (catShort && detalhe)
+        ? `[${catShort}] ${detalhe}`
+        : (detalhe || catShort || "Suspeita de erro marcada p/ revisão");
+
+      p3Progress.respostas[storageKey] = {
+        ...prev,
+        contestada: true,
+        contestacao_alvo: alvo,
+        contestacao_categoria: catCod,
+        contestacao_detalhe: detalhe,
+        contestacao_motivo: motivoFinal,
+        contestada_em: nowIso,
+        contestada_updated_at: nowIso,
+        updated_at: nowIso
+      };
+      if (!Array.isArray(p3Progress.historico_contestacoes)) p3Progress.historico_contestacoes = [];
+      p3Progress.historico_contestacoes.push({
+        key: storageKey,
+        id: safeId,
+        alvo,
+        action: "CONTEST",
+        categoria: catCod,
+        motivo: motivoFinal,
+        ts: nowIso
+      });
+      p3ContestDrawerOpenKey = "";
+      saveP3Progress();
+      refreshActiveViewsAfterContestP3(scope, false);
+      showP3Toast("🚨 Recurso P3 contestado e salvo p/ reauditoria!");
+    }
+
+    function clearContestP3(scope, alvo, rawId) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      const storageKey = getContestStorageKeyP3(alvo, safeId);
+      if (!storageKey) return;
+      const nowIso = new Date().toISOString();
+      const prev = p3Progress.respostas[storageKey] || {};
+      p3Progress.respostas[storageKey] = {
+        ...prev,
+        contestada: false,
+        contestacao_alvo: "",
+        contestacao_categoria: "",
+        contestacao_detalhe: "",
+        contestacao_motivo: "",
+        contestada_updated_at: nowIso,
+        updated_at: nowIso
+      };
+      if (!Array.isArray(p3Progress.historico_contestacoes)) p3Progress.historico_contestacoes = [];
+      p3Progress.historico_contestacoes.push({
+        key: storageKey,
+        id: safeId,
+        alvo,
+        action: "UNCONTEST",
+        ts: nowIso
+      });
+      p3ContestDrawerOpenKey = "";
+      saveP3Progress();
+      refreshActiveViewsAfterContestP3(scope, true);
+      showP3Toast("✓ Contestação retirada deste recurso P3.");
+    }
+
+    function openContestedAuditCenterP3() {
+      switchP3Tab("painel");
+      const card = document.getElementById("p3ContestedAuditCard");
+      if (card && typeof card.scrollIntoView === "function") {
+        try { card.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (_) {}
+      }
+    }
+
+    function openContestedResourceP3(alvo, rawId) {
+      const safeId = getContestSafeIdP3(alvo, rawId);
+      if (!safeId) return;
+      if (alvo === "QUESTAO") {
+        closeP3Modal();
+        switchP3Tab("treino");
+        const q = p3QuestionById[safeId];
+        if (!q) return;
+        const fonteEl = document.getElementById("fltFonteP3");
+        if (fonteEl) fonteEl.value = "ALL";
+        document.getElementById("fltEscopo").value = q.origem_camada === "P3_ARSENAL_CURADO_0TOK" ? "ALL_240" : "INEDITAS_160";
+        document.getElementById("fltFormato").value = "ALL";
+        document.getElementById("fltDisciplina").value = "ALL";
+        document.getElementById("fltModalidade").value = "ALL";
+        const nivEl = document.getElementById("fltNivel");
+        if (nivEl) nivEl.value = "ALL";
+        populateCasosDropdownP3();
+        document.getElementById("fltCaso").value = "ALL";
+        document.getElementById("fltStatus").value = "CONTEST";
+        document.getElementById("inpSearchP3").value = "";
+        applyP3Filters(safeId);
+      } else if (alvo === "CASO") {
+        switchP3Tab("casos");
+        const escSel = document.getElementById("fltCasosTabEscrita");
+        if (escSel) escSel.value = "CONTEST";
+        renderCasosTab();
+        openFullCaseEspelhoModal(safeId);
+      } else if (alvo === "GURUJA") {
+        closeP3Modal();
+        p3GurujaFilter = "CONTEST";
+        p3GurujaSearch = "";
+        p3GurujaMode = "card";
+        switchP3Tab("guruja");
+        jumpToGurujaCardP3(safeId);
+      }
+    }
+
+    function buildP3ContestedMarkdownReport() {
+      const info = countAllContestedP3();
+      const lines = [
+        "# FuturoAFE_AL P3 — Relatório de Recursos Discursivos Contestados (Reauditoria)",
+        `Gerado em: ${new Date().toISOString()} | Total contestado: ${info.total} (Questões: ${info.questoes.length} • Discursivas 30L: ${info.casos.length} • Guruja: ${info.guruja.length})\n`
+      ];
+      if (info.total === 0) {
+        lines.push("Nenhum recurso da Prova Discursiva P3 contestado no momento.");
+        return lines.join("\n");
+      }
+      if (info.casos.length) {
+        lines.push(`## 1. Questões Discursivas / Estudos de Caso 30L Contestados (${info.casos.length})\n`);
+        for (const { item: c, state: st } of info.casos) {
+          lines.push(`### [DISCURSIVA 30L] ${c.caso_id} — ${c.titulo}`);
+          lines.push(`- **Fonte:** ${c.fonte_p3 || "ANTIGRAVITY"} | **Disciplina:** ${c.disciplina_nome} | **Tópico:** ${c.topico_edital}`);
+          lines.push(`- **Motivo da Contestação:** ${st.motivo} *(em ${st.contestada_em || st.contestada_updated_at || "—"})*`);
+          lines.push(`- **Comando 30L:** ${String(c.comando_30l || "").slice(0, 360)}\n`);
+        }
+      }
+      if (info.questoes.length) {
+        lines.push(`## 2. Questões de Rua / Flashcards P3 Contestados (${info.questoes.length})\n`);
+        for (const { item: q, state: st } of info.questoes) {
+          lines.push(`### [QUESTÃO P3] ${q.id_unico} (${q.disciplina_cod} • ${q.modalidade} • Gabarito: ${q.gabarito})`);
+          lines.push(`- **Fonte:** ${q.fonte_p3 || "ANTIGRAVITY"}${q.caso_id ? ` | **Caso Vinculado:** ${q.caso_id}` : ""} | **Tópico:** ${q.topico_edital || ""}`);
+          lines.push(`- **Motivo da Contestação:** ${st.motivo} *(em ${st.contestada_em || st.contestada_updated_at || "—"})*`);
+          lines.push(`- **Enunciado:** ${q.enunciado}\n`);
+        }
+      }
+      if (info.guruja.length) {
+        lines.push(`## 3. Metas & Dicas Guruja Contestadas (${info.guruja.length})\n`);
+        for (const { item: gc, state: st } of info.guruja) {
+          lines.push(`### [GURUJA] ${gc.id} — ${gc.titulo}`);
+          lines.push(`- **Tipo:** ${gc.tipo_label || gc.tipo || "Guruja"} | **Disciplina:** ${gc.disciplina_nome || "P3"} | **Origem:** ${gc.meta_origem || ""}`);
+          lines.push(`- **Motivo da Contestação:** ${st.motivo} *(em ${st.contestada_em || st.contestada_updated_at || "—"})*\n`);
+        }
+      }
+      return lines.join("\n");
+    }
+
+    function copyP3ContestedReport() {
+      const info = countAllContestedP3();
+      const md = buildP3ContestedMarkdownReport();
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(md).then(() => {
+          showP3Toast(info.total > 0 ? `📋 Relatório com ${info.total} contestação(ões) P3 copiado!` : "📋 Relatório P3 (0 contestações) copiado!");
+        });
+      }
+    }
+
+    function exportP3ContestedMarkdown() {
+      const info = countAllContestedP3();
+      const md = buildP3ContestedMarkdownReport();
+      const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `contestacoes_p3_discursiva_${todayLocalYmd()}.md`;
+      a.click();
+      showP3Toast(`🚨 Dossiê de Contestadas P3 exportado (${info.total} recurso${info.total === 1 ? "" : "s"})!`);
     }
 
     /* ==================== NAVEGAÇÃO RÁPIDA DE RUA ==================== */
@@ -34232,6 +34717,8 @@ window.DAVI_P3_DB = {
       const modelClozeHid = p3StreetClozeActive && !p3StreetClozeRevealed["modelo_30l"];
       const estLines = Math.min(30, Math.max(22, Math.round(String(c.resposta_modelo_30l || "").length / 68)));
 
+      const modalContest = getContestStateP3("CASO", c.caso_id);
+      const modalContestOpen = p3ContestDrawerOpenKey === `CASO_MODAL:${c.caso_id}`;
       const modal = document.getElementById("p3ModalContent");
       modal.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:10px;">
@@ -34241,6 +34728,7 @@ window.DAVI_P3_DB = {
               <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)} • 10,00 pts</span>
               <span class="badge lvl-${effCaseNiv.num}">${effCaseNiv.isCustom ? "⚖️ " : ""}Nível ${effCaseNiv.num}/5 — ${dmEscapeHtml(effCaseNiv.label)}</span>
               <span class="badge">${mastery.hits}/4 questões acertadas</span>
+              ${modalContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
             </div>
             <h3 style="font-size:1rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
             <div style="font-size:0.73rem; color:var(--text-muted); margin-top:2px;">
@@ -34253,11 +34741,18 @@ window.DAVI_P3_DB = {
         </div>
 
         <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
-          <button type="button" class="btn-sm ${p3StreetClozeActive ? "gold" : ""}" id="btnToggleClozeModalP3" onclick="toggleStreetClozeGlobalP3('${c.caso_id}')">
-            ${p3StreetClozeActive ? "👁️ Revelar Todo o Espelho" : "🙈 Ocultar p/ Evocação Ativa na Rua (Tap-to-Reveal)"}
-          </button>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-sm ${p3StreetClozeActive ? "gold" : ""}" id="btnToggleClozeModalP3" onclick="toggleStreetClozeGlobalP3('${c.caso_id}')">
+              ${p3StreetClozeActive ? "👁️ Revelar Todo o Espelho" : "🙈 Ocultar p/ Evocação Ativa na Rua (Tap-to-Reveal)"}
+            </button>
+            <button type="button" class="btn-sm btn-contest-p3 ${modalContest.contestada ? "is-contested" : ""} ${modalContestOpen ? "open" : ""}" id="btnContestCaseModalP3" onclick="toggleContestDrawerP3('CASO_MODAL','CASO','${c.caso_id}')" title="Contestar erro no comando, barema, dispositivos legais ou redação-modelo 30L">
+              ${modalContest.contestada ? "🚨 Discursiva Contestada" : "🚨 Contestar Espelho / Barema"}
+            </button>
+          </div>
           <button type="button" class="btn-sm primary" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Resolver as 4 Questões de Rua →</button>
         </div>
+
+        ${renderContestWidgetHtmlP3("CASO_MODAL", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true)}
 
         <div class="inline-nivel-drawer" id="p3CaseModalNivelCalibrator">
           <div style="font-size:0.75rem; font-weight:800; color:var(--text-secondary);">⚖️ Alterar Nível desta Questão Discursiva (1 a 5):</div>
@@ -34355,8 +34850,9 @@ window.DAVI_P3_DB = {
       renderCasosTab();
     }
 
-    function matchesCasoEscritaFilterP3(mastery, escFilter) {
+    function matchesCasoEscritaFilterP3(mastery, escFilter, casoId) {
       if (!escFilter || escFilter === "ALL") return true;
+      if (escFilter === "CONTEST") return isCaseContestedP3(casoId);
       const st = mastery.rec.status_escrita;
       if (escFilter === "PRONTA_CASA") return st === "PRONTA_CASA";
       if (escFilter === "ESCRITA_MAO") return st === "ESCRITA_MAO";
@@ -34388,7 +34884,7 @@ window.DAVI_P3_DB = {
       for (const c of p3Db.casos) {
         if (disc !== "ALL" && c.disciplina_cod !== disc) continue;
         if (nivFilter !== "ALL" && String(getEffectiveCaseNivelP3(c).num) !== nivFilter) continue;
-        if (!matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), escFilter)) continue;
+        if (!matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), escFilter, c.caso_id)) continue;
         if (!matchesSearch(c)) continue;
         fonteCounts.ALL++;
         const fc = c.fonte_p3 || "ANTIGRAVITY";
@@ -34423,7 +34919,7 @@ window.DAVI_P3_DB = {
       }
 
       const fonteAndSearchMatched = p3Db.casos.filter((c) =>
-        matchesFonteP3(c, fonteFilter) && matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), escFilter) && matchesSearch(c)
+        matchesFonteP3(c, fonteFilter) && matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), escFilter, c.caso_id) && matchesSearch(c)
       );
       if (discSel) {
         const dLabels = { ALL: "📚 Todas as 4 Matérias", CD: "📊 Ciência de Dados", AUD: "🔍 Auditoria Fiscal", RETRI: "⚖️ Reforma Tributária", FINP: "🏛️ Finanças Públicas" };
@@ -34461,10 +34957,11 @@ window.DAVI_P3_DB = {
           PRONTA_CASA: "🔥 Fila: Prontas p/ Redigir em Casa",
           DOMINIO_RUA: "✨ Domínio Rua (≥3/4 ou Barema ≥7,5)",
           RUA: "📱 Em Preparo na Rua",
-          ESCRITA_MAO: "✍️ Já Redigidas à Mão (30L)"
+          ESCRITA_MAO: "✍️ Já Redigidas à Mão (30L)",
+          CONTEST: "🚨 Contestadas (erro/revisão)"
         };
         for (const opt of escSel.options) {
-          const cnt = preEsc.filter((c) => matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), opt.value)).length;
+          const cnt = preEsc.filter((c) => matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), opt.value, c.caso_id)).length;
           opt.textContent = `${eLabels[opt.value] || opt.value} (${cnt})`;
         }
       }
@@ -34485,6 +34982,8 @@ window.DAVI_P3_DB = {
         const pct = Math.round((mastery.solved / mastery.totalQs) * 100);
         const effCaseNiv = getEffectiveCaseNivelP3(c);
         const drawerOpen = p3CaseNivelDrawerOpenFor === c.caso_id;
+        const cContest = getContestStateP3("CASO", c.caso_id);
+        const cContestDrawerOpen = p3ContestDrawerOpenKey === `CASO_CARD:${c.caso_id}`;
         return `
           <div class="p3-mod-box" style="margin-bottom:9px;" data-caso-card="${dmEscapeHtml(c.caso_id)}" data-caso-fonte="${dmEscapeHtml(c.fonte_p3 || "ANTIGRAVITY")}" data-caso-nivel="${effCaseNiv.num}">
             <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
@@ -34497,12 +34996,14 @@ window.DAVI_P3_DB = {
                   ${typeof rec.barema_nc10 === "number" ? `<span class="badge gold">🎯 Barema: ${rec.barema_nc10.toFixed(2).replace(".", ",")}/10</span>` : ""}
                   ${typeof rec.manuscrita_nq === "number" ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Papel NQ: ${rec.manuscrita_nq.toFixed(2).replace(".", ",")}/10</span>` : ""}
                   ${mastery.isDominioRua && rec.status_escrita === "RUA" ? `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">✨ Domínio Rua</span>` : ""}
+                  ${cContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
                 </div>
                 <h3 style="font-size:0.93rem; font-weight:900; margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
                 <div style="font-size:0.75rem; color:var(--text-muted);">📌 ${dmEscapeHtml(c.topico_edital)}${effCaseNiv.ancora ? ` • 🏛️ ${dmEscapeHtml(effCaseNiv.ancora)}` : ""}</div>
               </div>
               <div style="display:flex; gap:6px; flex-wrap:wrap;">
                 <button type="button" class="btn-sm" data-btn-alterar-nivel-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleCaseNivelDrawerP3('${c.caso_id}')">⚖️ Alterar Nível</button>
+                <button type="button" class="btn-sm btn-contest-p3 ${cContest.contestada ? "is-contested" : ""} ${cContestDrawerOpen ? "open" : ""}" data-btn-contestar-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleContestDrawerP3('CASO_CARD','CASO','${c.caso_id}')" title="Contestar erro no comando, barema, dispositivos ou redação-modelo desta discursiva">${cContest.contestada ? "🚨 Contestada" : "🚨 Contestar"}</button>
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
                 <button type="button" class="btn-sm" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Ler Espelho 30L</button>
                 <button type="button" class="btn-sm gold" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar (4q) →</button>
@@ -34513,6 +35014,7 @@ window.DAVI_P3_DB = {
               <button type="button" class="hw-btn ${rec.status_escrita === "PRONTA_CASA" ? "active-pronta" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','PRONTA_CASA',false)">🔥 Pronta p/ Casa</button>
               <button type="button" class="hw-btn ${rec.status_escrita === "ESCRITA_MAO" ? "active-escrita" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','ESCRITA_MAO',false)">✍️ Redigida à Mão</button>
             </div>
+            ${renderContestWidgetHtmlP3("CASO_CARD", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true)}
             ${drawerOpen ? `
               <div class="inline-nivel-drawer" id="caseNivelDrawer_${dmEscapeHtml(c.caso_id)}">
                 <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
@@ -34643,6 +35145,66 @@ window.DAVI_P3_DB = {
             ? "🟡 ACIMA DO MÍNIMO ELIMINATÓRIO (NPD ≥ 20,00 pts) — acelere evocação ativa p/ 34+!"
             : "🔴 ATENÇÃO: ABAIXO DO PISO ELIMINATÓRIO DE 20,00 PTS (50%)!";
 
+      const contestedInfo = countAllContestedP3();
+      const contestedRows = [
+        ...contestedInfo.casos.map(({ item: c, state: st }) => ({
+          alvo: "CASO",
+          safeId: st.safeId,
+          badge: "📄 Discursiva 30L",
+          disc: c.disciplina_nome,
+          title: `${c.caso_id} — ${c.titulo}`,
+          motivo: st.motivo
+        })),
+        ...contestedInfo.questoes.map(({ item: q, state: st }) => ({
+          alvo: "QUESTAO",
+          safeId: st.safeId,
+          badge: `✍️ Questão (${q.modalidade})`,
+          disc: q.disciplina_nome,
+          title: `${q.id_unico} — ${q.topico_edital || ""}`,
+          motivo: st.motivo
+        })),
+        ...contestedInfo.guruja.map(({ item: gc, state: st }) => ({
+          alvo: "GURUJA",
+          safeId: st.safeId,
+          badge: "🦉 Guruja",
+          disc: gc.disciplina_nome || "P3",
+          title: `${gc.id} — ${gc.titulo}`,
+          motivo: st.motivo
+        }))
+      ];
+      const contestedAuditHtml = `
+        <div class="card" id="p3ContestedAuditCard">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <div>
+              <h3 style="font-size:0.96rem; font-weight:900; color:var(--danger); margin-bottom:3px;">🚨 Central de Recursos P3 Contestados (${contestedInfo.total})</h3>
+              <p style="font-size:0.77rem; color:var(--text-muted);">Questões: ${contestedInfo.questoes.length} • Discursivas 30L: ${contestedInfo.casos.length} • Metas/Dicas Guruja: ${contestedInfo.guruja.length}. Exporte ou copie para reauditoria imediata.</p>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button type="button" class="btn-sm" onclick="copyP3ContestedReport()">📋 Copiar p/ Antigravity</button>
+              <button type="button" class="btn-sm btn-contest-p3 ${contestedInfo.total > 0 ? "is-contested" : ""}" onclick="exportP3ContestedMarkdown()">🚨 Baixar Contestadas (.md)</button>
+            </div>
+          </div>
+          ${contestedRows.length
+            ? contestedRows.map((row) => `
+              <div class="contest-audit-item" data-contest-audit-row="${dmEscapeHtml(row.safeId)}">
+                <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                  <div style="min-width:0; flex:1 1 210px;">
+                    <div style="display:flex; gap:5px; flex-wrap:wrap; margin-bottom:3px;">
+                      <span class="badge contested">${dmEscapeHtml(row.badge)}</span>
+                      <span class="badge disc">${dmEscapeHtml(row.disc)}</span>
+                    </div>
+                    <div style="font-size:0.84rem; font-weight:800;">${dmEscapeHtml(row.title)}</div>
+                    <div style="font-size:0.78rem; color:var(--danger); margin-top:2px; overflow-wrap:anywhere;">Motivo: ${dmEscapeHtml(row.motivo)}</div>
+                  </div>
+                  <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                    <button type="button" class="btn-sm gold" onclick="openContestedResourceP3('${row.alvo}','${row.safeId}')">Abrir →</button>
+                    <button type="button" class="btn-sm" onclick="clearContestP3('PAINEL','${row.alvo}','${row.safeId}')">✓ Retirar</button>
+                  </div>
+                </div>
+              </div>`).join("")
+            : `<div style="font-size:0.8rem; color:var(--text-secondary);">Nenhum item contestado no momento. Use o botão <strong>🚨 Contestar</strong> em qualquer Questão de Rua, Discursiva 30L, Barema, Flashcard ou Cartão Guruja quando encontrar suspeita de erro.</div>`}
+        </div>`;
+
       document.getElementById("painelP3Container").innerHTML = `
         <div class="card">
           <h2 style="font-size:1.02rem; font-weight:900; color:var(--p3-gold); margin-bottom:4px;">📈 Estimativa Oficial 2ª Etapa SEFAZ/AL ($P_3 = 40{,}00$ pts)</h2>
@@ -34659,6 +35221,8 @@ window.DAVI_P3_DB = {
 
           <div class="kpi-grid-4">${discCards}</div>
         </div>
+
+        ${contestedAuditHtml}
 
         <div class="card" id="p3FourSourcesPanelCard">
           <h3 style="font-size:0.96rem; font-weight:900; color:var(--p3-gold); margin-bottom:4px;">🗂️ Domínio por Fonte da Discursiva (62 Discursivas • 312 Questões de Rua)</h3>
@@ -34746,21 +35310,29 @@ window.DAVI_P3_DB = {
     }
 
     function renderKitsP3() {
-      const pool = p3Db.questoes.filter((q) => {
+      const basePool = p3Db.questoes.filter((q) => {
         if (q.origem_camada === "P3_ARSENAL_CURADO_0TOK") return false;
         if (p3FlashcardFonte !== "ALL" && !matchesFonteP3(q, p3FlashcardFonte)) return false;
         if (p3FlashcardDisc !== "ALL" && q.disciplina_cod !== p3FlashcardDisc) return false;
         const fl = evalQuestionFlagsP3(q);
         return !fl.isEliminated;
       });
-      if (!pool.length) {
+      if (!basePool.length) {
         p3FlashcardFonte = "ALL";
         p3FlashcardDisc = "ALL";
+        p3FlashcardOnlyContested = false;
         return renderKitsP3();
       }
+      const contestedInBase = basePool.filter((q) => isQuestionContestedP3(q.id_unico));
+      if (p3FlashcardOnlyContested && !contestedInBase.length) {
+        p3FlashcardOnlyContested = false;
+      }
+      const pool = p3FlashcardOnlyContested ? contestedInBase : basePool;
       if (p3FlashcardIndex >= pool.length) p3FlashcardIndex = 0;
       const q = pool[p3FlashcardIndex];
       const esp = q.espelho_p3 || {};
+      const fcContest = getContestStateP3("QUESTAO", q.id_unico);
+      const fcDrawerOpen = p3ContestDrawerOpenKey === `FLASHCARD:${q.id_unico}`;
 
       document.getElementById("kitsP3Container").innerHTML = `
         <div class="card">
@@ -34791,6 +35363,9 @@ window.DAVI_P3_DB = {
                 <option value="RETRI" ${p3FlashcardDisc === "RETRI" ? "selected" : ""}>⚖️ Reforma Tributária</option>
                 <option value="FINP" ${p3FlashcardDisc === "FINP" ? "selected" : ""}>🏛️ Finanças Públicas</option>
               </select>
+              ${contestedInBase.length > 0 || p3FlashcardOnlyContested
+                ? `<button type="button" class="btn-sm btn-contest-p3 ${p3FlashcardOnlyContested ? "is-contested" : ""}" id="btnFilterContestedFlashcardsP3" onclick="p3FlashcardOnlyContested=!p3FlashcardOnlyContested; p3FlashcardIndex=0; p3FlashcardFlipped=false; renderKitsP3();">🚨 Contestados (${contestedInBase.length})</button>`
+                : ""}
             </div>
           </div>
 
@@ -34800,6 +35375,7 @@ window.DAVI_P3_DB = {
                 ${renderFonteBadgeHtmlP3(q)}
                 <span class="badge disc">${dmEscapeHtml(q.disciplina_nome)}</span>
                 <span class="badge">${dmEscapeHtml(esp.quesito_label || "")}</span>
+                ${fcContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
               </div>
               <div style="margin-top:10px; font-size:0.95rem; font-weight:700;">
                 ${!p3FlashcardFlipped
@@ -34813,6 +35389,14 @@ window.DAVI_P3_DB = {
               ${!p3FlashcardFlipped ? "👆 Toque no card para virar e conferir o Kit de Citação" : "👆 Toque para voltar à frente"}
             </div>
           </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-top:8px;">
+            <span style="font-size:0.74rem; color:var(--text-muted);">Item: <code>${dmEscapeHtml(q.id_unico)}</code></span>
+            <button type="button" class="btn-sm btn-contest-p3 ${fcContest.contestada ? "is-contested" : ""} ${fcDrawerOpen ? "open" : ""}" id="btnContestFlashcardP3" onclick="toggleContestDrawerP3('FLASHCARD','QUESTAO','${q.id_unico}')" title="Contestar erro neste flashcard, kit de citação ou parágrafo-modelo">
+              ${fcContest.contestada ? "🚨 Flashcard Contestado" : "🚨 Contestar Flashcard / Kit"}
+            </button>
+          </div>
+          ${renderContestWidgetHtmlP3("FLASHCARD", "QUESTAO", q.id_unico, `Flashcard / Kit ${q.id_unico}`, true)}
 
           <div style="display:flex; gap:8px; margin-top:10px;">
             <button type="button" class="btn-sm" style="flex:1;" onclick="p3FlashcardIndex=(p3FlashcardIndex-1+${pool.length})%${pool.length}; p3FlashcardFlipped=false; renderKitsP3();">◀ Anterior</button>
@@ -34850,6 +35434,7 @@ window.DAVI_P3_DB = {
 
     function matchesGurujaFilterP3(card, flt) {
       if (flt === "ALL") return true;
+      if (flt === "CONTEST") return isGurujaCardContestedP3(card.id);
       if (flt === "DICAS") return card.tipo === "DICA_ESTRATEGICA";
       if (flt === "INEDITAS") return card.tipo === "QUESTAO_INEDITA";
       if (flt === "ANTERIORES") return card.tipo === "QUESTAO_ANTERIOR";
@@ -34960,6 +35545,10 @@ window.DAVI_P3_DB = {
 
     function deleteCustomGurujaCardP3(cardId) {
       p3Progress.guruja_custom_cards = (p3Progress.guruja_custom_cards || []).filter((c) => c.id !== cardId);
+      const cKey = getContestStorageKeyP3("GURUJA", cardId);
+      if (cKey && p3Progress.respostas && p3Progress.respostas[cKey]) {
+        delete p3Progress.respostas[cKey];
+      }
       saveP3Progress();
       renderHeaderKpisP3();
       p3GurujaCardIdx = 0;
@@ -35003,6 +35592,8 @@ window.DAVI_P3_DB = {
     function renderSingleGurujaCardHtmlP3(card, posLabel, fontEm) {
       const safeCid = sanitizeGurujaCardIdP3(card.id);
       const isRead = isGurujaCardReadP3(safeCid);
+      const gContest = getContestStateP3("GURUJA", safeCid);
+      const gContestOpen = p3ContestDrawerOpenKey === `GURUJA:${safeCid}`;
       const linkedCaso = p3CasoById[safeCid] || null;
       const triggersHtml = (card.gatilhos_memoria || []).length
         ? `<div class="trigger-chips" style="margin:8px 0;">${card.gatilhos_memoria.map((g) => `<span class="trigger-chip">🔑 ${dmEscapeHtml(g)}</span>`).join("")}</div>`
@@ -35032,12 +35623,15 @@ window.DAVI_P3_DB = {
               <span class="badge">${dmEscapeHtml(card.meta_origem || "Meta Guruja")}</span>
               <span class="badge">⏱️ ~${Number(card.tempo_leitura_min || 2)} min</span>
               ${isRead ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✅ Lida</span>` : ""}
+              ${gContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
             </div>
             <span style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">${dmEscapeHtml(posLabel)}</span>
           </div>
 
           <h3 style="font-size:${(fontEm * 1.06).toFixed(2)}rem; font-weight:900; line-height:1.35; margin:4px 0;">${dmEscapeHtml(card.titulo)}</h3>
           <div style="font-size:0.76rem; color:var(--text-muted); margin-bottom:6px;">${dmEscapeHtml(card.subtitulo || "")}</div>
+
+          ${renderContestWidgetHtmlP3("GURUJA", "GURUJA", safeCid, `Cartão Guruja ${safeCid}`, true)}
 
           ${triggersHtml}
           ${cenarioHtml}
@@ -35058,6 +35652,9 @@ window.DAVI_P3_DB = {
             ${p3GurujaMode === "card" && !isRead
               ? `<button type="button" class="btn-sm gold" data-gid="${safeCid}" onclick="toggleGurujaCardReadP3(this.getAttribute('data-gid'), true)">✅ Lida &amp; Próx. ▶</button>`
               : ""}
+            <button type="button" class="btn-sm btn-contest-p3 ${gContest.contestada ? "is-contested" : ""} ${gContestOpen ? "open" : ""}" data-gid="${safeCid}" data-btn-contestar-guruja="${safeCid}" onclick="toggleContestDrawerP3('GURUJA','GURUJA',this.getAttribute('data-gid'))" title="Contestar erro em transcrição, dispositivo legal ou bizu deste cartão Guruja">
+              ${gContest.contestada ? "🚨 Contestada" : "🚨 Contestar"}
+            </button>
             ${card.is_custom
               ? `<button type="button" class="btn-sm" style="color:var(--danger);" data-gid="${safeCid}" onclick="deleteCustomGurujaCardP3(this.getAttribute('data-gid'))">🗑️ Remover</button>`
               : ""}
@@ -35099,13 +35696,15 @@ window.DAVI_P3_DB = {
         bodyEl.innerHTML = filtered.map((c, idx) => {
           const safeCid = sanitizeGurujaCardIdP3(c.id);
           const isRead = isGurujaCardReadP3(safeCid);
+          const isGContested = isGurujaCardContestedP3(safeCid);
           return `
-            <div class="card" style="cursor:pointer; border-color:${isRead ? "rgba(106,168,132,0.42)" : "var(--border-strong)"};" data-gid="${safeCid}" onclick="jumpToGurujaCardP3(this.getAttribute('data-gid'))">
+            <div class="card" style="cursor:pointer; border-color:${isGContested ? "var(--danger)" : (isRead ? "rgba(106,168,132,0.42)" : "var(--border-strong)")};" data-gid="${safeCid}" onclick="jumpToGurujaCardP3(this.getAttribute('data-gid'))">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px;">
                 <div style="display:flex; gap:5px; flex-wrap:wrap;">
                   <span class="badge gold">${dmEscapeHtml(c.tipo_label || "🦉 Guruja")}</span>
                   <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)}</span>
                   <span class="badge">${dmEscapeHtml(c.meta_origem || "")}</span>
+                  ${isGContested ? `<span class="badge contested">🚨 Contestada</span>` : ""}
                 </div>
                 <span style="font-size:0.75rem; font-weight:800; color:${isRead ? "var(--success)" : "var(--p3-gold)"};">${isRead ? "✅ Lida" : `Abrir #${idx + 1} →`}</span>
               </div>
@@ -35121,9 +35720,10 @@ window.DAVI_P3_DB = {
       if (!box) return;
       const all = getAllGurujaCardsP3();
       let readCnt = 0;
-      const counts = { ALL: all.length, DICAS: 0, INEDITAS: 0, ANTERIORES: 0, CUSTOM: 0, CD: 0, AUD: 0, RETRI: 0, FINP: 0, UNREAD: 0 };
+      const counts = { ALL: all.length, DICAS: 0, INEDITAS: 0, ANTERIORES: 0, CUSTOM: 0, CD: 0, AUD: 0, RETRI: 0, FINP: 0, UNREAD: 0, CONTEST: 0 };
       for (const c of all) {
         if (isGurujaCardReadP3(c.id)) readCnt++; else counts.UNREAD++;
+        if (isGurujaCardContestedP3(c.id)) counts.CONTEST++;
         if (c.tipo === "DICA_ESTRATEGICA") counts.DICAS++;
         if (c.tipo === "QUESTAO_INEDITA") counts.INEDITAS++;
         if (c.tipo === "QUESTAO_ANTERIOR") counts.ANTERIORES++;
@@ -35136,6 +35736,7 @@ window.DAVI_P3_DB = {
         { k: "DICAS", l: `🎯 Dicas (${counts.DICAS})` },
         { k: "ANTERIORES", l: `🏛️ Anteriores (${counts.ANTERIORES})` },
         { k: "UNREAD", l: `☐ Não Lidas (${counts.UNREAD})` },
+        { k: "CONTEST", l: `🚨 Contestadas (${counts.CONTEST})` },
         { k: "CD", l: `📊 CD (${counts.CD})` },
         { k: "AUD", l: `🔍 AUD (${counts.AUD})` },
         { k: "RETRI", l: `⚖️ RETRI (${counts.RETRI})` },
@@ -35501,10 +36102,24 @@ window.DAVI_P3_DB = {
     }
 
     function exportP3NotebookLmPack() {
+      const contestedInfo = countAllContestedP3();
       const lines = [
-        "# FuturoAFE_AL P3 — Dossiê Vivo de Erros & Lacunas de Evocação Discursiva (10/01/2027)",
+        "# FuturoAFE_AL P3 — Dossiê Vivo de Erros, Contestações & Lacunas de Evocação Discursiva (10/01/2027)",
         `Gerado em: ${new Date().toISOString()} | Fórmula: NQ_i = NC_i - 2 * (NE_i / TL_i)\n`
       ];
+      if (contestedInfo.total > 0) {
+        lines.push(`## 🚨 Recursos P3 Contestados para Reauditoria (${contestedInfo.total})\n`);
+        for (const { item: c, state: st } of contestedInfo.casos) {
+          lines.push(`- **[DISCURSIVA 30L] ${c.caso_id} — ${c.titulo}** (${c.disciplina_cod}): ${st.motivo}`);
+        }
+        for (const { item: q, state: st } of contestedInfo.questoes) {
+          lines.push(`- **[QUESTÃO P3] ${q.id_unico}** (${q.disciplina_cod} • Gab: ${q.gabarito}): ${st.motivo}`);
+        }
+        for (const { item: gc, state: st } of contestedInfo.guruja) {
+          lines.push(`- **[GURUJA] ${gc.id} — ${gc.titulo}** (${gc.disciplina_cod || "P3"}): ${st.motivo}`);
+        }
+        lines.push("");
+      }
       let count = 0;
       for (const q of p3Db.questoes) {
         const fl = evalQuestionFlagsP3(q);
@@ -35520,15 +36135,15 @@ window.DAVI_P3_DB = {
           lines.push(`- **Parágrafo-Modelo Nota 10:** ${(q.mapa_30_linhas || {}).paragrafo_modelo_nota10 || ""}\n`);
         }
       }
-      if (count === 0) {
-        lines.push("Nenhum erro ou lacuna de evocação registrado até o momento.");
+      if (count === 0 && contestedInfo.total === 0) {
+        lines.push("Nenhum erro, contestação ou lacuna de evocação registrado até o momento.");
       }
       const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
       a.download = `pack_nbm_p3_discursiva_${todayLocalYmd()}.md`;
       a.click();
-      showP3Toast(`📦 Dossiê Markdown P3 gerado (${count} itens p/ revisar)!`);
+      showP3Toast(`📦 Dossiê Markdown P3 gerado (${count} erros/lacunas • ${contestedInfo.total} contestadas)!`);
     }
 
     function openP3OfflineModal() {
@@ -35676,10 +36291,10 @@ window.DAVI_P3_DB = {
 
       populateCasosDropdownP3();
 
-      // Suporte a deep-links (?fonte=CESPE_AUDITOR_ANT&disc=RETRI&caso=RETRI-CASO-01&formato=CASO&nivel=4)
+      // Suporte a deep-links (?fonte=CESPE_AUDITOR_ANT&disc=RETRI&caso=RETRI-CASO-01&formato=CASO&nivel=4&status=CONTEST)
       const params = new URLSearchParams(window.location.search);
       let restoredQid = "";
-      if (savedFlt && !params.has("disc") && !params.has("caso") && !params.has("nivel") && !params.has("fonte")) {
+      if (savedFlt && !params.has("disc") && !params.has("caso") && !params.has("nivel") && !params.has("fonte") && !params.has("status")) {
         // Auto-cura única de snapshots v1.0/v1.1 onde jumpToP3QuestionId/trainFullCaseTrack forçavam status='ALL' ou travavam 1 caso
         let needLegacyHeal = savedFlt.schema_ver !== "1.2";
         try {
@@ -35741,6 +36356,11 @@ window.DAVI_P3_DB = {
         if (params.get("caso")) {
           document.getElementById("fltCaso").value = params.get("caso").toUpperCase();
           document.getElementById("fltStatus").value = "ALL";
+        }
+        if (params.get("status")) {
+          const stEl = document.getElementById("fltStatus");
+          const sv = params.get("status").toUpperCase();
+          if (stEl && [...stEl.options].some((o) => o.value === sv)) stEl.value = sv;
         }
       }
 
