@@ -4,11 +4,11 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-25T15:37:01.346676+00:00",
-  "total_casos_30l": 62,
-  "total_ineditas_p3": 312,
+  "gerado_em": "2026-12-25T19:00:10.818726+00:00",
+  "total_casos_30l": 72,
+  "total_ineditas_p3": 352,
   "total_arsenal_curado_0tok": 80,
-  "total_questoes": 392,
+  "total_questoes": 432,
   "fontes_p3_meta": [
     {
       "cod": "ANTIGRAVITY",
@@ -24,7 +24,7 @@ window.DAVI_P3_DB = {
       "label": "2) 🦉 Inéditas Guruja",
       "short_label": "🦉 Inéditas Guruja",
       "badge_default": "🦉 Inédita Guruja",
-      "descricao": "5 Questões Discursivas Inéditas das Metas Guruja com redações-modelo manuscritas transcritas + 20 questões interativas de rua."
+      "descricao": "13 Questões Discursivas Inéditas das Metas Guruja (01 a 13 completas) com redações-modelo manuscritas/oficiais transcritas + 52 questões preparatórias difíceis de rua (N4–N5)."
     },
     {
       "cod": "GURUJA_ANTERIORES",
@@ -32,7 +32,7 @@ window.DAVI_P3_DB = {
       "label": "3) 🦉🎯 Anteriores Selecionadas Guruja",
       "short_label": "🎯 Anteriores Guruja",
       "badge_default": "🦉🎯 Selecionada Guruja",
-      "descricao": "6 Discursivas Anteriores selecionadas e comentadas pela Guruja (PCDF 2025, ANATEL 2023, SEFAZ/ES 2022, TCDF 2021, TCE/RJ 2022, SEPLAN/RR 2023) + 24 questões de rua."
+      "descricao": "8 Discursivas Anteriores selecionadas e comentadas pela Guruja (PCDF 2025, ANATEL 2023, SEFAZ/ES 2022, TCDF 2021, TCE/RJ 2022, SEPLAN/RR 2023, CAM DEP 2026 e PGE/PI) + 32 questões difíceis de rua (N4–N5)."
     },
     {
       "cod": "CESPE_AUDITOR_ANT",
@@ -49,12 +49,12 @@ window.DAVI_P3_DB = {
       "questoes": 160
     },
     "GURUJA_INEDITAS": {
-      "casos": 5,
-      "questoes": 20
+      "casos": 13,
+      "questoes": 52
     },
     "GURUJA_ANTERIORES": {
-      "casos": 6,
-      "questoes": 24
+      "casos": 8,
+      "questoes": 32
     },
     "CESPE_AUDITOR_ANT": {
       "casos": 27,
@@ -67,10 +67,10 @@ window.DAVI_P3_DB = {
   },
   "distribuicao_niveis_1a5": {
     "1": 16,
-    "2": 47,
-    "3": 152,
-    "4": 138,
-    "5": 39
+    "2": 41,
+    "3": 138,
+    "4": 178,
+    "5": 59
   },
   "regua_10provas_cebraspe": {
     "schema_version": "omega-discursiva-10provas-cebraspe-v1.0",
@@ -504,12 +504,12 @@ window.DAVI_P3_DB = {
     ]
   },
   "guruja_discursivas": {
-    "schema_version": "guruja-discursivas-p3-v1.0",
-    "gerado_em": "2026-12-21T14:11:03.464456+00:00",
-    "total_cards": 32,
+    "schema_version": "guruja-discursivas-p3-v2.0-13ineditas",
+    "gerado_em": "2026-12-25T18:57:25.299871+00:00",
+    "total_cards": 42,
     "total_dicas_estrategicas": 21,
-    "total_ineditas_guruja": 5,
-    "total_anteriores_guruja": 6,
+    "total_ineditas_guruja": 13,
+    "total_anteriores_guruja": 8,
     "cards": [
       {
         "id": "GURUJA-DICA-01",
@@ -2035,14 +2035,15 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-INED-01",
         "ordem": 101,
         "tipo": "QUESTAO_INEDITA",
-        "tipo_label": "✍️ Inédita Guruja #01",
+        "tipo_label": "✍️ Inédita Guruja #01/13",
         "disciplina_cod": "CD",
         "disciplina_nome": "Ciência de Dados",
-        "meta_origem": "Leidi/Meta-04 • Meta-05",
+        "meta_origem": "Meta 05 • DISC.4611.127347",
+        "codigo_disc": "DISC.4611.127347",
         "titulo": "Inédita Guruja 01 — Ciência em Dados. Banco de Dados",
-        "subtitulo": "Ciência de Dados • Meta Discursiva SEFAZ/AL (Leidi/Meta-04 • Meta-05)",
+        "subtitulo": "Ciência de Dados • Meta 05 • DISC.4611.127347",
         "resumo_rua": "Modelagem relacional de compras/suprimentos envolvendo Fornecedor, Pedido, Produto e Item: (1) cardinalidades e participação mínima/máxima; (2) modelo lógico relacional com PKs e FKs resolvendo N:M; (3) integridades de entidade, referencial…",
-        "tempo_leitura_min": 8,
+        "tempo_leitura_min": 11,
         "gatilhos_memoria": [
           "N:M",
           "chave substituta",
@@ -2061,6 +2062,94 @@ window.DAVI_P3_DB = {
           "A chave natural representa um identificador do negócio, como o CNPJ; a substituta é artificial, como id_fornecedor. Embora a substituta desacople as referências do identificador de negócio, ela não impede CNPJs duplicados. Logo, o CNPJ deve continuar único e obrigatório. Se ITEM receber uma PK artificial, também será necessária a unicidade de (id_pedido, id_produto). A afirmação da equipe, portanto, é incorreta."
         ],
         "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #26784696 • Índice #6 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.127347 — Questão Inédita 01 - Ciência em Dados. Banco de Dados (Meta 5)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Salve, aluno Guruja!"
+          },
+          {
+            "kind": "p",
+            "text": "Bora para mais uma?"
+          },
+          {
+            "kind": "p",
+            "text": "Que tal treinarmos uma questão inédita elabora pela Guruja em parceria com o TI Descomplicada?"
+          },
+          {
+            "kind": "p",
+            "text": "Hoje vamos treinar um tema de Banco de Dados que merece bastante atenção para a SEFAZ/AL, especialmente porque a prova será do Cebraspe e o edital permite uma abordagem que vai além da simples memorização de conceitos."
+          },
+          {
+            "kind": "p",
+            "text": "A questão reúne, em um único caso prático, vários pontos centrais de modelagem de dados e modelo relacional: entidades e relacionamentos, cardinalidades, transformação do modelo conceitual em relações, chaves primárias e estrangeiras, integridades e escolha entre chaves naturais e substitutas."
+          },
+          {
+            "kind": "p",
+            "text": "Fique atento e capriche aí!"
+          },
+          {
+            "kind": "p",
+            "text": "📹 Além do espelho e da resposta padrão, temos também o comentário em vídeo feito pelo professor Mathias para você perceber os detalhes do enunciado e aperfeiçoar ainda mais o seu preparo para a discursiva. O vídeo está disponível nas coordenadas. 💚"
+          },
+          {
+            "kind": "p",
+            "text": "Vamos!"
+          },
+          {
+            "kind": "p",
+            "text": "QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Uma organização pretende substituir planilhas de aquisição de materiais por um banco de dados relacional. Cada fornecedor possui um CNPJ único e pode ser cadastrado antes de receber pedidos. Cada pedido, identificado por um número interno, está associado a exatamente um fornecedor e contém um ou mais itens. Um produto pode ser cadastrado antes de integrar qualquer pedido e pode participar de diversos pedidos, mas não pode aparecer mais de uma vez no mesmo pedido."
+          },
+          {
+            "kind": "p",
+            "text": "Devem ser registrados a razão social do fornecedor, a data do pedido, a descrição do produto e, para cada item, a quantidade e o preço unitário efetivamente negociado. A quantidade é um inteiro positivo, e o preço não pode ser negativo; ambos são obrigatórios. O preço de um mesmo produto pode variar entre pedidos. A equipe cogita usar identificadores artificiais como chaves primárias e considera que isso dispensaria outras restrições de unicidade."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando a situação apresentada, redija um texto dissertativo que atenda aos seguintes tópicos."
+          },
+          {
+            "kind": "p",
+            "text": "1 Identifique os três relacionamentos entre fornecedor, pedido, item e produto e descreva suas cardinalidades mínimas e máximas, conforme as regras apresentadas. [valor: 2,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2 Proponha quatro relações para o modelo lógico, indicando suas chaves primárias e estrangeiras. Explique como representar a associação entre pedidos e produtos e em qual relação devem permanecer a quantidade e o preço negociado. [valor: 4,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3 Explique as integridades de entidade, referencial e de domínio, apresentando um exemplo de aplicação de cada uma ao caso. [valor: 1,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "4 Compare a chave natural com a chave substituta e avalie a afirmação da equipe sobre a dispensa de outras restrições de unicidade, considerando o CNPJ e a repetição de produtos no pedido. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
           {
             "kind": "p",
             "text": "Padrão de resposta esperado"
@@ -2361,14 +2450,15 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-INED-02",
         "ordem": 102,
         "tipo": "QUESTAO_INEDITA",
-        "tipo_label": "✍️ Inédita Guruja #02",
+        "tipo_label": "✍️ Inédita Guruja #02/13",
         "disciplina_cod": "FINP",
         "disciplina_nome": "Finanças Públicas",
-        "meta_origem": "Leidi/Meta-07 • Meta-05",
+        "meta_origem": "Meta 05 • DISC.4611.132144",
+        "codigo_disc": "DISC.4611.132144",
         "titulo": "Inédita Guruja 02 — AFO - LRF. Dívida Pública",
-        "subtitulo": "Finanças Públicas • Meta Discursiva SEFAZ/AL (Leidi/Meta-07 • Meta-05)",
+        "subtitulo": "Finanças Públicas • Meta 05 • DISC.4611.132144",
         "resumo_rua": "Caso prático estadual sobre LRF (LC 101/2000) e Dívida Pública: (1) enquadramento na dívida consolidada (art. 29) de empréstimo de 18 meses, operação de 10 meses prevista na LOA (§ 3º) e confissão de dívida de 2 anos (§ 1º); (2) excesso de …",
-        "tempo_leitura_min": 5,
+        "tempo_leitura_min": 10,
         "gatilhos_memoria": [
           "LRF",
           "LC 101/2000",
@@ -2387,6 +2477,122 @@ window.DAVI_P3_DB = {
           "Por fim, a operação de R$ 120 milhões infringiu a LRF, e a instituição financeira deveria ter exigido comprovação do atendimento das condições e limites elencados na lei (por exemplo, cumprimentos de limites de dívidas dadas pelo Senado Federal). A operação é nula, devendo ser cancelada mediante devolução apenas do principal, sem juros ou encargos. Como a devolução não ocorrerá no exercício do ingresso, deverá ser consignada reserva específica na LOA seguinte. Essa disciplina também desestimula a própria instituição financeira a participar de uma contratação irregular, pois ela não poderá auferir a remuneração normal do crédito. Até o cancelamento da operação, incidem as restrições a seguir: receber transferências voluntárias; obter garantia, direta ou indireta, de outro ente; e contratar operações de crédito, ressalvadas as destinadas ao pagamento da dívida mobiliária. Ademais, diante do excesso de R$ 40 milhões em relação à regra constitucional referida (regra de ouro, tratada na Constituição Federal em seu art. 167, III), deverá ser constituída reserva nesse mesmo montante. O art. 33, § 4º, determina a constituição de reserva no montante equivalente ao excesso quando não for atendida a regra de ouro constitucional. A lógica da chamada regra de ouro é limitar a utilização do endividamento para financiamento de despesas que não representem formação ou aquisição de ativos, preservadas as exceções constitucionais. Isso reforça a equidade intergeracional e a sustentabilidade fiscal."
         ],
         "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #26784697 • Índice #10 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.132144 — Questão Inédita 02 - AFO: LRF. Dívida Pública (Meta 5)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Faala, fera!"
+          },
+          {
+            "kind": "p",
+            "text": "Bora para mais uma inédita elabora pela equipe Guruja? 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "Nesta atividade, vamos trabalhar um tema clássico de Direito Financeiro e Responsabilidade Fisca: os limites da dívida pública, a recondução da dívida consolidada e as consequências da contratação irregular de operações de crédito."
+          },
+          {
+            "kind": "p",
+            "text": "A proposta foi elaborada com base na Lei de Responsabilidade Fiscal (LC nº 101/2000) e apresenta uma situação prática envolvendo o acompanhamento da dívida estadual, a ultrapassagem do limite legal e a contratação de uma nova operação de crédito em desacordo com as exigências fiscais."
+          },
+          {
+            "kind": "p",
+            "text": "Nesta inédita, você deverá demonstrar domínio de quatro eixos centrais:"
+          },
+          {
+            "kind": "p",
+            "text": "Classificação da dívida pública: identificação das obrigações que integram a dívida consolidada, com atenção aos prazos, à natureza das operações e às hipóteses de enquadramento previstas na LRF."
+          },
+          {
+            "kind": "p",
+            "text": "Recondução da dívida aos limites legais: prazo para eliminação do excesso, percentual mínimo de redução no primeiro período e restrições impostas ao ente enquanto permanecer acima do limite."
+          },
+          {
+            "kind": "p",
+            "text": "Consequências da não recondução: efeitos jurídicos e fiscais decorrentes da permanência do excesso após o encerramento do prazo legal, considerando também as particularidades do último ano de mandato."
+          },
+          {
+            "kind": "p",
+            "text": "Operações de crédito irregulares: exigências aplicáveis à instituição financeira, consequências da contratação em desacordo com a LRF, tratamento do principal não devolvido no exercício e observância da chamada regra de ouro, prevista no art. 167, III, da Constituição Federal."
+          },
+          {
+            "kind": "p",
+            "text": "Como estamos treinando para o Cebraspe, procure construir uma resposta objetiva, tecnicamente fundamentada e organizada de acordo com os quatro comandos do enunciado. Cada tópico vale 2,50 pontos, de modo que deixar de enfrentar qualquer um deles pode comprometer significativamente sua pontuação."
+          },
+          {
+            "kind": "p",
+            "text": "Nosso objetivo é desenvolver a capacidade de aplicar a LRF a uma situação concreta, articulando conceitos, cálculos e consequências legais em um texto claro e completo."
+          },
+          {
+            "kind": "p",
+            "text": "OBS: Por fins didáticos e disposições da letra adaptada, mantivemos o padrão de respostas com mais de 30 linhas, mas busque treinar consolidando em apenas 30 linhas, ok?"
+          },
+          {
+            "kind": "p",
+            "text": "Vamos!"
+          },
+          {
+            "kind": "p",
+            "text": "QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Ao final do primeiro quadrimestre de 2026, último ano do mandato do governador, a unidade da SEFAZ de determinado Estado, responsável pelo acompanhamento da dívida pública estadual, apurou que o limite aplicável à dívida consolidada do Estado correspondia, para os fins desta questão, a R$ 10 bilhões, enquanto o montante apurado alcançava R$ 10,8 bilhões."
+          },
+          {
+            "kind": "p",
+            "text": "Na apuração, foram identificadas, entre outras, as seguintes obrigações: empréstimo bancário de R$ 500 milhões, amortizável em dezoito meses; operação de crédito de R$ 300 milhões, com prazo de dez meses, cujos recursos constaram da LOA; e obrigação de R$ 200 milhões, amortizável em dois anos, decorrente de confissão formal de dívida pelo Estado."
+          },
+          {
+            "kind": "p",
+            "text": "Apesar do excesso apurado, o Estado celebrou, no quadrimestre seguinte, nova operação interna de crédito de R$ 120 milhões com instituição financeira privada, destinada a despesas de investimento. A instituição não exigiu comprovação de observância dos limites da LRF. Posteriormente, o controle interno concluiu que a contratação infringira a legislação e que não seria possível devolver os recursos no mesmo exercício financeiro."
+          },
+          {
+            "kind": "p",
+            "text": "Apurou-se, ainda, que as operações de crédito realizadas no exercício ultrapassaram em R$ 40 milhões o parâmetro constitucional aplicável às despesas de capital, não tendo sido atendida a exceção constitucional pertinente."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando exclusivamente a disciplina da Lei Complementar nº 101/2000 e os fatos apresentados, redija texto dissertativo acerca da situação fiscal do Estado. Ao elaborar seu texto, faça o que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1. Classifique juridicamente as três obrigações descritas na situação, esclarecendo seu enquadramento segundo a LRF. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2. Indique o prazo e o montante mínimo de redução exigidos para recondução da dívida ao limite e explicite as restrições e providências aplicáveis ao Estado enquanto perdurar o excesso. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3. Explique as consequências caso a dívida não seja integralmente reconduzida ao limite até o final do prazo legal. [valor: 2,50 ponto]"
+          },
+          {
+            "kind": "p",
+            "text": "4. Analise a validade da operação de R$ 120 milhões contratada com a instituição financeira, indicando as obrigações da instituição, as providências decorrentes da irregularidade, o tratamento orçamentário caso o principal não seja devolvido no exercício e a consequência decorrente do descumprimento do parâmetro constitucional relativo às operações de crédito e às despesas de capital. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
           {
             "kind": "p",
             "text": "QUESITOS AVALIADOS"
@@ -2469,21 +2675,23 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-INED-03",
         "ordem": 103,
         "tipo": "QUESTAO_INEDITA",
-        "tipo_label": "✍️ Inédita Guruja #03",
+        "tipo_label": "✍️ Inédita Guruja #03/13",
         "disciplina_cod": "FINP",
         "disciplina_nome": "Finanças Públicas",
-        "meta_origem": "Leidi/Meta-10 • Meta-05",
+        "meta_origem": "Meta 05 • DISC.4611.136965",
+        "codigo_disc": "DISC.4611.136965",
         "titulo": "Inédita Guruja 03 — Finanças Públicas - Funções do Governo. Bens Públicos",
-        "subtitulo": "Finanças Públicas • Meta Discursiva SEFAZ/AL (Leidi/Meta-10 • Meta-05)",
+        "subtitulo": "Finanças Públicas • Meta 05 • DISC.4611.136965",
         "resumo_rua": "Caso prático de calamidade/reconstrução regional e poluição hídrica cobrando: (1) identificação das 3 funções de Musgrave (alocativa na drenagem/encostas/saneamento, distributiva no auxílio a desalojados e tarifa social, estabilizadora na l…",
-        "tempo_leitura_min": 5,
+        "tempo_leitura_min": 11,
         "gatilhos_memoria": [
           "Musgrave",
           "seleção adversa",
           "risco moral",
           "problema do carona",
           "Pigou",
-          "Coase"
+          "Coase",
+          "30 linhas"
         ],
         "cenario_resumo": "Caso prático de calamidade/reconstrução regional e poluição hídrica cobrando: (1) identificação das 3 funções de Musgrave (alocativa na drenagem/encostas/saneamento, distributiva no auxílio a desalojados e tarifa social, estabilizadora na linha de crédito anticíclica); (2) refutação de crítica contra crédito público de longo prazo (mercados incompletos, assimetria de informação, seleção adversa, risco moral e externalidades positivas); (3) bem público puro e problema do carona (drenagem/encostas via tributos) vs. bens excludentes tarifáveis com tarifa social (água/esgoto); e (4) externalidade negativa de efluentes industriais: tributo corretivo de Pigou vs. inviabilidade prática do Teorema de Coase ante milhares de afetados dispersos (altos custos de transação).",
         "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / ~29 Linhas)",
@@ -2494,6 +2702,146 @@ window.DAVI_P3_DB = {
           "O lançamento de efluentes é externalidade negativa, pois o custo marginal social supera o privado e a produção excede o ótimo. A cobrança proposta segue Pigou, pois faz a indústria internalizar o dano. Para Coase, a negociação privada seria eficiente se os direitos de propriedade fossem definidos e os custos de transação, baixos. Porém, na situação hipotética, os afetados são milhares e dispersos, o que encarece a negociação e favorece a solução pigouviana."
         ],
         "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #26784698 • Índice #15 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.136965 — Questão Inédita 03 - Finanças Públicas: Funções do Governo. Bens Públicos (Meta 5)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Salve, guerreiro! 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "Nesta atividade, vamos treinar uma questão discursiva inédita, elaborada especialmente pela equipe Guruja, com foco em um tema importante para a sua preparação: Teoria das Finanças Públicas e atuação do Estado na economia."
+          },
+          {
+            "kind": "p",
+            "text": "A proposta apresenta uma situação hipotética envolvendo os impactos econômicos e sociais de chuvas intensas e as medidas adotadas pelo governo estadual para enfrentar seus efeitos. A partir desse cenário, você deverá demonstrar sua capacidade de articular conceitos teóricos e aplicá-los a situações concretas."
+          },
+          {
+            "kind": "p",
+            "text": "O enunciado reúne assuntos clássicos de Finanças Públicas, como funções alocativa, distributiva e estabilizadora do governo, falhas de mercado, mercados incompletos, externalidades e características dos bens públicos."
+          },
+          {
+            "kind": "p",
+            "text": "Mas atenção a um ponto importante sobre a abrangência do conteúdo! Embora alguns conceitos explorados na questão, como bens públicos, externalidades e mercados incompletos, não estejam expressos em Finanças Públicas, eles possuem relação direta com a Teoria das Finanças Públicas (itens do tópico 1), especialmente quando analisados sob a perspectiva da intervenção estatal, da correção de falhas de mercado e do financiamento dos gastos públicos. Nesse sentido, a proposta foi construída para explorar diferentes tópicos previstos na ementa de Finanças Públicas:"
+          },
+          {
+            "kind": "p",
+            "text": "Itens 1.1 (Funções do Estado e função de bem-estar) e 1.2 (Políticas alocativas, distributivas e de estabilização): funções econômicas do governo, abrangendo as funções alocativa, distributiva e estabilizadora."
+          },
+          {
+            "kind": "p",
+            "text": "função alocativa e correção de falhas de mercado, incluindo a atuação do Estado como financiador diante de mercados incompletos e externalidades positivas."
+          },
+          {
+            "kind": "p",
+            "text": "Itens 1.2 e 1.3 (Financiamento dos gastos públicos, tributação e equidade): provisão de bens e serviços públicos e financiamento dos gastos governamentais, permitindo discutir a diferença entre despesas custeadas por tributos e serviços remunerados por tarifas."
+          },
+          {
+            "kind": "p",
+            "text": "Itens 1.3 e 1.4 (Tipos de tributos; progressividade, regressividade e neutralidade): tributação e seus efeitos econômicos, incluindo o papel dos tributos na correção de externalidades negativas, como ocorre na tributação pigouviana, e a discussão sobre soluções negociadas associadas ao teorema de Coase."
+          },
+          {
+            "kind": "p",
+            "text": "Inclusive, há questões recentes da própria banca que relacionam a função alocativa do governo à provisão de bens públicos, reforçando a pertinência dessa abordagem. Como exemplo, vale conferir a questão #3830499 do Tec Concursos."
+          },
+          {
+            "kind": "p",
+            "text": "Atenção especial à estrutura da resposta! Durante o treino, procure identificar todos os comandos, relacionar os conceitos ao caso concreto e desenvolver argumentos tecnicamente fundamentados, evitando respostas limitadas à reprodução de definições."
+          },
+          {
+            "kind": "p",
+            "text": "Lembre-se: uma boa discursiva exige domínio do conteúdo, capacidade de relacionar conhecimentos e, principalmente, atendimento integral aos comandos da questão!"
+          },
+          {
+            "kind": "p",
+            "text": "Bons estudos e vamos pra cima! 💪🚀"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Após chuvas intensas, o estado Alfa teve rodovias, sistemas de drenagem e redes de saneamento danificados, milhares de famílias desalojadas e queda da atividade e do emprego. O governo estadual anunciou:"
+          },
+          {
+            "kind": "p",
+            "text": "obras de drenagem e de contenção de encostas, custeadas pelo Tesouro estadual;"
+          },
+          {
+            "kind": "p",
+            "text": "ampliação das redes de água e esgoto, serviço cobrado por tarifa, com tarifa social para famílias de baixa renda;"
+          },
+          {
+            "kind": "p",
+            "text": "auxílio temporário às famílias desalojadas; e"
+          },
+          {
+            "kind": "p",
+            "text": "linha de crédito de longo prazo com juros subsidiados, operada pela agência de fomento estadual, para pequenas e médias empresas atingidas, com o objetivo declarado de evitar demissões e sustentar a demanda durante a retração."
+          },
+          {
+            "kind": "p",
+            "text": "O governo estuda, ainda, cobrar das indústrias valor proporcional à carga de efluentes lançada sem tratamento no rio que abastece a capital. Entidades empresariais preferem a negociação direta com as comunidades ribeirinhas afetadas, que somam milhares de famílias."
+          },
+          {
+            "kind": "p",
+            "text": "Na Assembleia Legislativa, a oposição sustentou que o Estado não deveria financiar empresas, pois o crédito caberia exclusivamente ao sistema financeiro privado, e que água e esgoto, por serem bens públicos como a drenagem, deveriam ser gratuitos."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando essa situação hipotética, redija, na condição de Auditor Fiscal de Alfa encarregado de subsidiar nota técnica sobre as medidas, um texto dissertativo que, à luz da teoria das finanças públicas, atenda ao que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1 - Identifique, nas medidas do pacote, as funções alocativa, distributiva e estabilizadora do governo, conceituando cada uma delas. [valor: 2,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2 - Avalie o argumento da oposição sobre o crédito, explicando como mercados incompletos e externalidades positivas podem justificar a atuação da agência de fomento. [valor: 3,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3 - Conceitue bem público puro e, com base nesse conceito, explique por que a drenagem e a contenção de encostas são custeadas por tributos, ao passo que água e esgoto podem ser cobrados por tarifa. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "4 - Explique por que o lançamento de efluentes é externalidade negativa e compare as propostas do governo e das entidades empresariais à luz das abordagens de Pigou e de Coase, considerando o papel da tributação na correção de falhas de mercado e indicando se as condições para a eficiência da negociação privada estão presentes no caso. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
           {
             "kind": "p",
             "text": "QUESITOS AVALIADOS"
@@ -2588,14 +2936,15 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-INED-04",
         "ordem": 104,
         "tipo": "QUESTAO_INEDITA",
-        "tipo_label": "✍️ Inédita Guruja #04",
+        "tipo_label": "✍️ Inédita Guruja #04/13",
         "disciplina_cod": "RETRI",
         "disciplina_nome": "Reforma Tributária",
-        "meta_origem": "Leidi/Meta-12 • Meta-05",
+        "meta_origem": "Meta 05 • DISC.4611.139455",
+        "codigo_disc": "DISC.4611.139455",
         "titulo": "Inédita Guruja 04 — Reforma Tributária",
-        "subtitulo": "Reforma Tributária • Meta Discursiva SEFAZ/AL (Leidi/Meta-12 • Meta-05)",
+        "subtitulo": "Reforma Tributária • Meta 05 • DISC.4611.139455",
         "resumo_rua": "Planejamento tributário equivocado da 'Indústria Massagueira' (fabricante de utensílios fora da exceção da ZFM) na transição da Reforma Tributária (EC 132/2023 e LC 214/2025): (1) em 2027–2028, PIS/Cofins são extintos com a entrada da CBS (…",
-        "tempo_leitura_min": 17,
+        "tempo_leitura_min": 21,
         "gatilhos_memoria": [
           "EC 132/2023",
           "LC 214/2025",
@@ -2613,6 +2962,110 @@ window.DAVI_P3_DB = {
           "Por fim, de 2029 a 2032 as alíquotas do ICMS são fixadas em proporções decrescentes das alíquotas previstas na legislação: 9/10 em 2029, 8/10 em 2030, 7/10 em 2031 e 6/10 em 2032. A redução de 40% considerada pela empresa aplica-se, portanto, apenas a 2032. Os benefícios fiscais também são afetados, pois aqueles não alcançados pela redução das alíquotas são reduzidos na mesma proporção, de modo que não permanecem inalterados."
         ],
         "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #26784699 • Índice #21 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.139455 — Questão Inédita 04 - Reforma Tributária (Meta 5)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Chegou a hora de mais um treinamento de discursiva para a SEFAZ/AL! 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "E a atividade de hoje é especial! Trouxemos uma questão INÉDITA, elaborada especialmente pelo professor Rabelo para a nossa preparação, abordando um dos assuntos que merecem atenção nesta reta final: a Reforma Tributária e suas regras de transição."
+          },
+          {
+            "kind": "p",
+            "text": "A Emenda Constitucional nº 132/2023 e a Lei Complementar nº 214/2025 representam marcos fundamentais da nova sistemática de tributação sobre o consumo. Por isso, é essencial que você esteja preparado para enfrentar questões que exijam a capacidade de interpretar situações concretas e apresentar respostas tecnicamente fundamentadas."
+          },
+          {
+            "kind": "p",
+            "text": "Nesta atividade, queremos que você exercite especialmente a organização das ideias, a precisão jurídica e a objetividade na construção da resposta, observando os três aspectos exigidos pelo enunciado e a pontuação atribuída a cada um deles."
+          },
+          {
+            "kind": "p",
+            "text": "Além do espelho de correção, teremos um vídeo com a resolução da questão, conduzida pelo professor Rabelo, disponível nas coordenadas!"
+          },
+          {
+            "kind": "p",
+            "text": "Essa é uma excelente oportunidade para aprofundar o aprendizado, compreender as expectativas de correção e identificar possíveis pontos de aprimoramento na sua produção textual."
+          },
+          {
+            "kind": "p",
+            "text": "Nossa recomendação é que você primeiro resolva a questão como se estivesse no dia da prova, sem consultar materiais. Depois, compare sua resposta com o espelho e aproveite a resolução em vídeo para consolidar o conhecimento e aperfeiçoar sua técnica discursiva."
+          },
+          {
+            "kind": "p",
+            "text": "Lembre-se: na prova discursiva, não basta conhecer o conteúdo. É preciso demonstrar esse conhecimento de forma clara, organizada e alinhada ao que a banca efetivamente solicita."
+          },
+          {
+            "kind": "p",
+            "text": "Capriche na sua resposta e aproveite ao máximo essa atividade inédita! Vamos pra cima! 💪🚀"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "A Indústria Massagueira Ltda., estabelecida em Maceió – AL e não optante pelo Simples Nacional, fabrica utensílios domésticos que não têm industrialização incentivada na Zona Franca de Manaus. Ao elaborar o planejamento tributário dos próximos anos, a empresa adotou as premissas descritas a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Para 2027 e 2028, considerou que continuará pagando a contribuição para o PIS e a Cofins ao lado da CBS e que o IPI estará extinto. Considerou, ainda, que o IBS será calculado apenas pela alíquota estadual de 0,1%, como em 2026, que a CBS será cobrada sem qualquer ajuste e que as alíquotas de referência desses tributos serão fixadas por lei complementar."
+          },
+          {
+            "kind": "p",
+            "text": "Para os exercícios de 2029 a 2032, considerou que o ICMS sobre seus produtos será cobrado com redução de 40% das alíquotas previstas na legislação estadual em todos os exercícios do período. Considerou, por fim, que os benefícios fiscais do ICMS de que usufrui não sofrerão alteração até a extinção do imposto."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando a situação hipotética apresentada, redija um texto dissertativo, com base na Emenda Constitucional n.º 132/2023 e na Lei Complementar n.º 214/2025, abordando, necessariamente, os seguintes aspectos:"
+          },
+          {
+            "kind": "p",
+            "text": "1 Esclareça se estão corretas as premissas da empresa para 2027 e 2028 quanto à contribuição para o PIS, à Cofins e ao IPI. [valor: 3,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2 Indique as alíquotas do IBS aplicáveis em 2027 e 2028, a sua correlação com a alíquota da CBS nesse período e o ato que fixa as alíquotas de referência desses tributos. [valor: 3,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3 Indique as alíquotas do ICMS aplicáveis aos produtos da empresa de 2029 a 2032 e o possível impacto nos benefícios fiscais do ICMS. [valor: 3,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
           {
             "kind": "p",
             "text": "ESPELHO"
@@ -3011,33 +3464,224 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-INED-05",
         "ordem": 105,
         "tipo": "QUESTAO_INEDITA",
-        "tipo_label": "✍️ Inédita Guruja #05",
+        "tipo_label": "✍️ Inédita Guruja #05/13",
         "disciplina_cod": "AUD",
         "disciplina_nome": "Auditoria Fiscal",
-        "meta_origem": "Leidi/Meta-14 • Meta-06",
+        "meta_origem": "Meta 06 • DISC.4611.141536",
+        "codigo_disc": "DISC.4611.141536",
         "titulo": "Inédita Guruja 05 — Auditoria Fiscal",
-        "subtitulo": "Auditoria Fiscal • Meta Discursiva SEFAZ/AL (Leidi/Meta-14 • Meta-06)",
-        "resumo_rua": "Auditoria fiscal no Ativo Circulante de indústria alimentícia em Alagoas cuja conta Caixa apresenta saldo credor ('estouro de caixa'): natureza devedora da conta Caixa, nexo com pagamentos à margem da escrituração por omissão de receitas, t…",
-        "tempo_leitura_min": 5,
+        "subtitulo": "Auditoria Fiscal • Meta 06 • DISC.4611.141536",
+        "resumo_rua": "Auditoria no Ativo Circulante de indústria alimentícia em Arapiraca/AL com saldo credor na conta Caixa ('estouro de caixa'): natureza devedora e piso zero, omissão de lançamentos a débito (vendas à vista) com manutenção dos créditos (pagame…",
+        "tempo_leitura_min": 8,
         "gatilhos_memoria": [
           "Lei Estadual nº 5.900/1996",
           "estouro de caixa",
-          "omissão de receitas",
           "presunção legal",
           "saldo credor de caixa",
+          "omissão de receitas",
           "omissão de receita",
-          "ESPELHO"
+          "30 linhas"
         ],
-        "cenario_resumo": "Auditoria fiscal no Ativo Circulante de indústria alimentícia em Alagoas cuja conta Caixa apresenta saldo credor ('estouro de caixa'): natureza devedora da conta Caixa, nexo com pagamentos à margem da escrituração por omissão de receitas, técnica de recomposição do fluxo para apurar o limite inferior omitido e presunção legal de ocorrência de operação tributável sem pagamento do imposto na Lei Estadual AL nº 5.900/1996.",
-        "redacao_modelo_titulo": "Proposta de Solução / Espelho Oficial Guruja (Auditoria Fiscal ICMS/AL)",
+        "cenario_resumo": "Auditoria no Ativo Circulante de indústria alimentícia em Arapiraca/AL com saldo credor na conta Caixa ('estouro de caixa'): natureza devedora e piso zero, omissão de lançamentos a débito (vendas à vista) com manutenção dos créditos (pagamentos), recomposição contábil do fluxo diário (limite inferior = maior saldo credor) e presunção legal relativa de operação interna tributada sem documento fiscal na Lei Estadual AL nº 5.900/1996.",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / ~26 Linhas)",
         "redacao_modelo_paragrafos": [
-          "Trata-se de auditoria no ativo circulante de empresa fabricante de produtos alimentícios, localizada no Estado de Alagoas.",
-          "A conta caixa está apresentando saldo credor, situação conhecida como saldo credor de caixa ou estouro de caixa. Essa é uma conta que representa o numerário que existe fisicamente na empresa, de maneira que – em condições normais – seu saldo não poderia ser negativo (credor). Na pior das hipóteses, o saldo da conta caixa seria igual a zero. (2,5 pontos)",
-          "O cenário observado pode ter sido causado pela omissão de receitas, tendo o contribuinte deixado de escriturá-las para reduzir a base de cálculo dos tributos correspondentes. Nesse sentido, a empresa deixa de efetuar lançamentos de receitas que aumentariam o saldo da conta “caixa”, e não faz o mesmo com as despesas que reduzem o saldo dessa conta. Em outros termos, o contribuinte omite um ou mais lançamentos a débito na conta caixa (por exemplo, receitas recebidas à vista), e escritura os lançamentos a crédito nessa conta de forma regular (por exemplo, pagamento de despesas a vista). (2,5 pontos)",
-          "É possível determinar um limite inferior para a receita omitida, ou seja, é possível concluir que o contribuinte omitiu – no mínimo – um determinado valor. Para apurar esse montante, a auditoria fiscal deve calcular o saldo do caixa ao longo de todo o período analisado. Esse procedimento é denominado recomposição contábil do fluxo de caixa da empresa. Ao efetuar a recomposição, pode-se concluir que a receita omitida seria, no mínimo, igual ao maior saldo credor existente no período. (2,5 pontos)",
-          "Finalmente, pode-se dizer que o saldo credor de caixa caracteriza hipótese de presunção de omissão de receita. É o que prevê a lei do ICMS/AL, ao estatuir que se presumem ocorridas operações ou prestações, internas, tributadas, sem pagamento do imposto e desacompanhadas de documento fiscal, ressalvada ao sujeito passivo a prova da improcedência da presunção, dentre outras, a omissão de registro de aplicação de recursos em contas representativas de disponibilidades ou direitos. (2,5 pontos)"
+          "Na auditoria do ativo circulante da fabricante de alimentos de Alagoas, o primeiro ponto é o que está errado: a conta Caixa representa o dinheiro que existe de fato na empresa e, por isso, não pode ficar com saldo credor. Na pior das hipóteses, o saldo seria igual a zero. Quando o saldo fica credor, temos o chamado estouro de caixa, ou saldo credor de caixa, sinal de que a escrituração tem falhas.",
+          "O segundo ponto é a causa provável: a omissão de receitas. A empresa deixa de lançar a débito no Caixa as receitas recebidas à vista, para reduzir a base de cálculo dos tributos, mas continua lançando a crédito, de forma regular, o pagamento das despesas. Assim, as saídas aparecem e as entradas não, e o saldo do caixa fica credor.",
+          "O terceiro ponto é como a auditoria apura o valor: ela faz a recomposição contábil do fluxo de caixa, calculando o saldo do caixa ao longo de todo o período analisado. O maior saldo credor encontrado no período é o valor mínimo da receita omitida, pois a empresa omitiu, no mínimo, essa quantia para que o caixa não ficasse negativo.",
+          "Por fim, o fundamento legal: o saldo credor de caixa caracteriza hipótese de presunção de omissão de receita. A lei do ICMS/AL presume ocorridas operações ou prestações internas tributadas, sem pagamento do imposto e sem documento fiscal, quando há omissão de registro de aplicação de recursos em contas de disponibilidades ou direitos. Essa presunção é relativa: o contribuinte pode provar que ela é improcedente."
         ],
         "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #26989485 • Índice #29 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.141536 — Questão Inédita 05 - Auditoria Fiscal (Meta 6)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Salve, aluno Guruja!"
+          },
+          {
+            "kind": "p",
+            "text": "Nesta atividade, iremos treinar um tema com grande potencial de cobrança na prova discursiva da SEFAZ/AL: Auditoria Fiscal da conta Caixa e identificação de omissão de receitas."
+          },
+          {
+            "kind": "p",
+            "text": "Trata-se de uma questão inédita integrando conhecimentos de Contabilidade, Auditoria e Legislação Tributária Estadual, exigindo que o candidato vá além do domínio teórico e demonstre capacidade de aplicar esses conhecimentos à atividade do auditor fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "🚨 Atenção à fundamentação legal! Não basta identificar a irregularidade sob a perspectiva contábil. É fundamental estabelecer a relação entre os fatos constatados pelo auditor e a legislação tributária estadual. Além disso, considerando o perfil do Cebraspe, procure responder individualmente a cada quesito, utilizando linguagem técnica, objetiva e precisa, respeitando o limite de 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Bora garantir esses pontos na nossa discursiva! 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Ao realizar auditoria no ativo circulante de empresa fabricante de produtos alimentícios, localizada no município de Arapiraca-AL, o auditor fiscal Hermeto Pascoal, durante a análise sobre os registros da conta Caixa, se deparou com a seguinte situação:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Caixa",
+                ""
+              ],
+              [
+                "50.000",
+                "60.000",
+                ""
+              ],
+              [
+                "40.000",
+                "65.000",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Com intuito de aprofundar suas análises, Sr. Pascoal coletou registros em papel e em meio eletrônico das operações de compra e venda à vista do contribuinte encontrados no setor de contabilidade (alguns deles não constantes dos registros “oficiais”)."
+          },
+          {
+            "kind": "p",
+            "text": "Ao ser questionado formalmente, o contribuinte não apresentou nenhuma declaração que justificasse a situação encontrada pelo auditor."
+          },
+          {
+            "kind": "p",
+            "text": "Diante do exposto, responda, de modo fundamentado, em até 30 linhas, ao seguinte:"
+          },
+          {
+            "kind": "p",
+            "text": "a) O que está ocorrendo com a conta Caixa do contribuinte? Essa situação pode ocorrer em condições normais? (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "b) Em sua opinião, qual(is) atitude(s) do contribuinte pode(m) ter gerado o cenário observado na conta Caixa? (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "c) É possível calcular o valor da receita eventualmente omitida pelo contribuinte? Como a auditoria fiscal poderia proceder nesse sentido? (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "d) Informe se, de acordo com o disposto na Lei Estadual nº 5.900/1996, o fato observado caracteriza omissão de receita. Justifique suas respostas com o disposto na referida Lei. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Trata-se de auditoria no ativo circulante de empresa fabricante de produtos alimentícios, localizada no Estado de Alagoas."
+          },
+          {
+            "kind": "p",
+            "text": "A conta caixa está apresentando saldo credor, situação conhecida como saldo credor de caixa ou estouro de caixa. Essa é uma conta que representa o numerário que existe fisicamente na empresa, de maneira que – em condições normais – seu saldo não poderia ser negativo (credor). Na pior das hipóteses, o saldo da conta caixa seria igual a zero. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "O cenário observado pode ter sido causado pela omissão de receitas, tendo o contribuinte deixado de escriturá-las para reduzir a base de cálculo dos tributos correspondentes. Nesse sentido, a empresa deixa de efetuar lançamentos de receitas que aumentariam o saldo da conta “caixa”, e não faz o mesmo com as despesas que reduzem o saldo dessa conta. Em outros termos, o contribuinte omite um ou mais lançamentos a débito na conta caixa (por exemplo, receitas recebidas à vista), e escritura os lançamentos a crédito nessa conta de forma regular (por exemplo, pagamento de despesas a vista). (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "É possível determinar um limite inferior para a receita omitida, ou seja, é possível concluir que o contribuinte omitiu – no mínimo – um determinado valor. Para apurar esse montante, a auditoria fiscal deve calcular o saldo do caixa ao longo de todo o período analisado. Esse procedimento é denominado recomposição contábil do fluxo de caixa da empresa. Ao efetuar a recomposição, pode-se concluir que a receita omitida seria, no mínimo, igual ao maior saldo credor existente no período. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Finalmente, pode-se dizer que o saldo credor de caixa caracteriza hipótese de presunção de omissão de receita. É o que prevê a lei do ICMS/AL, ao estatuir que se presumem ocorridas operações ou prestações, internas, tributadas, sem pagamento do imposto e desacompanhadas de documento fiscal, ressalvada ao sujeito passivo a prova da improcedência da presunção, dentre outras, a omissão de registro de aplicação de recursos em contas representativas de disponibilidades ou direitos. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou o saldo credor de caixa (ou estouro de caixa) – 1,00 ponto"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que isso não poderia acontecer em situações normais – 1,00 ponto"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que, no pior dos cenários, o saldo do caixa é zero – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que o contribuinte agiu para omitir receitas – 1,00 ponto"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que o contribuinte, ao deixar de escriturar receitas, deixa de efetuar lançamentos a débito na conta caixa – 1,00 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que o contribuinte escritura normalmente os lançamentos a crédito na conta caixa – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que não é possível estimar com exatidão o montante da receita omitida, apenas considerando as informações constantes na conta caixa, mas apenas o valor mínimo da receita eventualmente omitida – 1,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou a recomposição contábil do fluxo de caixa da empresa – 1,00 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que o saldo credor de caixa é hipótese de presunção legal de omissão de receitas – 1,50 pontos."
+          },
+          {
+            "kind": "p",
+            "text": "Justificou com base na Lei – 1,00 ponto."
+          },
           {
             "kind": "p",
             "text": "Durante a resolução, dê especial atenção aos seguintes aspectos:"
@@ -3064,27 +3708,2470 @@ window.DAVI_P3_DB = {
           },
           {
             "kind": "p",
+            "text": "PADRÃO DE RESPOSTAS"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-06",
+        "ordem": 106,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #06/13",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Meta 08 • DISC.4611.143430",
+        "codigo_disc": "DISC.4611.143430",
+        "titulo": "Inédita Guruja 06 — Ciência em Dados. Aprendizado de Máquina",
+        "subtitulo": "Ciência de Dados • Meta 08 • DISC.4611.143430",
+        "resumo_rua": "Seleção fiscal apoiada por Machine Learning (DISC.4611.143430 — Meta 8): (1) conceito de ML vs. regras manuais; (2) associação justificada ao aprendizado supervisionado (rótulos regular/irregular), não supervisionado (agrupamento sem rótulo…",
+        "tempo_leitura_min": 9,
+        "gatilhos_memoria": [
+          "30 linhas"
+        ],
+        "cenario_resumo": "Seleção fiscal apoiada por Machine Learning (DISC.4611.143430 — Meta 8): (1) conceito de ML vs. regras manuais; (2) associação justificada ao aprendizado supervisionado (rótulos regular/irregular), não supervisionado (agrupamento sem rótulos) e por reforço (escolha sequencial de cruzamentos com recompensas e penalidades); (3) indicação e aplicação fiscal de 1 algoritmo por paradigma; e (4) transfer learning de um setor econômico com histórico farto para outro com escassez de dados rotulados.",
+        "redacao_modelo_titulo": "Proposta de Solução Calibrada em 30 Linhas (13/13 Entregas do Barema — Prof. Felipe Mathias)",
+        "redacao_modelo_paragrafos": [
+          "Aprendizado de máquina consiste na área da computação em que algoritmos induzem automaticamente padrões ou estratégias decisórias a partir de dados ou experiência acumulada. Na seleção fiscal, o classificador ajusta seus parâmetros com base em operações históricas auditadas para estimar o risco de novas operações, diferenciando-se da classificação por regras determinísticas codificadas manualmente pelo auditor fiscal.",
+          "As três aplicações correspondem a paradigmas distintos conforme o sinal que guia o aprendizado. A estimativa de risco em novas operações configura aprendizado supervisionado, orientado pelos rótulos históricos de regularidade ou irregularidade. O agrupamento de contribuintes com perfis fiscais similares constitui aprendizado não supervisionado, guiado pela estrutura intrínseca de semelhança sem rótulos prévios. Já a escolha sequencial de cruzamentos no simulador caracteriza aprendizado por reforço, orientado por recompensas ao detectar inconsistências e penalidades pelo tempo despendido em cada consulta.",
+          "Como algoritmos adequados, pode-se empregar Random Forest no paradigma supervisionado para combinar árvores decisórias e estimar a probabilidade de fraude em novas operações; K-Means no não supervisionado para particionar contribuintes não rotulados em grupos homogêneos de comportamento declaratório; e Q-Learning no reforço para aprender iterativamente uma política ótima que maximize o saldo líquido entre inconsistências apuradas e custo temporal das consultas.",
+          "Por fim, a aprendizagem por transferência (transfer learning) consiste em reaproveitar representações ou parâmetros aprendidos em um domínio de origem para acelerar a modelagem em domínio de destino correlato. O classificador treinado com operações do primeiro setor econômico serve como modelo pré-treinado, submetendo-se a ajuste fino (fine-tuning) ou reestimativa da camada final com os poucos exemplos auditados do segundo setor, o que aproveita padrões estruturais comuns e reduz a necessidade de grande volume de dados rotulados no setor de destino."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313767 • Índice #2 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143430 — Questão Inédita 06 - Ciência em Dados. Aprendizado de Máquina (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Vamos colocar nossos conhecimentos de Inteligência Artificial à prova!"
+          },
+          {
+            "kind": "p",
+            "text": "Elaborada em parceria com o professor Felipe Mathias, esta questão inédita explora um dos temas que merece atenção redobrada na preparação para a discursiva de TINFO da SEFAZ/AL: Machine Learning (Aprendizado de Máquina)."
+          },
+          {
+            "kind": "p",
+            "text": "A relevância desse assunto para a carreira fiscal está diretamente relacionada à modernização das administrações tributárias, que podem utilizar técnicas de aprendizado de máquina para identificar padrões de comportamento, detectar indícios de irregularidades, estimar riscos e direcionar os esforços de fiscalização."
+          },
+          {
+            "kind": "p",
+            "text": "Nesta atividade, procuramos explorar diferentes possibilidades de cobrança:"
+          },
+          {
+            "kind": "p",
+            "text": "Fundamentos de Machine Learning;"
+          },
+          {
+            "kind": "p",
+            "text": "Aprendizado supervisionado, não supervisionado e por reforço;"
+          },
+          {
+            "kind": "p",
+            "text": "Seleção e aplicação de algoritmos;"
+          },
+          {
+            "kind": "p",
+            "text": "Aprendizagem por transferência (Transfer Learning)."
+          },
+          {
+            "kind": "p",
+            "text": "O desafio vai além de saber diferenciar os paradigmas de aprendizagem. Você deverá reconhecer qual deles é adequado a cada situação, selecionar um algoritmo compatível com o problema apresentado e explicar sua aplicação no contexto fiscal. Essa capacidade de associar conceitos teóricos a situações práticas é justamente o que queremos desenvolver nesta etapa da preparação."
+          },
+          {
+            "kind": "p",
+            "text": "🎥 Teremos, ainda, um vídeo de correção desta inédita, que será disponibilizado nas COORDENADAS da atividade. Recomendamos que você produza seu texto antes de assistir ao vídeo, aproveitando a correção para identificar eventuais lacunas conceituais, aprimorar sua argumentação e verificar como poderia tornar sua resposta mais completa e precisa."
+          },
+          {
+            "kind": "p",
+            "text": "Estamos diante de um assunto bastante promissor para a nossa discursiva. Portanto, se perceber alguma dificuldade durante a resolução, retome a teoria e revise as características e aplicações dos principais algoritmos."
+          },
+          {
+            "kind": "p",
+            "text": "Não deixe que um tópico tão estratégico seja o seu ponto fraco no dia da prova. Excelente treinamento!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Um auditor fiscal pretende usar aprendizado de máquina para apoiar a seleção de operações a fiscalizar. A equipe dispõe de um histórico de operações já classificadas como regulares ou irregulares e quer usá-lo para estimar o risco em novas operações. Também pretende agrupar contribuintes com perfis semelhantes a partir de dados fiscais sem rótulos."
+          },
+          {
+            "kind": "p",
+            "text": "Em um simulador, um agente deve escolher sucessivamente quais cruzamentos de dados realizar durante uma análise. Ele recebe recompensas por identificar inconsistências relevantes e penalidades pelo tempo gasto em cada consulta. A administração já dispõe de um modelo de classificação treinado com operações de um setor econômico e avalia aproveitá-lo em outro setor, para o qual há poucos resultados de fiscalização disponíveis para treinamento."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando a situação apresentada, redija um texto dissertativo que atenda aos seguintes tópicos."
+          },
+          {
+            "kind": "p",
+            "text": "1 Defina aprendizado de máquina e diferencie a classificação aprendida com base em dados da classificação por regras definidas manualmente pelo auditor. [valor: 1,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2 Associe cada uma das três aplicações ao aprendizado supervisionado, não supervisionado ou por reforço. Justifique cada associação indicando o que orienta o aprendizado em cada caso. [valor: 3,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3 Indique um algoritmo adequado para cada um dos três paradigmas e explique brevemente como ele seria usado na respectiva aplicação fiscal. [valor: 3,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "4 Explique o que é aprendizagem por transferência, como o modelo treinado no primeiro setor poderia ser aproveitado no segundo e por que isso seria útil diante da escassez de dados rotulados. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "Padrão de resposta esperado"
+          },
+          {
+            "kind": "p",
+            "text": "2.1 — Conceito de aprendizado de máquina | 1,50 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Definiu aprendizado de máquina como aprendizado de padrões ou estratégias a partir de dados ou experiência."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Explicou que o modelo de classificação ajusta seu comportamento com operações históricas para estimar o risco de operações novas."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Distinguiu esse ajuste da aplicação de condições de classificação definidas diretamente pelo auditor."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhuma das entregas.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente uma das entregas.",
+                "0,50"
+              ],
+              [
+                "2",
+                "Apresentou corretamente duas das entregas.",
+                "1,00"
+              ],
+              [
+                "3",
+                "Apresentou corretamente as três entregas.",
+                "1,50"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Na correção, aceite definições equivalentes. A menção genérica a automação ou inteligência artificial é insuficiente para caracterizar o aprendizado."
+          },
+          {
+            "kind": "p",
+            "text": "2.2 — Paradigmas de aprendizagem | 3,00 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Associou a estimativa de risco ao aprendizado supervisionado e identificou a regularidade ou irregularidade como rótulo."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Associou o agrupamento ao aprendizado não supervisionado e explicou a busca de semelhanças sem rótulos prévios."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Associou a escolha sequencial ao aprendizado por reforço e explicou o papel das recompensas e das penalidades no simulador."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhuma das entregas.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente uma das entregas.",
+                "1,00"
+              ],
+              [
+                "2",
+                "Apresentou corretamente duas das entregas.",
+                "2,00"
+              ],
+              [
+                "3",
+                "Apresentou corretamente as três entregas.",
+                "3,00"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Considere completa cada associação acompanhada de justificativa ligada ao cenário."
+          },
+          {
+            "kind": "p",
+            "text": "2.3 — Algoritmos aplicados à fiscalização | 3,00 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Indicou um algoritmo supervisionado adequado e explicou como usá-lo para estimar o risco de novas operações."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Indicou um algoritmo não supervisionado adequado e explicou como usá-lo no agrupamento dos contribuintes."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Indicou um algoritmo de reforço adequado e explicou como usá-lo para aprender a escolher cruzamentos no simulador."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhuma das entregas.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente uma das entregas.",
+                "1,00"
+              ],
+              [
+                "2",
+                "Apresentou corretamente duas das entregas.",
+                "2,00"
+              ],
+              [
+                "3",
+                "Apresentou corretamente as três entregas.",
+                "3,00"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Aceite algoritmos diferentes dos exemplos, desde que adequados ao paradigma e acompanhados de aplicação coerente. O nome do algoritmo, por si só, não completa a entrega."
+          },
+          {
+            "kind": "p",
+            "text": "2.4 — Aprendizagem por transferência | 2,50 pontos"
+          },
+          {
+            "kind": "p",
+            "text": "Entregas consideradas para a correção:"
+          },
+          {
+            "kind": "p",
+            "text": "E1. Definiu aprendizagem por transferência como reaproveitamento de conhecimento aprendido na origem em um destino."
+          },
+          {
+            "kind": "p",
+            "text": "E2. Identificou o modelo treinado com operações do primeiro setor como ponto de partida para o segundo setor."
+          },
+          {
+            "kind": "p",
+            "text": "E3. Descreveu uma forma de reaproveitar e adaptar o modelo com os exemplos disponíveis no segundo setor."
+          },
+          {
+            "kind": "p",
+            "text": "E4. Relacionou o reaproveitamento de padrões comuns à possibilidade de treinar com menos exemplos rotulados no setor de destino."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Conceito",
+                "Descritor de desempenho",
+                "Nota"
+              ],
+              [
+                "0",
+                "Não apresentou corretamente nenhuma das entregas.",
+                "0,00"
+              ],
+              [
+                "1",
+                "Apresentou corretamente uma das entregas.",
+                "1,00"
+              ],
+              [
+                "2",
+                "Apresentou corretamente duas das entregas.",
+                "1,50"
+              ],
+              [
+                "3",
+                "Apresentou corretamente três das entregas.",
+                "2,00"
+              ],
+              [
+                "4",
+                "Apresentou corretamente as quatro entregas.",
+                "2,50"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Aceite ajuste fino ou reaproveitamento de representações com uma nova camada de classificação. A redução da necessidade de dados é um benefício potencial, condicionado à utilidade do conhecimento de origem no setor de destino."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-07",
+        "ordem": 107,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #07/13",
+        "disciplina_cod": "CD",
+        "disciplina_nome": "Ciência de Dados",
+        "meta_origem": "Meta 08 • DISC.4611.143435",
+        "codigo_disc": "DISC.4611.143435",
+        "titulo": "Inédita Guruja 07 — Ciência em Dados. Aprendizado de Máquina",
+        "subtitulo": "Ciência de Dados • Meta 08 • DISC.4611.143435",
+        "resumo_rua": "Modelo preditivo da SEFAZ para classificar risco de inadimplência tributária (DISC.4611.143435 — Meta 8): (a) aprendizado supervisionado justificado pelos rótulos 'inadimplente'/'adimplente' + 2 algoritmos; (b) divisão da base histórica em …",
+        "tempo_leitura_min": 11,
+        "gatilhos_memoria": [
+          "overfitting",
+          "30 linhas"
+        ],
+        "cenario_resumo": "Modelo preditivo da SEFAZ para classificar risco de inadimplência tributária (DISC.4611.143435 — Meta 8): (a) aprendizado supervisionado justificado pelos rótulos 'inadimplente'/'adimplente' + 2 algoritmos; (b) divisão da base histórica em treinamento e teste; (c) overfitting no 1º modelo; (d) underfitting no 2º modelo simples; e (e) distinção entre classificação categórica e regressão contínua aplicada ao caso.",
+        "redacao_modelo_titulo": "Padrão de Resposta Oficial Guruja (DISC.4611.143435 — Prof. Samyr Abdo)",
+        "redacao_modelo_paragrafos": [
+          "O modelo descrito é um exemplo de aprendizado supervisionado, pois foi treinado com dados históricos que já possuíam uma resposta conhecida, isto é, contribuintes previamente classificados como “inadimplentes” ou “adimplentes”. Nesse tipo de aprendizado, o algoritmo aprende a partir de exemplos rotulados, buscando identificar padrões nos dados de entrada para prever uma saída conhecida. Dois exemplos de algoritmos supervisionados aplicáveis ao caso são Regressão Logística e Árvore de Decisão.",
+          "Os dados de treinamento correspondem à primeira parte da base histórica utilizada para ensinar o algoritmo a identificar relações entre os atributos fiscais dos contribuintes e o resultado conhecido. Já os dados de teste correspondem à segunda parte reservada para avaliar o desempenho do modelo em contribuintes que não participaram da etapa de aprendizagem, verificando sua capacidade real de generalização.",
+          "O overfitting (sobreajuste) ocorre quando o modelo se ajusta excessivamente aos detalhes e ruídos da base de treinamento, perdendo capacidade de generalização; no caso, é representado pelo primeiro modelo, que obteve desempenho muito elevado na base de aprendizagem, mas desempenho significativamente inferior em novos contribuintes.",
+          "O underfitting (subajuste) ocorre quando o modelo é excessivamente simples para capturar os padrões relevantes dos dados, sendo representado pelo segundo modelo mais simples, que apresentou baixo desempenho tanto na base de aprendizagem quanto na base de avaliação.",
+          "Por fim, problemas de classificação buscam enquadrar observações em categorias discretas predefinidas ('adimplente' ou 'inadimplente'), ao passo que problemas de regressão estimam valores numéricos contínuos (como o montante esperado de débito ou arrecadação). Logo, o modelo de risco de inadimplência da Secretaria da Fazenda constitui problema de classificação."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313768 • Índice #6 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143435 — Questão Inédita 07 - Ciência em Dados. Aprendizado de Máquina (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Fala, futuro Auditor! 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "Seguimos firmes na preparação para a prova discursiva da SEFAZ/AL em TINFO!"
+          },
+          {
+            "kind": "p",
+            "text": "Para esta atividade, preparamos uma questão discursiva inédita, elaborada em parceria com o professor Samyr Abdo, buscando explorar possibilidades de cobrança e aproximar o nosso treinamento do nível de exigência esperado para a segunda fase."
+          },
+          {
+            "kind": "p",
+            "text": "🎯 Encare esta atividade como uma simulação do dia da prova! Antes de iniciar a escrita, faça uma leitura criteriosa do enunciado, identifique os aspectos solicitados e organize mentalmente a estrutura da sua resposta."
+          },
+          {
+            "kind": "p",
+            "text": "Após a produção do texto, confira o padrão de resposta sugerido e avalie se você conseguiu contemplar todos os pontos exigidos, empregando a terminologia técnica adequada e estabelecendo as conexões necessárias entre os conceitos. Aproveite também para identificar eventuais lacunas de conhecimento que ainda possam ser sanadas nesta etapa da preparação."
+          },
+          {
+            "kind": "p",
+            "text": "Cada inédita é uma oportunidade de antecipar possíveis desafios da discursiva e aprimorar sua capacidade de resposta!"
+          },
+          {
+            "kind": "p",
+            "text": "Capriche no treinamento! Vamos juntos em busca dessa aprovação!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Uma Secretaria da Fazenda Estadual pretende aprimorar sua atuação fiscal por meio de técnicas de Inteligência Artificial. Para isso, a equipe de Ciência de Dados desenvolveu um modelo de aprendizado de máquina com o objetivo de classificar contribuintes conforme o risco de inadimplência tributária."
+          },
+          {
+            "kind": "p",
+            "text": "Para construir o modelo, foram utilizados dados históricos de contribuintes, contendo informações como setor econômico, tempo de atividade, volume de notas fiscais emitidas, histórico de pagamento de tributos, existência de débitos anteriores, frequência de retificações em declarações fiscais e resultado final conhecido: “inadimplente” ou “adimplente”."
+          },
+          {
+            "kind": "p",
+            "text": "A base histórica foi dividida em duas partes. A primeira foi utilizada para que o algoritmo aprendesse padrões a partir dos dados já conhecidos. A segunda foi reservada para avaliar se o modelo conseguiria manter bom desempenho ao analisar contribuintes que não participaram da etapa de aprendizagem."
+          },
+          {
+            "kind": "p",
+            "text": "Após a implantação piloto, observou-se que um primeiro modelo apresentou desempenho muito elevado na base usada para aprendizagem, mas desempenho significativamente inferior quando aplicado a novos contribuintes. Em outro teste, um modelo mais simples apresentou baixo desempenho tanto na base de aprendizagem quanto na base de avaliação."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando a situação apresentada, responda aos itens a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "a. Indique se o modelo descrito no caso é um exemplo de aprendizado supervisionado ou não supervisionado. Justifique sua resposta com base nas características da base de dados utilizada e cite dois exemplos de algoritmos de aprendizado supervisionado que poderiam ser empregados em situações semelhantes."
+          },
+          {
+            "kind": "p",
+            "text": "b. Explique o que são dados de treinamento e dados de teste no contexto do aprendizado de máquina, relacionando esses conceitos ao caso da Secretaria da Fazenda."
+          },
+          {
+            "kind": "p",
+            "text": "c. Explique o que é overfitting e indique qual situação descrita no enunciado representa esse problema."
+          },
+          {
+            "kind": "p",
+            "text": "d. Explique o que é underfitting e indique qual situação descrita no enunciado representa esse problema."
+          },
+          {
+            "kind": "p",
+            "text": "e. Diferencie, no contexto do caso apresentado, problemas de classificação e problemas de regressão. Indique qual deles está sendo utilizado no modelo de risco de inadimplência."
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "Padrão de resposta esperado"
+          },
+          {
+            "kind": "p",
+            "text": "O modelo descrito é um exemplo de aprendizado supervisionado, pois foi treinado com dados históricos que já possuíam uma resposta conhecida, isto é, contribuintes previamente classificados como “inadimplentes” ou “adimplentes”. Nesse tipo de aprendizado, o algoritmo aprende a partir de exemplos rotulados, buscando identificar padrões nos dados de entrada para prever uma saída conhecida. No caso da Secretaria da Fazenda, o modelo utiliza informações como histórico de pagamento, débitos anteriores, volume de notas fiscais e retificações para aprender a classificar novos contribuintes quanto ao risco de inadimplência. Dois exemplos de algoritmos de aprendizado supervisionado que poderiam ser utilizados nesse contexto são Regressão Logística e Árvore de Decisão."
+          },
+          {
+            "kind": "p",
+            "text": "Os dados de treinamento são a parte da base utilizada para ensinar o modelo, ou seja, são os dados a partir dos quais o algoritmo identifica padrões e relações entre as características dos contribuintes e o resultado esperado. No caso apresentado, correspondem aos dados históricos de contribuintes já classificados como adimplentes ou inadimplentes. Já os dados de teste são separados para avaliar o desempenho do modelo em dados que não foram usados durante o treinamento. Eles permitem verificar se o modelo realmente aprendeu padrões generalizáveis ou se apenas memorizou os exemplos da base de treinamento."
+          },
+          {
+            "kind": "p",
+            "text": "O overfitting ocorre quando o modelo se ajusta excessivamente aos dados de treinamento, aprendendo detalhes, ruídos ou particularidades daquela base específica. Com isso, ele apresenta ótimo desempenho nos dados usados para aprendizagem, mas perde capacidade de generalização quando aplicado a novos dados. No caso descrito, o overfitting aparece na situação em que o primeiro modelo teve desempenho muito elevado na base de aprendizagem, mas desempenho significativamente inferior quando aplicado a novos contribuintes."
+          },
+          {
+            "kind": "p",
+            "text": "O underfitting ocorre quando o modelo é simples demais ou insuficientemente treinado para capturar os padrões existentes nos dados. Nesse caso, ele apresenta baixo desempenho tanto nos dados de treinamento quanto nos dados de teste, pois não consegue representar adequadamente a relação entre as variáveis de entrada e o resultado esperado. No estudo de caso, o underfitting é representado pelo modelo mais simples que apresentou baixo desempenho tanto na base de aprendizagem quanto na base de avaliação."
+          },
+          {
+            "kind": "p",
+            "text": "No contexto apresentado, um problema de classificação ocorre quando o modelo deve enquadrar o contribuinte em uma categoria previamente definida, como “adimplente” ou “inadimplente”. Já um problema de regressão ocorreria se o objetivo fosse prever um valor numérico, como o valor provável de um débito, o montante esperado de arrecadação ou a probabilidade percentual de inadimplência. Assim, no caso descrito, o modelo utilizado é de classificação, pois busca atribuir cada contribuinte a uma classe de risco, com base em dados históricos já rotulados."
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Critérios de correção sugeridos, elaborados com base no padrão de resposta. Os números representam níveis de atendimento ao quesito, não uma pontuação oficial."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.1 – Aprendizado supervisionado (item a)"
+          },
+          {
+            "kind": "p",
+            "text": "Elementos avaliados: identificação do tipo de aprendizado; justificativa com base nos rótulos; primeiro algoritmo adequado; segundo algoritmo adequado."
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou corretamente nenhum dos elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Abordou corretamente apenas um dos quatro elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Abordou corretamente dois dos quatro elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Abordou corretamente três dos quatro elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "4 – Identificou o aprendizado supervisionado, justificou a resposta pela presença de dados rotulados e citou dois algoritmos supervisionados adequados ao caso."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.2 – Dados de treinamento e dados de teste (item b)"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não conceituou corretamente os dados de treinamento nem os dados de teste."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Conceituou corretamente apenas um dos dois tipos de dados."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Conceituou corretamente ambos os tipos de dados, mas não estabeleceu relação completa com o caso apresentado."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Conceituou corretamente ambos os tipos de dados e relacionou a primeira parte da base ao aprendizado do modelo e a segunda à avaliação do desempenho em dados não utilizados no treinamento."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.3 – Overfitting (item c)"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou corretamente o conceito nem a situação correspondente."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Conceituou corretamente o overfitting, mas não identificou a situação correspondente, ou identificou a situação sem explicar corretamente o conceito."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Explicou o overfitting como ajuste excessivo aos dados de treinamento, com perda da capacidade de generalização, e identificou o primeiro modelo descrito no enunciado."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.4 – Underfitting (item d)"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou corretamente o conceito nem a situação correspondente."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Conceituou corretamente o underfitting, mas não identificou a situação correspondente, ou identificou a situação sem explicar corretamente o conceito."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Explicou o underfitting como incapacidade de capturar adequadamente os padrões dos dados e identificou o modelo mais simples, com baixo desempenho no treinamento e na avaliação."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2.5 – Classificação e regressão (item e)"
+          },
+          {
+            "kind": "p",
+            "text": "Elementos avaliados: conceito de classificação; conceito de regressão; identificação da técnica utilizada no caso."
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou corretamente nenhum dos três elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Abordou corretamente apenas um dos três elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Abordou corretamente dois dos três elementos exigidos."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Diferenciou classificação (previsão de categorias) de regressão (previsão de valores numéricos) e identificou o modelo apresentado como um problema de classificação."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-08",
+        "ordem": 108,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #08/13",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Meta 08 • DISC.4611.143444",
+        "codigo_disc": "DISC.4611.143444",
+        "titulo": "Inédita Guruja 08 — AFO - LRF. Lei 4.320-64",
+        "subtitulo": "Finanças Públicas • Meta 08 • DISC.4611.143444",
+        "resumo_rua": "Execução orçamentária e financeira na SEFAZ/AL em set–nov/2026 (DISC.4611.143444 — Meta 8): (1) créditos suplementar (R$ 12 mi por excesso de arrecadação), especial (R$ 18 mi por superávit financeiro R$ 10 mi + anulação R$ 8 mi) e extraordi…",
+        "tempo_leitura_min": 10,
+        "gatilhos_memoria": [
+          "LRF",
+          "art. 167, § 2º",
+          "art. 9º",
+          "LOA",
+          "LDO",
+          "30 linhas"
+        ],
+        "cenario_resumo": "Execução orçamentária e financeira na SEFAZ/AL em set–nov/2026 (DISC.4611.143444 — Meta 8): (1) créditos suplementar (R$ 12 mi por excesso de arrecadação), especial (R$ 18 mi por superávit financeiro R$ 10 mi + anulação R$ 8 mi) e extraordinário (R$ 25 mi por calamidade de chuvas); (2) vigência anual e reabertura em 2027 do saldo do crédito especial aberto em 20/11/2026 (art. 167, § 2º, CF); (3) provisão + sub-repasse (R$ 6 mi dentro da SEFAZ) vs. destaque + repasse (R$ 12 mi para outra secretaria); e (4) crédito adicional vs. descentralização orçamentária vs. financeira + programação financeira e limitação de empenho (art. 9º LRF).",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / 30 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Na primeira situação, cabe crédito suplementar, pois a ação já possui dotação, que se revelou insuficiente; na segunda, crédito especial, por inexistir dotação específica; e, diante da calamidade, crédito extraordinário, por se tratar de despesa urgente e imprevisível. Suplementares e especiais dependem de autorização legislativa, indicação de recursos disponíveis, justificativa e abertura por decreto. São fontes admissíveis, entre outras, superávit financeiro apurado no balanço patrimonial do exercício anterior, excesso de arrecadação e anulação de dotações; portanto, as fontes indicadas no caso são idôneas. O extraordinário sujeita-se ao regime excepcional próprio e ao imediato conhecimento do Legislativo, dispensando autorização legislativa prévia e indicação prévia da fonte de recursos que custearão o crédito. É aberto diretamente por decreto, conforme a Lei nº 4.320/64, em seu artigo 44.",
+          "Acerca do segundo tópico, em regra, os créditos adicionais vigoram apenas no exercício em que são abertos. A Constituição, porém, permite que os especiais e extraordinários cujo ato autorizativo seja promulgado nos últimos quatro meses do ano possam ser reabertos, nos limites dos saldos, incorporando-se ao orçamento subsequente. Assim, o saldo do crédito especial aberto em 20/11/2026 poderá ser reaberto em 2027. Essa regra não alcança créditos suplementares.",
+          "Quanto ao terceiro item e em relação à descentralização, a movimentação de crédito entre unidades gestoras do mesmo órgão é interna e denominada provisão; logo, aplica-se aos R$ 6 milhões. A movimentação para unidade de outro órgão configura descentralização externa ou destaque, aplicável aos R$ 12 milhões. No plano financeiro, o sub-repasse corresponde normalmente à movimentação interna que acompanha a provisão, enquanto o repasse é o financeiro que acompanha a descentralização externa ou destaque.",
+          "Por fim, crédito adicional altera a autorização orçamentária; descentralização orçamentária apenas transfere a execução do crédito a outra unidade, sem ampliar a dotação nem alterar sua finalidade; e descentralização financeira movimenta disponibilidades destinadas ao pagamento. Logo, crédito não se confunde com dinheiro em caixa. A execução deve observar a programação financeira e o cronograma de desembolso da LC nº 101/2000 (LRF) e, se a frustração da receita ameaçar as metas fiscais, ocorre a limitação de empenho e movimentação financeira, nos termos do art. 9º da LRF."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313769 • Índice #10 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143444 — Questão Inédita 08 - AFO: LRF. Lei 4.320/64 (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Vamos avançar em mais um tema estratégico para a nossa discursiva da SEFAZ/AL!"
+          },
+          {
+            "kind": "p",
+            "text": "Nesta questão inédita, exploraremos a dinâmica da execução orçamentária e financeira da Administração Pública, reunindo assuntos que, embora frequentemente estudados de forma isolada, apresentam uma estreita relação na prática administrativa."
+          },
+          {
+            "kind": "p",
+            "text": "A situação hipotética foi contextualizada na própria Secretaria de Estado da Fazenda de Alagoas, permitindo que você exercite a aplicação da legislação e dos conceitos orçamentários diante de demandas concretas da gestão pública."
+          },
+          {
+            "kind": "p",
+            "text": "Para desenvolver uma boa resposta, é fundamental dominar:"
+          },
+          {
+            "kind": "p",
+            "text": "Créditos adicionais: classificação, requisitos de abertura, fontes de recursos, vigência e reabertura;"
+          },
+          {
+            "kind": "p",
+            "text": "Descentralização orçamentária: provisão e destaque;"
+          },
+          {
+            "kind": "p",
+            "text": "Descentralização financeira: repasse e sub-repasse;"
+          },
+          {
+            "kind": "p",
+            "text": "Distinção entre crédito orçamentário e recurso financeiro;"
+          },
+          {
+            "kind": "p",
+            "text": "Programação financeira e limitação de empenho e movimentação financeira."
+          },
+          {
+            "kind": "p",
+            "text": "💡 Um ponto de atenção:"
+          },
+          {
+            "kind": "p",
+            "text": "spoiler! +"
+          },
+          {
+            "kind": "p",
+            "text": "não confunda a autorização para realizar determinada despesa com a disponibilidade financeira necessária para efetuar seu pagamento. Essa distinção é fundamental para compreender a situação apresentada e desenvolver adequadamente os diferentes aspectos solicitados."
+          },
+          {
+            "kind": "p",
+            "text": "A relevância desta temática para a SEFAZ/AL decorre da sua relação direta com o planejamento governamental, a gestão dos recursos públicos, o equilíbrio fiscal e o cumprimento das metas estabelecidas na legislação orçamentária."
+          },
+          {
+            "kind": "p",
+            "text": "Na elaboração do texto, procure fundamentar suas conclusões na legislação e nos conceitos apresentados pelo MCASP. Evite respostas excessivamente genéricas: aplique os dispositivos e conceitos às circunstâncias específicas do enunciado."
+          },
+          {
+            "kind": "p",
+            "text": "Excelente treino!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "A autorização legislativa da despesa pública não torna o orçamento absolutamente rígido. Durante o exercício financeiro, fatos supervenientes podem revelar dotações insuficientes, exigir programações originalmente não contempladas ou demandar atuação estatal imediata diante de acontecimentos imprevisíveis. Os créditos adicionais permitem adaptar a programação aprovada a essas circunstâncias sem afastar os controles constitucionais e legais sobre a despesa."
+          },
+          {
+            "kind": "p",
+            "text": "A existência de crédito orçamentário, contudo, não significa necessariamente que a unidade responsável pela política pública será aquela que executará materialmente a despesa, nem se confunde com disponibilidade financeira para pagamento. Nesse contexto, as técnicas de descentralização orçamentária e financeira possibilitam que outra unidade execute a programação, preservando-se a finalidade para a qual os recursos foram autorizados."
+          },
+          {
+            "kind": "p",
+            "text": "SITUAÇÃO HIPOTÉTICA"
+          },
+          {
+            "kind": "p",
+            "text": "Em setembro de 2026, a unidade responsável pelo planejamento e pela execução orçamentária e financeira da Secretaria de Estado da Fazenda do Estado de Alagoas—identificou três necessidades supervenientes."
+          },
+          {
+            "kind": "p",
+            "text": "A primeira refere-se à ação Modernização da Administração Tributária Estadual, já contemplada na LOA com dotação de R$ 30 milhões. Em razão da ampliação do projeto, serão necessários outros R$ 12 milhões. A administração fazendária comprovou excesso de arrecadação suficiente para suportar o acréscimo."
+          },
+          {
+            "kind": "p",
+            "text": "A segunda consiste na implantação do Centro Integrado de Inteligência e Dados Fiscais, ação para a qual não existe dotação específica na LOA. O custo estimado é de R$ 18 milhões, havendo R$ 10 milhões de superávit financeiro apurado no balanço patrimonial do exercício anterior e possibilidade de anulação de R$ 8 milhões de dotações não mais necessárias. A autorização legislativa e a abertura do respectivo crédito ocorreram em 20 de novembro de 2026, permanecendo parte do crédito sem empenho ao final do exercício."
+          },
+          {
+            "kind": "p",
+            "text": "Na mesma época, chuvas excepcionalmente intensas ocasionaram calamidade pública em diversos municípios alagoanos, tornando necessária despesa imediata, urgente e imprevisível de R$ 25 milhões, inexistente no orçamento vigente."
+          },
+          {
+            "kind": "p",
+            "text": "Depois de regularmente constituídos os créditos destinados ao Centro Integrado, decidiu-se que R$ 6 milhões seriam executados por outra unidade gestora integrante da própria estrutura da SEFAZ, e R$ 12 milhões seriam executados por unidade gestora pertencente a outra secretaria estadual, sem alteração do programa de trabalho e de sua finalidade. Para viabilizar os pagamentos, pretende-se movimentar também os recursos financeiros correspondentes."
+          },
+          {
+            "kind": "p",
+            "text": "Considere, por fim, que a avaliação bimestral das receitas indique risco de descumprimento das metas fiscais estabelecidas na LDO."
+          },
+          {
+            "kind": "p",
+            "text": "Com fundamento na Constituição Federal, na Lei nº 4.320/1964, na Lei de Responsabilidade Fiscal e nos conceitos de execução orçamentária e financeira do MCASP, redija texto dissertativo acerca da situação apresentada. Ao elaborar seu texto, faça o que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1. Classifique os créditos adicionais necessários nas três situações apresentadas e indique os respectivos requisitos para sua abertura, inclusive quanto às fontes de recursos. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2. Analise a vigência dos créditos adicionais e indique o tratamento a ser conferido, no exercício de 2027, ao saldo não utilizado do crédito aberto em 20 de novembro de 2026. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3. Identifique e diferencie as modalidades de descentralização orçamentária e financeira aplicáveis à execução dos R$ 6 milhões e dos R$ 12 milhões, empregando corretamente os instrumentos utilizados no caso. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "4. Explique a distinção entre abertura de crédito adicional, descentralização de crédito orçamentário e descentralização financeira e analise os efeitos da programação financeira e de eventual limitação de empenho e movimentação financeira sobre a execução das despesas. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não conceituou corretamente o crédito adicional, nem os requisitos solicitados."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Apenas conceituou o tipo de crédito, mas sem indicar os requisitos."
+          },
+          {
+            "kind": "p",
+            "text": "1,50 – conceituou o tipo de crédito, indicou os requisitos, mas não tratou da fonte de recursos."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Conceituou corretamente os três pedidos"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não discorreu sobre a vigência dos créditos adicionais."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Elencou o prazo correto, mas não indicou o tratamento a ser conferido no exercício de 2027."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Atendeu a todos os pedidos."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não indicou e nem retratou nenhuma das solicitações."
+          },
+          {
+            "kind": "p",
+            "text": "1,50 – Trabalhou a diferença e as características das descentralizações, mas não as classificou conforme a situação narrada."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Atendeu aos comandos: identificou e diferenciou as modalidades de descentralização orçamentária e financeira aplicáveis à execução dos R$ 6 milhões e dos R$ 12 milhões, e as classificou conforme o caso (acertando na nomenclatura das descentralizações)."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não indicou e nem retratou nenhuma das solicitações."
+          },
+          {
+            "kind": "p",
+            "text": "2,5 – Explicou bem a distinção entre abertura de crédito adicional, descentralização de crédito orçamentário e descentralização financeira e analise os efeitos da programação financeira e de eventual limitação de empenho e movimentação financeira sobre a execução das despesas."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-09",
+        "ordem": 109,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #09/13",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Meta 08 • DISC.4611.143452",
+        "codigo_disc": "DISC.4611.143452",
+        "titulo": "Inédita Guruja 09 — Finanças Públicas - Equilíbrio Fiscal",
+        "subtitulo": "Finanças Públicas • Meta 08 • DISC.4611.143452",
+        "resumo_rua": "Política fiscal, monetária e dominância fiscal (DISC.4611.143452 — Meta 8): (1) estabilizadores automáticos vs. medidas discricionárias (desoneração de combustíveis financiada por títulos e expansão permanente de gastos sem compensação), re…",
+        "tempo_leitura_min": 9,
+        "gatilhos_memoria": [
+          "déficit primário",
+          "30 linhas"
+        ],
+        "cenario_resumo": "Política fiscal, monetária e dominância fiscal (DISC.4611.143452 — Meta 8): (1) estabilizadores automáticos vs. medidas discricionárias (desoneração de combustíveis financiada por títulos e expansão permanente de gastos sem compensação), refutando a alegada neutralidade fiscal; (2) expansão fiscal em conflito com política monetária contracionista, exigindo juros maiores; (3) dominância fiscal e perda de potência/efeito perverso da alta de juros via serviço da dívida e risco de insolvência; e (4) senhoriagem / imposto inflacionário sob dominância fiscal.",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / 30 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Os estabilizadores automáticos são receitas e despesas que variam com o ciclo sem nova decisão do governo, como a arrecadação, que cai na desaceleração. Já a política discricionária resulta de decisões deliberadas, como desonerações e novos gastos. A afirmação do Ministro atribui a piora apenas aos estabilizadores, mas a desoneração e o aumento permanente de gastos são medidas discricionárias; logo, a política fiscal não está neutra.",
+          "Trata-se de política fiscal expansionista, pois reduz os tributos e eleva os gastos, aumentando a demanda agregada e o nível de preços. Com a inflação acima da meta, cabe ao Banco Central adotar uma política monetária contracionista, com juros mais altos. Como as duas políticas atuam em sentidos opostos, a expansão fiscal obriga o Banco Central a elevar ainda mais os juros para trazer a inflação à meta.",
+          "A dominância fiscal ocorre quando a situação das contas públicas condiciona a política monetária. Em um cenário de dívida elevada e sem âncora fiscal, juros maiores ampliam o custo dessa dívida e o risco de insolvência. Assim, novas altas de juros podem não conter a inflação ou até agravá-la.",
+          "A emissão de moeda, ou senhoriagem, permite financiar o déficit sem emitir títulos, mas não resolve o desequilíbrio fiscal, uma vez que apenas o converte em inflação, que funciona como um imposto inflacionário. Na dominância fiscal, monetizar o déficit agrava a subordinação da política monetária à fiscal, desancorando ainda mais as expectativas em relação à meta e comprometendo a credibilidade do Banco Central. Portanto, a senhoriagem não é uma saída adequada, pois não é capaz de estabilizar a dívida de forma sustentável."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313770 • Índice #14 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143452 — Questão Inédita 09 - Finanças Públicas: Equilíbrio Fiscal (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Olá, futuro Auditor!"
+          },
+          {
+            "kind": "p",
+            "text": "Você consegue relacionar as decisões de política fiscal e monetária aos seus efeitos sobre a inflação, o endividamento público e a atividade econômica? Nesta questão inédita, queremos trabalhar essa capacidade de análise, explorando conceitos de Economia e Finanças Públicas que apresentam elevado potencial de cobrança na discursiva da SEFAZ/AL."
+          },
+          {
+            "kind": "p",
+            "text": "A situação hipotética reúne importantes temas macroeconômicos que devem ser compreendidos de maneira articulada:"
+          },
+          {
+            "kind": "p",
+            "text": "Estabilizadores automáticos e política fiscal discricionária;"
+          },
+          {
+            "kind": "p",
+            "text": "Políticas fiscais e monetárias expansionistas e contracionistas;"
+          },
+          {
+            "kind": "p",
+            "text": "Resultado primário e sustentabilidade da dívida pública;"
+          },
+          {
+            "kind": "p",
+            "text": "Dominância fiscal e eficácia da política monetária;"
+          },
+          {
+            "kind": "p",
+            "text": "Financiamento do déficit público e senhoriagem."
+          },
+          {
+            "kind": "p",
+            "text": "📌 O grande desafio desta questão é estabelecer relações de causa e efeito. Não basta, por exemplo, conceituar dominância fiscal. É necessário compreender como o desequilíbrio das contas públicas pode comprometer a eficácia dos instrumentos de política monetária."
+          },
+          {
+            "kind": "p",
+            "text": "Na construção do seu texto, tenha cuidado para não apresentar conclusões sem explicar os mecanismos econômicos que as sustentam. Procure desenvolver uma sequência lógica de argumentos, utilizando a situação hipotética como fio condutor da resposta."
+          },
+          {
+            "kind": "p",
+            "text": "Reserve um tempo para revisar a teoria após a resolução, especialmente se encontrar dificuldades para estabelecer conexões entre política fiscal, juros, dívida pública e inflação."
+          },
+          {
+            "kind": "p",
+            "text": "Vamos aprimorar nossa capacidade argumentativa para a segunda fase!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Em determinado país, após um período de desaceleração econômica, a inflação acelerou e superou o teto da meta, pressionada por alimentos e combustíveis. Com isso, as expectativas de inflação passaram a se distanciar da meta, o que levou o Banco Central a elevar a taxa básica de juros."
+          },
+          {
+            "kind": "p",
+            "text": "No mesmo período, o governo federal adotou as seguintes medidas:"
+          },
+          {
+            "kind": "p",
+            "text": "desoneração temporária, por seis meses, dos tributos federais sobre combustíveis, financiada por emissão de títulos públicos;"
+          },
+          {
+            "kind": "p",
+            "text": "ampliação permanente de gastos correntes com transferências de renda, sem indicação de receita compensatória."
+          },
+          {
+            "kind": "p",
+            "text": "Como resultado, o déficit primário do governo central aumentou no ano. Questionado, o Ministro da Fazenda afirmou que a piora decorre apenas da queda da arrecadação provocada pela desaceleração e que, portanto, a política fiscal permanece neutra."
+          },
+          {
+            "kind": "p",
+            "text": "Analistas de mercado, por sua vez, registraram alta dos juros de longo prazo e do prêmio de risco e alertaram que, se a trajetória da dívida pública não for estabilizada, novas elevações da taxa básica de juros poderão ser ineficazes no combate à inflação."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando essa situação hipotética, redija, na condição de Auditor Fiscal de um estado desse país encarregado de subsidiar decisões acerca das finanças públicas, um texto dissertativo que, à luz da teoria das finanças públicas, atenda ao que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1 Diferencie estabilizadores automáticos de política fiscal discricionária e, com base nessa distinção, avalie a afirmação do Ministro da Fazenda. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2 Classifique a política fiscal adotada pelo governo, justificando sua resposta, e indique qual política monetária o Banco Central deveria adotar no cenário descrito, relacionando-a à política fiscal. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3 Explique o que é dominância fiscal e por que, nesse contexto, novas elevações da taxa básica de juros poderiam ser ineficazes no combate à inflação. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "4 Explique por que, em cenário de dominância fiscal, o financiamento do déficit público por emissão de moeda (senhoriagem) não constitui solução para o desequilíbrio fiscal. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não diferenciou estabilizadores automáticos de política fiscal discricionária."
+          },
+          {
+            "kind": "p",
+            "text": "0,80 – Conceituou corretamente apenas um dos dois institutos (estabilizadores automáticos ou política discricionária)."
+          },
+          {
+            "kind": "p",
+            "text": "1,60 – Diferenciou corretamente os dois institutos, mas não avaliou ou avaliou incorretamente a afirmação do Ministro."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Diferenciou corretamente os dois institutos e refutou a afirmação do Ministro, identificando a desoneração e o aumento permanente de gastos como medidas discricionárias, de modo que a política fiscal não está neutra."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não classificou corretamente a política fiscal nem indicou a política monetária adequada."
+          },
+          {
+            "kind": "p",
+            "text": "0,80 – Classificou corretamente a política fiscal como expansionista ou indicou corretamente a política monetária contracionista, mas não tratou do outro aspecto."
+          },
+          {
+            "kind": "p",
+            "text": "1,60 – Classificou a política fiscal como expansionista, com justificativa, e indicou a política monetária contracionista, mas não relacionou as duas políticas."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Classificou a política fiscal como expansionista, com justificativa (redução de tributos e aumento de gastos ampliam a demanda agregada), indicou a política monetária contracionista diante da inflação acima da meta e explicou que, por atuarem em sentidos opostos, a expansão fiscal exige juros ainda mais altos."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não conceituou corretamente dominância fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "0,80 – Conceituou dominância fiscal, mas não explicou por que novas elevações de juros poderiam ser ineficazes."
+          },
+          {
+            "kind": "p",
+            "text": "1,60 – Conceituou dominância fiscal, mas explicou de forma incompleta a ineficácia dos juros, sem relacioná-la ao custo da dívida e ao risco de insolvência."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Conceituou dominância fiscal e explicou que, com dívida elevada e sem âncora fiscal, juros maiores ampliam o custo da dívida e o risco de insolvência, de modo que novas altas podem não conter a inflação ou até agravá-la (admite-se a menção ao prêmio de risco, ao câmbio ou às expectativas de inflação)."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não explicou por que a emissão de moeda não constitui solução para o desequilíbrio fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "0,80 – Afirmou que a emissão de moeda é inadequada apenas por gerar inflação, sem explicar que ela não corrige o desequilíbrio fiscal nem relacioná-la à dominância fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "1,60 – Explicou que a senhoriagem não corrige o desequilíbrio, apenas o converte em inflação (imposto inflacionário), mas não a relacionou à dominância fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "2,50 – Explicou que a senhoriagem não corrige o desequilíbrio fiscal, apenas o converte em inflação (imposto inflacionário), e que, na dominância fiscal, a monetização reforça a subordinação da política monetária, desancora as expectativas e compromete a credibilidade do Banco Central (admite-se a menção ao ajuste fiscal crível como saída ou à vedação constitucional de financiamento do Tesouro pelo Banco Central)."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-10",
+        "ordem": 110,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #10/13",
+        "disciplina_cod": "RETRI",
+        "disciplina_nome": "Reforma Tributária",
+        "meta_origem": "Meta 08 • DISC.4611.143456",
+        "codigo_disc": "DISC.4611.143456",
+        "titulo": "Inédita Guruja 10 — Reforma Tributária",
+        "subtitulo": "Reforma Tributária • Meta 08 • DISC.4611.143456",
+        "resumo_rua": "Auditoria na Distribuidora Caetés Ltda. em Maceió/AL (DISC.4611.143456 — Meta 8): (1) ordem legal cogente do art. 7º-A da LC 214/2025 (alíquota zero > suspensão c/ conversão > isenção > diferimento > redução parcial) nas operações 1 e 2; (2…",
+        "tempo_leitura_min": 16,
+        "gatilhos_memoria": [
+          "art. 7º",
+          "LC 214/2025",
+          "art. 5º, II",
+          "art. 5º, § 1º",
+          "Art. 5º",
+          "IBS",
+          "CBS"
+        ],
+        "cenario_resumo": "Auditoria na Distribuidora Caetés Ltda. em Maceió/AL (DISC.4611.143456 — Meta 8): (1) ordem legal cogente do art. 7º-A da LC 214/2025 (alíquota zero > suspensão c/ conversão > isenção > diferimento > redução parcial) nas operações 1 e 2; (2) concurso de reduções de 30% e 60% sem autorização expressa de cumulação (art. 7º-A, parágrafo único: prevalece a maior redução de 60%, vedada a soma de 90%); e (3) incidência sobre brindes e 3 práticas de bonificação no art. 5º, II e § 1º, I e II.",
+        "redacao_modelo_titulo": "Proposta de Solução Calibrada em 30 Linhas (LC 214/2025 c/ LC 227/2026 — Prof. Rabelo)",
+        "redacao_modelo_paragrafos": [
+          "Nos termos do art. 7º-A da LC nº 214/2025 (incluído pela LC nº 227/2026), quando mais de um instituto desonerativo alcança a mesma operação, o contribuinte não possui faculdade de escolha, impondo-se a seguinte ordem legal obrigatória: (i) redução a zero de alíquota; (ii) suspensão com conversão em alíquota zero; (iii) isenção; (iv) diferimento; e (v) redução parcial de alíquota. Logo, na primeira operação (isenção versus diferimento), o resultado adotado pela empresa está correto exclusivamente por força da precedência legal da isenção sobre o diferimento, e não por conveniência; já na segunda operação (isenção versus alíquota zero), a opção pela isenção está incorreta, pois prevalece obrigatoriamente a redução a zero de alíquota, primeira colocada na hierarquia legal.",
+          "Consoante o parágrafo único do art. 7º-A da LC nº 214/2025, no concurso de reduções de alíquota sobre a mesma operação — ainda que previstas em normas distintas —, a aplicação cumulativa somente é admitida mediante previsão legal expressa; na sua ausência, prevalece unicamente a maior redução. Assim, na terceira operação, é indevida a soma de 90% praticada pela contribuinte, aplicando-se apenas a redução de 60%.",
+          "Por fim, improcede a tese de não incidência sobre fornecimentos gratuitos, pois o art. 5º, II, da LC nº 214/2025 submete expressamente brindes e bonificações ao IBS e à CBS. Os brindes (canetas, bonés e agendas) são integralmente tributados, porquanto as ressalvas do art. 5º, § 1º, restringem-se às bonificações. Quanto a estas: (a) a caixa adicional discriminada no próprio documento fiscal da venda, sem depender de evento posterior, não sofre incidência (art. 5º, § 1º, I); (b) as unidades vinculadas ao atingimento de meta trimestral são tributadas, por dependerem de evento posterior; e (c) a bonificação de produto sujeito a alíquota específica por unidade de medida é tributada, mesmo constando da nota fiscal e inexistindo evento ulterior (art. 5º, § 1º, II)."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313771 • Índice #18 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143456 — Questão Inédita 10 - Reforma Tributária (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Futuro Auditor, atenção especial a esta inédita!"
+          },
+          {
+            "kind": "p",
+            "text": "Vamos explorar mais uma possibilidade de cobrança da Reforma Tributária na prova discursiva da SEFAZ/AL, desta vez sob a perspectiva da análise fiscal das operações realizadas por um contribuinte."
+          },
+          {
+            "kind": "p",
+            "text": "A questão foi estruturada de modo a exigir uma leitura criteriosa da Lei Complementar nº 214/2025, especialmente quanto às particularidades da incidência do IBS e da CBS e à aplicação dos tratamentos tributários favorecidos."
+          },
+          {
+            "kind": "p",
+            "text": "Entre os aspectos que merecem atenção nesta atividade, destacamos:"
+          },
+          {
+            "kind": "p",
+            "text": "Ordem de aplicação dos institutos desonerativos;"
+          },
+          {
+            "kind": "p",
+            "text": "Diferenças entre isenção, diferimento e redução a zero de alíquotas;"
+          },
+          {
+            "kind": "p",
+            "text": "Regras de cumulação de reduções de alíquotas;"
+          },
+          {
+            "kind": "p",
+            "text": "Incidência tributária sobre fornecimentos sem contraprestação;"
+          },
+          {
+            "kind": "p",
+            "text": "Tratamento tributário de brindes e diferentes modalidades de bonificação."
+          },
+          {
+            "kind": "p",
+            "text": "Ao elaborar sua resposta, procure assumir a postura de um Auditor Fiscal. Analise cada operação individualmente, identifique a regra aplicável, observe suas eventuais exceções e apresente uma conclusão devidamente fundamentada."
+          },
+          {
+            "kind": "p",
+            "text": "Faça desta inédita uma oportunidade para aprimorar sua interpretação da legislação e sua capacidade de aplicá-la a situações concretas. Afinal, esse é justamente o tipo de habilidade que pode fazer a diferença na segunda fase."
+          },
+          {
+            "kind": "p",
+            "text": "Bom trabalho e seguimos avançando!"
+          },
+          {
+            "kind": "p",
+            "text": "Além do espelho de correção, teremos um vídeo com a resolução da questão, conduzida pelo professor Rabelo, disponível nas coordenadas!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "A Distribuidora Caetés Ltda., estabelecida em Maceió – AL e sujeita ao regime regular do imposto sobre bens e serviços (IBS) e da contribuição social sobre bens e serviços (CBS), foi selecionada para acompanhamento fiscal. Na análise dos documentos fiscais eletrônicos, a equipe de auditoria constatou que, em duas operações, a legislação permitia o enquadramento em mais de um tratamento favorecido e que a própria empresa escolheu qual deles aplicar."
+          },
+          {
+            "kind": "p",
+            "text": "Na primeira operação, o bem vendido preenchia, simultaneamente, os requisitos para a isenção e para o diferimento do IBS e da CBS; a empresa escolheu a isenção e emitiu o documento fiscal sem destaque dos tributos."
+          },
+          {
+            "kind": "p",
+            "text": "Na segunda operação, o bem vendido enquadrava-se, ao mesmo tempo, em hipótese de isenção e em hipótese de redução a zero das alíquotas do IBS e da CBS; a empresa novamente escolheu a isenção e emitiu o documento fiscal com essa indicação. Questionada, sustentou que, havendo mais de um benefício possível, cabe ao contribuinte escolher aquele que lhe for mais conveniente."
+          },
+          {
+            "kind": "p",
+            "text": "Em uma terceira operação, o serviço prestado fazia jus a uma redução de 30% das alíquotas, prevista em uma norma, e a uma redução de 60%, prevista em outra, sem que qualquer delas autorizasse a aplicação cumulativa. A empresa somou as duas reduções e calculou o IBS e a CBS com redução de 90% das alíquotas, ao argumento de que os benefícios concedidos por normas distintas podem ser acumulados."
+          },
+          {
+            "kind": "p",
+            "text": "No mesmo período, a empresa distribuiu gratuitamente canetas, bonés e agendas com a sua marca a clientes e a visitantes de uma feira. Nas vendas a supermercados, adotou três práticas: entregou uma caixa adicional sem custo a cada dez caixas adquiridas, discriminada no próprio documento fiscal da venda; entregou unidades adicionais sem custo somente aos clientes que atingiram meta de compras ao final do trimestre; e entregou unidades adicionais sem custo de produto sujeito a alíquota específica por unidade de medida, também discriminadas no documento fiscal da venda. A empresa não recolheu IBS e CBS sobre nenhum desses fornecimentos, por entender que operações sem contraprestação estão fora do campo de incidência dos tributos."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando a situação hipotética apresentada, redija um texto dissertativo, com base na Lei Complementar n.º 214/2025, abordando, necessariamente, os seguintes aspectos:"
+          },
+          {
+            "kind": "p",
+            "text": "1 Esclareça se o contribuinte pode escolher o tratamento aplicável quando mais de um instituto desonerativo alcança a mesma operação e informe se estão corretas as escolhas feitas pela empresa na primeira e na segunda operações. [valor: 3,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "2 Esclareça se é possível a cumulação de reduções de alíquota concedidas por normas distintas à mesma operação e informe se está correta a redução de 90% aplicada pela empresa na terceira operação. [valor: 2,50 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "3 Esclareça se procede o entendimento da empresa quanto aos fornecimentos sem contraprestação e analise a incidência do IBS e da CBS sobre os brindes e sobre cada uma das práticas de bonificação. [valor: 4,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
             "text": "ESPELHO"
           },
           {
             "kind": "p",
-            "text": "Trata-se de auditoria no ativo circulante de empresa fabricante de produtos alimentícios, localizada no Estado de Alagoas."
+            "text": "Tópico 1 – Ordem de aplicação dos institutos desonerativos (3,50 pontos)"
           },
           {
             "kind": "p",
-            "text": "A conta caixa está apresentando saldo credor, situação conhecida como saldo credor de caixa ou estouro de caixa. Essa é uma conta que representa o numerário que existe fisicamente na empresa, de maneira que – em condições normais – seu saldo não poderia ser negativo (credor). Na pior das hipóteses, o saldo da conta caixa seria igual a zero. (2,5 pontos)"
+            "text": "Espera-se que o candidato esclareça que o contribuinte não escolhe o tratamento aplicável, pois a legislação estabelece uma ordem de aplicação obrigatória quando mais de um instituto puder ser aplicado à mesma operação: (i) redução a zero de alíquota; (ii) suspensão com conversão em alíquota zero; (iii) isenção; (iv) diferimento; e (v) redução de alíquota distinta da redução a zero. Aplicando a regra, deve concluir que, na primeira operação, o tratamento aplicado está correto, mas não por escolha do contribuinte, e sim porque a isenção antecede o diferimento na ordem legal. Na segunda operação, a escolha da empresa está incorreta: prevalece a redução a zero de alíquota, que ocupa a primeira posição na ordem legal e antecede a isenção."
           },
           {
             "kind": "p",
-            "text": "O cenário observado pode ter sido causado pela omissão de receitas, tendo o contribuinte deixado de escriturá-las para reduzir a base de cálculo dos tributos correspondentes. Nesse sentido, a empresa deixa de efetuar lançamentos de receitas que aumentariam o saldo da conta “caixa”, e não faz o mesmo com as despesas que reduzem o saldo dessa conta. Em outros termos, o contribuinte omite um ou mais lançamentos a débito na conta caixa (por exemplo, receitas recebidas à vista), e escritura os lançamentos a crédito nessa conta de forma regular (por exemplo, pagamento de despesas a vista). (2,5 pontos)"
+            "text": "Tópico 2 – Cumulação de reduções de alíquota (2,50 pontos)"
           },
           {
             "kind": "p",
-            "text": "É possível determinar um limite inferior para a receita omitida, ou seja, é possível concluir que o contribuinte omitiu – no mínimo – um determinado valor. Para apurar esse montante, a auditoria fiscal deve calcular o saldo do caixa ao longo de todo o período analisado. Esse procedimento é denominado recomposição contábil do fluxo de caixa da empresa. Ao efetuar a recomposição, pode-se concluir que a receita omitida seria, no mínimo, igual ao maior saldo credor existente no período. (2,5 pontos)"
+            "text": "Espera-se que o candidato esclareça que a cumulação de reduções de alíquota depende de previsão expressa e que, por isso, a redução de 90% não é correta. Havendo mais de uma redução de alíquota aplicável à mesma operação, a aplicação cumulativa das reduções somente ocorre em caso de previsão expressa; não havendo essa previsão, prevalece a maior redução. Na terceira operação, como nenhuma das normas autoriza a cumulação, aplica-se somente a redução de 60%."
           },
           {
             "kind": "p",
-            "text": "Finalmente, pode-se dizer que o saldo credor de caixa caracteriza hipótese de presunção de omissão de receita. É o que prevê a lei do ICMS/AL, ao estatuir que se presumem ocorridas operações ou prestações, internas, tributadas, sem pagamento do imposto e desacompanhadas de documento fiscal, ressalvada ao sujeito passivo a prova da improcedência da presunção, dentre outras, a omissão de registro de aplicação de recursos em contas representativas de disponibilidades ou direitos. (2,5 pontos)"
+            "text": "Tópico 3 – Brindes e bonificações (4,00 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Espera-se que o candidato esclareça que o entendimento da empresa não procede, pois o IBS e a CBS incidem sobre o fornecimento de brindes e bonificações, embora se trate de fornecimento sem contraprestação. Os brindes (canetas, bonés e agendas) são tributados, pois as ressalvas legais alcançam apenas as bonificações. Quanto às bonificações, deve concluir que: (a) a caixa adicional discriminada no documento fiscal, sem depender de evento posterior, não é tributada; (b) a bonificação condicionada ao atingimento de meta ao final do trimestre é tributada, pois depende de evento posterior; e (c) a bonificação de produto sujeito a alíquota específica por unidade de medida é tributada, ainda que conste do documento fiscal e não dependa de evento posterior."
+          },
+          {
+            "kind": "p",
+            "text": "QUESITOS AVALIADOS"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1 – Ordem de aplicação dos institutos (primeira e segunda operações)"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou a ordem de aplicação ou afirmou que o contribuinte pode escolher o tratamento mais vantajoso."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Indicou a existência de ordem legal de aplicação, mas a apresentou de forma incompleta ou invertida, ou não a aplicou às operações."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Apresentou corretamente a ordem legal, mas acertou a análise de apenas uma das escolhas feitas pela empresa."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Afastou a escolha pelo contribuinte, apresentou corretamente a ordem legal (redução a zero, suspensão com conversão em alíquota zero, isenção, diferimento e redução de alíquota) e concluiu que a isenção na primeira operação decorre da ordem legal e que a escolha da isenção na segunda operação está incorreta, por prevalecer a redução a zero de alíquota."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2 – Cumulação de reduções de alíquota (terceira operação)"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou o tema ou considerou correta a redução de 90%."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Indicou que prevalece a maior redução, mas não mencionou a exigência de previsão expressa para a cumulação, ou não aplicou a regra à terceira operação."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Explicou que a cumulação depende de previsão expressa, que, na sua ausência, prevalece a maior redução, e concluiu pela aplicação exclusiva da redução de 60% na terceira operação."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3 – Brindes e bonificações"
+          },
+          {
+            "kind": "p",
+            "text": "0 – Não abordou o tema ou acolheu o entendimento da empresa de que os fornecimentos sem contraprestação estão fora do campo de incidência do IBS e da CBS."
+          },
+          {
+            "kind": "p",
+            "text": "1 – Afastou o entendimento da empresa e reconheceu a incidência sobre brindes e bonificações, mas analisou corretamente, no máximo, uma das quatro situações descritas: os brindes e as três práticas de bonificação (caixa adicional, bonificação condicionada à meta e produto com alíquota específica)."
+          },
+          {
+            "kind": "p",
+            "text": "2 – Analisou corretamente duas das quatro situações (brindes e três práticas de bonificação)."
+          },
+          {
+            "kind": "p",
+            "text": "3 – Analisou corretamente três das quatro situações (brindes e três práticas de bonificação)."
+          },
+          {
+            "kind": "p",
+            "text": "4 – Analisou corretamente as quatro situações: tributação dos brindes; não tributação da caixa adicional, por constar do documento fiscal e não depender de evento posterior (requisitos cumulativos); tributação da bonificação condicionada à meta, por depender de evento posterior; e tributação da bonificação de produto sujeito a alíquota específica por unidade de medida, ainda que conste do documento fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "FUNDAMENTAÇÃO"
+          },
+          {
+            "kind": "p",
+            "text": "A Lei Complementar n.º 227/2026 incluiu na LC n.º 214/2025 uma regra de solução para os casos em que a mesma operação se enquadra em mais de um instituto desonerativo. A legislação fixa uma ordem de aplicação, de observância obrigatória, e uma regra específica para o concurso entre reduções de alíquota."
+          },
+          {
+            "kind": "p",
+            "text": "1 Esclareça se o contribuinte pode escolher o tratamento aplicável quando mais de um instituto desonerativo alcança a mesma operação e informe se estão corretas as escolhas feitas pela empresa na primeira e na segunda operações."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 7º-A. Caso seja possível a aplicação de mais de um dos seguintes institutos à mesma operação, prevalecerá a ordem de aplicação a seguir:"
+          },
+          {
+            "kind": "p",
+            "text": "I - redução a zero de alíquota;"
+          },
+          {
+            "kind": "p",
+            "text": "II - suspensão com conversão em alíquota zero;"
+          },
+          {
+            "kind": "p",
+            "text": "III - isenção;"
+          },
+          {
+            "kind": "p",
+            "text": "IV - diferimento; e"
+          },
+          {
+            "kind": "p",
+            "text": "V - redução de alíquota distinta daquela de que trata o inciso I."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "ORDEM DE APLICAÇÃO (ART. 7º-A)"
+              ],
+              [
+                "Ordem",
+                "Instituto",
+                "Aplicação no caso"
+              ],
+              [
+                "1º",
+                "Redução a zero de alíquota",
+                "Prevalece na segunda operação (a empresa escolheu, de forma incorreta, a isenção)"
+              ],
+              [
+                "2º",
+                "Suspensão com conversão em alíquota zero",
+                "Não há na situação descrita"
+              ],
+              [
+                "3º",
+                "Isenção",
+                "Prevalece na primeira operação; afastada na segunda operação"
+              ],
+              [
+                "4º",
+                "Diferimento",
+                "Afastado na primeira operação"
+              ],
+              [
+                "5º",
+                "Redução de alíquota distinta da redução a zero",
+                "Não há na primeira nem na segunda operação"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "FIQUE DE OLHO! Quando a operação se enquadra em mais de um dos institutos listados, o tratamento aplicável é definido pela ordem legal, e não pela escolha do contribuinte. Na primeira operação, a isenção aplicada pela empresa coincide com a ordem legal, mas o fundamento do tratamento é a ordem legal, e não a escolha do contribuinte. Redução a zero de alíquota e isenção são institutos distintos na ordem de aplicação: quando ambas alcançam a mesma operação, aplica-se a redução a zero, que ocupa a primeira posição."
+          },
+          {
+            "kind": "p",
+            "text": "2 Esclareça se é possível a cumulação de reduções de alíquota concedidas por normas distintas à mesma operação e informe se está correta a redução de 90% aplicada pela empresa na terceira operação."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 7º-A, Parágrafo único. Caso seja possível a aplicação de mais de uma redução de alíquota à mesma operação:"
+          },
+          {
+            "kind": "p",
+            "text": "I - somente em caso de previsão expressa haverá a aplicação cumulativa das reduções; e"
+          },
+          {
+            "kind": "p",
+            "text": "II - não havendo previsão de cumulação, PREVALECERÁ A MAIOR REDUÇÃO."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "CONCURSO DE REDUÇÕES DE ALÍQUOTA"
+              ],
+              [
+                "Situação",
+                "Tratamento",
+                "Terceira operação"
+              ],
+              [
+                "Há previsão expressa de cumulação",
+                "Aplicação cumulativa das reduções",
+                "Não se aplica"
+              ],
+              [
+                "Não há previsão expressa de cumulação",
+                "Prevalece a maior redução",
+                "Aplica-se somente a redução de 60% (a soma de 90% escolhida pela empresa está incorreta)"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "FIQUE DE OLHO! A regra da maior redução aplica-se ao concurso entre reduções de alíquota, ainda que previstas em normas distintas. O concurso entre institutos diferentes (isenção x diferimento, redução a zero x isenção) é resolvido pela ordem de aplicação legal."
+          },
+          {
+            "kind": "p",
+            "text": "3 Esclareça se procede o entendimento da empresa quanto aos fornecimentos sem contraprestação e analise a incidência do IBS e da CBS sobre os brindes e sobre cada uma das práticas de bonificação."
+          },
+          {
+            "kind": "p",
+            "text": "Art. 5º O IBS e a CBS também incidem sobre as seguintes operações:"
+          },
+          {
+            "kind": "p",
+            "text": "II – fornecimento de brindes e bonificações;"
+          },
+          {
+            "kind": "p",
+            "text": "§ 1º O disposto no inciso II do caput deste artigo:"
+          },
+          {
+            "kind": "p",
+            "text": "I – não se aplica às bonificações que constem do respectivo documento fiscal E que não dependam de evento posterior; e"
+          },
+          {
+            "kind": "p",
+            "text": "II – aplica-se ao bem dado em bonificação sujeito a alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo."
+          },
+          {
+            "kind": "p",
+            "text": "Embora não haja contraprestação, a legislação inclui expressamente o fornecimento de brindes e bonificações entre as operações sobre as quais incidem o IBS e a CBS. As ressalvas do § 1º referem-se apenas às bonificações e, por isso, não afastam a incidência sobre os brindes."
+          },
+          {
+            "kind": "p",
+            "text": "A não incidência sobre a bonificação exige dois requisitos cumulativos: constar do documento fiscal e não depender de evento posterior. Se faltar qualquer um desses requisitos, a bonificação é tributada. Além disso, se o bem bonificado estiver sujeito a alíquota específica por unidade de medida, a incidência ocorre mesmo que os dois requisitos estejam presentes."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "BRINDES E BONIFICAÇÕES NO CASO"
+              ],
+              [
+                "Fornecimento",
+                "Tributação",
+                "Fundamento"
+              ],
+              [
+                "Canetas, bonés e agendas",
+                "Incide",
+                "Brinde: não há ressalva legal"
+              ],
+              [
+                "Caixa adicional discriminada no documento fiscal",
+                "Não incide",
+                "Consta do documento fiscal e não depende de evento posterior"
+              ],
+              [
+                "Unidades condicionadas à meta trimestral",
+                "Incide",
+                "Depende de evento posterior"
+              ],
+              [
+                "Produto com alíquota específica por unidade de medida",
+                "Incide",
+                "Incidência mesmo constando do documento fiscal"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "FIQUE DE OLHO! O registro do brinde no documento fiscal não afasta a incidência do IBS e da CBS, pois a ressalva do documento fiscal sem evento posterior alcança somente a bonificação."
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-11",
+        "ordem": 111,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #11/13",
+        "disciplina_cod": "RETRI",
+        "disciplina_nome": "Reforma Tributária",
+        "meta_origem": "Meta 08 • DISC.4611.143457",
+        "codigo_disc": "DISC.4611.143457",
+        "titulo": "Inédita Guruja 11 — Reforma Tributária",
+        "subtitulo": "Reforma Tributária • Meta 08 • DISC.4611.143457",
+        "resumo_rua": "Fiscalização compartilhada do IBS na LC nº 227/2026 (DISC.4611.143457 — Meta 8): Alfa (Recife/PE) vende com indício de subfaturamento a Beta (Maceió/AL) e Gama (Arapiraca/AL); AL, PE e Maceió habilitam-se (Arapiraca não), havendo convênio A…",
+        "tempo_leitura_min": 10,
+        "gatilhos_memoria": [
+          "art. 3º, I",
+          "art. 4º, § 3º",
+          "art. 4º",
+          "Art. 3",
+          "Art. 4",
+          "IBS",
+          "espelho"
+        ],
+        "cenario_resumo": "Fiscalização compartilhada do IBS na LC nº 227/2026 (DISC.4611.143457 — Meta 8): Alfa (Recife/PE) vende com indício de subfaturamento a Beta (Maceió/AL) e Gama (Arapiraca/AL); AL, PE e Maceió habilitam-se (Arapiraca não), havendo convênio AL–Maceió que segrega Simples Nacional. Cobra: (1) competência de AL nas 3 empresas (art. 3º, I e II, 'a'); (2) vedação de PE+AL como titular/cotitular ante Maceió (esferas distintas + participante, art. 4º, § 3º); (3) nulidade do convênio segregador (art. 4º, caput); e (4) titularidade do IBS principal de Arapiraca vs. perda da multa punitiva e juros sobre ela (art. 4º, §§ 1º e 2º).",
+        "redacao_modelo_titulo": "Proposta de Solução Calibrada em 30 Linhas (LC 227/2026 Arts. 3º e 4º — Prof. Addan)",
+        "redacao_modelo_paragrafos": [
+          "Consoante o art. 3º, I e II, 'a', e § 1º, da LC nº 227/2026, a administração tributária do Estado de Alagoas detém competência para fiscalizar as três sociedades empresárias, com fundamentos territoriais distintos: quanto a Beta e Gama, por estarem estabelecidas em território alagoano (critério da localização do sujeito passivo); quanto a Alfa, embora sediada em Recife/PE, por realizar operações destinadas a municípios alagoanos com indícios de subfaturamento (critério do destino da operação).",
+          "Nos termos do art. 4º, § 3º, I a III, da LC nº 227/2026, cada procedimento fiscalizatório conjunto comporta apenas uma administração titular e uma cotitular pertencentes, obrigatoriamente, a esferas federativas distintas, salvo no caso do Distrito Federal ou na ausência de interessados de outra esfera. Tendo o Município de Maceió registrado interesse na fiscalização de Alfa ao lado de Pernambuco e Alagoas, é vedado que os dois Estados ocupem simultaneamente a titularidade e a cotitularidade: Maceió figurará necessariamente como titular ou cotitular com um dos Estados, atuando o outro Estado habilitado na condição de participante.",
+          "À luz do art. 4º, caput, da LC nº 227/2026, o convênio celebrado entre o Estado de Alagoas e o Município de Maceió é inválido, pois a lei complementar veda expressamente a segregação das atividades de fiscalização do IBS entre esferas federativas por atividade econômica, porte do sujeito passivo ou qualquer outro critério, o que impede fatiar a competência fiscalizatória pela opção ao Simples Nacional.",
+          "Por fim, segundo o art. 4º, §§ 1º, 2º e 3º, IV e V, da LC nº 227/2026, a integralidade do auto de infração não pertencerá ao Município de Arapiraca: embora o valor principal do IBS municipal de destino lhe seja destinado por delegação presumida de lançamento, o produto da multa punitiva e dos juros de mora sobre ela incidentes pertence exclusivamente aos entes que promoveram a fiscalização, ficando Arapiraca excluído dessa receita acessória por não ter manifestado interesse no procedimento."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313772 • Índice #21 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143457 — Questão Inédita 11 - Reforma Tributária (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Caro aluno, temos pela frente mais uma inédita que merece atenção especial!"
+          },
+          {
+            "kind": "p",
+            "text": "Desta vez, nosso treinamento será direcionado às novas diretrizes de fiscalização e cobrança compartilhadas do IBS, disciplinadas pela Lei Complementar nº 227/2026."
+          },
+          {
+            "kind": "p",
+            "text": "A questão proposta permitirá trabalhar aspectos importantes dessa nova sistemática, entre os quais:"
+          },
+          {
+            "kind": "p",
+            "text": "Competência fiscalizatória das administrações tributárias;"
+          },
+          {
+            "kind": "p",
+            "text": "Fiscalização de contribuintes estabelecidos em diferentes entes federativos;"
+          },
+          {
+            "kind": "p",
+            "text": "Titularidade e cotitularidade dos procedimentos fiscais;"
+          },
+          {
+            "kind": "p",
+            "text": "Compartilhamento de atribuições mediante convênios;"
+          },
+          {
+            "kind": "p",
+            "text": "Titularidade dos valores decorrentes da constituição do crédito tributário."
+          },
+          {
+            "kind": "p",
+            "text": "📌 Coloque-se na posição de um Auditor Fiscal do Estado de Alagoas: até onde se estende sua competência fiscalizatória? Como deverá ocorrer a atuação coordenada com outras administrações tributárias? A quem pertencem os valores decorrentes de uma autuação fiscal? Esses questionamentos ilustram a importância de compreender as novas relações entre os entes federativos no âmbito da administração do IBS."
+          },
+          {
+            "kind": "p",
+            "text": "Ao produzir seu texto, procure empregar com precisão a terminologia da LC nº 227/2026, evitando recorrer automaticamente à lógica de fiscalização dos tributos que antecederam o IBS."
+          },
+          {
+            "kind": "p",
+            "text": "Por se tratar de uma legislação recente e diretamente relacionada às futuras atribuições do cargo, vale a pena dedicar um tempo adicional à leitura dos dispositivos legais explorados nesta discursiva."
+          },
+          {
+            "kind": "p",
+            "text": "Vamos aproveitar este treinamento para amadurecer nossa compreensão da nova sistemática tributária e chegar à prova preparados para enfrentar cobranças que extrapolem os conceitos tradicionais!"
+          },
+          {
+            "kind": "p",
+            "text": "Além do espelho de correção, teremos um vídeo com a resolução da questão, conduzida pelo professor Addan, disponível nas coordenadas!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "A empresa Alfa, distribuidora de bens estabelecida em Recife/PE, realizou operações de venda de mercadorias destinadas às empresas Beta e Gama, estabelecidas, respectivamente, nos municípios de Maceió/AL e Arapiraca/AL."
+          },
+          {
+            "kind": "p",
+            "text": "Diante de indícios de que os valores declarados nessas operações eram inferiores aos efetivamente praticados, a administração tributária do estado de Alagoas registrou, em sistema eletrônico, seu interesse na realização de procedimentos fiscalizatórios relativos ao imposto sobre bens e serviços (IBS) em relação às três empresas, abrangendo o período em que ocorreram as referidas operações."
+          },
+          {
+            "kind": "p",
+            "text": "Além do estado de Alagoas, apenas o estado de Pernambuco e o município de Maceió, relativamente à fiscalização da empresa Alfa, manifestaram interesse em participar do procedimento fiscalizatório referente ao mesmo período e aos mesmos fatos geradores."
+          },
+          {
+            "kind": "p",
+            "text": "O estado de Alagoas e o município de Maceió haviam celebrado convênio por meio do qual se atribuiu exclusivamente à administração tributária municipal a fiscalização do IBS dos contribuintes estabelecidos nesse município e optantes pelo Simples Nacional e, à administração tributária estadual, a fiscalização do IBS dos demais contribuintes nele estabelecidos."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando a situação hipotética apresentada e as disposições da Lei Complementar n.º 227/2026 acerca das diretrizes para a fiscalização e a cobrança compartilhadas e coordenadas do IBS, redija um texto dissertativo em que sejam abordados, necessariamente, os seguintes aspectos:"
+          },
+          {
+            "kind": "p",
+            "text": "competência do estado de Alagoas para fiscalizar cada uma das três empresas mencionadas; [valor: 2,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "possibilidade de as administrações tributárias dos estados de Pernambuco e de Alagoas figurarem, respectivamente, como titular e cotitular do procedimento fiscalizatório relativo à empresa Alfa; [valor: 3,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "validade do convênio celebrado entre o estado de Alagoas e o município de Maceió; [valor: 2,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "titularidade dos valores integrantes do crédito tributário constituído mediante auto de infração que contemple o IBS devido ao município de Arapiraca, multa punitiva e juros de mora incidentes sobre essa multa [valor: 3,00 pontos]"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1.1 – Competência fiscalizatória do estado de Alagoas"
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 0: não abordou o aspecto ou o abordou incorretamente."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 1: reconheceu a competência do estado de Alagoas para fiscalizar uma ou mais empresas, sem apresentar fundamentação adequada."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 2: reconheceu e fundamentou corretamente a competência para fiscalizar as empresas Beta e Gama ou a empresa Alfa, mas não contemplou ambas as hipóteses legais."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 3: reconheceu e fundamentou corretamente a competência para fiscalizar as três empresas, distinguindo o critério territorial do estabelecimento do sujeito passivo do critério territorial do destino das operações."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1.2 – Titularidade e cotitularidade da fiscalização"
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 0: não abordou o aspecto ou o abordou incorretamente."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 1: afirmou corretamente a impossibilidade de os dois estados figurarem como titular e cotitular da fiscalização, sem apresentar fundamentação adequada."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 2: apresentou a conclusão correta e mencionou a exigência de que as administrações tributárias titular e cotitular pertençam a esferas federativas distintas."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 3: além do exigido no conceito anterior, identificou a obrigatoriedade de a administração tributária do município de Maceió figurar como titular ou cotitular da fiscalização."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 4: além do exigido no conceito anterior, esclareceu que a administração tributária estadual que não figurar como titular ou cotitular atuará na condição de participante."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1.3 – Validade do convênio"
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 0: não abordou o aspecto ou o abordou incorretamente."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 1: afirmou corretamente que o convênio é inválido, sem apresentar fundamentação adequada."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 2: afirmou corretamente que o convênio é inválido e mencionou a vedação legal à segregação das atividades de fiscalização entre esferas federativas."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 3: além do exigido no conceito anterior, esclareceu que a vedação abrange critérios relacionados à atividade econômica, ao porte do sujeito passivo ou a outros critérios de segregação, incluindo, no caso apresentado, a opção pelo Simples Nacional."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1.4 – Titularidade dos valores integrantes do crédito tributário"
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 0: não abordou o aspecto ou o abordou incorretamente."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 1: afirmou corretamente que a integralidade do crédito tributário não pertencerá ao município de Arapiraca, sem apresentar fundamentação adequada."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 2: distinguiu corretamente a titularidade do valor correspondente ao IBS municipal da titularidade do valor correspondente à multa punitiva."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 3: além do exigido no conceito anterior, identificou corretamente a destinação dos juros de mora."
+          },
+          {
+            "kind": "p",
+            "text": "Conceito 4: além do exigido no conceito anterior, mencionou que o município de Arapiraca não faz jus à multa de mora e aos juros correspondentes porque não manifestou interesse em participar do procedimento de fiscalização."
+          },
+          {
+            "kind": "p",
+            "text": "Distribuição da pontuação"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Quesito",
+                "Conceito máximo",
+                "Pontuação máxima"
+              ],
+              [
+                "1.1 – Competência fiscalizatória",
+                "3",
+                "2,00"
+              ],
+              [
+                "1.2 – Titularidade e cotitularidade",
+                "4",
+                "3,00"
+              ],
+              [
+                "1.3 – Validade do convênio",
+                "3",
+                "2,00"
+              ],
+              [
+                "1.4 – Titularidade do crédito tributário",
+                "4",
+                "3,00"
+              ],
+              [
+                "Total",
+                "",
+                "10,00"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Fundamentação legal dos quesitos"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Quesito",
+                "LC n.º 227/2026"
+              ],
+              [
+                "1.1 – Competência fiscalizatória",
+                "Art. 3.º, incisos I e II, alínea “a”"
+              ],
+              [
+                "1.2 – Titularidade e cotitularidade",
+                "Art. 4.º, § 3.º, incisos I, II e III"
+              ],
+              [
+                "1.3 – Validade do convênio",
+                "Art. 4.º, caput"
+              ],
+              [
+                "1.4 – Destinação da multa punitiva",
+                "Art. 4.º, §§ 1.º e 2.º"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "RESPOSTA PADRÃO"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-12",
+        "ordem": 112,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #12/13",
+        "disciplina_cod": "AUD",
+        "disciplina_nome": "Auditoria Fiscal",
+        "meta_origem": "Meta 08 • DISC.4611.143458",
+        "codigo_disc": "DISC.4611.143458",
+        "titulo": "Inédita Guruja 12 — Auditoria Fiscal. EFD",
+        "subtitulo": "Auditoria Fiscal • Meta 08 • DISC.4611.143458",
+        "resumo_rua": "Cruzamento NF-e × EFD ICMS/IPI em atacadista de Maceió/AL (DISC.4611.143458 — Meta 8): (a) compensação espúria no confronto global entre NF-e 1.502 autorizada omitida (R$ 50k / ICMS R$ 10k) e NF-e 1.503 cancelada escriturada com débito (R$ …",
+        "tempo_leitura_min": 9,
+        "gatilhos_memoria": [
+          "EFD",
+          "NF-e",
+          "30 linhas",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "Cruzamento NF-e × EFD ICMS/IPI em atacadista de Maceió/AL (DISC.4611.143458 — Meta 8): (a) compensação espúria no confronto global entre NF-e 1.502 autorizada omitida (R$ 50k / ICMS R$ 10k) e NF-e 1.503 cancelada escriturada com débito (R$ 50k / ICMS R$ 10k); (b) chave de acesso de 44 dígitos no Registro C100 do Bloco C; (c) diferença de granularidade entre C170 (itens) e C190 (agrupamento por CST, CFOP e alíquota) nas entradas; e (d) Registro E110 do Bloco E com efeito líquido nulo nas saídas e glosa de R$ 4.000,00 de crédito indevido na entrada (R$ 12k vs. R$ 8k).",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / 30 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "Não assiste razão ao contribuinte. A coincidência entre os valores totais das operações de saída e dos respectivos débitos de ICMS não assegura a regularidade da escrituração fiscal. Observa-se que o contribuinte deixou de escriturar uma NF-e regularmente autorizada (nº 1.502) e escriturou como regular uma NF-e cancelada (nº 1.503). Como os documentos possuem valores idênticos de operação e de imposto destacado, as inconsistências se compensaram, impedindo sua identificação mediante o confronto dos valores globais.",
+          "O cruzamento individualizado dos documentos fiscais pode ser realizado por meio da chave de acesso da NF-e, composta por 44 dígitos, que identifica univocamente cada documento fiscal. Essa informação consta do registro C100 da EFD, destinado à escrituração das informações gerais dos documentos fiscais relativos às operações de entrada e de saída de mercadorias.",
+          "O registro C170 apresenta o detalhamento individualizado dos itens constantes do documento fiscal, permitindo ao auditor confrontar informações como quantidade, valor, base de cálculo, alíquota e ICMS com aquelas constantes do arquivo XML da NF-e. Já o registro C190 apresenta as informações do documento fiscal de forma consolidada, agrupadas por combinação de Código de Situação Tributária (CST), Código Fiscal de Operações e Prestações (CFOP) e alíquota do ICMS, permitindo verificar a consistência dos valores escriturados.",
+          "Por fim, o registro E110 destina-se à apuração do ICMS próprio. Quanto às saídas, a ausência de débito de R$ 10.000,00 foi compensada pelo débito indevido de igual valor, inexistindo efeito líquido sobre a apuração. Quanto às entradas, houve aproveitamento indevido de crédito de R$ 4.000,00, correspondente à diferença entre o valor escriturado e o destacado na NF-e. Dessa forma, houve redução indevida do saldo devedor ou aumento indevido do saldo credor de ICMS em R$ 4.000,00."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313773 • Índice #24 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143458 — Questão Inédita 12 - Auditoria Fiscal. EFD (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Hora de assumir o papel de Auditor Fiscal! 🔎"
+          },
+          {
+            "kind": "p",
+            "text": "Nesta inédita, aproximaremos ainda mais o nosso treinamento para a segunda fase da SEFAZ/AL da realidade da fiscalização tributária, explorando a utilização de documentos fiscais eletrônicos e da escrituração digital como instrumentos de auditoria."
+          },
+          {
+            "kind": "p",
+            "text": "A situação apresentada traz uma reflexão importante: a coincidência entre valores globais é suficiente para atestar a regularidade fiscal de um contribuinte? A partir desse questionamento, você terá a oportunidade de exercitar conhecimentos relacionados a:"
+          },
+          {
+            "kind": "p",
+            "text": "Cruzamento de informações entre NF-e e EFD ICMS/IPI;"
+          },
+          {
+            "kind": "p",
+            "text": "Identificação de omissões e inconsistências na escrituração fiscal;"
+          },
+          {
+            "kind": "p",
+            "text": "Estrutura e finalidade dos registros dos Blocos C e E da EFD;"
+          },
+          {
+            "kind": "p",
+            "text": "Análise da regularidade dos créditos e débitos de ICMS;"
+          },
+          {
+            "kind": "p",
+            "text": "Reflexos das irregularidades fiscais sobre a apuração do imposto."
+          },
+          {
+            "kind": "p",
+            "text": "Essa temática merece destaque em nossa preparação para a SEFAZ/AL por reunir conhecimentos de legislação tributária, auditoria fiscal e análise de informações digitais, reproduzindo procedimentos inerentes à atividade do cargo pretendido."
+          },
+          {
+            "kind": "p",
+            "text": "Durante a resolução, procure desenvolver um raciocínio investigativo. Observe os dados apresentados, confronte as informações, identifique as divergências e avalie suas consequências tributárias. Revise também a finalidade dos principais registros da EFD, evitando uma memorização puramente mecânica de seus códigos."
+          },
+          {
+            "kind": "p",
+            "text": "🎯 Atenção ao limite de 30 linhas! Como temos quatro quesitos igualmente pontuados, distribua bem o espaço disponível e evite dedicar uma parcela excessiva do texto a apenas um deles."
+          },
+          {
+            "kind": "p",
+            "text": "Boa produção textual e olhar de Auditor em cada detalhe!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Ao realizar auditoria fiscal em empresa comercial atacadista de materiais de construção, localizada no município de Maceió-AL, o auditor fiscal Djavan Caetano, com o intuito de verificar a regularidade da apuração do ICMS pelo contribuinte, procedeu ao cruzamento das informações constantes das Notas Fiscais Eletrônicas (NF-e) com aquelas constantes da Escrituração Fiscal Digital (EFD ICMS/IPI), relativas ao mês de março de 2026."
+          },
+          {
+            "kind": "p",
+            "text": "Inicialmente, o auditor constatou que o valor total das operações de saída constante das NF-e de emissão própria autorizadas e não canceladas coincidia com aquele informado pelo contribuinte em sua escrituração fiscal. O mesmo ocorreu com o valor total do ICMS incidente sobre essas operações."
+          },
+          {
+            "kind": "p",
+            "text": "Com o intuito de aprofundar suas análises, o Sr. Caetano efetuou o cruzamento individualizado dos documentos fiscais, tendo se deparado com a seguinte situação:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "NF-e",
+                "Situação na SEFAZ",
+                "Valor da operação (R$)",
+                "ICMS destacado (R$)",
+                "Situação na EFD"
+              ],
+              [
+                "1.501",
+                "Autorizada",
+                "30.000",
+                "6.000",
+                "Escriturada regularmente"
+              ],
+              [
+                "1.502",
+                "Autorizada",
+                "50.000",
+                "10.000",
+                "Não escriturada"
+              ],
+              [
+                "1.503",
+                "Cancelada",
+                "50.000",
+                "10.000",
+                "Escriturada como documento regular, com débito do imposto"
+              ],
+              [
+                "1.504",
+                "Autorizada",
+                "20.000",
+                "4.000",
+                "Escriturada regularmente"
+              ]
+            ]
+          },
+          {
+            "kind": "p",
+            "text": "Ao analisar as operações de entrada do mesmo período, o auditor constatou, ainda, que determinada NF-e de aquisição de mercadorias para revenda, regularmente autorizada e com destaque de ICMS no valor de R$ 8.000,00, havia sido escriturada pelo contribuinte com o aproveitamento de crédito de ICMS no valor de R$ 12.000,00."
+          },
+          {
+            "kind": "p",
+            "text": "Ao ser questionado formalmente, o contribuinte alegou que a coincidência entre os valores totais das operações de saída e dos respectivos débitos de ICMS seria suficiente para demonstrar a regularidade de sua escrituração fiscal. Quanto à operação de entrada, não apresentou nenhuma justificativa para a divergência identificada."
+          },
+          {
+            "kind": "p",
+            "text": "Considere que todas as operações de venda acobertadas por NF-e autorizadas e não canceladas foram efetivamente realizadas, que a operação correspondente à NF-e cancelada não se concretizou e que a aquisição mencionada confere direito ao aproveitamento integral do imposto destacado no documento fiscal. Desconsidere eventuais ajustes de apuração."
+          },
+          {
+            "kind": "p",
+            "text": "Diante do exposto, responda, de modo fundamentado, em até 30 linhas, ao seguinte:"
+          },
+          {
+            "kind": "p",
+            "text": "a) Assiste razão ao contribuinte quanto à alegação relativa às operações de saída? Identifique as inconsistências observadas e explique por que elas não foram detectadas pelo procedimento inicialmente adotado pelo auditor. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "b) Qual informação constante da NF-e e da EFD permite ao auditor efetuar, de forma individualizada e inequívoca, o cruzamento dos documentos fiscais? Indique o registro do Bloco C da EFD em que essa informação pode ser encontrada e explique a finalidade desse registro. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "c) Explique de que maneira o auditor fiscal pode utilizar os registros C170 e C190 da EFD para verificar a regularidade da escrituração das operações de entrada, destacando a principal diferença entre esses dois registros quanto ao nível de detalhamento das informações. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "d) Identifique o registro do Bloco E da EFD destinado à apuração do ICMS próprio e determine, de forma justificada, o efeito líquido das inconsistências identificadas nas operações de entrada e de saída sobre o resultado da apuração do imposto no período analisado. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1"
+          },
+          {
+            "kind": "p",
+            "text": "Concluiu que a coincidência dos totais não comprova a regularidade da escrituração – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Identificou a omissão da NF-e nº 1.502, regularmente autorizada – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Identificou que a NF-e nº 1.503, cancelada, foi escriturada como regular, com débito de ICMS – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Explicou que os erros se compensaram no confronto global porque as duas notas tinham o mesmo valor de operação e o mesmo ICMS destacado – 1,00 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2"
+          },
+          {
+            "kind": "p",
+            "text": "Indicou a chave de acesso como identificador único da NF-e para o cruzamento com a EFD – 1,00 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Identificou o registro C100 do Bloco C – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Explicou que o C100 reúne os dados gerais de cada documento fiscal de entrada ou de saída – 1,00 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3"
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que o C170 detalha os itens de cada documento fiscal – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Explicou como confrontar os dados de cada item com o XML da NF-e, a exemplo da base de cálculo, da alíquota ou do valor do ICMS – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou que o C190 consolida os itens de cada documento por combinação de CST, CFOP e alíquota do ICMS – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Explicou como comparar os totais de cada agrupamento do C190 com os valores correspondentes apurados a partir dos itens da NF-e – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4"
+          },
+          {
+            "kind": "p",
+            "text": "Identificou o E110 como registro de apuração do ICMS próprio – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Demonstrou que o efeito líquido nas saídas foi nulo, pois o débito omitido e o indevido foram de R$ 10.000,00 cada – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Apurou o crédito indevido de R$ 4.000,00 pela diferença entre o valor apropriado (R$ 12.000,00) e o destacado (R$ 8.000,00) – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Concluiu que a correção aumenta em R$ 4.000,00 o ICMS a recolher ou reduz em igual valor o saldo credor a transportar, conforme o saldo da apuração – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "PADRÃO DE RESPOSTAS"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-INED-13",
+        "ordem": 113,
+        "tipo": "QUESTAO_INEDITA",
+        "tipo_label": "✍️ Inédita Guruja #13/13",
+        "disciplina_cod": "AUD",
+        "disciplina_nome": "Auditoria Fiscal",
+        "meta_origem": "Meta 08 • DISC.4611.143459",
+        "codigo_disc": "DISC.4611.143459",
+        "titulo": "Inédita Guruja 13 — Auditoria Fiscal. SPED",
+        "subtitulo": "Auditoria Fiscal • Meta 08 • DISC.4611.143459",
+        "resumo_rua": "Auditoria pedagógica sobre o Decreto nº 6.022/2007 (SPED) ante associação imune em Maceió/AL (DISC.4611.143459 — Meta 8): (a) conceito, alcance contábil/fiscal (inclusive imunes e isentas), 4 atividades unificadas (recepção, validação, arma…",
+        "tempo_leitura_min": 7,
+        "gatilhos_memoria": [
+          "SPED",
+          "30 linhas",
+          "ESPELHO"
+        ],
+        "cenario_resumo": "Auditoria pedagógica sobre o Decreto nº 6.022/2007 (SPED) ante associação imune em Maceió/AL (DISC.4611.143459 — Meta 8): (a) conceito, alcance contábil/fiscal (inclusive imunes e isentas), 4 atividades unificadas (recepção, validação, armazenamento e autenticação) e fluxo único informatizado; (b) 3 categorias de usuários (RFB, fiscos subnacionais mediante convênio com a RFB e órgãos federais reguladores/fiscalizadores) e exclusão da associação como usuária; (c) limites de competência e sigilos comercial, fiscal e bancário + acesso restrito da associação apenas aos próprios dados transmitidos (vedado consultar fornecedores); e (d) manutenção obrigatória da guarda e conservação de livros e documentos pela entidade imune na forma e nos prazos legais.",
+        "redacao_modelo_titulo": "Redação-Modelo Manuscrita Guruja (Nota 10 — 4 Parágrafos / ~25 Linhas)",
+        "redacao_modelo_paragrafos": [
+          "O SPED reúne, em um fluxo único e informatizado, a recepção, a validação, o armazenamento e a autenticação dos livros e documentos da escrituração contábil e fiscal de empresários e pessoas jurídicas, inclusive imunes ou isentas.",
+          "São usuários do SPED a Receita Federal, as administrações tributárias dos estados, do Distrito Federal e dos municípios conveniadas com a Receita Federal e os órgãos e entidades da administração pública federal direta e indireta com atribuição legal de regular, normatizar, controlar e fiscalizar empresários e pessoas jurídicas. Assim, a SEFAZ de Alagoas depende de convênio com a Receita Federal. A mera transmissão da escrituração não torna a associação usuária.",
+          "O acesso do fisco estadual restringe-se às suas competências e deve respeitar os sigilos comercial, fiscal e bancário. A associação pode consultar os dados que ela própria transmitiu. Esse direito não alcança a escrituração enviada pelos fornecedores, ainda que contenha operações realizadas com a associação.",
+          "A transmissão não dispensa a associação de conservar os livros e documentos. Mesmo sendo imune, a entidade continua responsável pela guarda, na forma e pelos prazos previstos na legislação aplicável."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313774 • Índice #27 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4611.143459 — Questão Inédita 13 - Auditoria Fiscal. SPED (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Prepare-se para mais uma inédita de alto nível! 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "Elaborada em parceria com o professor Guilherme Sant'Ana, esta questão foi pensada para aprofundar a nossa preparação para a discursiva da SEFAZ/AL, explorando as particularidades do Sistema Público de Escrituração Digital (SPED), à luz do Decreto nº 6.022/2007."
+          },
+          {
+            "kind": "p",
+            "text": "O SPED constitui uma importante ferramenta de atuação das administrações tributárias, razão pela qual merece especial atenção em nossa preparação para a carreira fiscal."
+          },
+          {
+            "kind": "p",
+            "text": "Nesta proposta, buscamos explorar aspectos que podem passar despercebidos durante uma leitura mais superficial da legislação:"
+          },
+          {
+            "kind": "p",
+            "text": "Conceito, finalidade e funcionamento do SPED;"
+          },
+          {
+            "kind": "p",
+            "text": "Categorias de usuários do sistema;"
+          },
+          {
+            "kind": "p",
+            "text": "Compartilhamento de informações entre administrações tributárias;"
+          },
+          {
+            "kind": "p",
+            "text": "Limites de acesso aos dados e observância do sigilo fiscal;"
+          },
+          {
+            "kind": "p",
+            "text": "Responsabilidade pela guarda e conservação de livros e documentos."
+          },
+          {
+            "kind": "p",
+            "text": "🔎 Perceba que a questão explora detalhes normativos capazes de diferenciar os candidatos mais bem preparados."
+          },
+          {
+            "kind": "p",
+            "text": "Para esta atividade, recomendamos uma leitura atenta do Decreto nº 6.022/2007 após a produção do texto, verificando se algum requisito, condição ou ressalva deixou de ser contemplado em sua resposta."
+          },
+          {
+            "kind": "p",
+            "text": "Administre também o limite de 30 linhas, privilegiando a precisão normativa e a objetividade, sem reproduzir informações desnecessárias do enunciado."
+          },
+          {
+            "kind": "p",
+            "text": "Estamos refinando nossa preparação! Nesta etapa, são justamente os detalhes que podem garantir pontos preciosos na discursiva da SEFAZ/AL."
+          },
+          {
+            "kind": "p",
+            "text": "Capriche na resposta e aproveite este treinamento!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a resposta da questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "Em reunião promovida pela Secretaria da Fazenda do Estado de Alagoas, o representante de uma associação imune a impostos, sediada em Maceió, informou que a entidade transmite regularmente sua escrituração por meio do Sistema Público de Escrituração Digital (SPED)."
+          },
+          {
+            "kind": "p",
+            "text": "Segundo o representante, a transmissão tornaria a associação usuária do sistema e lhe permitiria consultar a escrituração de seus fornecedores para conferir as compras efetuadas. Acrescentou que, por ser imune e já ter transmitido os arquivos, a entidade pretendia descartar os livros e documentos correspondentes."
+          },
+          {
+            "kind": "p",
+            "text": "Na condição de auditor fiscal do Estado de Alagoas, redija, em até 30 linhas, texto dissertativo fundamentado no Decreto nº 6.022/2007, abordando os seguintes aspectos."
+          },
+          {
+            "kind": "p",
+            "text": "a) Conceitue o SPED, indicando o objeto da escrituração, as quatro atividades unificadas pelo sistema e a forma pela qual as informações são processadas. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "b) Quais são as três categorias de usuários do SPED previstas no decreto? Indique a condição para que a administração tributária de Alagoas integre esse rol e esclareça se a mera transmissão da escrituração confere à associação a condição de usuária. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "c) O acesso da administração tributária estadual aos dados armazenados no SPED é irrestrito? Especifique os limites aplicáveis e esclareça se a associação pode consultar, pelo sistema, a escrituração transmitida por seus fornecedores. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "d) A associação pode deixar de guardar os livros e documentos após a transmissão? Justifique, considerando a imunidade da entidade, a responsabilidade pela guarda e a forma e o prazo de conservação. (2,5 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "2) REVISÃO - Compare a sua resposta com a solução fornecida."
+          },
+          {
+            "kind": "p",
+            "text": "Corrija-se pelos quesitos avaliados e dê uma nota a você mesmo, com honestidade."
+          },
+          {
+            "kind": "p",
+            "text": "Confira o texto contra o seu perfil de erro e registre no caderninho de temas o esquema final, com a composição, as competências e as regras de deliberação em uma linha cada."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 1 – Conceito e alcance do SPED (2,50 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Indicou que o SPED abrange livros e documentos da escrituração contábil e fiscal – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Identificou a recepção, a validação, o armazenamento e a autenticação (0,25 por atividade) – 1,00 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou o fluxo único e informatizado de informações – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Indicou que o sistema abrange empresários e pessoas jurídicas, inclusive imunes ou isentas – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 2 – Usuários do sistema (2,50 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Identificou a Receita Federal – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Indicou as administrações tributárias dos estados, do Distrito Federal e dos municípios – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Mencionou a exigência de convênio com a Receita Federal para a participação da SEFAZ de Alagoas – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Identificou os órgãos e entidades federais da administração direta e indireta com atribuição legal de regulação, normatização, controle e fiscalização de empresários e pessoas jurídicas – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Esclareceu que a mera transmissão não torna a associação usuária do SPED – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 3 – Acesso às informações (2,50 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Limitou o acesso do fisco estadual às suas competências – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Indicou os sigilos comercial, fiscal e bancário (0,25 por modalidade) – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Reconheceu o acesso da associação aos dados que ela própria transmitiu – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Afastou o acesso da associação à escrituração transmitida pelos fornecedores – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Quesito 4 – Guarda dos livros e documentos (2,50 pontos)"
+          },
+          {
+            "kind": "p",
+            "text": "Afirmou que a transmissão não dispensa a guarda dos livros e documentos – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Explicou que a responsabilidade pela guarda permanece com a associação, mesmo sendo imune – 0,75 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Remeteu a forma de conservação à legislação aplicável – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Remeteu os prazos de guarda à legislação aplicável – 0,50 ponto."
+          },
+          {
+            "kind": "p",
+            "text": "Total – 10,00 pontos | Decreto nº 6.022/2007, arts. 2º a 4º."
+          },
+          {
+            "kind": "p",
+            "text": "PADRÃO DE RESPOSTAS"
           }
         ]
       },
@@ -3092,49 +6179,155 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-ANT-01",
         "ordem": 201,
         "tipo": "QUESTAO_ANTERIOR",
-        "tipo_label": "🏛️ Anterior Guruja #01",
+        "tipo_label": "🏛️ Anterior Guruja #01/08",
         "disciplina_cod": "CD",
         "disciplina_nome": "Ciência de Dados",
-        "meta_origem": "Leidi/Meta-08",
-        "titulo": "Discursiva Comentada #01 — Ciência de Dados - Banco de Dados. Chaves. Relacionamentos. Normalização - PCDF - 2025",
-        "subtitulo": "Ciência de Dados • Espelho Selecionado Guruja (Leidi/Meta-08)",
-        "resumo_rua": "1 - Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é…",
-        "tempo_leitura_min": 2,
+        "meta_origem": "Meta 08 [EXTRA] • DISC.4610.123249",
+        "codigo_disc": "DISC.4610.123249",
+        "titulo": "Discursiva Comentada #01 — Ciência de Dados - Modelo Relacional, Chaves e 3FN - PCDF 2025",
+        "subtitulo": "Ciência de Dados • Espelho Selecionado Guruja (Meta 08 [EXTRA] • DISC.4610.123249)",
+        "resumo_rua": "1 Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é u…",
+        "tempo_leitura_min": 4,
         "gatilhos_memoria": [
           "3FN",
           "1:1",
           "1:N",
           "N:M",
+          "30 linhas",
           "ESPELHO"
         ],
-        "cenario_resumo": "",
-        "redacao_modelo_titulo": "Espelho / Proposta de Resposta Comentada Guruja",
+        "cenario_resumo": "Prova Cebraspe Gestor PCDF/2025 (#3238450): PK/FK, requisitos cumulativos da 1FN à 3FN, cardinalidades 1:1/1:N/N:M e modelagem relacional CLIENTE × TELEFONE (PK composta tripla + FK).",
+        "redacao_modelo_titulo": "Espelho Oficial Cebraspe Comentado Guruja (PCDF 2025)",
         "redacao_modelo_paragrafos": [
-          "1 - Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é um campo ou conjunto de campos que estabelece uma relação entre duas tabelas de um banco de dados relacional e se refere a uma chave primária de outra tabela.",
-          "2 - Para que uma tabela esteja na terceira forma normal (3FN), ela deve ter (i) uma chave primária única para registrar cada registro, além disso (ii) todos os atributos que não são chave devem depender da chave primária completa e (iii) todos os atributos que não são chave devem depender diretamente da chave primária.",
-          "3 - Existem três variações possíveis de cardinalidade: (i) 1:1 – cada instância de uma entidade relaciona-se com uma, e somente uma, instância da outra; (ii) 1:N (ou N:1) – uma instância relaciona-se com várias na outra entidade, mas cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira entidade; (iii) N:N (ou N:M) – uma instância relaciona-se com várias ocorrências na outra entidade, e vice-versa.",
-          "4 - Para representar o relacionamento de PROPRIEDADE entre essas entidades, a tabela CLIENTE deve conter os campos CPF e NOME, cuja chave primária deve ser o CPF; e a tabela TELEFONE deve conter os campos CPF, DDD e TELEFONE, em que a chave primária consiste dos campos CPF, DDD e TELEFONE, e a chave estrangeira é o CPF, que é a chave primária na tabela."
+          "1 Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é um campo ou conjunto de campos que estabelece uma relação entre duas tabelas de um banco de dados relacional e se refere a uma chave primária de outra tabela.",
+          "2 Para que uma tabela esteja na terceira forma normal (3FN), ela deve ter (i) uma chave primária única para registrar cada registro, além disso (ii) todos os atributos que não são chave devem depender da chave primária completa e (iii) todos os atributos que não são chave devem depender diretamente da chave primária.",
+          "3 Existem três variações possíveis de cardinalidade: (i) 1:1 – cada instância de uma entidade relaciona-se com uma, e somente uma, instância da outra; (ii) 1:N (ou N:1) – uma instância relaciona-se com várias na outra entidade, mas cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira entidade; (iii) N:N (ou N:M) – uma instância relaciona-se com várias ocorrências na outra entidade, e vice-versa.",
+          "4 Para representar o relacionamento de PROPRIEDADE entre essas entidades, a tabela CLIENTE deve conter os campos CPF e NOME, cuja chave primária deve ser o CPF; e a tabela TELEFONE deve conter os campos CPF, DDD e TELEFONE, em que a chave primária consiste dos campos CPF, DDD e TELEFONE, e a chave estrangeira é o CPF, que é a chave primária na tabela."
         ],
         "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313777 • Índice #1 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4610.123249 — [EXTRA] Questões Anteriores - TINFO: Modelo Relacional - PCDF-2025 (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Bora para mais um treino, futuro Auditor! 🚀"
+          },
+          {
+            "kind": "p",
+            "text": "Nesta atividade EXTRA de TINFO para a SEFAZ/AL, retomaremos um dos assuntos que merece estar no nosso radar para a prova discursiva: Modelagem de Bancos de Dados e Normalização."
+          },
+          {
+            "kind": "p",
+            "text": "Embora sejam conceitos fundamentais da disciplina, esses conteúdos oferecem à banca inúmeras possibilidades de elaboração de estudos de caso, especialmente aqueles relacionados à organização, à integridade e ao armazenamento de informações fiscais."
+          },
+          {
+            "kind": "p",
+            "text": "A questão selecionada permite exercitar quatro importantes pontos:"
+          },
+          {
+            "kind": "p",
+            "text": "Conceitos e finalidades das chaves primárias e estrangeiras;"
+          },
+          {
+            "kind": "p",
+            "text": "Formas normais, com destaque para os requisitos da 1FN, 2FN e 3FN;"
+          },
+          {
+            "kind": "p",
+            "text": "Cardinalidades dos relacionamentos (1:1, 1:N e N:N);"
+          },
+          {
+            "kind": "p",
+            "text": "Transformação do modelo entidade-relacionamento em modelo relacional."
+          },
+          {
+            "kind": "p",
+            "text": "🎯 Atenção especial ao último quesito! É importante saber transformar uma representação conceitual em tabelas, identificando corretamente as chaves e considerando as cardinalidades envolvidas no relacionamento."
+          },
+          {
+            "kind": "p",
+            "text": "A relevância dessa temática para a SEFAZ/AL está na sua aplicabilidade à estruturação de bases de dados tributários, que precisam garantir a consistência das informações e permitir o relacionamento entre contribuintes, documentos fiscais, operações e lançamentos tributários."
+          },
+          {
+            "kind": "p",
+            "text": "Aproveite este treinamento EXTRA para verificar se você consegue explicar os fundamentos da modelagem de dados com precisão técnica, sem depender de diagramas prontos ou alternativas para orientar seu raciocínio."
+          },
+          {
+            "kind": "p",
+            "text": "Não subestime os conceitos basilares da disciplina! Uma cobrança aparentemente simples pode exigir um nível considerável de detalhamento na resposta discursiva."
+          },
+          {
+            "kind": "p",
+            "text": "Vamos ampliar nosso repertório e diminuir as chances de sermos surpreendidos no dia da prova!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "#3238450 - CEBRASPE (CESPE) - Gestor - PCDF/2025"
+          },
+          {
+            "kind": "p",
+            "text": "No que diz respeito a tabelas em banco de dados, redija um texto dissertativo em atendimento ao que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1 Apresente o conceito de chave primária e o de chave estrangeira."
+          },
+          {
+            "kind": "p",
+            "text": "2 Descreva os requisitos que uma tabela deve atender para estar na 3ª forma normal (3FN), incluindo os requisitos que estejam associados às formas normais precedentes."
+          },
+          {
+            "kind": "p",
+            "text": "3 Descreva as variações existentes nas restrições em relacionamentos, também conhecidas como cardinalidades."
+          },
+          {
+            "kind": "p",
+            "text": "4 Considerando as entidades CLIENTE (atributos NOME e CPF) e TELEFONE (atributos DDD e NÚMERO), descreva as tabelas que representam o relacionamento de PROPRIEDADE entre essas duas entidades, citando, se for o caso, a chave primária e a chave estrangeira de cada tabela."
+          },
+          {
+            "kind": "p",
+            "text": "Utilize, no máximo, 30 linhas."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu"
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
           {
             "kind": "p",
             "text": "ESPELHO"
           },
           {
             "kind": "p",
-            "text": "1 - Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é um campo ou conjunto de campos que estabelece uma relação entre duas tabelas de um banco de dados relacional e se refere a uma chave primária de outra tabela."
+            "text": "1 Chave primária (primary key) é um identificador único de um registro em uma tabela de um banco de dados relacional, que pode ser constituída por um único campo ou por uma combinação de campos. Chave estrangeira (foreign key) é um campo ou conjunto de campos que estabelece uma relação entre duas tabelas de um banco de dados relacional e se refere a uma chave primária de outra tabela."
           },
           {
             "kind": "p",
-            "text": "2 - Para que uma tabela esteja na terceira forma normal (3FN), ela deve ter (i) uma chave primária única para registrar cada registro, além disso (ii) todos os atributos que não são chave devem depender da chave primária completa e (iii) todos os atributos que não são chave devem depender diretamente da chave primária."
+            "text": "2 Para que uma tabela esteja na terceira forma normal (3FN), ela deve ter (i) uma chave primária única para registrar cada registro, além disso (ii) todos os atributos que não são chave devem depender da chave primária completa e (iii) todos os atributos que não são chave devem depender diretamente da chave primária."
           },
           {
             "kind": "p",
-            "text": "3 - Existem três variações possíveis de cardinalidade: (i) 1:1 – cada instância de uma entidade relaciona-se com uma, e somente uma, instância da outra; (ii) 1:N (ou N:1) – uma instância relaciona-se com várias na outra entidade, mas cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira entidade; (iii) N:N (ou N:M) – uma instância relaciona-se com várias ocorrências na outra entidade, e vice-versa."
+            "text": "3 Existem três variações possíveis de cardinalidade: (i) 1:1 – cada instância de uma entidade relaciona-se com uma, e somente uma, instância da outra; (ii) 1:N (ou N:1) – uma instância relaciona-se com várias na outra entidade, mas cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira entidade; (iii) N:N (ou N:M) – uma instância relaciona-se com várias ocorrências na outra entidade, e vice-versa."
           },
           {
             "kind": "p",
-            "text": "4 - Para representar o relacionamento de PROPRIEDADE entre essas entidades, a tabela CLIENTE deve conter os campos CPF e NOME, cuja chave primária deve ser o CPF; e a tabela TELEFONE deve conter os campos CPF, DDD e TELEFONE, em que a chave primária consiste dos campos CPF, DDD e TELEFONE, e a chave estrangeira é o CPF, que é a chave primária na tabela."
+            "text": "4 Para representar o relacionamento de PROPRIEDADE entre essas entidades, a tabela CLIENTE deve conter os campos CPF e NOME, cuja chave primária deve ser o CPF; e a tabela TELEFONE deve conter os campos CPF, DDD e TELEFONE, em que a chave primária consiste dos campos CPF, DDD e TELEFONE, e a chave estrangeira é o CPF, que é a chave primária na tabela."
           }
         ]
       },
@@ -3142,7 +6335,7 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-ANT-02",
         "ordem": 202,
         "tipo": "QUESTAO_ANTERIOR",
-        "tipo_label": "🏛️ Anterior Guruja #02",
+        "tipo_label": "🏛️ Anterior Guruja #02/08",
         "disciplina_cod": "CD",
         "disciplina_nome": "Ciência de Dados",
         "meta_origem": "Leidi/Meta-03",
@@ -3185,7 +6378,7 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-ANT-03",
         "ordem": 203,
         "tipo": "QUESTAO_ANTERIOR",
-        "tipo_label": "🏛️ Anterior Guruja #03",
+        "tipo_label": "🏛️ Anterior Guruja #03/08",
         "disciplina_cod": "FINP",
         "disciplina_nome": "Finanças Públicas",
         "meta_origem": "Leidi/Meta-09",
@@ -3237,7 +6430,7 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-ANT-04",
         "ordem": 204,
         "tipo": "QUESTAO_ANTERIOR",
-        "tipo_label": "🏛️ Anterior Guruja #04",
+        "tipo_label": "🏛️ Anterior Guruja #04/08",
         "disciplina_cod": "FINP",
         "disciplina_nome": "Finanças Públicas",
         "meta_origem": "Leidi/Meta-05",
@@ -3361,7 +6554,7 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-ANT-05",
         "ordem": 205,
         "tipo": "QUESTAO_ANTERIOR",
-        "tipo_label": "🏛️ Anterior Guruja #05",
+        "tipo_label": "🏛️ Anterior Guruja #05/08",
         "disciplina_cod": "FINP",
         "disciplina_nome": "Finanças Públicas",
         "meta_origem": "Leidi/Meta-13",
@@ -3477,7 +6670,7 @@ window.DAVI_P3_DB = {
         "id": "GURUJA-ANT-06",
         "ordem": 206,
         "tipo": "QUESTAO_ANTERIOR",
-        "tipo_label": "🏛️ Anterior Guruja #06",
+        "tipo_label": "🏛️ Anterior Guruja #06/08",
         "disciplina_cod": "FINP",
         "disciplina_nome": "Finanças Públicas",
         "meta_origem": "Leidi/Meta-02",
@@ -3611,6 +6804,271 @@ window.DAVI_P3_DB = {
           {
             "kind": "p",
             "text": "Como a discursiva pediu apenas a fase de execução, use apenas o ELP."
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-07",
+        "ordem": 207,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #07/08",
+        "disciplina_cod": "FINP",
+        "disciplina_nome": "Finanças Públicas",
+        "meta_origem": "Meta 08 [EXTRA] • DISC.4610.123251",
+        "codigo_disc": "DISC.4610.123251",
+        "titulo": "Discursiva Comentada #07 — Finanças Públicas - Execução da Despesa, RP vs. DEA e Retenções - CAM DEP 2026",
+        "subtitulo": "Finanças Públicas • Atividade Extra Guruja (Meta 08 [EXTRA] • DISC.4610.123251)",
+        "resumo_rua": "Discursiva Cebraspe Câmara dos Deputados 2026 (#3857663 — DISC.4610.123251, Meta 8): empenho emitido em dezembro para manutenção predial, execução parcial apenas no exercício seguinte e pagamento sem retenção tributária na fonte. …",
+        "tempo_leitura_min": 5,
+        "gatilhos_memoria": [
+          "art. 37",
+          "art. 36",
+          "art. 60",
+          "art. 63",
+          "art. 62",
+          "art. 45",
+          "art. 121"
+        ],
+        "cenario_resumo": "Discursiva Cebraspe Câmara dos Deputados 2026 (#3857663 — DISC.4610.123251, Meta 8): empenho emitido em dezembro para manutenção predial, execução parcial apenas no exercício seguinte e pagamento sem retenção tributária na fonte. Cobra: (1) estágios da execução da despesa (empenho, liquidação e pagamento, arts. 58–65 da Lei 4.320/64); (2) distinção entre DEA (art. 37) e Restos a Pagar (art. 36) com enquadramento como Restos a Pagar Não Processados; e (3) obrigatoriedade de retenção tributária na fonte e consequências administrativas/fiscais da omissão.",
+        "redacao_modelo_titulo": "Proposta de Solução Calibrada em 30 Linhas (Cebraspe • Câmara dos Deputados 2026 — Lei 4.320/64 & Retenções)",
+        "redacao_modelo_paragrafos": [
+          "Consoante os arts. 58 a 65 da Lei nº 4.320/1964, a execução da despesa orçamentária percorre três estágios obrigatórios e sequenciais: o empenho, ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição, sendo vedada a realização de despesa sem prévio empenho (art. 60); a liquidação, que verifica o direito adquirido pelo credor mediante títulos e documentos comprobatórios da efetiva prestação do serviço (art. 63); e o pagamento, consistente no despacho exarado para extinção da obrigação, somente admissível após a regular liquidação (art. 62). No caso, apenas a fração executada em dezembro poderia ser liquidada e paga naquele exercício.",
+          "Nos termos do art. 36 da Lei nº 4.320/1964, restos a pagar são despesas regularmente empenhadas e não pagas até 31 de dezembro, subdividindo-se em processados (já liquidados) e não processados (pendentes de liquidação). Distinguem-se das despesas de exercícios anteriores (art. 37), que decorrem de obrigações cujo empenho não ocorreu na época própria, foi anulado/cancelado ou cujos compromissos foram reconhecidos após o encerramento do exercício, exigindo dotação específica do orçamento vigente. Como o empenho foi regularmente emitido em dezembro e parte do serviço permaneceu pendente de execução na virada anual, a parcela configura restos a pagar não processados.",
+          "Por fim, a Administração Pública figura como responsável tributária legal pela retenção na fonte e recolhimento dos tributos incidentes no pagamento de serviços (IRRF, contribuições federais e ISS, conforme art. 45, parágrafo único, e art. 121, parágrafo único, II, do CTN e art. 6º da LC nº 116/2003, observada nos Estados a titularidade integral do IRRF prevista no art. 157, I, da CF/88). A omissão impõe à unidade apurar e recolher imediatamente os tributos devidos com os encargos moratórios cabíveis, promover a compensação em pagamentos futuros ou o ressarcimento junto à contratada e instaurar apuração de responsabilidade funcional de quem deu causa ao dano erarial."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313778 • Índice #2 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4610.123251 — [EXTRA] Questões Anteriores - Finanças Públicas: Receitas e Despesas - CAM DEP/2026 (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Seguimos com mais um desafio EXTRA para a SEFAZ/AL!"
+          },
+          {
+            "kind": "p",
+            "text": "Desta vez, nosso treinamento discursivo abordará a execução da despesa pública e as retenções tributárias, integrando conhecimentos de Administração Financeira e Orçamentária (AFO) e Direito Tributário."
+          },
+          {
+            "kind": "p",
+            "text": "A situação hipotética proposta explora circunstâncias que fazem parte da rotina da Administração Pública, exigindo do candidato a capacidade de identificar irregularidades e indicar as providências administrativas cabíveis."
+          },
+          {
+            "kind": "p",
+            "text": "Ao desenvolver sua resposta, procure resgatar os seguintes conhecimentos:"
+          },
+          {
+            "kind": "p",
+            "text": "Estágios da execução da despesa pública: empenho, liquidação e pagamento;"
+          },
+          {
+            "kind": "p",
+            "text": "Restos a pagar processados e não processados;"
+          },
+          {
+            "kind": "p",
+            "text": "Despesas de exercícios anteriores (DEA);"
+          },
+          {
+            "kind": "p",
+            "text": "Responsabilidade pela retenção e pelo recolhimento de tributos;"
+          },
+          {
+            "kind": "p",
+            "text": "Consequências da inobservância das obrigações tributárias pela Administração Pública."
+          },
+          {
+            "kind": "p",
+            "text": "💡 Observe que a questão exige uma abordagem interdisciplinar. Essa característica merece atenção em nossa preparação para a SEFAZ/AL, uma vez que a banca poderá reunir conhecimentos de diferentes disciplinas em uma única situação-problema."
+          },
+          {
+            "kind": "p",
+            "text": "Na elaboração do texto, tenha especial cuidado com a sequência temporal dos acontecimentos narrados no enunciado. A identificação do momento em que cada etapa da despesa ocorreu será determinante para a correta aplicação dos conceitos estudados."
+          },
+          {
+            "kind": "p",
+            "text": "Utilize esta atividade EXTRA também como uma oportunidade de diagnosticar eventuais lacunas na sua preparação. Caso tenha dificuldade para fundamentar algum dos quesitos, retome pontualmente a teoria correspondente."
+          },
+          {
+            "kind": "p",
+            "text": "Vamos diversificar nosso treinamento para chegar à discursiva preparados para diferentes formatos e abordagens de cobrança!"
+          },
+          {
+            "kind": "p",
+            "text": "Excelente atividade!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "#3857663 - Cebraspe - 2026 - Técnico Legislativo - CAM DEP"
+          },
+          {
+            "kind": "p",
+            "text": "Determinada unidade administrativa de órgão do Poder Legislativo realizou procedimento para a contratação de serviços de manutenção predial no final de determinado exercício financeiro. O empenho foi regularmente emitido em dezembro, porém parte dos serviços foi executada somente no exercício seguinte. Além disso, verificou-se que, no momento do pagamento, não houve a retenção de tributos incidentes sobre a prestação do serviço. Diante da situação, a chefia solicitou manifestação técnica acerca da regularidade da execução da despesa e das providências administrativas cabíveis."
+          },
+          {
+            "kind": "p",
+            "text": "Com base na situação hipotética apresentada, redija um texto dissertativo acerca dos procedimentos relacionados à execução da despesa pública e às retenções tributárias. Ao elaborar seu texto, faça o que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1 Cite as etapas da despesa pública e explique a sua correta aplicação.2 Apresente a distinção entre despesas de exercícios anteriores e restos a pagar, esclarecendo de qual se trata na situação apresentada.3 Aborde a obrigatoriedade de retenção e recolhimento de tributos incidentes sobre serviços e as consequências da sua inobservância para a administração pública."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO"
+          },
+          {
+            "kind": "p",
+            "text": "Veja o comentário do usuário @PérolaConcursanda / @estudostrabalhistas_oab"
+          }
+        ]
+      },
+      {
+        "id": "GURUJA-ANT-08",
+        "ordem": 208,
+        "tipo": "QUESTAO_ANTERIOR",
+        "tipo_label": "🏛️ Anterior Guruja #08/08",
+        "disciplina_cod": "RETRI",
+        "disciplina_nome": "Reforma Tributária",
+        "meta_origem": "Meta 08 [EXTRA] • DISC.4610.123252",
+        "codigo_disc": "DISC.4610.123252",
+        "titulo": "Discursiva Comentada #08 — Reforma Tributária - Extinção no CTN, LC 214/2025 e Split Payment - PGE/PI",
+        "subtitulo": "Reforma Tributária • Atividade Extra Guruja (Meta 08 [EXTRA] • DISC.4610.123252)",
+        "resumo_rua": "Discursiva Cebraspe Procurador do Estado PGE/PI (#3585385 — DISC.4610.123252, Meta 8): (1) formas de extinção do crédito tributário no art. 156 do CTN; (2) hipóteses específicas de extinção do IBS e da CBS no art. 27 da LC nº 214/…",
+        "tempo_leitura_min": 8,
+        "gatilhos_memoria": [
+          "LC 214/2025",
+          "art. 156",
+          "art. 27",
+          "art. 32, § 4º",
+          "art. 116",
+          "art. 35",
+          "IBS"
+        ],
+        "cenario_resumo": "Discursiva Cebraspe Procurador do Estado PGE/PI (#3585385 — DISC.4610.123252, Meta 8): (1) formas de extinção do crédito tributário no art. 156 do CTN; (2) hipóteses específicas de extinção do IBS e da CBS no art. 27 da LC nº 214/2025; (3) conceito, obrigatoriedade para PSPs/operadoras (PIX e cartões) e funcionamento do split payment (arts. 31 e 32 da LC nº 214/2025, destino ao CGIBS e à RFB); e (4) momento exato da extinção na liquidação financeira e destravamento do crédito do adquirente.",
+        "redacao_modelo_titulo": "Espelho Oficial Cebraspe Calibrado em 30 Linhas (PGE/PI — CTN Art. 156, LC 214/25 Art. 27 e Split Payment)",
+        "redacao_modelo_paragrafos": [
+          "Consoante o art. 156 do Código Tributário Nacional (CTN), extinguem o crédito tributário onze modalidades tradicionais: pagamento; compensação; transação; remissão; prescrição e decadência; conversão de depósito em renda; pagamento antecipado e homologação do lançamento; consignação em pagamento; decisão administrativa irreformável; decisão judicial passada em julgado; e dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.",
+          "Somando-se ao rol codificado, o art. 27 da Lei Complementar nº 214/2025 institui hipóteses específicas de extinção dos débitos de IBS e de CBS: pagamento pelo contribuinte; recolhimento na liquidação financeira da operação (split payment); recolhimento pelo adquirente; recolhimento por responsável expressamente designado na lei complementar; e compensação com créditos regularmente apropriados e reconhecidos no sistema de apuração assistida.",
+          "Nos termos dos arts. 31 e 32 da LC nº 214/2025, o split payment consiste na segregação e no recolhimento automáticos dos valores de IBS e de CBS no ato da liquidação financeira da transação comercial, sendo obrigatório para prestadores de serviços de pagamento eletrônico e operadoras de sistemas de pagamentos (como PIX e cartões de débito e crédito, inclusive no varejo). Mediante consulta eletrônica vinculada ao documento fiscal, a instituição segrega o tributo antes de repassar o valor líquido ao fornecedor, direcionando o IBS ao Comitê Gestor (CGIBS) e a CBS à Receita Federal; na contingência por indisponibilidade de consulta, retém-se pelo cálculo padrão com devolução de eventual excedente em até três dias úteis (art. 32, § 4º, II, 'b').",
+          "Por constituir modalidade autônoma de extinção (art. 27 da LC nº 214/2025), o crédito tributário extingue-se no exato momento da liquidação financeira, via retenção e repasse automáticos, o que libera imediatamente a apropriação do crédito correspondente pelo adquirente contribuinte sob a regra da não cumulatividade condicionada ao efetivo recolhimento (arts. 28 e 47 da LC nº 214/2025)."
+        ],
+        "blocos": [
+          {
+            "kind": "p",
+            "text": "Referência Portal Guruja: Atividade #27313779 • Índice #3 (use o menu Arquivo pelo código DISC)"
+          },
+          {
+            "kind": "p",
+            "text": "DISC.4610.123252 — [EXTRA] Questões Anteriores - Reforma Tributária (Meta 8)"
+          },
+          {
+            "kind": "p",
+            "text": "Comandos"
+          },
+          {
+            "kind": "p",
+            "text": "Você está preparado para uma cobrança que combine o Direito Tributário tradicional com as inovações da Reforma Tributária?"
+          },
+          {
+            "kind": "p",
+            "text": "É essa a proposta da nossa próxima atividade EXTRA para a SEFAZ/AL."
+          },
+          {
+            "kind": "p",
+            "text": "Selecionamos uma questão que estabelece uma interessante conexão entre as hipóteses de extinção do crédito tributário previstas no CTN e a nova sistemática de recolhimento do IBS e da CBS, com destaque para o Split Payment."
+          },
+          {
+            "kind": "p",
+            "text": "Esse mecanismo merece atenção especial em nossa preparação, sobretudo por representar uma inovação na operacionalização do recolhimento dos tributos sobre o consumo, com implicações para o combate à sonegação fiscal e para a atuação das administrações tributárias."
+          },
+          {
+            "kind": "p",
+            "text": "Ao realizar a atividade, procure compreender não apenas o que é o Split Payment, mas também como funciona, qual é sua finalidade e em que momento ocorre a extinção do crédito tributário."
+          },
+          {
+            "kind": "p",
+            "text": "Uma boa estratégia para este treinamento é confrontar os dispositivos do CTN com aqueles da Lei Complementar nº 214/2025, identificando as particularidades introduzidas pela Reforma Tributária."
+          },
+          {
+            "kind": "p",
+            "text": "Outro cuidado importante: o texto motivador aborda a sonegação fiscal, mas não devemos perder de vista os quesitos efetivamente solicitados. Direcione sua argumentação para aquilo que será objeto de pontuação."
+          },
+          {
+            "kind": "p",
+            "text": "Aposte na precisão normativa e na capacidade de explicar as novidades legislativas. Por envolver uma inovação diretamente relacionada à arrecadação e à fiscalização tributária, o Split Payment é um tema que merece estar entre as prioridades da nossa revisão para a discursiva da SEFAZ/AL."
+          },
+          {
+            "kind": "p",
+            "text": "Vamos ao treino!"
+          },
+          {
+            "kind": "p",
+            "text": "1) QUESTÃO - Redija a questão a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "#3585385 - CEBRASPE - Procurador/PI"
+          },
+          {
+            "kind": "p",
+            "text": "A sonegação fiscal desponta como uma das mais perversas formas de corrosão da justiça tributária e do pacto social. Ao desviar recursos que deveriam financiar políticas públicas, a sonegação não apenas afronta a legalidade, como também impõe uma concorrência desleal no mercado e serve como fator agravante das desigualdades sociais. Nas últimas décadas, o legislador brasileiro tem avançado na construção de mecanismos voltados à repressão e à prevenção da evasão tributária. Exemplo disso é a introdução da norma geral estabelecida no art. 116, parágrafo único, do Código Tributário Nacional (CTN), que permite à administração pública desconsiderar atos ou negócios jurídicos praticados com o propósito exclusivo de dissimular a ocorrência do fato gerador ou a natureza dos elementos constitutivos da obrigação tributária. Contudo, o desafio da evasão não se resolve apenas no âmbito das normas repressivas ou dos poderes interpretativos antielusivos. Ele exige uma engenharia fiscal moderna, preventiva e sistêmica, que elimine as possibilidades de omissão ou manipulação pelos contribuintes."
+          },
+          {
+            "kind": "p",
+            "text": "Considerando que o texto acima tenha caráter unicamente motivador, redija um texto dissertativo, com base na legislação tributária, em atendimento ao que se pede a seguir."
+          },
+          {
+            "kind": "p",
+            "text": "1 Descreva as formas de extinção do crédito tributário previstas no CTN. 2 Apresente as hipóteses de extinção do crédito tributário constantes na Lei Complementar n.º 214/2025 para o imposto sobre bens e serviços (IBS) e para a contribuição social sobre bens e serviços (CBS). 3 Discorra sobre o conceito de split payment e sobre sua aplicação ao recolhimento do IBS e da CBS. 4 Informe o momento em que ocorre a extinção do crédito tributário na modalidade do split payment."
+          },
+          {
+            "kind": "p",
+            "text": "Após redigir o seu texto, veja a solução fornecida pela banca no bizu."
+          },
+          {
+            "kind": "p",
+            "text": "Bizu"
+          },
+          {
+            "kind": "p",
+            "text": "ESPELHO DA BANCA"
+          },
+          {
+            "kind": "p",
+            "text": "1 As formas tradicionais de extinção do crédito tributário, conforme o art. 156 do Código Tributário Nacional (CTN), incluem pagamento, compensação, transação, remissão, prescrição e decadência, conversão de depósito em renda, consignação em pagamento, decisão administrativa ou judicial transitada em julgado, dação em pagamento em bens imóveis, entre outras previstas em lei específica."
+          },
+          {
+            "kind": "p",
+            "text": "2 No art. 27 da Lei Complementar (LC) n.º 214/2025, são apresentadas as hipóteses específicas de extinção do crédito tributário para a contribuição social sobre bens e serviços (CBS) e o imposto sobre bens e serviços (IBS), que se somam àquelas do CTN. São elas: pagamento direto pelo contribuinte; recolhimento pelo adquirente da operação; recolhimento por terceiro expressamente designado em lei; compensação com créditos próprios reconhecidos pelo fisco; e o recolhimento automático no momento da liquidação financeira da operação (split payment), previsto de forma inovadora."
+          },
+          {
+            "kind": "p",
+            "text": "3 O split payment é a segregação automática do valor do tributo (IBS e CBS) no momento da liquidação financeira da operação comercial, sendo obrigatório para os prestadores de serviços de pagamento eletrônico e para as instituições operadoras de sistemas de pagamentos, nas transações comerciais, incluídas as vendas no varejo, e funcionará automaticamente nos principais meios de pagamento, como, por exemplo, o PIX e os cartões de débito e crédito, conforme dispõe o artigo 31 da LC n.º 214/2025. Enquanto, no sistema atual, o processo de pagamento de tributos ocorre em um momento distinto da transação, consubstanciado em momento posterior ao fechamento mensal da apuração de débitos e créditos tributários pelas empresas, com o split payment, hipótese trazida pela norma regulamentadora da Reforma Tributária, a parcela devida ao fisco é automaticamente separada e provisionada para os cofres públicos. Em vez de o contribuinte receber o valor total e posteriormente recolher os tributos, o sistema retém automaticamente os valores devidos e os direciona: o IBS ao Comitê Gestor do IBS, e a CBS à Receita Federal."
+          },
+          {
+            "kind": "p",
+            "text": "4 O split payment é uma hipótese autônoma de extinção do crédito tributário, integrada ao sistema por meio do art. 27 da LC n.º 214/2025. A extinção do crédito ocorre no exato momento da liquidação financeira, por meio da retenção e do repasse automático. O contribuinte recebe apenas o valor líquido da operação, sem os tributos, e o crédito correspondente somente é admitido se o tributo for efetivamente recolhido (art. 35 da LC n.º 214/2025)."
           }
         ]
       }
@@ -5865,7 +9323,7 @@ window.DAVI_P3_DB = {
       "fonte_p3": "GURUJA_INEDITAS",
       "fonte_p3_badge": "🦉 Inédita Guruja",
       "origem_camada": "P3_GURUJA_INEDITAS",
-      "banca_orgao_ano": "Inédita Guruja #01 (Meta-04)",
+      "banca_orgao_ano": "Inédita Guruja #01 • TI Descomplicada (Meta-05 • DISC.4611.127347)",
       "disciplina_cod": "CD",
       "disciplina_nome": "Ciência de Dados",
       "ordem_disciplina": 1,
@@ -5963,7 +9421,7 @@ window.DAVI_P3_DB = {
       "fonte_p3": "GURUJA_INEDITAS",
       "fonte_p3_badge": "🦉 Inédita Guruja",
       "origem_camada": "P3_GURUJA_INEDITAS",
-      "banca_orgao_ano": "Inédita Guruja #02 (Meta-07)",
+      "banca_orgao_ano": "Inédita Guruja #02 (Meta-05 • DISC.4611.132144)",
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "ordem_disciplina": 2,
@@ -6061,7 +9519,7 @@ window.DAVI_P3_DB = {
       "fonte_p3": "GURUJA_INEDITAS",
       "fonte_p3_badge": "🦉 Inédita Guruja",
       "origem_camada": "P3_GURUJA_INEDITAS",
-      "banca_orgao_ano": "Inédita Guruja #03 (Meta-10)",
+      "banca_orgao_ano": "Inédita Guruja #03 (Meta-05 • DISC.4611.136965)",
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
       "ordem_disciplina": 3,
@@ -6160,7 +9618,7 @@ window.DAVI_P3_DB = {
       "fonte_p3": "GURUJA_INEDITAS",
       "fonte_p3_badge": "🦉 Inédita Guruja",
       "origem_camada": "P3_GURUJA_INEDITAS",
-      "banca_orgao_ano": "Inédita Guruja #04 (Meta-12)",
+      "banca_orgao_ano": "Inédita Guruja #04 • Prof. Rabelo (Meta-05 • DISC.4611.139455)",
       "disciplina_cod": "RETRI",
       "disciplina_nome": "Reforma Tributária",
       "ordem_disciplina": 4,
@@ -6246,7 +9704,7 @@ window.DAVI_P3_DB = {
       "fonte_p3": "GURUJA_INEDITAS",
       "fonte_p3_badge": "🦉 Inédita Guruja",
       "origem_camada": "P3_GURUJA_INEDITAS",
-      "banca_orgao_ano": "Inédita Guruja #05 (Meta-14)",
+      "banca_orgao_ano": "Inédita Guruja #05 (Meta-06 • DISC.4611.141536)",
       "disciplina_cod": "AUD",
       "disciplina_nome": "Auditoria Fiscal",
       "ordem_disciplina": 5,
@@ -6340,14 +9798,782 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Exige domínio exato da mecânica contábil débito/crédito no caixa, regra matemática do maior saldo credor na recomposição e literalidade da presunção da Lei AL nº 5.900/1996."
     },
     {
+      "caso_id": "GURUJA-INED-06",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #06 • Prof. Felipe Mathias (Meta-08 • DISC.4611.143430)",
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "ordem_disciplina": 6,
+      "titulo": "Inédita Guruja #06 — Machine Learning na Fiscalização: 3 Paradigmas, Algoritmos e Transfer Learning",
+      "topico_edital": "6.8 Aprendizado de Máquina: Paradigmas (Supervisionado, Não Supervisionado, Reforço), Algoritmos e Transfer Learning",
+      "comando_30l": "Um auditor fiscal pretende usar aprendizado de máquina para apoiar a seleção de operações a fiscalizar. A equipe dispõe de um histórico de operações já classificadas como regulares ou irregulares e quer usá-lo para estimar o risco em novas operações. Também pretende agrupar contribuintes com perfis semelhantes a partir de dados fiscais sem rótulos.\nEm um simulador, um agente deve escolher sucessivamente quais cruzamentos de dados realizar durante uma análise. Ele recebe recompensas por identificar inconsistências relevantes e penalidades pelo tempo gasto em cada consulta. A administração já dispõe de um modelo de classificação treinado com operações de um setor econômico e avalia aproveitá-lo em outro setor, para o qual há poucos resultados de fiscalização disponíveis para treinamento.\n\nConsiderando a situação apresentada, redija um texto dissertativo de até 30 linhas que atenda aos seguintes tópicos:\na) defina aprendizado de máquina e diferencie a classificação aprendida com base em dados da classificação por regras definidas manualmente pelo auditor [1,50 ponto];\nb) associe cada uma das três aplicações ao aprendizado supervisionado, não supervisionado ou por reforço, justificando cada associação pelo elemento que orienta o aprendizado [3,00 pontos];\nc) indique um algoritmo adequado para cada um dos três paradigmas e explique brevemente como ele seria usado na respectiva aplicação fiscal [3,00 pontos];\nd) explique o que é aprendizagem por transferência (transfer learning), como o modelo treinado no primeiro setor poderia ser aproveitado no segundo e por que isso é útil diante da escassez de dados rotulados [2,50 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 1.5,
+          "descricao": "Definição de aprendizado de máquina (indução de padrões/estratégias a partir de dados ou experiência), ajuste com operações históricas para estimar risco em novas operações e distinção frente a regras manuais fixadas diretamente pelo auditor.",
+          "palavras_chave": [
+            "indução de padrões a partir de dados",
+            "ajuste com operações históricas",
+            "regras manuais definidas pelo auditor"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined06_q1"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 3.0,
+          "descricao": "Associação justificada das 3 aplicações: risco de operações = supervisionado (orientado pelos rótulos regular/irregular); agrupamento = não supervisionado (similaridade intrínseca sem rótulos); escolha sequencial no simulador = reforço (recompensas por inconsistências e penalidades pelo tempo).",
+          "palavras_chave": [
+            "supervisionado (rótulos regular/irregular)",
+            "não supervisionado (semelhança sem rótulos)",
+            "por reforço (recompensas e penalidades)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined06_q4"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 3.0,
+          "descricao": "Indicação + explicação aplicada ao fisco de 1 algoritmo por paradigma (ex.: Random Forest/XGBoost/Regressão Logística no supervisionado; K-Means/DBSCAN no agrupamento; Q-Learning/DQN no simulador de cruzamentos).",
+          "palavras_chave": [
+            "Random Forest ou Regressão Logística",
+            "K-Means ou DBSCAN no agrupamento",
+            "Q-Learning na sequência de cruzamentos"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined06_q2"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 2.5,
+          "descricao": "Definição de transfer learning (reuso de conhecimento origem → destino), uso do modelo do 1º setor como partida com fine-tuning/nova camada nos dados do 2º setor e redução da demanda por exemplos rotulados.",
+          "palavras_chave": [
+            "reaproveitamento origem para destino",
+            "modelo do 1º setor como partida",
+            "ajuste fino (fine-tuning)",
+            "menor necessidade de dados rotulados"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined06_q3"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L5 (Quesito a — 1,50 pt): Conceituar ML como indução automática de padrões via dados/experiência e contrastar o ajuste estatístico em histórico fiscal com regras determinísticas manuais do auditor.",
+        "L6–L14 (Quesito b — 3,00 pts): Vincular risco ao supervisionado (rótulos regular/irregular), perfis ao não supervisionado (similaridade sem rótulo) e simulador ao reforço (recompensa líquida do tempo).",
+        "L15–L22 (Quesito c — 3,00 pts): Nomear e aplicar 1 algoritmo para cada tarefa fiscal (ex.: Random Forest no risco, K-Means na clusterização e Q-Learning na política sequencial de cruzamentos).",
+        "L23–L30 (Quesito d — 2,50 pts): Definir transfer learning, detalhar o ajuste fino (fine-tuning) do modelo do 1º setor com exemplos do 2º setor e conectar à economia de dados rotulados."
+      ],
+      "resposta_modelo_30l": "Aprendizado de máquina consiste na área da computação em que algoritmos induzem automaticamente padrões ou estratégias decisórias a partir de dados ou experiência acumulada. Na seleção fiscal, o classificador ajusta seus parâmetros com base em operações históricas auditadas para estimar o risco de novas operações, diferenciando-se da classificação por regras determinísticas codificadas manualmente pelo auditor fiscal.\nAs três aplicações correspondem a paradigmas distintos conforme o sinal que guia o aprendizado. A estimativa de risco em novas operações configura aprendizado supervisionado, orientado pelos rótulos históricos de regularidade ou irregularidade. O agrupamento de contribuintes com perfis fiscais similares constitui aprendizado não supervisionado, guiado pela estrutura intrínseca de semelhança sem rótulos prévios. Já a escolha sequencial de cruzamentos no simulador caracteriza aprendizado por reforço, orientado por recompensas ao detectar inconsistências e penalidades pelo tempo despendido em cada consulta.\nComo algoritmos adequados, pode-se empregar Random Forest no paradigma supervisionado para combinar árvores decisórias e estimar a probabilidade de fraude em novas operações; K-Means no não supervisionado para particionar contribuintes não rotulados em grupos homogêneos de comportamento declaratório; e Q-Learning no reforço para aprender iterativamente uma política ótima que maximize o saldo líquido entre inconsistências apuradas e custo temporal das consultas.\nPor fim, a aprendizagem por transferência (transfer learning) consiste em reaproveitar representações ou parâmetros aprendidos em um domínio de origem para acelerar a modelagem em domínio de destino correlato. O classificador treinado com operações do primeiro setor econômico serve como modelo pré-treinado, submetendo-se a ajuste fino (fine-tuning) ou reestimativa da camada final com os poucos exemplos auditados do segundo setor, o que aproveita padrões estruturais comuns e reduz a necessidade de grande volume de dados rotulados no setor de destino.",
+      "kit_citacao_caso": [
+        "Mitchell (1997) & Russell/Norvig — Aprendizado de Máquina: indução de padrões por dados/experiência vs. sistemas especialistas por regras explícitas",
+        "Tríade de Paradigmas ML — Supervisionado (rótulos Y), Não Supervisionado (estrutura X sem Y) e Reforço (MDP: estado, ação, recompensa e penalidade)",
+        "Pan & Yang (2010) — Transfer Learning: transferência indutiva de representações entre domínio-fonte rico e domínio-alvo com escassez de rótulos (fine-tuning)"
+      ],
+      "armadilhas_fatais": [
+        "Definir aprendizado de máquina genericamente como 'automação ou inteligência artificial' sem contrastar o ajuste guiado por dados com regras manuais do auditor.",
+        "Apenas citar nomes de algoritmos (Random Forest, K-Means, Q-Learning) sem explicar concretamente como cada um opera na respectiva tarefa fiscal do enunciado.",
+        "Tratar transfer learning como aplicação direta do modelo antigo sem adaptação/fine-tuning com os exemplos disponíveis do segundo setor econômico."
+      ],
+      "perguntas_flash_mental": [
+        "Qual sinal matemático orienta o aprendizado em cada uma das três aplicações fiscais do caso?",
+        "Por que apenas listar 'Random Forest, K-Means e Q-Learning' zera ou reduz a entrega no Quesito c?",
+        "Quais as 4 entregas obrigatórias do espelho para fechar os 2,50 pts de Transfer Learning?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 86,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1 • Modelagem Preditiva) + SEFAZ/RJ 2025",
+      "nivel_motivo": "Exige 13 entregas técnicas encadeadas (3 paradigmas, 3 algoritmos aplicados ao fisco e 4 etapas de transfer learning) dentro de 30 linhas."
+    },
+    {
+      "caso_id": "GURUJA-INED-07",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #07 • Prof. Samyr Abdo (Meta-08 • DISC.4611.143435)",
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "ordem_disciplina": 7,
+      "titulo": "Inédita Guruja #07 — Risco de Inadimplência na SEFAZ: Treino/Teste, Overfitting, Underfitting e Classificação",
+      "topico_edital": "6.8 Aprendizado Supervisionado: Particionamento Treino/Teste, Trade-off Viés-Variância (Overfitting/Underfitting) e Classificação vs. Regressão",
+      "comando_30l": "Uma Secretaria da Fazenda Estadual desenvolveu modelo de aprendizado de máquina para classificar contribuintes conforme o risco de inadimplência tributária, utilizando base histórica com setor econômico, tempo de atividade, volume de NF-e, histórico de pagamentos, débitos anteriores, frequência de retificações e o resultado final conhecido: 'inadimplente' ou 'adimplente'. A base foi dividida em duas partes: a primeira para o algoritmo aprender padrões e a segunda reservada para avaliar o desempenho em contribuintes que não participaram da aprendizagem. Na implantação piloto, um primeiro modelo obteve desempenho muito elevado na base de aprendizagem, mas significativamente inferior em novos contribuintes; em outro teste, um modelo mais simples apresentou baixo desempenho tanto na base de aprendizagem quanto na de avaliação.\n\nConsiderando a situação apresentada, redija texto dissertativo de até 30 linhas atendendo aos itens a seguir:\na) indique se o modelo é supervisionado ou não supervisionado, justifique pelas características da base utilizada e cite dois algoritmos supervisionados aplicáveis [2,50 pontos];\nb) explique o que são dados de treinamento e dados de teste, relacionando-os às duas partes da base da SEFAZ [2,00 pontos];\nc) conceitue overfitting e identifique qual situação do enunciado o representa [2,00 pontos];\nd) conceitue underfitting e identifique qual situação do enunciado o representa [1,50 ponto];\ne) diferencie, no contexto fiscal do caso, problemas de classificação e de regressão, indicando qual deles foi empregado [2,00 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.5,
+          "descricao": "Identificação do aprendizado supervisionado, justificativa pela presença de rótulos históricos conhecidos ('inadimplente'/'adimplente') e citação de 2 algoritmos adequados (ex.: Regressão Logística e Árvore de Decisão).",
+          "palavras_chave": [
+            "aprendizado supervisionado",
+            "rótulos históricos conhecidos",
+            "Regressão Logística",
+            "Árvore de Decisão / Random Forest"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined07_q4"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.0,
+          "descricao": "Conceituação de dados de treinamento (ajuste de padrões) e de teste (avaliação de generalização em dados inéditos), vinculando-os expressamente à 1ª e à 2ª partes da base da SEFAZ.",
+          "palavras_chave": [
+            "dados de treinamento (1ª parte)",
+            "dados de teste (2ª parte)",
+            "capacidade de generalização"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined07_q3"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 2.0,
+          "descricao": "Explicação de overfitting (ajuste excessivo a ruídos/particularidades do treino com perda de generalização) e identificação do 1º modelo (alto no treino, baixo em novos contribuintes).",
+          "palavras_chave": [
+            "ajuste excessivo e memorização de ruídos",
+            "perda de generalização",
+            "primeiro modelo do piloto"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined07_q3"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 1.5,
+          "descricao": "Explicação de underfitting (modelo excessivamente simples que não captura os padrões relevantes) e identificação do 2º modelo (baixo desempenho no treino e na avaliação).",
+          "palavras_chave": [
+            "subajuste por simplicidade excessiva",
+            "alto viés",
+            "modelo mais simples (baixo em ambos)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined07_q4"
+          ]
+        },
+        {
+          "letra": "e",
+          "pontos": 2.0,
+          "descricao": "Distinção aplicada entre classificação (predição de categorias discretas: adimplente/inadimplente) e regressão (predição de valor numérico contínuo, como montante do débito), enquadrando o caso como classificação.",
+          "palavras_chave": [
+            "classificação (categorias discretas)",
+            "regressão (valor numérico contínuo)",
+            "enquadramento como classificação"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined07_q4"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L7 (Quesito a — 2,50 pts): Enquadrar como aprendizado supervisionado pela variável-alvo rotulada ('adimplente'/'inadimplente') e citar Regressão Logística e Árvore de Decisão.",
+        "L8–L13 (Quesito b — 2,00 pts): Definir conjuntos de treino e de teste, vinculando-os respectivamente à 1ª fração (aprendizagem) e à 2ª fração (generalização em contribuintes inéditos).",
+        "L14–L19 (Quesito c — 2,00 pts): Conceituar overfitting (memorização de ruídos / alta variância) e apontar o 1º modelo piloto.",
+        "L20–L24 (Quesito d — 1,50 pt): Conceituar underfitting (incapacidade estrutural / alto viés) e apontar o 2º modelo mais simples.",
+        "L25–L30 (Quesito e — 2,00 pts): Contrastar classificação categórica com regressão numérica contínua no contexto tributário e concluir pelo uso de classificação."
+      ],
+      "resposta_modelo_30l": "O modelo descrito é um exemplo de aprendizado supervisionado, pois foi treinado com dados históricos que já possuíam uma resposta conhecida, isto é, contribuintes previamente classificados como “inadimplentes” ou “adimplentes”. Nesse tipo de aprendizado, o algoritmo aprende a partir de exemplos rotulados, buscando identificar padrões nos dados de entrada para prever uma saída conhecida. Dois exemplos de algoritmos supervisionados aplicáveis ao caso são Regressão Logística e Árvore de Decisão.\nOs dados de treinamento correspondem à primeira parte da base histórica utilizada para ensinar o algoritmo a identificar relações entre os atributos fiscais dos contribuintes e o resultado conhecido. Já os dados de teste correspondem à segunda parte reservada para avaliar o desempenho do modelo em contribuintes que não participaram da etapa de aprendizagem, verificando sua capacidade real de generalização.\nO overfitting (sobreajuste) ocorre quando o modelo se ajusta excessivamente aos detalhes e ruídos da base de treinamento, perdendo capacidade de generalização; no caso, é representado pelo primeiro modelo, que obteve desempenho muito elevado na base de aprendizagem, mas desempenho significativamente inferior em novos contribuintes.\nO underfitting (subajuste) ocorre quando o modelo é excessivamente simples para capturar os padrões relevantes dos dados, sendo representado pelo segundo modelo mais simples, que apresentou baixo desempenho tanto na base de aprendizagem quanto na base de avaliação.\nPor fim, problemas de classificação buscam enquadrar observações em categorias discretas predefinidas ('adimplente' ou 'inadimplente'), ao passo que problemas de regressão estimam valores numéricos contínuos (como o montante esperado de débito ou arrecadação). Logo, o modelo de risco de inadimplência da Secretaria da Fazenda constitui problema de classificação.",
+      "kit_citacao_caso": [
+        "Hastie, Tibshirani & Friedman (ESL) — Particionamento Treino/Teste, Generalização Out-of-Sample e Trade-off Viés-Variância",
+        "Classificação Supervisionada Fiscal — Variável-alvo categórica binária Y ∈ {adimplente, inadimplente} vs. Regressão em ℝ",
+        "Boletim Forense Davi #03 (NQ = 8,85/10,00) — Cuidado para não classificar K-Means como supervisionado nem omitir o vínculo explícito com o caso"
+      ],
+      "armadilhas_fatais": [
+        "Citar K-Means, DBSCAN ou Apriori como exemplos de algoritmos no Quesito a (são não supervisionados e derrubam a nota do item!).",
+        "Conceituar treino, teste, overfitting ou underfitting em abstrato sem apontar explicitamente qual parte da base ou qual dos dois modelos do enunciado os representa.",
+        "Confundir Regressão Logística com problema de regressão (apesar do nome, Regressão Logística é algoritmo de classificação!)."
+      ],
+      "perguntas_flash_mental": [
+        "Quais os 4 elementos avaliados no Quesito a para atingir Conceito Máximo?",
+        "Por que Regressão Logística é válida no Quesito a mesmo sendo o problema de classificação no Quesito e?",
+        "Como diferenciar overfitting de underfitting olhando simultaneamente para o erro de treino e o erro de teste?"
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 74,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1 • Etapas e Algoritmos Preditivos)",
+      "nivel_motivo": "Cobra 5 subcomandos (14 entregas granulares no barema) exigindo síntese cirúrgica em 30 linhas sem cair na armadilha da Regressão Logística vs. regressão."
+    },
+    {
+      "caso_id": "GURUJA-INED-08",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #08 (Meta-08 • DISC.4611.143444)",
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "ordem_disciplina": 8,
+      "titulo": "Inédita Guruja #08 — SEFAZ/AL: Créditos Adicionais, Reabertura em 2027, Provisão/Destaque e Art. 9º da LRF",
+      "topico_edital": "4.2 e 4.4 Créditos Adicionais (CF art. 167, § 2º e Lei 4.320/64), Descentralização (Provisão/Destaque e Repasse/Sub-repasse) e Limitação de Empenho (Art. 9º LRF)",
+      "comando_30l": "Em setembro de 2026, a unidade de planejamento e execução orçamentária e financeira da SEFAZ/AL identificou três necessidades supervenientes: (i) reforço de R$ 12 milhões para a ação Modernização da Administração Tributária Estadual (já contemplada na LOA com R$ 30 milhões), lastreado em excesso de arrecadação comprovado; (ii) implantação do Centro Integrado de Inteligência e Dados Fiscais, sem dotação específica na LOA, orçada em R$ 18 milhões (R$ 10 milhões de superávit financeiro do balanço patrimonial anterior e R$ 8 milhões de anulação parcial de dotações), cuja abertura ocorreu em 20/11/2026, restando saldo sem empenho ao final do exercício; e (iii) despesa urgente e imprevisível de R$ 25 milhões causada por chuvas intensas e calamidade pública em municípios alagoanos. Constituídos os créditos do Centro Integrado, definiu-se que R$ 6 milhões seriam executados por outra unidade gestora da própria SEFAZ/AL e R$ 12 milhões por unidade gestora de outra secretaria estadual, mantido o programa de trabalho, movimentando-se também os recursos financeiros. Por fim, avaliação bimestral apontou risco às metas fiscais da LDO.\n\nCom base na CF/88, na Lei nº 4.320/1964, na LRF e no MCASP, redija texto dissertativo de até 30 linhas atendendo ao seguinte:\na) classifique os créditos adicionais das três situações e indique seus requisitos de abertura e fontes de recursos [2,50 pontos];\nb) analise a vigência dos créditos adicionais e o tratamento aplicável em 2027 ao saldo não empenhado do crédito aberto em 20/11/2026 [2,50 pontos];\nc) identifique e diferencie as modalidades de descentralização orçamentária e financeira aplicáveis aos R$ 6 milhões e aos R$ 12 milhões [2,50 pontos];\nd) distinga abertura de crédito adicional, descentralização orçamentária e descentralização financeira e analise os efeitos da programação financeira e da limitação de empenho e movimentação financeira [2,50 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.5,
+          "descricao": "Classificação (suplementar R$ 12 mi, especial R$ 18 mi, extraordinário R$ 25 mi), requisitos dos suplementares/especiais (autorização legislativa, indicação de fonte idônea — excesso, superávit financeiro e anulação —, justificativa e decreto, arts. 41–43 Lei 4.320/64) e regime excepcional do extraordinário (decreto + imediato conhecimento ao Legislativo, sem autorização/fonte prévias, art. 44).",
+          "palavras_chave": [
+            "suplementar, especial e extraordinário",
+            "excesso, superávit financeiro e anulação (art. 43)",
+            "autorização legislativa e abertura por decreto",
+            "extraordinário sem fonte prévia (art. 44)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined08_q3"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.5,
+          "descricao": "Regra de vigência adstrita ao exercício de abertura e exceção do art. 167, § 2º, CF: créditos especiais e extraordinários autorizados nos últimos 4 meses do exercício (set–dez) podem ser reabertos nos limites de seus saldos no exercício seguinte (2027), vedada a extensão aos suplementares.",
+          "palavras_chave": [
+            "vigência no exercício de abertura",
+            "últimos quatro meses (art. 167, § 2º, CF)",
+            "reabertura em 2027 pelo saldo",
+            "inaplicável a créditos suplementares"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined08_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 2.5,
+          "descricao": "Classificação exata no MCASP: R$ 6 milhões (mesma SEFAZ, interna) = provisão (crédito) + sub-repasse (financeiro); R$ 12 milhões (outra secretaria, externa) = destaque (crédito) + repasse (financeiro).",
+          "palavras_chave": [
+            "provisão (interna — R$ 6 milhões)",
+            "destaque (externa — R$ 12 milhões)",
+            "sub-repasse financeiro interno",
+            "repasse financeiro externo"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined08_q2"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 2.5,
+          "descricao": "Distinção tríplice (crédito adicional altera dotação autorizada; descentralização de crédito transfere execução sem alterar dotação/finalidade; financeira transfere caixa/disponibilidade) + sujeição à programação financeira/cronograma de desembolso (art. 8º LRF) e limitação de empenho e movimentação financeira ante risco às metas da LDO (art. 9º LRF).",
+          "palavras_chave": [
+            "crédito orçamentário vs. recurso financeiro",
+            "programação financeira (art. 8º LRF)",
+            "limitação de empenho e movimentação (art. 9º LRF)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined08_q4"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L9 (Quesito a — 2,50 pts): Classificar suplementar (R$ 12 mi), especial (R$ 18 mi) e extraordinário (R$ 25 mi), validando fontes do art. 43 e distinguindo o rito ordinário (lei + fonte + decreto) do extraordinário (decreto + ciência imediata, art. 44).",
+        "L10–L15 (Quesito b — 2,50 pts): Expor a anualidade e aplicar o art. 167, § 2º da CF ao crédito especial de 20/11/2026 (reabertura do saldo em 2027), ressaltando que não abrange suplementares.",
+        "L16–L22 (Quesito c — 2,50 pts): Enquadrar os R$ 6 mi (mesmo órgão) como provisão + sub-repasse e os R$ 12 mi (outro órgão) como destaque + repasse.",
+        "L23–L30 (Quesito d — 2,50 pts): Diferenciar alteração orçamentária, delegação de execução e transferência de caixa, conectando aos arts. 8º e 9º da LRF (limitação bimestral de empenho)."
+      ],
+      "resposta_modelo_30l": "Na primeira situação, cabe crédito suplementar, pois a ação já possui dotação, que se revelou insuficiente; na segunda, crédito especial, por inexistir dotação específica; e, diante da calamidade, crédito extraordinário, por se tratar de despesa urgente e imprevisível. Suplementares e especiais dependem de autorização legislativa, indicação de recursos disponíveis, justificativa e abertura por decreto. São fontes admissíveis, entre outras, superávit financeiro apurado no balanço patrimonial do exercício anterior, excesso de arrecadação e anulação de dotações; portanto, as fontes indicadas no caso são idôneas. O extraordinário sujeita-se ao regime excepcional próprio e ao imediato conhecimento do Legislativo, dispensando autorização legislativa prévia e indicação prévia da fonte de recursos que custearão o crédito. É aberto diretamente por decreto, conforme a Lei nº 4.320/64, em seu artigo 44.\nAcerca do segundo tópico, em regra, os créditos adicionais vigoram apenas no exercício em que são abertos. A Constituição, porém, permite que os especiais e extraordinários cujo ato autorizativo seja promulgado nos últimos quatro meses do ano possam ser reabertos, nos limites dos saldos, incorporando-se ao orçamento subsequente. Assim, o saldo do crédito especial aberto em 20/11/2026 poderá ser reaberto em 2027. Essa regra não alcança créditos suplementares.\nQuanto ao terceiro item e em relação à descentralização, a movimentação de crédito entre unidades gestoras do mesmo órgão é interna e denominada provisão; logo, aplica-se aos R$ 6 milhões. A movimentação para unidade de outro órgão configura descentralização externa ou destaque, aplicável aos R$ 12 milhões. No plano financeiro, o sub-repasse corresponde normalmente à movimentação interna que acompanha a provisão, enquanto o repasse é o financeiro que acompanha a descentralização externa ou destaque.\nPor fim, crédito adicional altera a autorização orçamentária; descentralização orçamentária apenas transfere a execução do crédito a outra unidade, sem ampliar a dotação nem alterar sua finalidade; e descentralização financeira movimenta disponibilidades destinadas ao pagamento. Logo, crédito não se confunde com dinheiro em caixa. A execução deve observar a programação financeira e o cronograma de desembolso da LC nº 101/2000 (LRF) e, se a frustração da receita ameaçar as metas fiscais, ocorre a limitação de empenho e movimentação financeira, nos termos do art. 9º da LRF.",
+      "kit_citacao_caso": [
+        "CF/88, art. 167, V e §§ 2º e 3º — Autorização/fontes de créditos suplementares e especiais, reabertura nos últimos 4 meses e pressupostos do extraordinário",
+        "Lei nº 4.320/1964, arts. 40 a 46 — Modalidades de créditos adicionais, fontes do art. 43, § 1º e abertura por decreto do Executivo (arts. 42 e 44)",
+        "MCASP 11ª ed. — Descentralização de Créditos (Provisão interna vs. Destaque externo) e Financeira (Sub-repasse interno vs. Repasse externo)",
+        "LC nº 101/2000 (LRF), arts. 8º e 9º — Programação financeira, cronograma mensal de desembolso e limitação bimestral de empenho e movimentação financeira"
+      ],
+      "armadilhas_fatais": [
+        "Inverter os pares do MCASP trocando provisão/sub-repasse (interna, mesmo órgão — R$ 6 mi) por destaque/repasse (externa, órgãos distintos — R$ 12 mi).",
+        "Estender a regra constitucional de reabertura nos últimos quatro meses (art. 167, § 2º, CF) aos créditos suplementares (só vale para especiais e extraordinários!).",
+        "Exigir autorização legislativa prévia e indicação prévia de fonte de recursos para a abertura de crédito extraordinário de calamidade pública (art. 44 da Lei 4.320/64)."
+      ],
+      "perguntas_flash_mental": [
+        "Qual a combinação exata (orçamentária + financeira) para os R$ 6 mi dentro da SEFAZ e para os R$ 12 mi em outra secretaria?",
+        "Por que o crédito especial aberto em 20/11/2026 pode ser reaberto em 2027 e o suplementar de setembro não?",
+        "Crédito adicional, descentralização de crédito e descentralização financeira alteram o valor total da LOA?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 90,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (P3 Finanças) + TCDF 2021 + ISS Porto Velho 2026",
+      "nivel_motivo": "Integra 4 blocos densos de AFO/MCASP/LRF (3 créditos adicionais, art. 167 § 2º CF, matriz provisão/destaque × sub-repasse/repasse e art. 9º LRF) contextualizados na SEFAZ/AL."
+    },
+    {
+      "caso_id": "GURUJA-INED-09",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #09 (Meta-08 • DISC.4611.143452)",
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "ordem_disciplina": 9,
+      "titulo": "Inédita Guruja #09 — Política Fiscal vs. Monetária, Dominância Fiscal e Senhoriagem",
+      "topico_edital": "4.1 e 4.3 Política Fiscal (Estabilizadores Automáticos vs. Discricionária), Interação Monetária, Dominância Fiscal e Senhoriagem",
+      "comando_30l": "Em determinado país, após desaceleração econômica, a inflação superou o teto da meta e desancorou expectativas, levando o Banco Central a elevar a taxa básica de juros. Simultaneamente, o governo federal adotou duas medidas: (i) desoneração temporária de tributos sobre combustíveis financiada por emissão de títulos públicos; e (ii) ampliação permanente de gastos correntes com transferências de renda sem receita compensatória, elevando o déficit primário. Questionado, o Ministro da Fazenda alegou que a piora decorreria apenas da queda cíclica da arrecadação e que a política fiscal permaneceria neutra. Analistas registraram alta dos juros longos e do prêmio de risco, alertando que, sem estabilizar a trajetória da dívida pública, novas altas de juros poderiam ser ineficazes contra a inflação.\n\nNa condição de Auditor Fiscal estadual, redija texto dissertativo de até 30 linhas atendendo aos seguintes comandos:\na) diferencie estabilizadores automáticos de política fiscal discricionária e avalie a afirmação do Ministro da Fazenda [2,50 pontos];\nb) classifique justificadamente a política fiscal adotada e indique a política monetária cabível ao Banco Central, relacionando os efeitos da atuação conjunta de ambas [2,50 pontos];\nc) explique o conceito de dominância fiscal e por que, nesse regime, novas elevações da taxa básica de juros podem ser ineficazes ou até inflacionárias [2,50 pontos];\nd) explique por que, sob dominância fiscal, o financiamento do déficit por emissão de moeda (senhoriagem) não soluciona o desequilíbrio fiscal [2,50 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.5,
+          "descricao": "Distinção entre estabilizadores automáticos (variação endógena de receitas/gastos com o ciclo sem nova deliberação) e política discricionária (decisões deliberadas), refutando o Ministro por haver desoneração e gasto permanente novo (política não neutra).",
+          "palavras_chave": [
+            "estabilizadores automáticos (variação cíclica)",
+            "política fiscal discricionária",
+            "refutação da neutralidade fiscal"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined09_q1"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.5,
+          "descricao": "Classificação da política fiscal como expansionista (corte de tributos + alta de gastos expandem demanda agregada) vs. política monetária contracionista do BC; atuação em sentidos opostos exige juros ainda mais elevados.",
+          "palavras_chave": [
+            "política fiscal expansionista",
+            "política monetária contracionista",
+            "atuação em sentidos opostos (juros maiores)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined09_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 2.5,
+          "descricao": "Conceituação de dominância fiscal (deterioração fiscal condiciona/anula a política monetária): com dívida alta e sem âncora, subir juros eleva o serviço da dívida, o risco de insolvência, o prêmio de risco e a pressão cambial, podendo agravar a inflação.",
+          "palavras_chave": [
+            "dominância fiscal",
+            "aumento do custo da dívida e risco de insolvência",
+            "prêmio de risco / depreciação cambial",
+            "ineficácia ou agravamento da inflação"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined09_q2"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 2.5,
+          "descricao": "Explicação de que a senhoriagem não elimina o desequilíbrio fiscal primário, apenas o converte em imposto inflacionário, agravando a subordinação monetária, desancorando expectativas e corroendo a credibilidade do Banco Central (além da vedação do art. 164, § 1º, CF).",
+          "palavras_chave": [
+            "senhoriagem e imposto inflacionário",
+            "não corrige o desequilíbrio primário",
+            "subordinação monetária e perda de credibilidade"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined09_q3"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L7 (Quesito a — 2,50 pts): Contrastar estabilizadores automáticos com ações discricionárias e refutar o Ministro, pois desoneração e aumento permanente de gastos afastam a neutralidade.",
+        "L8–L14 (Quesito b — 2,50 pts): Classificar a política fiscal como expansionista e a monetária como contracionista, demonstrando que o conflito entre ambas força o BC a praticar juros ainda maiores.",
+        "L15–L22 (Quesito c — 2,50 pts): Definir dominância fiscal e explicar o mecanismo perverso: alta de juros encarece o serviço da dívida, eleva risco de default/câmbio e retroalimenta a inflação.",
+        "L23–L30 (Quesito d — 2,50 pts): Demonstrar que a senhoriagem apenas troca dívida por imposto inflacionário, aprofundando a dominância fiscal e destruindo a âncora de expectativas."
+      ],
+      "resposta_modelo_30l": "Os estabilizadores automáticos são receitas e despesas que variam com o ciclo sem nova decisão do governo, como a arrecadação, que cai na desaceleração. Já a política discricionária resulta de decisões deliberadas, como desonerações e novos gastos. A afirmação do Ministro atribui a piora apenas aos estabilizadores, mas a desoneração e o aumento permanente de gastos são medidas discricionárias; logo, a política fiscal não está neutra.\nTrata-se de política fiscal expansionista, pois reduz os tributos e eleva os gastos, aumentando a demanda agregada e o nível de preços. Com a inflação acima da meta, cabe ao Banco Central adotar uma política monetária contracionista, com juros mais altos. Como as duas políticas atuam em sentidos opostos, a expansão fiscal obriga o Banco Central a elevar ainda mais os juros para trazer a inflação à meta.\nA dominância fiscal ocorre quando a situação das contas públicas condiciona a política monetária. Em um cenário de dívida elevada e sem âncora fiscal, juros maiores ampliam o custo dessa dívida e o risco de insolvência. Assim, novas altas de juros podem não conter a inflação ou até agravá-la.\nA emissão de moeda, ou senhoriagem, permite financiar o déficit sem emitir títulos, mas não resolve o desequilíbrio fiscal, uma vez que apenas o converte em inflação, que funciona como um imposto inflacionário. Na dominância fiscal, monetizar o déficit agrava a subordinação da política monetária à fiscal, desancorando ainda mais as expectativas em relação à meta e comprometendo a credibilidade do Banco Central. Portanto, a senhoriagem não é uma saída adequada, pois não é capaz de estabilizar a dívida de forma sustentável.",
+      "kit_citacao_caso": [
+        "Sargent & Wallace (1981) / Blanchard (2004) — Dominância Fiscal: elevação da taxa de juros amplia risco de default, deprecia o câmbio e torna a política monetária pró-inflacionária",
+        "Teoria Macroeconômica Fiscal — Estabilizadores Automáticos (elasticidade cíclica endógena) vs. Impulso Fiscal Discricionário",
+        "CF/88, art. 164, § 1º — Vedação constitucional ao Banco Central de conceder empréstimos diretos ou indiretos ao Tesouro Nacional"
+      ],
+      "armadilhas_fatais": [
+        "Dizer apenas que a emissão de moeda 'causa inflação' no Quesito d (só pontua 0,80/2,50!): é obrigatório explicar o imposto inflacionário e a subordinação monetária sob dominância fiscal.",
+        "Definir dominância fiscal sem explicitar o canal de transmissão pelo qual o aumento da Selic piora o custo da dívida e o risco de insolvência.",
+        "Classificar a política fiscal apenas como expansionista sem explicitar a consequência da oposição de sinais sobre a magnitude dos juros do Banco Central."
+      ],
+      "perguntas_flash_mental": [
+        "Por que dizer apenas 'emissão de moeda gera inflação' perde 1,70 ponto no Quesito d?",
+        "Qual a cadeia causal completa entre alta da Selic e aumento da inflação sob dominância fiscal (Blanchard)?",
+        "Por que a queda de arrecadação na recessão é estabilizador automático, mas a desoneração de combustíveis não é?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 87,
+      "nivel_ancora_prova": "SEFAZ/ES 2022 + SEFAZ/CE 2021 (Política Fiscal, Dívida e Macroeconomia)",
+      "nivel_motivo": "Exige encadeamento causal rigoroso de macroeconomia fiscal (impulso discricionário, conflito fiscal-monetário, mecanismo de Blanchard na dominância fiscal e senhoriagem)."
+    },
+    {
+      "caso_id": "GURUJA-INED-10",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #10 • Prof. Rabelo (Meta-08 • DISC.4611.143456)",
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "ordem_disciplina": 10,
+      "titulo": "Inédita Guruja #10 — Concurso de Benefícios (Art. 7º-A) e Brindes/Bonificações (Art. 5º da LC 214/2025)",
+      "topico_edital": "Reforma Tributária (LC nº 214/2025 c/ LC nº 227/2026): Ordem de Aplicação de Desonerações (Art. 7º-A), Concurso de Reduções e Brindes/Bonificações (Art. 5º)",
+      "comando_30l": "A Distribuidora Caetés Ltda., estabelecida em Maceió/AL no regime regular do IBS e da CBS, praticou as seguintes condutas auditadas: (1) em operação simultaneamente enquadrada em isenção e diferimento, escolheu a isenção e emitiu NF-e sem destaque; (2) em operação simultaneamente alcançada por isenção e redução a zero de alíquotas, escolheu novamente a isenção, alegando direito de opção pelo benefício mais conveniente; (3) em prestação de serviço contemplada por redução de 30% em uma norma e de 60% em outra, sem previsão de cumulação em nenhuma delas, somou ambas e aplicou redução de 90%; e (4) não recolheu IBS/CBS sobre distribuição gratuita de brindes (canetas, bonés e agendas em feira) nem sobre três bonificações a supermercados — (i) uma caixa extra a cada dez adquiridas, discriminada na NF-e da venda; (ii) unidades extras concedidas apenas a quem atingiu meta ao fim do trimestre; e (iii) unidades extras de bem sujeito a alíquota específica por unidade de medida, discriminadas na NF-e —, alegando não incidência por ausência de contraprestação.\n\nCom base na Lei Complementar nº 214/2025 (com as alterações da LC nº 227/2026), redija texto dissertativo de até 30 linhas abordando:\na) se o contribuinte pode escolher o tratamento aplicável no concurso de institutos desonerativos e se estão corretas as escolhas nas operações 1 e 2 [3,50 pontos];\nb) a regra aplicável ao concurso de reduções de alíquota de normas distintas e a correção da redução de 90% na operação 3 [2,50 pontos];\nc) a procedência da tese sobre fornecimentos sem contraprestação e a incidência do IBS/CBS sobre os brindes e cada uma das três práticas de bonificação [4,00 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 3.5,
+          "descricao": "Inexistência de escolha pelo contribuinte e exposição da ordem legal obrigatória do art. 7º-A da LC 214/25 (1º alíquota zero; 2º suspensão c/ conversão em zero; 3º isenção; 4º diferimento; 5º redução parcial): operação 1 correta pela lei (isenção > diferimento, não por opção) e operação 2 incorreta (alíquota zero > isenção).",
+          "palavras_chave": [
+            "art. 7º-A (ordem legal cogente)",
+            "1º alíquota zero, 2º suspensão, 3º isenção, 4º diferimento, 5º redução",
+            "operação 1: isenção antecede diferimento",
+            "operação 2: prevalece alíquota zero"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined10_q1"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.5,
+          "descricao": "Regra do art. 7º-A, parágrafo único: cumulação de reduções de alíquota exige previsão legal expressa; na ausência, prevalece a maior redução. Logo, a soma de 90% é incorreta, aplicando-se apenas 60%.",
+          "palavras_chave": [
+            "cumulação exige previsão expressa",
+            "prevalece a maior redução",
+            "aplicação exclusiva de 60% (erro nos 90%)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined10_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 4.0,
+          "descricao": "Incidência expressa sobre brindes e bonificações sem contraprestação (art. 5º, II): brindes tributados (sem ressalva legal); caixa adicional na NF-e sem evento posterior = não incide (§ 1º, I); bonificação por meta trimestral = incide (evento posterior); produto com alíquota específica por unidade de medida = incide mesmo constando da NF-e (§ 1º, II).",
+          "palavras_chave": [
+            "art. 5º, II e § 1º, I e II da LC 214/2025",
+            "brindes sempre tributados",
+            "bonificação incondicional na NF-e não incide",
+            "meta trimestral e alíquota específica (ad rem) tributadas"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined10_q3",
+            "p3_gur_ined10_q4"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L11 (Quesito a — 3,50 pts): Afastar a livre escolha, enunciar a hierarquia de 5 níveis do art. 7º-A da LC 214/25 e julgar a 1ª operação (isenção correta pela lei, não por opção) e a 2ª (incorreta: alíquota zero prefere à isenção).",
+        "L12–L18 (Quesito b — 2,50 pts): Aplicar o art. 7º-A, parágrafo único: sem autorização expressa de cumulação, veda-se somar 90% e prevalece a maior redução (60%).",
+        "L19–L30 (Quesito c — 4,00 pts): Refutar a tese de não incidência (art. 5º, II) e julgar os 4 casos: brindes (incide), caixa extra na NF-e sem evento ulterior (não incide, § 1º, I), meta trimestral (incide) e alíquota específica por unidade (incide mesmo na NF-e, § 1º, II)."
+      ],
+      "resposta_modelo_30l": "Nos termos do art. 7º-A da LC nº 214/2025 (incluído pela LC nº 227/2026), quando mais de um instituto desonerativo alcança a mesma operação, o contribuinte não possui faculdade de escolha, impondo-se a seguinte ordem legal obrigatória: (i) redução a zero de alíquota; (ii) suspensão com conversão em alíquota zero; (iii) isenção; (iv) diferimento; e (v) redução parcial de alíquota. Logo, na primeira operação (isenção versus diferimento), o resultado adotado pela empresa está correto exclusivamente por força da precedência legal da isenção sobre o diferimento, e não por conveniência; já na segunda operação (isenção versus alíquota zero), a opção pela isenção está incorreta, pois prevalece obrigatoriamente a redução a zero de alíquota, primeira colocada na hierarquia legal.\nConsoante o parágrafo único do art. 7º-A da LC nº 214/2025, no concurso de reduções de alíquota sobre a mesma operação — ainda que previstas em normas distintas —, a aplicação cumulativa somente é admitida mediante previsão legal expressa; na sua ausência, prevalece unicamente a maior redução. Assim, na terceira operação, é indevida a soma de 90% praticada pela contribuinte, aplicando-se apenas a redução de 60%.\nPor fim, improcede a tese de não incidência sobre fornecimentos gratuitos, pois o art. 5º, II, da LC nº 214/2025 submete expressamente brindes e bonificações ao IBS e à CBS. Os brindes (canetas, bonés e agendas) são integralmente tributados, porquanto as ressalvas do art. 5º, § 1º, restringem-se às bonificações. Quanto a estas: (a) a caixa adicional discriminada no próprio documento fiscal da venda, sem depender de evento posterior, não sofre incidência (art. 5º, § 1º, I); (b) as unidades vinculadas ao atingimento de meta trimestral são tributadas, por dependerem de evento posterior; e (c) a bonificação de produto sujeito a alíquota específica por unidade de medida é tributada, mesmo constando da nota fiscal e inexistindo evento ulterior (art. 5º, § 1º, II).",
+      "kit_citacao_caso": [
+        "LC nº 214/2025, art. 7º-A, I a V (incluído pela LC nº 227/2026) — Hierarquia cogente: Alíquota Zero > Suspensão c/ Conversão > Isenção > Diferimento > Redução Parcial",
+        "LC nº 214/2025, art. 7º-A, parágrafo único, I e II — Vedação à cumulação implícita de reduções e prevalência da maior redução",
+        "LC nº 214/2025, art. 5º, II e § 1º, I e II — Tributação de brindes, exclusão de bonificação incondicional na NF-e e contraexceção da alíquota específica (ad rem)"
+      ],
+      "armadilhas_fatais": [
+        "Dizer apenas que a 1ª operação 'está correta' sem ressalvar que a isenção decorre da ordem legal obrigatória do art. 7º-A, e não da escolha do contribuinte (e lembrar que alíquota zero preserva créditos a montante, enquanto isenção os anula!).",
+        "Esquecer o 2º inciso da ordem do art. 7º-A ('suspensão com conversão em alíquota zero') ao listar os 5 degraus.",
+        "Tratar brinde discriminado em nota fiscal como não tributado ou achar que bonificação na NF-e de produto com alíquota específica por unidade de medida escapa do IBS/CBS."
+      ],
+      "perguntas_flash_mental": [
+        "Qual a ordem exata dos 5 institutos desonerativos no art. 7º-A da LC 214/2025 e por que alíquota zero vem antes de isenção?",
+        "No concurso entre redução de 30% e redução de 60% sem cláusula de cumulação, qual percentual incide?",
+        "Por que a bonificação de produto sujeito a alíquota específica (ad rem) é tributada mesmo constando da NF-e sem evento posterior?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 92,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 Trib. Q2 • Benefícios IBS/CBS) + Molde Rabelo SEFAZ/AL",
+      "nivel_motivo": "Cobra inovação cirúrgica da LC 227/2026 dentro da LC 214/2025 (art. 7º-A) combinada com a contraexceção ad rem de bonificações do art. 5º, § 1º, II."
+    },
+    {
+      "caso_id": "GURUJA-INED-11",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #11 • Prof. Addan (Meta-08 • DISC.4611.143457)",
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "ordem_disciplina": 11,
+      "titulo": "Inédita Guruja #11 — Fiscalização Compartilhada do IBS na LC 227/2026: Titularidade, Convênio e Multa Punitiva",
+      "topico_edital": "Reforma Tributária (LC nº 227/2026, arts. 3º e 4º): Fiscalização Coordenada do IBS, Titularidade/Cotitularidade, Vedação de Segregação e Titularidade das Multas",
+      "comando_30l": "A empresa Alfa, distribuidora estabelecida em Recife/PE, vendeu mercadorias às empresas Beta (Maceió/AL) e Gama (Arapiraca/AL). Diante de indícios de subfaturamento, a SEFAZ/AL registrou em sistema eletrônico interesse em fiscalizar o IBS das três empresas naquele período. Além do Estado de Alagoas, apenas o Estado de Pernambuco e o Município de Maceió (este quanto à empresa Alfa) manifestaram interesse no procedimento sobre o mesmo período e fatos geradores. Ademais, o Estado de Alagoas e o Município de Maceió haviam celebrado convênio atribuindo exclusivamente ao fisco municipal a fiscalização do IBS dos optantes pelo Simples Nacional estabelecidos na capital e, ao fisco estadual, a dos demais contribuintes.\n\nÀ luz da Lei Complementar nº 227/2026, redija texto dissertativo de até 30 linhas abordando necessariamente:\na) a competência do Estado de Alagoas para fiscalizar cada uma das três empresas mencionadas [2,00 pontos];\nb) a possibilidade de as administrações tributárias dos Estados de Pernambuco e de Alagoas figurarem, respectivamente, como titular e cotitular na fiscalização de Alfa [3,00 pontos];\nc) a validade do convênio celebrado entre o Estado de Alagoas e o Município de Maceió [2,00 pontos];\nd) a titularidade dos valores do crédito tributário constituído em auto de infração que contemple o IBS devido ao Município de Arapiraca, multa punitiva e juros de mora sobre essa multa [3,00 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.0,
+          "descricao": "Competência plena de Alagoas para fiscalizar as 3 empresas (art. 3º, I e II, 'a', e § 1º, LC 227/2026), distinguindo o critério do estabelecimento no território alagoano (Beta e Gama) do critério de destino/indícios das operações (Alfa em Recife/PE).",
+          "palavras_chave": [
+            "art. 3º, I e II, 'a' da LC 227/2026",
+            "critério do estabelecimento (Beta e Gama)",
+            "critério do destino das operações (Alfa)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined11_q1"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 3.0,
+          "descricao": "Impossibilidade de PE e AL serem titular e cotitular (art. 4º, § 3º, I a III, LC 227/2026): exigência de esferas federativas diversas; habilitado o Município de Maceió, este deve ser titular ou cotitular com um Estado, atuando o outro Estado como participante.",
+          "palavras_chave": [
+            "impossibilidade de dois Estados (art. 4º, § 3º)",
+            "esferas federativas distintas",
+            "Maceió obrigatoriamente titular ou cotitular",
+            "outro Estado atua como participante"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined11_q4"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 2.0,
+          "descricao": "Invalidade do convênio AL–Maceió (art. 4º, caput, LC 227/2026): vedação expressa à segregação da fiscalização entre esferas federativas por atividade econômica, porte do sujeito passivo ou qualquer outro critério (inclusive Simples Nacional).",
+          "palavras_chave": [
+            "convênio inválido (art. 4º, caput)",
+            "vedação à segregação entre esferas",
+            "porte, atividade ou Simples Nacional"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined11_q2"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 3.0,
+          "descricao": "Distinção de titularidade no auto de infração (art. 4º, §§ 1º e 2º, LC 227/2026): o principal do IBS municipal pertence a Arapiraca, mas a multa punitiva e os juros de mora sobre ela pertencem apenas aos entes fiscalizadores habilitados, excluindo-se Arapiraca por não ter manifestado interesse.",
+          "palavras_chave": [
+            "IBS principal pertence a Arapiraca",
+            "multa punitiva e juros aos entes fiscalizadores (art. 4º, § 1º)",
+            "exclusão de Arapiraca por ausência de habilitação"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined11_q3"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L6 (Quesito a — 2,00 pts): Reconhecer a competência da SEFAZ/AL sobre as 3 empresas (art. 3º, I e II, 'a', LC 227/26), separando domicílio do sujeito passivo (Beta/Gama) e destino da operação (Alfa).",
+        "L7–L15 (Quesito b — 3,00 pts): Negar titularidade/cotitularidade entre PE e AL (art. 4º, § 3º, I–III): exigir esferas distintas, incluir Maceió como titular ou cotitular e classificar o Estado remanescente como participante.",
+        "L16–L21 (Quesito c — 2,00 pts): Declarar inválido o convênio AL–Maceió pela vedação absoluta à segregação fiscalizatória por porte, atividade ou opção pelo Simples Nacional (art. 4º, caput).",
+        "L22–L30 (Quesito d — 3,00 pts): Segregar o principal do IBS municipal (devido a Arapiraca) da multa punitiva e respectivos juros de mora, que cabem só aos entes que promoveram a fiscalização (art. 4º, §§ 1º e 2º)."
+      ],
+      "resposta_modelo_30l": "Consoante o art. 3º, I e II, 'a', e § 1º, da LC nº 227/2026, a administração tributária do Estado de Alagoas detém competência para fiscalizar as três sociedades empresárias, com fundamentos territoriais distintos: quanto a Beta e Gama, por estarem estabelecidas em território alagoano (critério da localização do sujeito passivo); quanto a Alfa, embora sediada em Recife/PE, por realizar operações destinadas a municípios alagoanos com indícios de subfaturamento (critério do destino da operação).\nNos termos do art. 4º, § 3º, I a III, da LC nº 227/2026, cada procedimento fiscalizatório conjunto comporta apenas uma administração titular e uma cotitular pertencentes, obrigatoriamente, a esferas federativas distintas, salvo no caso do Distrito Federal ou na ausência de interessados de outra esfera. Tendo o Município de Maceió registrado interesse na fiscalização de Alfa ao lado de Pernambuco e Alagoas, é vedado que os dois Estados ocupem simultaneamente a titularidade e a cotitularidade: Maceió figurará necessariamente como titular ou cotitular com um dos Estados, atuando o outro Estado habilitado na condição de participante.\nÀ luz do art. 4º, caput, da LC nº 227/2026, o convênio celebrado entre o Estado de Alagoas e o Município de Maceió é inválido, pois a lei complementar veda expressamente a segregação das atividades de fiscalização do IBS entre esferas federativas por atividade econômica, porte do sujeito passivo ou qualquer outro critério, o que impede fatiar a competência fiscalizatória pela opção ao Simples Nacional.\nPor fim, segundo o art. 4º, §§ 1º, 2º e 3º, IV e V, da LC nº 227/2026, a integralidade do auto de infração não pertencerá ao Município de Arapiraca: embora o valor principal do IBS municipal de destino lhe seja destinado por delegação presumida de lançamento, o produto da multa punitiva e dos juros de mora sobre ela incidentes pertence exclusivamente aos entes que promoveram a fiscalização, ficando Arapiraca excluído dessa receita acessória por não ter manifestado interesse no procedimento.",
+      "kit_citacao_caso": [
+        "LC nº 227/2026, art. 3º, I e II, 'a', e § 1º — Competência fiscalizatória concorrente pelo território do estabelecimento e pelo território de destino das operações (inclusive por indícios)",
+        "LC nº 227/2026, art. 4º, caput — Vedação à segregação de fiscalização do IBS entre esferas por atividade econômica, porte ou qualquer outro critério",
+        "LC nº 227/2026, art. 4º, §§ 1º a 3º — Titular e cotitular de esferas diversas, figura do ente participante e titularidade exclusiva da multa punitiva/juros pelos entes fiscalizadores"
+      ],
+      "armadilhas_fatais": [
+        "Aplicar o raciocínio antigo do ICMS e achar que Alagoas não pode fiscalizar Alfa por estar sediada em Recife/PE sem convênio específico.",
+        "Esquecer de informar qual papel jurídico sobra para o segundo Estado habilitado na fiscalização de Alfa ('participante', com delegação presumida ao titular/cotitular — Conceito 4 do barema!).",
+        "Atribuir a multa punitiva e os juros sobre ela ao Município de Arapiraca sob a máxima civilista de que 'o acessório segue o principal' (o art. 4º, § 1º da LC 227/2026 rompe essa regra!)."
+      ],
+      "perguntas_flash_mental": [
+        "Quando dois entes da mesma esfera (ex.: dois Estados) podem ser titular e cotitular no art. 4º, § 3º, II da LC 227/2026, e por que isso não ocorre no caso de Alfa?",
+        "Por que o convênio entre Estado e Município dividindo fiscalização entre Simples Nacional e Regime Regular viola a LC 227/2026?",
+        "Quem fica com o IBS principal e quem fica com a multa punitiva + juros sobre a multa referentes às vendas destinadas a Arapiraca?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 94,
+      "nivel_ancora_prova": "Molde Cebraspe Auditor Fiscal SEFAZ/AL 2026 (LC nº 227/2026 — Prerrogativas da Carreira)",
+      "nivel_motivo": "Explora diretamente o coração funcional do Auditor Fiscal na LC 227/2026 (arts. 3º e 4º), onde toda intuição herdada do ICMS/CTN leva ao erro."
+    },
+    {
+      "caso_id": "GURUJA-INED-12",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #12 (Meta-08 • DISC.4611.143458)",
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "ordem_disciplina": 12,
+      "titulo": "Inédita Guruja #12 — Cruzamento NF-e × EFD em Maceió/AL: Compensação Espúria, C100/C170/C190 e E110",
+      "topico_edital": "Auditoria Fiscal Digital (EFD ICMS/IPI v3.2.2 × MOC NF-e v7.0): Cruzamento por Chave de 44 Dígitos, Registros C100, C170, C190 e Apuração no E110",
+      "comando_30l": "Em auditoria sobre atacadista de materiais de construção em Maceió/AL (março/2026), o auditor fiscal verificou inicialmente que o total de saídas e de débitos de ICMS nas NF-e autorizadas coincidia com os totais da EFD ICMS/IPI. No cruzamento individualizado, contudo, apurou: NF-e 1.501 (Autorizada, R$ 30.000 / ICMS R$ 6.000 — escriturada); NF-e 1.502 (Autorizada, R$ 50.000 / ICMS R$ 10.000 — não escriturada); NF-e 1.503 (Cancelada sem circulação, R$ 50.000 / ICMS R$ 10.000 — escriturada como regular com débito); e NF-e 1.504 (Autorizada, R$ 20.000 / ICMS R$ 4.000 — escriturada). Nas entradas para revenda, uma NF-e autorizada com destaque de R$ 8.000,00 foi escriturada com crédito de R$ 12.000,00. O contribuinte alegou que a coincidência dos totais globais de saída comprovaria a regularidade fiscal.\n\nDiante do exposto, responda fundamentadamente, em até 30 linhas:\na) assiste razão ao contribuinte quanto às saídas? Identifique as inconsistências e explique por que passaram despercebidas no confronto global [2,50 pontos];\nb) qual informação permite cruzar individual e inequivocamente NF-e e EFD, em qual registro do Bloco C ela consta e qual a finalidade desse registro? [2,50 pontos];\nc) como o auditor utiliza os registros C170 e C190 para auditar as entradas e qual a diferença central de detalhamento entre ambos? [2,50 pontos];\nd) qual registro do Bloco E apura o ICMS próprio e qual o efeito líquido justificado das inconsistências de entrada e saída sobre a apuração do período? [2,50 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.5,
+          "descricao": "Improcedência da alegação (coincidência global não atesta regularidade), identificação da omissão da NF-e 1.502 (autorizada) e da escrituração indevida com débito da NF-e 1.503 (cancelada), explicando a compensação aritmética por terem idênticos valores (R$ 50 mil e ICMS de R$ 10 mil).",
+          "palavras_chave": [
+            "improcedência da coincidência global",
+            "omissão da NF-e 1.502 autorizada",
+            "escrituração como regular da NF-e 1.503 cancelada",
+            "compensação de valores idênticos (R$ 50 mil / R$ 10 mil)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined12_q3"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.5,
+          "descricao": "Indicação da chave de acesso de 44 dígitos da NF-e como identificador único, localizada no Registro C100 do Bloco C (campo CHV_NFE), cuja finalidade é reunir os dados gerais do cabeçalho de cada documento fiscal de entrada ou saída.",
+          "palavras_chave": [
+            "chave de acesso (44 dígitos)",
+            "Registro C100 do Bloco C",
+            "dados gerais de cada documento (entrada/saída)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined12_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 2.5,
+          "descricao": "Uso e contraste de granularidade: C170 detalha item a item o documento (quantidade, base, alíquota e ICMS confrontados com `<det>` do XML, obrigatório nas entradas), enquanto C190 consolida o documento agrupado pela trinca CST + CFOP + alíquota.",
+          "palavras_chave": [
+            "Registro C170 (detalhamento por item)",
+            "confronto com itens do XML da NF-e",
+            "Registro C190 (consolidação por CST, CFOP e alíquota)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined12_q4"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 2.5,
+          "descricao": "Identificação do Registro E110 (Apuração do ICMS — Operações Próprias), demonstração do efeito líquido nulo nas saídas (-R$ 10 mil omitido + R$ 10 mil indevido = 0), apuração do crédito indevido de R$ 4.000,00 (R$ 12 mil - R$ 8 mil) e conclusão: aumento de R$ 4.000,00 no ICMS a recolher ou redução equivalente do saldo credor a transportar.",
+          "palavras_chave": [
+            "Registro E110 do Bloco E",
+            "efeito líquido nulo nas saídas",
+            "glosa de crédito indevido de R$ 4.000,00",
+            "aumento do saldo devedor ou redução do saldo credor"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined12_q4"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L8 (Quesito a — 2,50 pts): Refutar o contribuinte, apontar a omissão da NF-e 1.502 e a escrituração irregular da NF-e 1.503 cancelada e explicar a anulação mútua no somatório global (R$ 50 mil / R$ 10 mil).",
+        "L9–L14 (Quesito b — 2,50 pts): Indicar a chave de acesso de 44 dígitos gravada no Registro C100 do Bloco C e explicar que o C100 registra os dados mestres de cada documento de entrada ou saída.",
+        "L15–L22 (Quesito c — 2,50 pts): Contrastar o C170 (nível analítico de mercadoria/item confrontado com o XML) com o C190 (visão analítica consolidada do documento pela combinação CST, CFOP e alíquota).",
+        "L23–L30 (Quesito d — 2,50 pts): Nomear o Registro E110, provar efeito líquido zero nas saídas (+10k/-10k) e crédito excessivo de R$ 4.000,00 na entrada (12k - 8k), concluindo pelo acréscimo de R$ 4.000,00 a recolher (ou corte do saldo credor)."
+      ],
+      "resposta_modelo_30l": "Não assiste razão ao contribuinte. A coincidência entre os valores totais das operações de saída e dos respectivos débitos de ICMS não assegura a regularidade da escrituração fiscal. Observa-se que o contribuinte deixou de escriturar uma NF-e regularmente autorizada (nº 1.502) e escriturou como regular uma NF-e cancelada (nº 1.503). Como os documentos possuem valores idênticos de operação e de imposto destacado, as inconsistências se compensaram, impedindo sua identificação mediante o confronto dos valores globais.\nO cruzamento individualizado dos documentos fiscais pode ser realizado por meio da chave de acesso da NF-e, composta por 44 dígitos, que identifica univocamente cada documento fiscal. Essa informação consta do registro C100 da EFD, destinado à escrituração das informações gerais dos documentos fiscais relativos às operações de entrada e de saída de mercadorias.\nO registro C170 apresenta o detalhamento individualizado dos itens constantes do documento fiscal, permitindo ao auditor confrontar informações como quantidade, valor, base de cálculo, alíquota e ICMS com aquelas constantes do arquivo XML da NF-e. Já o registro C190 apresenta as informações do documento fiscal de forma consolidada, agrupadas por combinação de Código de Situação Tributária (CST), Código Fiscal de Operações e Prestações (CFOP) e alíquota do ICMS, permitindo verificar a consistência dos valores escriturados.\nPor fim, o registro E110 destina-se à apuração do ICMS próprio. Quanto às saídas, a ausência de débito de R$ 10.000,00 foi compensada pelo débito indevido de igual valor, inexistindo efeito líquido sobre a apuração. Quanto às entradas, houve aproveitamento indevido de crédito de R$ 4.000,00, correspondente à diferença entre o valor escriturado e o destacado na NF-e. Dessa forma, houve redução indevida do saldo devedor ou aumento indevido do saldo credor de ICMS em R$ 4.000,00.",
+      "kit_citacao_caso": [
+        "Guia Prático da EFD ICMS/IPI v3.2.2 (Ato COTEPE/ICMS 44/2018) — Bloco C: Registros C100 (`CHV_NFE` 44 dígitos, `COD_SIT`), C170 (itens) e C190 (`CST_ICMS` + `CFOP` + `ALIQ_ICMS`)",
+        "Guia Prático da EFD ICMS/IPI v3.2.2 — Bloco E: Registro E110 (Apuração do ICMS — Operações Próprias: confronto de débitos e créditos do período)",
+        "Regra de Escrituração de NF-e Cancelada — No C100 com `COD_SIT = 02` (cancelado), informam-se apenas código da situação, modelo, série, número e chave, sem valores monetários nem C170/C190!"
+      ],
+      "armadilhas_fatais": [
+        "Somar os R$ 10.000,00 da NF-e 1.502 omitida aos R$ 4.000,00 da entrada e concluir erroneamente que o ICMS a recolher sobe R$ 14.000,00 (esquecendo de estornar o débito indevido de R$ 10.000,00 da NF-e 1.503 cancelada!).",
+        "Dizer apenas que a recomposição aumenta o 'ICMS a recolher em R$ 4.000,00' sem contemplar a hipótese alternativa de 'reduzir em R$ 4.000,00 o saldo credor a transportar' (vale 0,50 pt no espelho!).",
+        "Confundir a chave de agrupamento do Registro C190 (é a trinca `CST + CFOP + Alíquota`, e não NCM ou código do produto!)."
+      ],
+      "perguntas_flash_mental": [
+        "Por que o efeito líquido da recomposição no E110 é R$ 4.000,00 e não R$ 14.000,00?",
+        "Quais exatamente os 3 campos que definem o agrupamento do Registro C190?",
+        "Quais os dois impactos possíveis da glosa de R$ 4.000,00 no fechamento do Registro E110 conforme o saldo prévio do período?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 88,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 Geral Q2 • EFD Sub/Superavaliação) + SEFAZ/AC 2024",
+      "nivel_motivo": "Combina auditoria aritmética de armadilha (compensação +10k/-10k nas saídas + glosa de 4k na entrada) com domínio preciso dos registros C100, C170, C190 e E110."
+    },
+    {
+      "caso_id": "GURUJA-INED-13",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "origem_camada": "P3_GURUJA_INEDITAS",
+      "banca_orgao_ano": "Inédita Guruja #13 • Prof. Guilherme Sant'Ana (Meta-08 • DISC.4611.143459)",
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "ordem_disciplina": 13,
+      "titulo": "Inédita Guruja #13 — SPED (Decreto nº 6.022/2007): Associação Imune, Usuários, Sigilos e Guarda Documental",
+      "topico_edital": "Auditoria Fiscal Digital — Sistema Público de Escrituração Digital (Decreto nº 6.022/2007, arts. 2º a 5º): Alcance, Usuários, Sigilos e Guarda",
+      "comando_30l": "Em reunião promovida pela Secretaria da Fazenda do Estado de Alagoas, o representante de uma associação imune a impostos, sediada em Maceió, informou que a entidade transmite regularmente sua escrituração por meio do Sistema Público de Escrituração Digital (SPED). Segundo o representante, a transmissão tornaria a associação usuária do sistema e lhe permitiria consultar a escrituração de seus fornecedores para conferir as compras efetuadas. Acrescentou que, por ser imune e já ter transmitido os arquivos, a entidade pretendia descartar os livros e documentos correspondentes.\n\nNa condição de Auditor Fiscal do Estado de Alagoas, redija, em até 30 linhas, texto dissertativo fundamentado no Decreto nº 6.022/2007, abordando:\na) o conceito do SPED, indicando o objeto da escrituração, os sujeitos alcançados, as quatro atividades unificadas pelo sistema e a forma de processamento das informações [2,50 pontos];\nb) as três categorias de usuários do SPED previstas no decreto, a condição para que a SEFAZ/AL integre esse rol e se a mera transmissão confere à associação a condição de usuária [2,50 pontos];\nc) se o acesso da administração tributária estadual aos dados do SPED é irrestrito (especificando os limites aplicáveis) e se a associação pode consultar a escrituração transmitida por seus fornecedores [2,50 pontos];\nd) se a associação pode descartar os livros e documentos após a transmissão, considerando sua imunidade, a responsabilidade pela guarda e a forma e o prazo de conservação [2,50 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.5,
+          "descricao": "Conceito e alcance do SPED (art. 2º Dec. 6.022/2007): escrituração contábil e fiscal de empresários e pessoas jurídicas, inclusive imunes ou isentas, unificando 4 atividades (recepção, validação, armazenamento e autenticação) mediante fluxo único e computadorizado de informações.",
+          "palavras_chave": [
+            "livros e documentos contábeis e fiscais",
+            "empresários e PJs, inclusive imunes ou isentas",
+            "recepção, validação, armazenamento e autenticação",
+            "fluxo único e informatizado"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined13_q1"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.5,
+          "descricao": "Três categorias de usuários (art. 3º, I a III): (i) RFB; (ii) administrações tributárias de Estados, DF e Municípios mediante convênio com a RFB (condição para a SEFAZ/AL); e (iii) órgãos/entidades federais diretos e indiretos de regulação, normatização, controle e fiscalização. A mera transmissão não torna a associação usuária.",
+          "palavras_chave": [
+            "Secretaria Especial da Receita Federal",
+            "fiscos estaduais/DF/municipais mediante convênio",
+            "órgãos/entidades federais reguladores e fiscalizadores",
+            "transmissão não torna contribuinte usuário"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined13_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 2.5,
+          "descricao": "Acesso não irrestrito da SEFAZ/AL (art. 3º, § 1º e art. 5º): limitado à sua respectiva competência e à observância dos sigilos comercial, fiscal e bancário. A associação acessa apenas os dados por ela própria transmitidos, sendo vedada a consulta à escrituração dos fornecedores.",
+          "palavras_chave": [
+            "acesso restrito à respectiva competência",
+            "sigilos comercial, fiscal e bancário",
+            "consulta restrita aos próprios dados transmitidos",
+            "vedado acesso à escrituração dos fornecedores"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined13_q2"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 2.5,
+          "descricao": "Manutenção obrigatória da guarda (art. 4º Dec. 6.022/2007 e art. 194, parágrafo único, CTN): a transmissão ao SPED não dispensa o empresário ou PJ, mesmo imune, de manter sob sua guarda e responsabilidade os livros e documentos na forma e nos prazos previstos na legislação aplicável.",
+          "palavras_chave": [
+            "transmissão não dispensa a guarda (art. 4º)",
+            "imunidade não afasta obrigação acessória",
+            "forma e prazos da legislação aplicável"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ined13_q3"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L6 (Quesito a — 2,50 pts): Conceituar o SPED (art. 2º Dec. 6.022/07): livros/documentos contábeis e fiscais de empresários e PJs (inclusive imunes/isentas), unificando recepção, validação, armazenamento e autenticação em fluxo único informatizado.",
+        "L7–L14 (Quesito b — 2,50 pts): Listar os 3 usuários legais (RFB; fiscos subnacionais mediante convênio com a RFB, requisito para a SEFAZ/AL; e órgãos/entidades federais reguladores/fiscalizadores), afastando a associação desse rol.",
+        "L15–L22 (Quesito c — 2,50 pts): Limitar o acesso da SEFAZ/AL à sua competência e aos sigilos comercial, fiscal e bancário, restringindo a consulta da associação exclusivamente aos arquivos que ela própria transmitiu.",
+        "L23–L30 (Quesito d — 2,50 pts): Vedação ao descarte (art. 4º): mesmo imune, permanece responsável pela guarda e conservação na forma e nos prazos da legislação aplicável."
+      ],
+      "resposta_modelo_30l": "O SPED reúne, em um fluxo único e informatizado, a recepção, a validação, o armazenamento e a autenticação dos livros e documentos da escrituração contábil e fiscal de empresários e pessoas jurídicas, inclusive imunes ou isentas.\nSão usuários do SPED a Receita Federal, as administrações tributárias dos estados, do Distrito Federal e dos municípios conveniadas com a Receita Federal e os órgãos e entidades da administração pública federal direta e indireta com atribuição legal de regular, normatizar, controlar e fiscalizar empresários e pessoas jurídicas. Assim, a SEFAZ de Alagoas depende de convênio com a Receita Federal. A mera transmissão da escrituração não torna a associação usuária.\nO acesso do fisco estadual restringe-se às suas competências e deve respeitar os sigilos comercial, fiscal e bancário. A associação pode consultar os dados que ela própria transmitiu. Esse direito não alcança a escrituração enviada pelos fornecedores, ainda que contenha operações realizadas com a associação.\nA transmissão não dispensa a associação de conservar os livros e documentos. Mesmo sendo imune, a entidade continua responsável pela guarda, na forma e pelos prazos previstos na legislação aplicável.",
+      "kit_citacao_caso": [
+        "Decreto nº 6.022/2007, art. 2º, caput e § 1º — Objeto contábil/fiscal, alcance a PJs imunes/isentas, 4 atividades (recepção, validação, armazenamento e autenticação) e fluxo único computadorizado",
+        "Decreto nº 6.022/2007, art. 3º, I a III, §§ 1º e 2º, e art. 5º — Três categorias de usuários, exigência de convênio com a RFB, limite de competência, sigilos comercial/fiscal/bancário e acesso do declarante só aos próprios dados",
+        "Decreto nº 6.022/2007, art. 4º & CTN, arts. 9º, § 1º, e 195, parágrafo único — A imunidade a impostos não exclui obrigações acessórias nem dispensa a guarda de livros/documentos nos prazos legais"
+      ],
+      "armadilhas_fatais": [
+        "Trocar uma das 4 atividades unificadas do art. 2º (são recepção, validação, armazenamento e autenticação — cuidado para não escrever 'fiscalização' ou 'autuação' no lugar de 'autenticação'!).",
+        "Incluir 'agências reguladoras estaduais/municipais' na 3ª categoria de usuários do art. 3º, III (o decreto restringe expressamente a órgãos e entidades da administração pública FEDERAL direta e indireta!).",
+        "Esquecer uma das 3 modalidades de sigilo do art. 3º, § 1º (comercial, fiscal e bancário — valem 0,25 pt cada no barema!)."
+      ],
+      "perguntas_flash_mental": [
+        "Quais são exatamente as 4 atividades unificadas pelo SPED no art. 2º do Decreto nº 6.022/2007?",
+        "Órgãos reguladores estaduais integram o rol de usuários do art. 3º, III do Decreto nº 6.022/2007?",
+        "Quais as 3 modalidades de sigilo que limitam o compartilhamento de dados entre os usuários do SPED?"
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 + ISS Aracaju 2021 (Escrituração Digital SPED e Poderes de Fiscalização)",
+      "nivel_motivo": "Exige literalidade normativa de alta precisão do Decreto nº 6.022/2007 (18 microentregas de 0,25 a 0,75 pt no espelho do Prof. Guilherme Sant'Ana)."
+    },
+    {
       "caso_id": "GURUJA-ANT-01",
       "fonte_p3": "GURUJA_ANTERIORES",
       "fonte_p3_badge": "🦉🎯 Selecionada Guruja • PCDF 2025",
       "origem_camada": "P3_GURUJA_ANTERIORES",
-      "banca_orgao_ano": "Cebraspe • PCDF 2025",
+      "banca_orgao_ano": "Cebraspe • PCDF 2025 (#3238450 • Meta-08 [EXTRA] DISC.4610.123249)",
       "disciplina_cod": "CD",
       "disciplina_nome": "Ciência de Dados",
-      "ordem_disciplina": 6,
+      "ordem_disciplina": 14,
       "titulo": "Discursiva Comentada #01 — Banco de Dados Relacional: Chaves, 3FN e Cardinalidades (PCDF 2025)",
       "topico_edital": "6.5 Banco de Dados Relacional: Chaves (PK/FK), Formas Normais (3FN) e Cardinalidades",
       "comando_30l": "Um órgão público projeta uma base relacional para gerenciar o cadastro de cidadãos/clientes e seus respectivos telefones de contato, mediante o relacionamento de PROPRIEDADE entre as entidades CLIENTE e TELEFONE. Para garantir integridade referencial, eliminar redundâncias e evitar anomalias de atualização, a equipe de dados deve aplicar corretamente os fundamentos de modelagem relacional.\n\nRedija um texto dissertativo de até 30 linhas atendendo aos seguintes itens:\na) conceitue chave primária (primary key) e chave estrangeira (foreign key), explicitando sua função relacional [2,00 pontos];\nb) apresente as condições necessárias e cumulativas para que uma tabela atenda à Terceira Forma Normal (3FN) [2,50 pontos];\nc) descreva as três variações clássicas de cardinalidade entre entidades (1:1, 1:N/N:1 e N:M) [2,50 pontos];\nd) especifique a estrutura tabular adequada para representar o relacionamento PROPRIEDADE entre CLIENTE (atributos CPF e NOME) e TELEFONE (atributos CPF, DDD e TELEFONE), indicando chaves primárias e estrangeira [3,00 pontos].",
@@ -6363,8 +10589,7 @@ window.DAVI_P3_DB = {
             "referência à PK de outra tabela"
           ],
           "qids_vinculados": [
-            "p3_gur_ant01_q1",
-            "p3_gur_ant01_q4"
+            "p3_gur_ant01_q1"
           ]
         },
         {
@@ -6447,7 +10672,7 @@ window.DAVI_P3_DB = {
       "banca_orgao_ano": "Cebraspe • ANATEL 2023",
       "disciplina_cod": "CD",
       "disciplina_nome": "Ciência de Dados",
-      "ordem_disciplina": 7,
+      "ordem_disciplina": 15,
       "titulo": "Discursiva Comentada #02 — Engenharia de Dados: ETL vs. ELT em Pipelines Analíticos (ANATEL 2023)",
       "topico_edital": "6.6 Arquitetura e Engenharia de Dados: Pipelines ETL e ELT, Data Warehouse e Data Lakehouse",
       "comando_30l": "Na modernização da infraestrutura de integração de dados de uma agência reguladora (aplicável integralmente ao ambiente analítico fazendário), a equipe de engenharia avalia a adoção de pipelines baseados em ETL (Extract, Transform, Load) ou ELT (Extract, Load, Transform) para consolidar bases estruturadas legadas, documentos, imagens e fluxos contínuos de sensores.\n\nConsiderando as arquiteturas modernas de ingestão de dados, redija um texto dissertativo de até 30 linhas que aborde:\na) as três etapas envolvidas nas abordagens ETL e ELT e a inversão operacional entre elas [3,00 pontos];\nb) as principais diferenças entre ETL e ELT quanto a local de transformação/carga, compatibilidade de tipos de dados, velocidade/escalabilidade, custos e segurança/PII [4,00 pontos];\nc) exemplos concretos de cenários em que a abordagem ETL revela-se mais indicada do que a abordagem ELT [3,00 pontos].",
@@ -6531,7 +10756,7 @@ window.DAVI_P3_DB = {
       "banca_orgao_ano": "Selecionada Guruja • SEFAZ/ES 2022",
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
-      "ordem_disciplina": 8,
+      "ordem_disciplina": 16,
       "titulo": "Discursiva Comentada #03 — Funções do Estado e Resultados Primário vs. Nominal (SEFAZ/ES 2022)",
       "topico_edital": "4.1 Funções Econômicas do Estado (Estabilizadora e Distributiva) e 4.3 Resultados Fiscais (Primário e Nominal)",
       "comando_30l": "Em cenário de desaceleração econômica acompanhada de aumento da desigualdade social e elevação da razão dívida/PIB, a Secretaria de Fazenda estadual elabora nota técnica sobre o papel da política fiscal e os indicadores adequados para monitorar o ajuste das contas públicas e a trajetória do endividamento.\n\nRedija um texto dissertativo de até 30 linhas abordando necessariamente os aspectos a seguir:\na) o conceito, os instrumentos e os objetivos da função estabilizadora do governo [2,50 pontos];\nb) a articulação entre a política fiscal e a função distributiva do Estado, com exemplos de instrumentos tributários e de gasto público [2,50 pontos];\nc) o conceito de déficit primário e as razões pelas quais esse indicador mede o esforço fiscal corrente para o ajuste das contas [2,50 pontos];\nd) o conceito de déficit nominal e sua relevância específica para acompanhar a evolução da dívida pública (NFSP) [2,50 pontos].",
@@ -6630,7 +10855,7 @@ window.DAVI_P3_DB = {
       "banca_orgao_ano": "Cebraspe • TCDF 2021",
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
-      "ordem_disciplina": 9,
+      "ordem_disciplina": 17,
       "titulo": "Discursiva Comentada #04 — Ciclo Orçamentário (PPA, LDO, LOA), Classificações e Créditos Adicionais (TCDF 2021)",
       "topico_edital": "4.2 Orçamento Público: PPA, LDO, LOA, Classificação Orçamentária e Créditos Adicionais (CF/88 e Lei nº 4.320/1964)",
       "comando_30l": "No âmbito do processo orçamentário brasileiro disciplinado pela Constituição Federal de 1988 (art. 165 e seguintes) e pela Lei nº 4.320/1964, a integração entre planejamento de médio prazo e execução financeira anual depende da correta articulação das leis orçamentárias, das classificações das contas e dos mecanismos de alteração orçamentária.\n\nRedija um texto dissertativo de até 30 linhas que contemple objetivamente os seguintes pontos:\na) os três instrumentos jurídicos do modelo orçamentário brasileiro, suas respectivas vigências e a relação de dependência entre eles [2,50 pontos];\nb) o conteúdo constitucional fundamental do PPA e o papel intermediário e conteúdo essencial da LDO [2,50 pontos];\nc) as três esferas/orçamentos que compõem a LOA e as principais classificações orçamentárias da despesa e da receita [2,50 pontos];\nd) a distinção entre créditos orçamentários e créditos adicionais, bem como a classificação e o rito de abertura dos suplementares, especiais e extraordinários [2,50 pontos].",
@@ -6729,7 +10954,7 @@ window.DAVI_P3_DB = {
       "banca_orgao_ano": "Cebraspe • TCE/RJ 2022",
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
-      "ordem_disciplina": 10,
+      "ordem_disciplina": 18,
       "titulo": "Discursiva Comentada #05 — LRF: Vedações ao Gasto Público em Ano Eleitoral e Fim de Mandato (TCE/RJ 2022)",
       "topico_edital": "4.4 Lei de Responsabilidade Fiscal (LC nº 101/2000): Regras de Fim de Mandato (arts. 21, 23, 31, 38 e 42)",
       "comando_30l": "Em períodos eleitorais e de encerramento de mandatos, intensifica-se o risco de comprometimento das finanças públicas com gastos desprovidos de lastro financeiro, transferindo passivos insustentáveis ao gestor sucessor. Para conter tais práticas, a Lei de Responsabilidade Fiscal (LC nº 101/2000), articulada aos tipos penais do Código Penal (arts. 359-C e 359-G), estabelece travas temporais rígidas ao longo do último ano de mandato.\n\nConsiderando o regime jurídico-fiscal de encerramento de mandato, redija um texto dissertativo de até 30 linhas abordando:\na) a finalidade fiscal e institucional das limitações impostas pela LRF em ano eleitoral, destacando sua articulação com os crimes contra as finanças públicas [2,50 pontos];\nb) as restrições imediatas aplicáveis já no 1º quadrimestre do último ano de mandato quando excedidos os limites de despesa com pessoal e dívida consolidada, bem como a vedação à contratação de ARO [2,50 pontos];\nc) a regra do art. 42 da LRF aplicável aos dois últimos quadrimestres do mandato (a partir de maio) e a exigência de disponibilidade de caixa [2,50 pontos];\nd) as proibições impostas pelo art. 21 da LRF quanto ao aumento da despesa com pessoal nos últimos 180 dias do mandato e à implementação de parcelas pós-mandato [2,50 pontos].",
@@ -6827,7 +11052,7 @@ window.DAVI_P3_DB = {
       "banca_orgao_ano": "Cebraspe • SEPLAN/RR 2023",
       "disciplina_cod": "FINP",
       "disciplina_nome": "Finanças Públicas",
-      "ordem_disciplina": 11,
+      "ordem_disciplina": 19,
       "titulo": "Discursiva Comentada #06 — Etapas da Receita Orçamentária e Estágios da Despesa (SEPLAN/RR 2023)",
       "topico_edital": "4.2 Orçamento Público: Etapas da Receita Orçamentária e Estágios de Execução da Despesa (Lei nº 4.320/1964 e CTN)",
       "comando_30l": "A execução orçamentária e financeira da administração pública obedece a sequências legais rígidas estabelecidas na Lei nº 4.320/1964, no Código Tributário Nacional (CTN) e na Lei de Responsabilidade Fiscal (LC nº 101/2000), assegurando controle arrecadatório e regularidade dos dispêndios.\n\nRedija um texto dissertativo de até 30 linhas atendendo ao que se pede:\na) enumere, em ordem sistemática, as quatro etapas da receita orçamentária e os três estágios de execução da despesa orçamentária [2,00 pontos];\nb) descreva cada uma das etapas da receita orçamentária (previsão, lançamento, arrecadação e recolhimento), indicando o conceito legal do lançamento tributário e o princípio aplicável ao recolhimento [4,00 pontos];\nc) descreva cada um dos estágios de execução da despesa orçamentária (empenho, liquidação e pagamento), explicitando os três elementos apurados na liquidação e a condição prévia obrigatória ao pagamento [4,00 pontos].",
@@ -6842,8 +11067,7 @@ window.DAVI_P3_DB = {
             "ordem sistemática"
           ],
           "qids_vinculados": [
-            "p3_gur_ant06_q1",
-            "p3_gur_ant06_q2"
+            "p3_gur_ant06_q1"
           ]
         },
         {
@@ -6871,6 +11095,7 @@ window.DAVI_P3_DB = {
             "pagamento após regular liquidação"
           ],
           "qids_vinculados": [
+            "p3_gur_ant06_q2",
             "p3_gur_ant06_q3",
             "p3_gur_ant06_q4"
           ]
@@ -6902,6 +11127,185 @@ window.DAVI_P3_DB = {
       "nivel_score_100": 35,
       "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Discursiva Finanças Públicas)",
       "nivel_motivo": "Questão clássica e literal sobre etapas da receita (PLAR) e execução da despesa (ELP), exigindo precisão nos arts. 142 do CTN e 58/63 da Lei nº 4.320/1964."
+    },
+    {
+      "caso_id": "GURUJA-ANT-07",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • CAM DEP 2026",
+      "origem_camada": "P3_GURUJA_ANTERIORES",
+      "banca_orgao_ano": "Cebraspe • Câmara dos Deputados 2026 (#3857663 • DISC.4610.123251)",
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "ordem_disciplina": 20,
+      "titulo": "Discursiva Extra #07 — Despesa em Fim de Exercício, Restos a Pagar vs. DEA e Retenção Tributária (CAM DEP 2026)",
+      "topico_edital": "4.2 Execução da Despesa Pública (Lei nº 4.320/1964: Empenho, Liquidação, Pagamento, RP e DEA) e Responsabilidade por Retenção Tributária na Fonte",
+      "comando_30l": "Determinada unidade administrativa realizou procedimento para contratação de serviços de manutenção predial no final do exercício financeiro. O empenho foi regularmente emitido em dezembro, porém parte dos serviços foi executada somente no exercício seguinte. Além disso, verificou-se que, no momento do pagamento, não houve a retenção de tributos incidentes sobre a prestação do serviço. Diante da situação, a chefia solicitou manifestação técnica acerca da regularidade da execução da despesa e das providências administrativas cabíveis.\n\nCom base nessa situação hipotética, redija texto dissertativo de até 30 linhas atendendo ao que se pede a seguir:\na) cite as etapas de execução da despesa pública na Lei nº 4.320/1964 e explique sua correta aplicação temporal ao caso [3,25 pontos];\nb) apresente a distinção entre despesas de exercícios anteriores (DEA) e restos a pagar (processados e não processados), esclarecendo qual instituto configura a parcela executada no ano seguinte [3,50 pontos];\nc) aborde a obrigatoriedade de retenção e recolhimento na fonte de tributos incidentes sobre serviços tomados pelo poder público e as consequências administrativas e fiscais de sua inobservância [3,25 pontos].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 3.25,
+          "descricao": "Exposição dos 3 estágios da execução (arts. 58–65 Lei 4.320/64, sem gastar linhas com fixação): empenho prévio obrigatório (art. 60), liquidação após comprovação da efetiva prestação (art. 63) e pagamento somente após regular liquidação (art. 62), concluindo que em dezembro só cabia liquidar/pagar a fração já executada.",
+          "palavras_chave": [
+            "empenho prévio (arts. 58 e 60)",
+            "liquidação por títulos e documentos (art. 63)",
+            "pagamento após regular liquidação (art. 62)",
+            "vedação de liquidar parcela não executada"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant07_q4"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 3.5,
+          "descricao": "Distinção fechada entre Restos a Pagar (art. 36: despesas empenhadas e não pagas até 31/12, processadas se liquidadas e não processadas se a liquidar) e DEA (art. 37: ausência/cancelamento de empenho na época própria ou compromisso reconhecido pós-exercício, pago em dotação específica), classificando o caso como Restos a Pagar Não Processados (RPNP).",
+          "palavras_chave": [
+            "Restos a Pagar (art. 36 — processados e não processados)",
+            "DEA (art. 37 — sem empenho válido na época + dotação específica)",
+            "enquadramento como Restos a Pagar Não Processados"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant07_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 3.25,
+          "descricao": "Responsabilidade tributária legal do órgão tomador pela retenção na fonte no pagamento (CTN arts. 45, p.ú., e 121, p.ú., II; LC 116/03 art. 6º; CF art. 157, I p/ IRRF estadual) e providências: recolhimento imediato com encargos moratórios, compensação/ressarcimento junto à contratada e apuração de responsabilidade funcional do agente omisso.",
+          "palavras_chave": [
+            "responsabilidade tributária por retenção na fonte",
+            "recolhimento com juros e multa moratória",
+            "compensação ou ressarcimento perante o prestador",
+            "responsabilização administrativa/funcional"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant07_q3"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L10 (Quesito a — 3,25 pts): Definir empenho (arts. 58/60), liquidação (art. 63) e pagamento (art. 62) na Lei 4.320/64, frisando que apenas a fração efetivamente prestada em dezembro admitia liquidação e pagamento naquele ano.",
+        "L11–L20 (Quesito b — 3,50 pts): Contrastar RP (art. 36: processados × não processados em 31/12) com DEA (art. 37: sem empenho na época ou RP cancelado, exigindo dotação própria) e cravar Restos a Pagar Não Processados para a fração executada no ano seguinte.",
+        "L21–L30 (Quesito c — 3,25 pts): Fundamentar a retenção obrigatória na fonte (IRRF/contribuições/ISS; art. 157, I CF nos Estados) e detalhar regularização com acréscimos, ressarcimento junto ao contratado e responsabilização funcional."
+      ],
+      "resposta_modelo_30l": "Consoante os arts. 58 a 65 da Lei nº 4.320/1964, a execução da despesa orçamentária percorre três estágios obrigatórios e sequenciais: o empenho, ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição, sendo vedada a realização de despesa sem prévio empenho (art. 60); a liquidação, que verifica o direito adquirido pelo credor mediante títulos e documentos comprobatórios da efetiva prestação do serviço (art. 63); e o pagamento, consistente no despacho exarado para extinção da obrigação, somente admissível após a regular liquidação (art. 62). No caso, apenas a fração executada em dezembro poderia ser liquidada e paga naquele exercício.\nNos termos do art. 36 da Lei nº 4.320/1964, restos a pagar são despesas regularmente empenhadas e não pagas até 31 de dezembro, subdividindo-se em processados (já liquidados) e não processados (pendentes de liquidação). Distinguem-se das despesas de exercícios anteriores (art. 37), que decorrem de obrigações cujo empenho não ocorreu na época própria, foi anulado/cancelado ou cujos compromissos foram reconhecidos após o encerramento do exercício, exigindo dotação específica do orçamento vigente. Como o empenho foi regularmente emitido em dezembro e parte do serviço permaneceu pendente de execução na virada anual, a parcela configura restos a pagar não processados.\nPor fim, a Administração Pública figura como responsável tributária legal pela retenção na fonte e recolhimento dos tributos incidentes no pagamento de serviços (IRRF, contribuições federais e ISS, conforme art. 45, parágrafo único, e art. 121, parágrafo único, II, do CTN e art. 6º da LC nº 116/2003, observada nos Estados a titularidade integral do IRRF prevista no art. 157, I, da CF/88). A omissão impõe à unidade apurar e recolher imediatamente os tributos devidos com os encargos moratórios cabíveis, promover a compensação em pagamentos futuros ou o ressarcimento junto à contratada e instaurar apuração de responsabilidade funcional de quem deu causa ao dano erarial.",
+      "kit_citacao_caso": [
+        "Lei nº 4.320/1964, arts. 58, 60, 62, 63 e 64 — Estágios de execução da despesa (vedação sem prévio empenho e pagamento condicionado à regular liquidação)",
+        "Lei nº 4.320/1964, arts. 36 e 37 & Decreto nº 93.872/1986, arts. 67 e 68 — Restos a Pagar (Processados vs. Não Processados) vs. Despesas de Exercícios Anteriores (DEA)",
+        "CTN, arts. 45, parágrafo único, e 121, parágrafo único, II; LC nº 116/2003, art. 6º; e CF/88, art. 157, I (Tema 1130/STF — IRRF retido na fonte pelos Estados)"
+      ],
+      "armadilhas_fatais": [
+        "Desperdiçar 4 a 5 linhas explicando 'fixação' como etapa de execução da despesa (fixação é etapa do planejamento orçamentário; na execução são apenas empenho, liquidação e pagamento!).",
+        "Classificar a parcela empenhada em dezembro e executada no ano seguinte como DEA (como houve empenho válido em dezembro, é inscrição em Restos a Pagar Não Processados; só viraria DEA se o RPNP fosse posteriormente cancelado!).",
+        "Tratar a falha de retenção apenas sob o prisma disciplinar sem indicar o dever de recolher o tributo com acréscimos legais e buscar ressarcimento/compensação perante a contratada."
+      ],
+      "perguntas_flash_mental": [
+        "Se o serviço foi empenhado em dezembro e executado em fevereiro, quando ele é RPNP e em que hipótese futura poderia virar DEA?",
+        "Por que incluir 'fixação' no Quesito a prejudica sua nota na régua de 30 linhas (Boletim Davi #01)?",
+        "Quais as três providências cumulativas diante de pagamento efetuado sem a retenção tributária obrigatória na fonte?"
+      ],
+      "nivel_num": 4,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Cebraspe • Câmara dos Deputados 2026 (Prova Discursiva Q2)",
+      "nivel_motivo": "Exige precisão cronológica na virada de exercício (empenho em dez. → RPNP vs. DEA) combinada com responsabilidade tributária da Administração Pública."
+    },
+    {
+      "caso_id": "GURUJA-ANT-08",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • PGE/PI",
+      "origem_camada": "P3_GURUJA_ANTERIORES",
+      "banca_orgao_ano": "Cebraspe • Procurador do Estado PGE/PI (#3585385 • DISC.4610.123252)",
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "ordem_disciplina": 21,
+      "titulo": "Discursiva Extra #08 — Extinção no CTN (Art. 156) vs. LC 214/2025 (Art. 27) e Split Payment (PGE/PI)",
+      "topico_edital": "Reforma Tributária (LC nº 214/2025, arts. 27 a 35) & Direito Tributário (CTN, art. 156): Extinção dos Débitos de IBS/CBS e Split Payment",
+      "comando_30l": "O enfrentamento da evasão tributária não se resolve apenas por normas repressivas ou antielusivas como o art. 116, parágrafo único, do CTN, demandando engenharia fiscal preventiva e sistêmica na arrecadação dos novos tributos sobre o consumo.\n\nConsiderando esse contexto como unicamente motivador, redija texto dissertativo de até 30 linhas, fundamentado no CTN e na Lei Complementar nº 214/2025, atendendo ao que se pede a seguir:\na) descreva as formas tradicionais de extinção do crédito tributário previstas no art. 156 do CTN [2,50 pontos];\nb) apresente as hipóteses específicas de extinção dos débitos de IBS e de CBS constantes do art. 27 da Lei Complementar nº 214/2025 [2,50 pontos];\nc) discorra sobre o conceito, os sujeitos obrigados e a operacionalização do split payment no recolhimento do IBS e da CBS [3,50 pontos];\nd) informe o momento exato em que ocorre a extinção do crédito tributário no split payment e seu efeito sobre o creditamento do adquirente [1,50 ponto].",
+      "quesitos_barema": [
+        {
+          "letra": "a",
+          "pontos": 2.5,
+          "descricao": "Enumeração completa das 11 modalidades do art. 156 do CTN (pagamento; compensação; transação; remissão; prescrição e decadência; conversão de depósito em renda; pagamento antecipado e homologação; consignação em pagamento; decisão administrativa irreformável; decisão judicial transitada em julgado; dação em pagamento em bens imóveis).",
+          "palavras_chave": [
+            "art. 156, I a XI do CTN",
+            "pagamento antecipado e homologação (inc. VII)",
+            "decisão adm. irreformável e judicial transitada",
+            "dação em pagamento em bens imóveis (inc. XI)"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant08_q1"
+          ]
+        },
+        {
+          "letra": "b",
+          "pontos": 2.5,
+          "descricao": "Apresentação das 5 hipóteses específicas do art. 27 da LC 214/2025 que se somam ao CTN: pagamento pelo contribuinte; recolhimento na liquidação financeira (split payment); recolhimento pelo adquirente; recolhimento por responsável legalmente designado; e compensação com créditos reconhecidos na apuração.",
+          "palavras_chave": [
+            "art. 27 da LC nº 214/2025",
+            "pagamento pelo contribuinte e pelo adquirente",
+            "recolhimento por responsável legal",
+            "compensação com créditos e split payment"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant08_q2"
+          ]
+        },
+        {
+          "letra": "c",
+          "pontos": 3.5,
+          "descricao": "Conceito e rito do split payment (arts. 31–32 LC 214/25): segregação automática na liquidação financeira, obrigatória para PSPs e operadoras de pagamento (PIX, cartões de débito/crédito, inclusive varejo), com consulta eletrônica, repasse do IBS ao CGIBS e da CBS à RFB e devolução de excedente em até 3 dias úteis na contingência (art. 32, § 4º, II, 'b').",
+          "palavras_chave": [
+            "segregação automática na liquidação financeira",
+            "obrigatório para PSPs/operadoras (PIX e cartões)",
+            "repasse do IBS ao CGIBS e da CBS à RFB",
+            "contingência: devolução em até 3 dias úteis"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant08_q2"
+          ]
+        },
+        {
+          "letra": "d",
+          "pontos": 1.5,
+          "descricao": "Momento exato da extinção no ato da liquidação financeira mediante retenção e repasse automáticos (entregando só o valor líquido ao fornecedor) e liberação imediata do crédito ao adquirente contribuinte (não cumulatividade condicionada ao recolhimento — arts. 28 e 47).",
+          "palavras_chave": [
+            "extinção no exato momento da liquidação financeira",
+            "valor líquido ao fornecedor",
+            "liberação do crédito condicionado ao adquirente"
+          ],
+          "qids_vinculados": [
+            "p3_gur_ant08_q3"
+          ]
+        }
+      ],
+      "esqueleto_30_linhas": [
+        "L1–L8 (Quesito a — 2,50 pts): Enunciar sem lacunas as 11 modalidades de extinção do art. 156, I a XI, do CTN (especificando bens imóveis na dação e incluindo homologação e decisões irreformáveis).",
+        "L9–L14 (Quesito b — 2,50 pts): Expor as 5 modalidades específicas de extinção dos débitos de IBS/CBS do art. 27 da LC nº 214/2025.",
+        "L15–L24 (Quesito c — 3,50 pts): Explicar a mecânica do split payment (arts. 31–32): PSPs/operadoras (PIX e cartões), consulta vinculada ao DF-e, direcionamento ao CGIBS e à RFB e devolução em até 3 dias úteis na contingência.",
+        "L25–L30 (Quesito d — 1,50 pt): Cravar a extinção instantânea na liquidação financeira e conectar ao destravamento do crédito do adquirente na não cumulatividade condicionada."
+      ],
+      "resposta_modelo_30l": "Consoante o art. 156 do Código Tributário Nacional (CTN), extinguem o crédito tributário onze modalidades tradicionais: pagamento; compensação; transação; remissão; prescrição e decadência; conversão de depósito em renda; pagamento antecipado e homologação do lançamento; consignação em pagamento; decisão administrativa irreformável; decisão judicial passada em julgado; e dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.\nSomando-se ao rol codificado, o art. 27 da Lei Complementar nº 214/2025 institui hipóteses específicas de extinção dos débitos de IBS e de CBS: pagamento pelo contribuinte; recolhimento na liquidação financeira da operação (split payment); recolhimento pelo adquirente; recolhimento por responsável expressamente designado na lei complementar; e compensação com créditos regularmente apropriados e reconhecidos no sistema de apuração assistida.\nNos termos dos arts. 31 e 32 da LC nº 214/2025, o split payment consiste na segregação e no recolhimento automáticos dos valores de IBS e de CBS no ato da liquidação financeira da transação comercial, sendo obrigatório para prestadores de serviços de pagamento eletrônico e operadoras de sistemas de pagamentos (como PIX e cartões de débito e crédito, inclusive no varejo). Mediante consulta eletrônica vinculada ao documento fiscal, a instituição segrega o tributo antes de repassar o valor líquido ao fornecedor, direcionando o IBS ao Comitê Gestor (CGIBS) e a CBS à Receita Federal; na contingência por indisponibilidade de consulta, retém-se pelo cálculo padrão com devolução de eventual excedente em até três dias úteis (art. 32, § 4º, II, 'b').\nPor constituir modalidade autônoma de extinção (art. 27 da LC nº 214/2025), o crédito tributário extingue-se no exato momento da liquidação financeira, via retenção e repasse automáticos, o que libera imediatamente a apropriação do crédito correspondente pelo adquirente contribuinte sob a regra da não cumulatividade condicionada ao efetivo recolhimento (arts. 28 e 47 da LC nº 214/2025).",
+      "kit_citacao_caso": [
+        "CTN, art. 156, I a XI — Rol clássico das 11 modalidades de extinção do crédito tributário (cuidado: dação em pagamento restrita a bens imóveis!)",
+        "LC nº 214/2025, art. 27 — Modalidades específicas de extinção dos débitos de IBS e CBS (cumulativas com o art. 156 do CTN)",
+        "LC nº 214/2025, arts. 28, 31, 32 (§ 4º, II, 'b') e 47 — Split payment obrigatório para PSPs/operadoras, contingência com devolução em até 3 dias úteis e crédito do adquirente condicionado à extinção"
+      ],
+      "armadilhas_fatais": [
+        "Escrever 'além de outras modalidades não citadas' ao listar o art. 156 do CTN ou esquecer 'em bens imóveis' na dação em pagamento (Boletim Davi #02!).",
+        "Citar 'isenção' ou 'anistia' entre as formas de extinção do art. 156 do CTN (são causas de exclusão do art. 175 do CTN!).",
+        "Trocar o prazo de devolução do excedente retido em contingência no split payment (art. 32, § 4º, II, 'b' da LC 214/2025: são até 3 dias úteis!)."
+      ],
+      "perguntas_flash_mental": [
+        "Quais as 3 modalidades do art. 156 do CTN mais esquecidas sob pressão de tempo (incisos VII, IX e X)?",
+        "Quais as 5 hipóteses específicas de extinção dos débitos de IBS/CBS no art. 27 da LC 214/2025?",
+        "O que ocorre no split payment se o sistema de consulta CGIBS/RFB estiver indisponível no instante da liquidação financeira?"
+      ],
+      "nivel_num": 5,
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "Cebraspe • Procurador do Estado PGE/PI 2025 (Prova Discursiva Q2)",
+      "nivel_motivo": "Exige memorização exaustiva de dois róis legais (11 incisos do art. 156 CTN + 5 hipóteses do art. 27 LC 214/25) mais engenharia operacional fina dos arts. 31–35 em 30 linhas."
     },
     {
       "caso_id": "CESPE-AL-2021-C1",
@@ -18139,19 +22543,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.5 Banco de Dados Relacional: Modelagem Conceitual e Lógica, Cardinalidades, Integridades e Chaves",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-INED-01",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a — Cardinalidades e Participações",
-      "enunciado": "Na redação do Quesito a) da Inédita Guruja #01, o espelho oficial adverte que escrever apenas '1:N' não basta para pontuar integralmente. Assinale a alternativa que especifica exatamente as participações mínima e máxima exigidas no cenário de compras.",
+      "quesito_foco": "Quesito a — Participações Mínima/Máxima (0..N vs. 1..N) e Resolução N:M",
+      "enunciado": "Na orientação ao corretor do Quesito a) da Inédita Guruja #01 (2,00 pontos), adverte-se que grafar apenas '1:N' não pontua a participação mínima exigida pelas regras de negócio (fornecedor e produto cadastráveis antes de pedidos; todo pedido com ao menos um item; vedada repetição de produto no mesmo pedido). Assinale a especificação completa.",
       "alternativas": {
-        "A": "Um fornecedor vincula-se obrigatoriamente a 1..N pedidos, um pedido possui 0..N itens, um produto associa-se a 1..N itens e cada item referencia múltiplos produtos.",
-        "B": "Um fornecedor participa de 0..N pedidos (pedido tem 1 fornecedor), um pedido contém 1..N itens (item pertence a 1 pedido) e um produto integra 0..N itens (item aponta 1 produto).",
-        "C": "Um fornecedor participa de 0..N pedidos, um pedido possui 0..N itens e um produto integra obrigatoriamente 1..N pedidos diretos sem entidade associativa intermediária.",
-        "D": "Fornecedor–Pedido é 1:1 com participação opcional mútua, Pedido–Item é 1:N sem exigência de item mínimo e Pedido–Produto resolve-se diretamente por chave estrangeira simples."
+        "A": "Fornecedor–Pedido (1..N e 1..1), Pedido–Item (0..N e 1..1) e Produto–Item (1..N e 1..1), resolvendo-se a relação 1:N entre Pedido e Produto diretamente por FK em PRODUTO.",
+        "B": "Fornecedor–Pedido (0..N para fornecedor e 1..1 para pedido), Pedido–Item (1..N para pedido e 1..1 para item) e Produto–Item (0..N para produto e 1..1 para item), decompondo o N:M Pedido–Produto via ITEM.",
+        "C": "Fornecedor–Pedido (0..N e 0..1), Pedido–Item (1..N e 0..1) e Produto–Item (0..N e 1..N), mantendo-se atributos multivalorados de itens dentro do cabeçalho relacional de PEDIDO.",
+        "D": "Fornecedor–Pedido (0..1 e 1..N), Pedido–Item (1..1 e 1..N) e Produto–Item (0..1 e 0..N), garantindo-se automaticamente a participação mínima 1..N de Pedido–Item apenas pela FK em ITEM."
       },
       "gabarito": "B",
-      "comentario_tecnico": "Gabarito: B. No espelho 2.1 da Guruja, exige-se explicitar participação mínima e máxima nos três vínculos: Fornecedor participa de 0..N pedidos; Pedido tem 1..1 fornecedor e 1..N itens; Produto participa de 0..N itens; e cada Item pertence a 1..1 pedido e 1..1 produto. A inverte participação mínima de Fornecedor e Pedido; C inverte Produto–Item e Pedido–Item; D transforma Pedido–Produto em 1:1.",
+      "comentario_tecnico": "A alternativa B entrega 3/3 relacionamentos exigidos para os 2,00 pontos (E1: Fornecedor 0..N Pedidos e Pedido 1..1 Fornecedor; E2: Pedido 1..N Itens e Item 1..1 Pedido; E3: Produto 0..N Itens e Item 1..1 Produto, decompondo o vínculo conceitual N:M Pedido–Produto). Repare na armadilha fina da D (esclarecimento técnico P31 do espelho): a FK de ITEM para PEDIDO NÃO garante sozinha que todo pedido tenha ao menos 1 item (exige validação transacional na aplicação/trigger!).",
       "espelho_p3": {
         "quesito_label": "Quesito a) — 2,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -18177,13 +22581,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Use hífen (Fornecedor–Pedido) ou travessão de ligação sem confundir preposições: 'vincula-se a' e 'pertence a' regem preposição 'a'."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • 30L • Q2 Governança de Dados, SQL & NoSQL)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a — Cardinalidades e Participações' do caso GURUJA-INED-01.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • Q2 Modelagem e Governança de Dados)",
+      "nivel_motivo": "Exige especificar simultaneamente as seis participações mínimas e máximas dos três relacionamentos 1:N e a natureza da entidade associativa, onde escrever só '1:N' zera a entrega.",
       "caso_titulo": "Inédita Guruja #01 — Modelagem Relacional: Cardinalidades, Integridades e Chave Substituta",
       "caso_comando_30l": "A Diretoria de Logística e Suprimentos da SEFAZ/AL planeja implantar um banco de dados relacional para controlar compras institucionais envolvendo as entidades Fornecedor, Pedido, Produto e Item. No levantamento de requisitos, definiu-se que: (i) um fornecedor cadastrado pode não possuir pedidos ou atender a vários pedidos, ao passo que cada pedido vincula-se a um único fornecedor; (ii) cada pedido contém ao menos um item e cada item pertence a um único pedido; e (iii) um produto pode não integrar nenhum pedido ou figurar em vários itens, cada qual referente a um único produto. Durante a revisão técnica do projeto lógico, parte da equipe sustentou que a adoção de chaves substitutas (surrogate keys), como id_fornecedor e id_item, dispensaria a aplicação de restrições UNIQUE e NOT NULL sobre o CNPJ e sobre o par (id_pedido, id_produto).\n\nConsiderando os fundamentos da modelagem relacional, redija um texto dissertativo de até 30 linhas que atenda, de forma fundamentada, aos quesitos a seguir:\na) especifique as cardinalidades e as participações mínima e máxima de cada relacionamento do cenário, explicando como a relação associativa resolve o vínculo conceitual N:M [2,00 pontos];\nb) estruture o modelo lógico relacional de referência (FORNECEDOR, PRODUTO, PEDIDO e ITEM), indicando chaves primárias, chaves estrangeiras obrigatórias e a alocação justificada de quantidade e preço negociado [4,00 pontos];\nc) explique as integridades de entidade, referencial e de domínio aplicadas ao caso com exemplos concretos de restrição [1,50 ponto];\nd) distinga chave natural de chave substituta e avalie criticamente a tese da equipe sobre a dispensa de unicidade e obrigatoriedade para CNPJ e (id_pedido, id_produto) [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #01 (Meta-04)"
+      "banca_orgao_ano": "Inédita Guruja #01 • TI Descomplicada (Meta-05 • DISC.4611.127347)"
     },
     {
       "id_unico": "p3_gur_ined01_q2",
@@ -18232,7 +22636,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito b — Alocação na Entidade Associativa' do caso GURUJA-INED-01.",
       "caso_titulo": "Inédita Guruja #01 — Modelagem Relacional: Cardinalidades, Integridades e Chave Substituta",
       "caso_comando_30l": "A Diretoria de Logística e Suprimentos da SEFAZ/AL planeja implantar um banco de dados relacional para controlar compras institucionais envolvendo as entidades Fornecedor, Pedido, Produto e Item. No levantamento de requisitos, definiu-se que: (i) um fornecedor cadastrado pode não possuir pedidos ou atender a vários pedidos, ao passo que cada pedido vincula-se a um único fornecedor; (ii) cada pedido contém ao menos um item e cada item pertence a um único pedido; e (iii) um produto pode não integrar nenhum pedido ou figurar em vários itens, cada qual referente a um único produto. Durante a revisão técnica do projeto lógico, parte da equipe sustentou que a adoção de chaves substitutas (surrogate keys), como id_fornecedor e id_item, dispensaria a aplicação de restrições UNIQUE e NOT NULL sobre o CNPJ e sobre o par (id_pedido, id_produto).\n\nConsiderando os fundamentos da modelagem relacional, redija um texto dissertativo de até 30 linhas que atenda, de forma fundamentada, aos quesitos a seguir:\na) especifique as cardinalidades e as participações mínima e máxima de cada relacionamento do cenário, explicando como a relação associativa resolve o vínculo conceitual N:M [2,00 pontos];\nb) estruture o modelo lógico relacional de referência (FORNECEDOR, PRODUTO, PEDIDO e ITEM), indicando chaves primárias, chaves estrangeiras obrigatórias e a alocação justificada de quantidade e preço negociado [4,00 pontos];\nc) explique as integridades de entidade, referencial e de domínio aplicadas ao caso com exemplos concretos de restrição [1,50 ponto];\nd) distinga chave natural de chave substituta e avalie criticamente a tese da equipe sobre a dispensa de unicidade e obrigatoriedade para CNPJ e (id_pedido, id_produto) [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #01 (Meta-04)"
+      "banca_orgao_ano": "Inédita Guruja #01 • TI Descomplicada (Meta-05 • DISC.4611.127347)"
     },
     {
       "id_unico": "p3_gur_ined01_q3",
@@ -18286,7 +22690,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito c — Integridades Relacionais Aplicadas' do caso GURUJA-INED-01.",
       "caso_titulo": "Inédita Guruja #01 — Modelagem Relacional: Cardinalidades, Integridades e Chave Substituta",
       "caso_comando_30l": "A Diretoria de Logística e Suprimentos da SEFAZ/AL planeja implantar um banco de dados relacional para controlar compras institucionais envolvendo as entidades Fornecedor, Pedido, Produto e Item. No levantamento de requisitos, definiu-se que: (i) um fornecedor cadastrado pode não possuir pedidos ou atender a vários pedidos, ao passo que cada pedido vincula-se a um único fornecedor; (ii) cada pedido contém ao menos um item e cada item pertence a um único pedido; e (iii) um produto pode não integrar nenhum pedido ou figurar em vários itens, cada qual referente a um único produto. Durante a revisão técnica do projeto lógico, parte da equipe sustentou que a adoção de chaves substitutas (surrogate keys), como id_fornecedor e id_item, dispensaria a aplicação de restrições UNIQUE e NOT NULL sobre o CNPJ e sobre o par (id_pedido, id_produto).\n\nConsiderando os fundamentos da modelagem relacional, redija um texto dissertativo de até 30 linhas que atenda, de forma fundamentada, aos quesitos a seguir:\na) especifique as cardinalidades e as participações mínima e máxima de cada relacionamento do cenário, explicando como a relação associativa resolve o vínculo conceitual N:M [2,00 pontos];\nb) estruture o modelo lógico relacional de referência (FORNECEDOR, PRODUTO, PEDIDO e ITEM), indicando chaves primárias, chaves estrangeiras obrigatórias e a alocação justificada de quantidade e preço negociado [4,00 pontos];\nc) explique as integridades de entidade, referencial e de domínio aplicadas ao caso com exemplos concretos de restrição [1,50 ponto];\nd) distinga chave natural de chave substituta e avalie criticamente a tese da equipe sobre a dispensa de unicidade e obrigatoriedade para CNPJ e (id_pedido, id_produto) [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #01 (Meta-04)"
+      "banca_orgao_ano": "Inédita Guruja #01 • TI Descomplicada (Meta-05 • DISC.4611.127347)"
     },
     {
       "id_unico": "p3_gur_ined01_q4",
@@ -18335,7 +22739,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito d — Chave Natural vs. Chave Substituta' do caso GURUJA-INED-01.",
       "caso_titulo": "Inédita Guruja #01 — Modelagem Relacional: Cardinalidades, Integridades e Chave Substituta",
       "caso_comando_30l": "A Diretoria de Logística e Suprimentos da SEFAZ/AL planeja implantar um banco de dados relacional para controlar compras institucionais envolvendo as entidades Fornecedor, Pedido, Produto e Item. No levantamento de requisitos, definiu-se que: (i) um fornecedor cadastrado pode não possuir pedidos ou atender a vários pedidos, ao passo que cada pedido vincula-se a um único fornecedor; (ii) cada pedido contém ao menos um item e cada item pertence a um único pedido; e (iii) um produto pode não integrar nenhum pedido ou figurar em vários itens, cada qual referente a um único produto. Durante a revisão técnica do projeto lógico, parte da equipe sustentou que a adoção de chaves substitutas (surrogate keys), como id_fornecedor e id_item, dispensaria a aplicação de restrições UNIQUE e NOT NULL sobre o CNPJ e sobre o par (id_pedido, id_produto).\n\nConsiderando os fundamentos da modelagem relacional, redija um texto dissertativo de até 30 linhas que atenda, de forma fundamentada, aos quesitos a seguir:\na) especifique as cardinalidades e as participações mínima e máxima de cada relacionamento do cenário, explicando como a relação associativa resolve o vínculo conceitual N:M [2,00 pontos];\nb) estruture o modelo lógico relacional de referência (FORNECEDOR, PRODUTO, PEDIDO e ITEM), indicando chaves primárias, chaves estrangeiras obrigatórias e a alocação justificada de quantidade e preço negociado [4,00 pontos];\nc) explique as integridades de entidade, referencial e de domínio aplicadas ao caso com exemplos concretos de restrição [1,50 ponto];\nd) distinga chave natural de chave substituta e avalie criticamente a tese da equipe sobre a dispensa de unicidade e obrigatoriedade para CNPJ e (id_pedido, id_produto) [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #01 (Meta-04)"
+      "banca_orgao_ano": "Inédita Guruja #01 • TI Descomplicada (Meta-05 • DISC.4611.127347)"
     },
     {
       "id_unico": "p3_gur_ined02_q1",
@@ -18389,7 +22793,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a — Conceito de Dívida Consolidada (Art. 29 LRF)' do caso GURUJA-INED-02.",
       "caso_titulo": "Inédita Guruja #02 — LRF: Dívida Consolidada, Recondução em Fim de Mandato e Operação Nula",
       "caso_comando_30l": "Ao encerrar o primeiro quadrimestre do último ano do mandato do Governador, o Estado X apurou dívida consolidada de R$ 10,8 bilhões, superando em R$ 800 milhões o limite fixado pelo Senado Federal (R$ 10,0 bilhões). Na composição do passivo, constavam: (i) empréstimo bancário com amortização em 18 meses; (ii) operação de crédito de 10 meses cujos recursos integraram o orçamento anual (LOA); e (iii) confissão de dívida com parcelamento em 2 anos. Adicionalmente, constatou-se contratação de operação de crédito de R$ 120 milhões em desacordo com as condições da LC nº 101/2000 (LRF), gerando excesso de R$ 40 milhões frente às despesas de capital.\n\nÀ luz da Constituição Federal e da LRF, redija um texto dissertativo de até 30 linhas abordando:\na) o enquadramento de cada uma das três obrigações citadas no conceito de dívida consolidada [2,50 pontos];\nb) o prazo de recondução, o montante mínimo de redução e o teto ao fim do 1º quadrimestre subsequente, bem como as restrições imediatas aplicáveis ao Estado por força do último ano de mandato [2,50 pontos];\nc) as consequências jurídicas caso o excesso não seja eliminado ao término do prazo legal de recondução [2,50 pontos];\nd) a validade da operação de R$ 120 milhões, o dever prévio da instituição financeira, a devolução sem juros e reserva na LOA seguinte, as restrições até o cancelamento e a reserva decorrente do excesso de R$ 40 milhões ante a Regra de Ouro [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #02 (Meta-07)"
+      "banca_orgao_ano": "Inédita Guruja #02 (Meta-05 • DISC.4611.132144)"
     },
     {
       "id_unico": "p3_gur_ined02_q2",
@@ -18439,7 +22843,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito b — Recondução e Incidência em Fim de Mandato' do caso GURUJA-INED-02.",
       "caso_titulo": "Inédita Guruja #02 — LRF: Dívida Consolidada, Recondução em Fim de Mandato e Operação Nula",
       "caso_comando_30l": "Ao encerrar o primeiro quadrimestre do último ano do mandato do Governador, o Estado X apurou dívida consolidada de R$ 10,8 bilhões, superando em R$ 800 milhões o limite fixado pelo Senado Federal (R$ 10,0 bilhões). Na composição do passivo, constavam: (i) empréstimo bancário com amortização em 18 meses; (ii) operação de crédito de 10 meses cujos recursos integraram o orçamento anual (LOA); e (iii) confissão de dívida com parcelamento em 2 anos. Adicionalmente, constatou-se contratação de operação de crédito de R$ 120 milhões em desacordo com as condições da LC nº 101/2000 (LRF), gerando excesso de R$ 40 milhões frente às despesas de capital.\n\nÀ luz da Constituição Federal e da LRF, redija um texto dissertativo de até 30 linhas abordando:\na) o enquadramento de cada uma das três obrigações citadas no conceito de dívida consolidada [2,50 pontos];\nb) o prazo de recondução, o montante mínimo de redução e o teto ao fim do 1º quadrimestre subsequente, bem como as restrições imediatas aplicáveis ao Estado por força do último ano de mandato [2,50 pontos];\nc) as consequências jurídicas caso o excesso não seja eliminado ao término do prazo legal de recondução [2,50 pontos];\nd) a validade da operação de R$ 120 milhões, o dever prévio da instituição financeira, a devolução sem juros e reserva na LOA seguinte, as restrições até o cancelamento e a reserva decorrente do excesso de R$ 40 milhões ante a Regra de Ouro [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #02 (Meta-07)"
+      "banca_orgao_ano": "Inédita Guruja #02 (Meta-05 • DISC.4611.132144)"
     },
     {
       "id_unico": "p3_gur_ined02_q3",
@@ -18494,7 +22898,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito c/d — Consequências e Operação Nula (Art. 33 LRF)' do caso GURUJA-INED-02.",
       "caso_titulo": "Inédita Guruja #02 — LRF: Dívida Consolidada, Recondução em Fim de Mandato e Operação Nula",
       "caso_comando_30l": "Ao encerrar o primeiro quadrimestre do último ano do mandato do Governador, o Estado X apurou dívida consolidada de R$ 10,8 bilhões, superando em R$ 800 milhões o limite fixado pelo Senado Federal (R$ 10,0 bilhões). Na composição do passivo, constavam: (i) empréstimo bancário com amortização em 18 meses; (ii) operação de crédito de 10 meses cujos recursos integraram o orçamento anual (LOA); e (iii) confissão de dívida com parcelamento em 2 anos. Adicionalmente, constatou-se contratação de operação de crédito de R$ 120 milhões em desacordo com as condições da LC nº 101/2000 (LRF), gerando excesso de R$ 40 milhões frente às despesas de capital.\n\nÀ luz da Constituição Federal e da LRF, redija um texto dissertativo de até 30 linhas abordando:\na) o enquadramento de cada uma das três obrigações citadas no conceito de dívida consolidada [2,50 pontos];\nb) o prazo de recondução, o montante mínimo de redução e o teto ao fim do 1º quadrimestre subsequente, bem como as restrições imediatas aplicáveis ao Estado por força do último ano de mandato [2,50 pontos];\nc) as consequências jurídicas caso o excesso não seja eliminado ao término do prazo legal de recondução [2,50 pontos];\nd) a validade da operação de R$ 120 milhões, o dever prévio da instituição financeira, a devolução sem juros e reserva na LOA seguinte, as restrições até o cancelamento e a reserva decorrente do excesso de R$ 40 milhões ante a Regra de Ouro [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #02 (Meta-07)"
+      "banca_orgao_ano": "Inédita Guruja #02 (Meta-05 • DISC.4611.132144)"
     },
     {
       "id_unico": "p3_gur_ined02_q4",
@@ -18544,7 +22948,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito d — Regra de Ouro e Art. 33, § 4º da LRF' do caso GURUJA-INED-02.",
       "caso_titulo": "Inédita Guruja #02 — LRF: Dívida Consolidada, Recondução em Fim de Mandato e Operação Nula",
       "caso_comando_30l": "Ao encerrar o primeiro quadrimestre do último ano do mandato do Governador, o Estado X apurou dívida consolidada de R$ 10,8 bilhões, superando em R$ 800 milhões o limite fixado pelo Senado Federal (R$ 10,0 bilhões). Na composição do passivo, constavam: (i) empréstimo bancário com amortização em 18 meses; (ii) operação de crédito de 10 meses cujos recursos integraram o orçamento anual (LOA); e (iii) confissão de dívida com parcelamento em 2 anos. Adicionalmente, constatou-se contratação de operação de crédito de R$ 120 milhões em desacordo com as condições da LC nº 101/2000 (LRF), gerando excesso de R$ 40 milhões frente às despesas de capital.\n\nÀ luz da Constituição Federal e da LRF, redija um texto dissertativo de até 30 linhas abordando:\na) o enquadramento de cada uma das três obrigações citadas no conceito de dívida consolidada [2,50 pontos];\nb) o prazo de recondução, o montante mínimo de redução e o teto ao fim do 1º quadrimestre subsequente, bem como as restrições imediatas aplicáveis ao Estado por força do último ano de mandato [2,50 pontos];\nc) as consequências jurídicas caso o excesso não seja eliminado ao término do prazo legal de recondução [2,50 pontos];\nd) a validade da operação de R$ 120 milhões, o dever prévio da instituição financeira, a devolução sem juros e reserva na LOA seguinte, as restrições até o cancelamento e a reserva decorrente do excesso de R$ 40 milhões ante a Regra de Ouro [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #02 (Meta-07)"
+      "banca_orgao_ano": "Inédita Guruja #02 (Meta-05 • DISC.4611.132144)"
     },
     {
       "id_unico": "p3_gur_ined03_q1",
@@ -18555,19 +22959,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.1 Papel do Estado e Funções do Governo (Musgrave); Falhas de Mercado, Bens Públicos e Externalidades",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-INED-03",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a — Funções Econômicas de Musgrave",
-      "enunciado": "Na abertura do Quesito a) da Inédita Guruja #03, o candidato deve correlacionar as ações estaduais após a calamidade às três funções fiscais de Musgrave. Assinale a alternativa que apresenta a correspondência exata exigida pelo espelho.",
+      "quesito_foco": "Quesito a — Desmembramento Fino das Medidas nas 3 Funções de Musgrave",
+      "enunciado": "No Quesito a) da Inédita Guruja #03 (2,00 pontos), uma mesma política setorial anunciada após as chuvas contém elementos de funções distintas na tipologia de Musgrave. Assinale a alternativa que conceitua e separa sem erro todas as medidas do pacote estadual.",
       "alternativas": {
-        "A": "Alocativa: linha de crédito contra demissões; Distributiva: drenagem e contenção de encostas; Estabilizadora: auxílio emergencial e tarifa social.",
-        "B": "Alocativa: auxílio emergencial às famílias; Distributiva: expansão de drenagem urbana; Estabilizadora: cobrança ambiental sobre efluentes industriais.",
-        "C": "Alocativa: drenagem, encostas e saneamento; Distributiva: auxílio a desalojados e tarifa social; Estabilizadora: linha de crédito para conter demissões.",
-        "D": "Alocativa: tarifa social de saneamento; Distributiva: linha de crédito de longo prazo; Estabilizadora: obras de contenção de encostas e saneamento."
+        "A": "Alocativa (estabilização da demanda via crédito subsidiado), Distributiva (obras de drenagem e contenção de encostas gratuitas) e Estabilizadora (tarifa social e auxílio emergencial às famílias).",
+        "B": "Alocativa (auxílio temporário aos desalojados para recompor consumo), Distributiva (expansão física da rede de água e esgoto) e Estabilizadora (cobrança pigouviana sobre efluentes industriais).",
+        "C": "Alocativa (provisão eficiente na drenagem, contenção de encostas e expansão do saneamento), Distributiva (ajuste de renda no auxílio aos desalojados e na tarifa social) e Estabilizadora (crédito anticíclico contra demissões).",
+        "D": "Alocativa (drenagem e encostas, excluído o saneamento por ser tarifado), Distributiva (linha de crédito de longo prazo a pequenas empresas) e Estabilizadora (auxílio emergencial e cobrança sobre poluidores)."
       },
       "gabarito": "C",
-      "comentario_tecnico": "Gabarito: C. Conforme o espelho do Quesito 1 da Guruja: Alocativa = provimento de bens/infraestrutura quando o mercado falha (drenagem, contenção de encostas, saneamento); Distributiva = ajuste de renda e equidade (auxílio a famílias desalojadas e tarifa social); Estabilizadora = controle de ciclo, emprego e preços (linha de crédito para evitar demissões na retração). A, B e D permutam as classificações.",
+      "comentario_tecnico": "A alternativa C acerta a sutileza que derruba candidatos em prova: enquanto a expansão da infraestrutura de saneamento (ao lado da drenagem e encostas) cumpre função ALOCATIVA (provisão de bens/serviços com falhas de mercado/monopólio natural), o recorte específico da TARIFA SOCIAL para baixa renda (ao lado do auxílio aos desalojados) cumpre função DISTRIBUTIVA; já a linha de crédito para conter demissões e sustentar demanda na retração cumpre função ESTABILIZADORA.",
       "espelho_p3": {
         "quesito_label": "Quesito a) — 2,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -18592,13 +22996,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite misturar preposições: 'auxílio às famílias' (com crase) e 'reduz desigualdades' (verbo transitivo direto)."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "SEFAZ/ES 2022 (P3 • Funções do Estado) + TCE/RJ 2022",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a — Funções Econômicas de Musgrave' do caso GURUJA-INED-03.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEFAZ/ES 2022 (P3 • Funções Fiscais de Musgrave Aplicadas)",
+      "nivel_motivo": "Exige desmembrar medida híbrida (expansão tarifada de saneamento vs. tarifa social para baixa renda) nas exatas funções de Musgrave cobradas pelo barema.",
       "caso_titulo": "Inédita Guruja #03 — Funções de Musgrave, Assimetria de Informação, Bens Públicos e Pigou vs. Coase",
       "caso_comando_30l": "Após severas enxurradas em região metropolitana, o governo estadual lançou pacote de medidas composto por: (i) obras de microdrenagem, contenção de encostas e expansão de rede de água e esgoto; (ii) auxílio emergencial às famílias desalojadas e tarifa social de saneamento; (iii) linha pública de crédito de longo prazo para evitar demissões em pequenas empresas locais; e (iv) cobrança ambiental sobre indústrias poluidoras que lançam efluentes em rio utilizado por milhares de moradores e pescadores dispersos. Setores da oposição criticaram a linha de crédito estatal, alegando que os bancos privados supririam a demanda bastando elevar os juros.\n\nCom base na teoria das finanças públicas, redija um texto dissertativo de até 30 linhas abordando:\na) o conceito e a identificação das três funções econômicas do governo de Musgrave nas medidas estaduais [2,00 pontos];\nb) a avaliação fundamentada da crítica oposicionista, considerando mercados incompletos, assimetria de informação (seleção adversa e risco moral) e externalidades positivas [3,00 pontos];\nc) o conceito de bem público puro e a distinção entre o custeio tributário da drenagem/encostas (problema do carona) e a tarifação de água e esgoto com tarifa social [2,50 pontos];\nd) a caracterização do lançamento de efluentes como externalidade negativa e o contraste entre a solução pigouviana e o Teorema de Coase diante das características do caso [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #03 (Meta-10)"
+      "banca_orgao_ano": "Inédita Guruja #03 (Meta-05 • DISC.4611.136965)"
     },
     {
       "id_unico": "p3_gur_ined03_q2",
@@ -18649,7 +23053,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito b — Assimetria de Informação e Racionamento de Crédito' do caso GURUJA-INED-03.",
       "caso_titulo": "Inédita Guruja #03 — Funções de Musgrave, Assimetria de Informação, Bens Públicos e Pigou vs. Coase",
       "caso_comando_30l": "Após severas enxurradas em região metropolitana, o governo estadual lançou pacote de medidas composto por: (i) obras de microdrenagem, contenção de encostas e expansão de rede de água e esgoto; (ii) auxílio emergencial às famílias desalojadas e tarifa social de saneamento; (iii) linha pública de crédito de longo prazo para evitar demissões em pequenas empresas locais; e (iv) cobrança ambiental sobre indústrias poluidoras que lançam efluentes em rio utilizado por milhares de moradores e pescadores dispersos. Setores da oposição criticaram a linha de crédito estatal, alegando que os bancos privados supririam a demanda bastando elevar os juros.\n\nCom base na teoria das finanças públicas, redija um texto dissertativo de até 30 linhas abordando:\na) o conceito e a identificação das três funções econômicas do governo de Musgrave nas medidas estaduais [2,00 pontos];\nb) a avaliação fundamentada da crítica oposicionista, considerando mercados incompletos, assimetria de informação (seleção adversa e risco moral) e externalidades positivas [3,00 pontos];\nc) o conceito de bem público puro e a distinção entre o custeio tributário da drenagem/encostas (problema do carona) e a tarifação de água e esgoto com tarifa social [2,50 pontos];\nd) a caracterização do lançamento de efluentes como externalidade negativa e o contraste entre a solução pigouviana e o Teorema de Coase diante das características do caso [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #03 (Meta-10)"
+      "banca_orgao_ano": "Inédita Guruja #03 (Meta-05 • DISC.4611.136965)"
     },
     {
       "id_unico": "p3_gur_ined03_q3",
@@ -18704,7 +23108,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito c — Bem Público Puro vs. Serviço Tarifável' do caso GURUJA-INED-03.",
       "caso_titulo": "Inédita Guruja #03 — Funções de Musgrave, Assimetria de Informação, Bens Públicos e Pigou vs. Coase",
       "caso_comando_30l": "Após severas enxurradas em região metropolitana, o governo estadual lançou pacote de medidas composto por: (i) obras de microdrenagem, contenção de encostas e expansão de rede de água e esgoto; (ii) auxílio emergencial às famílias desalojadas e tarifa social de saneamento; (iii) linha pública de crédito de longo prazo para evitar demissões em pequenas empresas locais; e (iv) cobrança ambiental sobre indústrias poluidoras que lançam efluentes em rio utilizado por milhares de moradores e pescadores dispersos. Setores da oposição criticaram a linha de crédito estatal, alegando que os bancos privados supririam a demanda bastando elevar os juros.\n\nCom base na teoria das finanças públicas, redija um texto dissertativo de até 30 linhas abordando:\na) o conceito e a identificação das três funções econômicas do governo de Musgrave nas medidas estaduais [2,00 pontos];\nb) a avaliação fundamentada da crítica oposicionista, considerando mercados incompletos, assimetria de informação (seleção adversa e risco moral) e externalidades positivas [3,00 pontos];\nc) o conceito de bem público puro e a distinção entre o custeio tributário da drenagem/encostas (problema do carona) e a tarifação de água e esgoto com tarifa social [2,50 pontos];\nd) a caracterização do lançamento de efluentes como externalidade negativa e o contraste entre a solução pigouviana e o Teorema de Coase diante das características do caso [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #03 (Meta-10)"
+      "banca_orgao_ano": "Inédita Guruja #03 (Meta-05 • DISC.4611.136965)"
     },
     {
       "id_unico": "p3_gur_ined03_q4",
@@ -18754,7 +23158,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito d — Externalidade Negativa: Pigou vs. Coase' do caso GURUJA-INED-03.",
       "caso_titulo": "Inédita Guruja #03 — Funções de Musgrave, Assimetria de Informação, Bens Públicos e Pigou vs. Coase",
       "caso_comando_30l": "Após severas enxurradas em região metropolitana, o governo estadual lançou pacote de medidas composto por: (i) obras de microdrenagem, contenção de encostas e expansão de rede de água e esgoto; (ii) auxílio emergencial às famílias desalojadas e tarifa social de saneamento; (iii) linha pública de crédito de longo prazo para evitar demissões em pequenas empresas locais; e (iv) cobrança ambiental sobre indústrias poluidoras que lançam efluentes em rio utilizado por milhares de moradores e pescadores dispersos. Setores da oposição criticaram a linha de crédito estatal, alegando que os bancos privados supririam a demanda bastando elevar os juros.\n\nCom base na teoria das finanças públicas, redija um texto dissertativo de até 30 linhas abordando:\na) o conceito e a identificação das três funções econômicas do governo de Musgrave nas medidas estaduais [2,00 pontos];\nb) a avaliação fundamentada da crítica oposicionista, considerando mercados incompletos, assimetria de informação (seleção adversa e risco moral) e externalidades positivas [3,00 pontos];\nc) o conceito de bem público puro e a distinção entre o custeio tributário da drenagem/encostas (problema do carona) e a tarifação de água e esgoto com tarifa social [2,50 pontos];\nd) a caracterização do lançamento de efluentes como externalidade negativa e o contraste entre a solução pigouviana e o Teorema de Coase diante das características do caso [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #03 (Meta-10)"
+      "banca_orgao_ano": "Inédita Guruja #03 (Meta-05 • DISC.4611.136965)"
     },
     {
       "id_unico": "p3_gur_ined04_q1",
@@ -18809,7 +23213,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a — PIS/Cofins e IPI em 2027–2028 (Art. 126 ADCT)' do caso GURUJA-INED-04.",
       "caso_titulo": "Inédita Guruja #04 — Transição Tributária (2027–2032): PIS/Cofins, IPI/ZFM, IBS/CBS e Redução do ICMS",
       "caso_comando_30l": "A Indústria Massagueira S.A., sediada em Maceió/AL e fabricante de utensílios domésticos não sujeitos a industrialização incentivada na Zona Franca de Manaus (ZFM), elaborou planejamento tributário para a transição da Reforma Tributária sob três premissas: (i) em 2027 e 2028, continuaria recolhendo PIS e Cofins cumulativamente com a CBS, enquanto o IPI estaria extinto; (ii) em 2027 e 2028, o IBS seria cobrado exclusivamente à alíquota estadual de 0,1%, sem reflexo na CBS, e as alíquotas de referência seriam fixadas por lei complementar; e (iii) de 2029 a 2032, as alíquotas do ICMS sofreriam redução linear de 40% em todos os exercícios e os benefícios fiscais não alcançados por essa redução permaneceriam inalterados até a extinção do imposto.\n\nConsiderando a EC nº 132/2023 e a LC nº 214/2025, redija texto dissertativo de até 30 linhas esclarecendo:\na) se procedem as premissas para 2027 e 2028 quanto ao PIS, à Cofins e ao IPI, indicando o tratamento constitucional aplicável à empresa [3,00 pontos];\nb) as alíquotas do IBS vigentes em 2027 e 2028, sua correlação com a alíquota da CBS e o ato normativo competente para fixar as alíquotas de referência [3,50 pontos];\nc) a escala exata de proporções das alíquotas do ICMS de 2029 a 2032 (e data da extinção) e o impacto jurídico sobre os benefícios fiscais do ICMS nesse intervalo [3,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #04 (Meta-12)"
+      "banca_orgao_ano": "Inédita Guruja #04 • Prof. Rabelo (Meta-05 • DISC.4611.139455)"
     },
     {
       "id_unico": "p3_gur_ined04_q2",
@@ -18859,7 +23263,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito b — Alíquotas IBS/CBS em 2027–2028 e Resolução do Senado' do caso GURUJA-INED-04.",
       "caso_titulo": "Inédita Guruja #04 — Transição Tributária (2027–2032): PIS/Cofins, IPI/ZFM, IBS/CBS e Redução do ICMS",
       "caso_comando_30l": "A Indústria Massagueira S.A., sediada em Maceió/AL e fabricante de utensílios domésticos não sujeitos a industrialização incentivada na Zona Franca de Manaus (ZFM), elaborou planejamento tributário para a transição da Reforma Tributária sob três premissas: (i) em 2027 e 2028, continuaria recolhendo PIS e Cofins cumulativamente com a CBS, enquanto o IPI estaria extinto; (ii) em 2027 e 2028, o IBS seria cobrado exclusivamente à alíquota estadual de 0,1%, sem reflexo na CBS, e as alíquotas de referência seriam fixadas por lei complementar; e (iii) de 2029 a 2032, as alíquotas do ICMS sofreriam redução linear de 40% em todos os exercícios e os benefícios fiscais não alcançados por essa redução permaneceriam inalterados até a extinção do imposto.\n\nConsiderando a EC nº 132/2023 e a LC nº 214/2025, redija texto dissertativo de até 30 linhas esclarecendo:\na) se procedem as premissas para 2027 e 2028 quanto ao PIS, à Cofins e ao IPI, indicando o tratamento constitucional aplicável à empresa [3,00 pontos];\nb) as alíquotas do IBS vigentes em 2027 e 2028, sua correlação com a alíquota da CBS e o ato normativo competente para fixar as alíquotas de referência [3,50 pontos];\nc) a escala exata de proporções das alíquotas do ICMS de 2029 a 2032 (e data da extinção) e o impacto jurídico sobre os benefícios fiscais do ICMS nesse intervalo [3,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #04 (Meta-12)"
+      "banca_orgao_ano": "Inédita Guruja #04 • Prof. Rabelo (Meta-05 • DISC.4611.139455)"
     },
     {
       "id_unico": "p3_gur_ined04_q3",
@@ -18913,7 +23317,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito c — Escala do ICMS (2029–2032) e Benefícios Fiscais' do caso GURUJA-INED-04.",
       "caso_titulo": "Inédita Guruja #04 — Transição Tributária (2027–2032): PIS/Cofins, IPI/ZFM, IBS/CBS e Redução do ICMS",
       "caso_comando_30l": "A Indústria Massagueira S.A., sediada em Maceió/AL e fabricante de utensílios domésticos não sujeitos a industrialização incentivada na Zona Franca de Manaus (ZFM), elaborou planejamento tributário para a transição da Reforma Tributária sob três premissas: (i) em 2027 e 2028, continuaria recolhendo PIS e Cofins cumulativamente com a CBS, enquanto o IPI estaria extinto; (ii) em 2027 e 2028, o IBS seria cobrado exclusivamente à alíquota estadual de 0,1%, sem reflexo na CBS, e as alíquotas de referência seriam fixadas por lei complementar; e (iii) de 2029 a 2032, as alíquotas do ICMS sofreriam redução linear de 40% em todos os exercícios e os benefícios fiscais não alcançados por essa redução permaneceriam inalterados até a extinção do imposto.\n\nConsiderando a EC nº 132/2023 e a LC nº 214/2025, redija texto dissertativo de até 30 linhas esclarecendo:\na) se procedem as premissas para 2027 e 2028 quanto ao PIS, à Cofins e ao IPI, indicando o tratamento constitucional aplicável à empresa [3,00 pontos];\nb) as alíquotas do IBS vigentes em 2027 e 2028, sua correlação com a alíquota da CBS e o ato normativo competente para fixar as alíquotas de referência [3,50 pontos];\nc) a escala exata de proporções das alíquotas do ICMS de 2029 a 2032 (e data da extinção) e o impacto jurídico sobre os benefícios fiscais do ICMS nesse intervalo [3,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #04 (Meta-12)"
+      "banca_orgao_ano": "Inédita Guruja #04 • Prof. Rabelo (Meta-05 • DISC.4611.139455)"
     },
     {
       "id_unico": "p3_gur_ined04_q4",
@@ -18962,7 +23366,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito b/c — Benefícios Já Reduzidos e Alíquota de Referência' do caso GURUJA-INED-04.",
       "caso_titulo": "Inédita Guruja #04 — Transição Tributária (2027–2032): PIS/Cofins, IPI/ZFM, IBS/CBS e Redução do ICMS",
       "caso_comando_30l": "A Indústria Massagueira S.A., sediada em Maceió/AL e fabricante de utensílios domésticos não sujeitos a industrialização incentivada na Zona Franca de Manaus (ZFM), elaborou planejamento tributário para a transição da Reforma Tributária sob três premissas: (i) em 2027 e 2028, continuaria recolhendo PIS e Cofins cumulativamente com a CBS, enquanto o IPI estaria extinto; (ii) em 2027 e 2028, o IBS seria cobrado exclusivamente à alíquota estadual de 0,1%, sem reflexo na CBS, e as alíquotas de referência seriam fixadas por lei complementar; e (iii) de 2029 a 2032, as alíquotas do ICMS sofreriam redução linear de 40% em todos os exercícios e os benefícios fiscais não alcançados por essa redução permaneceriam inalterados até a extinção do imposto.\n\nConsiderando a EC nº 132/2023 e a LC nº 214/2025, redija texto dissertativo de até 30 linhas esclarecendo:\na) se procedem as premissas para 2027 e 2028 quanto ao PIS, à Cofins e ao IPI, indicando o tratamento constitucional aplicável à empresa [3,00 pontos];\nb) as alíquotas do IBS vigentes em 2027 e 2028, sua correlação com a alíquota da CBS e o ato normativo competente para fixar as alíquotas de referência [3,50 pontos];\nc) a escala exata de proporções das alíquotas do ICMS de 2029 a 2032 (e data da extinção) e o impacto jurídico sobre os benefícios fiscais do ICMS nesse intervalo [3,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #04 (Meta-12)"
+      "banca_orgao_ano": "Inédita Guruja #04 • Prof. Rabelo (Meta-05 • DISC.4611.139455)"
     },
     {
       "id_unico": "p3_gur_ined05_q1",
@@ -18973,19 +23377,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Auditoria Fiscal",
       "topico_edital": "Auditoria Fiscal Contábil e Presunções Legais de Omissão de Receitas (Lei Estadual AL nº 5.900/1996)",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-INED-05",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a/b — Natureza da Conta Caixa e Mecânica da Omissão",
-      "enunciado": "Na análise dos Quesitos a) e b) da Inédita Guruja #05 (estouro de caixa na indústria alimentícia em Alagoas), assinale a alternativa que explica corretamente a natureza contábil da conta Caixa e a mecânica de lançamentos causadora do saldo credor.",
+      "quesito_foco": "Quesitos a/b — Razão Contábil da Conta Caixa (90k D × 125k C) e Partidas Omitidas",
+      "enunciado": "Na Inédita Guruja #05 (indústria em Arapiraca/AL), o razão da conta Caixa exibe lançamentos a débito de R$ 50.000 e R$ 40.000 contra lançamentos a crédito de R$ 60.000 e R$ 65.000. Assinale a análise contábil-fiscal exata para pontuar integralmente nos Quesitos a) e b).",
       "alternativas": {
-        "A": "A conta Caixa tem natureza devedora, e o estouro ocorre quando o contribuinte escritura todas as receitas a débito mas omite pagamentos de despesas a crédito no razão.",
-        "B": "A conta Caixa tem natureza devedora (piso zero), e o saldo credor decorre de omitir lançamentos a débito (receitas à vista) mantendo regulares os créditos (pagamentos à vista).",
-        "C": "A conta Caixa tem natureza credora no Ativo Circulante, sendo normal apresentar saldo credor sempre que houver parcelamento de fornecedores ou vendas a prazo sem recibo.",
-        "D": "A conta Caixa possui natureza mista de resultado, refletindo o lucro líquido à vista quando os lançamentos a débito de despesas superam os créditos de vendas tributadas."
+        "A": "A conta Caixa (Ativo Circulante) exibe saldo devedor anormal de R$ 35.000, gerado porque a empresa omitiu lançamentos a crédito de vendas à vista e escriturou a débito os pagamentos de despesas.",
+        "B": "A conta Caixa representa numerário físico (piso regular igual a zero) e exibe estouro de caixa (saldo credor de R$ 35.000), resultante da omissão de lançamentos a débito de receitas à vista mantendo-se os créditos de pagamentos.",
+        "C": "A conta Caixa admite saldo credor temporário de R$ 35.000 quando há cheque especial bancário vinculado, caracterizando passivo fictício por manutenção de obrigações já pagas no Balanço Patrimonial.",
+        "D": "O razão evidencia saldo credor final de R$ 25.000 na conta Caixa, decorrente de superavaliação de entradas a débito combinada com omissão de compras à vista não acobertadas por documento fiscal."
       },
       "gabarito": "B",
-      "comentario_tecnico": "Gabarito: B. Conforme o espelho Guruja #05: a conta Caixa integra o Ativo Circulante, possui natureza devedora (representando numerário físico, cujo saldo mínimo normal é zero) e apresenta saldo credor ('estouro de caixa') quando o contribuinte omite lançamentos a débito (receitas à vista) para reduzir tributos, mas escritura regularmente os lançamentos a crédito (pagamentos de despesas à vista). A inverte débito e crédito; C e D atribuem natureza credora à conta Caixa.",
+      "comentario_tecnico": "A alternativa B resolve até a tabela T10 do DOCX original (Débitos: 50.000 + 40.000 = 90.000; Créditos: 60.000 + 65.000 = 125.000 -> Saldo CREDOR acumulado = R$ 35.000,00, com estouro já no 1º movimento de -10.000 e atingindo -35.000 no 2º!): (i) Caixa é ativo físico de natureza devedora (no pior cenário regular, saldo zero); e (ii) na omissão de receitas, o sonegador suprime os lançamentos a DÉBITO no Caixa (entradas de vendas à vista) para esconder base tributável, mas registra normalmente os CRÉDITOS no Caixa (saídas p/ despesas).",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19011,13 +23415,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na voz passiva pronominal 'reduzem-se os débitos', cuide da concordância; evite a expressão informal 'a vista' sem crase ('à vista')."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "SEFAZ/AL 2020/2021 & SEFAZ/SE 2022 (Auditoria Contábil de Disponibilidades)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a/b — Natureza da Conta Caixa e Mecânica da Omissão' do caso GURUJA-INED-05.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "SEFAZ/AL 2021 + SEFAZ/SE 2022 (Auditoria Contábil da Conta Caixa)",
+      "nivel_motivo": "Exige apurar aritmeticamente o razão em T da conta Caixa do enunciado (débitos 50k+40k vs. créditos 60k+65k) e explicar a mecânica partida-dobrada da omissão.",
       "caso_titulo": "Inédita Guruja #05 — Auditoria Fiscal: Estouro de Caixa, Recomposição do Fluxo e Presunção ICMS/AL",
       "caso_comando_30l": "Durante ação fiscal no Ativo Circulante de indústria de produtos alimentícios localizada em Alagoas e sujeita ao regime normal do ICMS, o Auditor Fiscal da Receita Estadual verificou que a conta Caixa da escrituração contábil apresentou saldo credor em diversos dias do exercício auditado. Na análise dos lançamentos, constatou-se regular registro de pagamentos de despesas à vista, sem correspondente ingresso escriturado de recursos suficientes para suportar tais saídas.\n\nConsiderando os princípios contábeis, os procedimentos de auditoria fiscal e a Lei Estadual AL nº 5.900/1996, redija texto dissertativo de até 30 linhas contemplando:\na) a natureza da conta Caixa e a caracterização técnica do saldo credor de caixa ('estouro de caixa') [2,50 pontos];\nb) o nexo causal entre a ocorrência de estouro de caixa e a prática de omissão de receitas mediante manipulação de lançamentos a débito e a crédito [2,50 pontos];\nc) o procedimento de auditoria necessário para identificar e quantificar o limite inferior da receita omitida no período [2,50 pontos];\nd) o enquadramento jurídico da irregularidade como presunção legal na Lei Estadual AL nº 5.900/1996, suas consequências fiscais e a possibilidade de prova em contrário [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #05 (Meta-14)"
+      "banca_orgao_ano": "Inédita Guruja #05 (Meta-06 • DISC.4611.141536)"
     },
     {
       "id_unico": "p3_gur_ined05_q2",
@@ -19066,7 +23470,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito c — Quantificação na Recomposição do Fluxo de Caixa' do caso GURUJA-INED-05.",
       "caso_titulo": "Inédita Guruja #05 — Auditoria Fiscal: Estouro de Caixa, Recomposição do Fluxo e Presunção ICMS/AL",
       "caso_comando_30l": "Durante ação fiscal no Ativo Circulante de indústria de produtos alimentícios localizada em Alagoas e sujeita ao regime normal do ICMS, o Auditor Fiscal da Receita Estadual verificou que a conta Caixa da escrituração contábil apresentou saldo credor em diversos dias do exercício auditado. Na análise dos lançamentos, constatou-se regular registro de pagamentos de despesas à vista, sem correspondente ingresso escriturado de recursos suficientes para suportar tais saídas.\n\nConsiderando os princípios contábeis, os procedimentos de auditoria fiscal e a Lei Estadual AL nº 5.900/1996, redija texto dissertativo de até 30 linhas contemplando:\na) a natureza da conta Caixa e a caracterização técnica do saldo credor de caixa ('estouro de caixa') [2,50 pontos];\nb) o nexo causal entre a ocorrência de estouro de caixa e a prática de omissão de receitas mediante manipulação de lançamentos a débito e a crédito [2,50 pontos];\nc) o procedimento de auditoria necessário para identificar e quantificar o limite inferior da receita omitida no período [2,50 pontos];\nd) o enquadramento jurídico da irregularidade como presunção legal na Lei Estadual AL nº 5.900/1996, suas consequências fiscais e a possibilidade de prova em contrário [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #05 (Meta-14)"
+      "banca_orgao_ano": "Inédita Guruja #05 (Meta-06 • DISC.4611.141536)"
     },
     {
       "id_unico": "p3_gur_ined05_q3",
@@ -19121,7 +23525,7 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito d — Presunção Legal na Lei Estadual AL nº 5.900/1996' do caso GURUJA-INED-05.",
       "caso_titulo": "Inédita Guruja #05 — Auditoria Fiscal: Estouro de Caixa, Recomposição do Fluxo e Presunção ICMS/AL",
       "caso_comando_30l": "Durante ação fiscal no Ativo Circulante de indústria de produtos alimentícios localizada em Alagoas e sujeita ao regime normal do ICMS, o Auditor Fiscal da Receita Estadual verificou que a conta Caixa da escrituração contábil apresentou saldo credor em diversos dias do exercício auditado. Na análise dos lançamentos, constatou-se regular registro de pagamentos de despesas à vista, sem correspondente ingresso escriturado de recursos suficientes para suportar tais saídas.\n\nConsiderando os princípios contábeis, os procedimentos de auditoria fiscal e a Lei Estadual AL nº 5.900/1996, redija texto dissertativo de até 30 linhas contemplando:\na) a natureza da conta Caixa e a caracterização técnica do saldo credor de caixa ('estouro de caixa') [2,50 pontos];\nb) o nexo causal entre a ocorrência de estouro de caixa e a prática de omissão de receitas mediante manipulação de lançamentos a débito e a crédito [2,50 pontos];\nc) o procedimento de auditoria necessário para identificar e quantificar o limite inferior da receita omitida no período [2,50 pontos];\nd) o enquadramento jurídico da irregularidade como presunção legal na Lei Estadual AL nº 5.900/1996, suas consequências fiscais e a possibilidade de prova em contrário [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #05 (Meta-14)"
+      "banca_orgao_ano": "Inédita Guruja #05 (Meta-06 • DISC.4611.141536)"
     },
     {
       "id_unico": "p3_gur_ined05_q4",
@@ -19170,7 +23574,1628 @@ window.DAVI_P3_DB = {
       "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito d — Natureza Relativa e Inversão do Ônus da Prova' do caso GURUJA-INED-05.",
       "caso_titulo": "Inédita Guruja #05 — Auditoria Fiscal: Estouro de Caixa, Recomposição do Fluxo e Presunção ICMS/AL",
       "caso_comando_30l": "Durante ação fiscal no Ativo Circulante de indústria de produtos alimentícios localizada em Alagoas e sujeita ao regime normal do ICMS, o Auditor Fiscal da Receita Estadual verificou que a conta Caixa da escrituração contábil apresentou saldo credor em diversos dias do exercício auditado. Na análise dos lançamentos, constatou-se regular registro de pagamentos de despesas à vista, sem correspondente ingresso escriturado de recursos suficientes para suportar tais saídas.\n\nConsiderando os princípios contábeis, os procedimentos de auditoria fiscal e a Lei Estadual AL nº 5.900/1996, redija texto dissertativo de até 30 linhas contemplando:\na) a natureza da conta Caixa e a caracterização técnica do saldo credor de caixa ('estouro de caixa') [2,50 pontos];\nb) o nexo causal entre a ocorrência de estouro de caixa e a prática de omissão de receitas mediante manipulação de lançamentos a débito e a crédito [2,50 pontos];\nc) o procedimento de auditoria necessário para identificar e quantificar o limite inferior da receita omitida no período [2,50 pontos];\nd) o enquadramento jurídico da irregularidade como presunção legal na Lei Estadual AL nº 5.900/1996, suas consequências fiscais e a possibilidade de prova em contrário [2,50 pontos].",
-      "banca_orgao_ano": "Inédita Guruja #05 (Meta-14)"
+      "banca_orgao_ano": "Inédita Guruja #05 (Meta-06 • DISC.4611.141536)"
+    },
+    {
+      "id_unico": "p3_gur_ined06_q1",
+      "caso_id": "GURUJA-INED-06",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — ML vs. Regras Manuais e Sinais Guias dos 3 Paradigmas",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1 • Modelagem Preditiva)",
+      "nivel_motivo": "Exige distinguir simultaneamente a indução estatística das regras manuais e o sinal matemático orientador dos três paradigmas do barema.",
+      "enunciado": "Ao estruturar os Quesitos a) e b) da Inédita Guruja #06 (seleção fiscal apoiada por aprendizado de máquina), o candidato só atinge pontuação máxima se diferenciar o ajuste induzido por dados das regras manuais e explicitar o elemento orientador de cada paradigma. Assinale a opção que reúne com rigor técnico essas entregas.",
+      "alternativas": {
+        "A": "O ML induz padrões ajustando parâmetros sobre o histórico; o risco usa aprendizado supervisionado guiado por rótulos, os perfis usam não supervisionado por similaridade sem rótulos e o simulador usa reforço por recompensas e penalidades.",
+        "B": "O ML automatiza regras fixadas pelo auditor; o risco usa aprendizado por reforço guiado por multas passadas, os perfis usam supervisionado com classes latentes e o simulador usa não supervisionado para explorar cruzamentos livres.",
+        "C": "O ML substitui regras determinísticas por inferência; o risco usa aprendizado supervisionado guiado por recompensas, os perfis usam não supervisionado com rótulos sintéticos e o simulador usa reforço sem função de penalidade temporal.",
+        "D": "O ML compila árvores lógicas redigidas pelo fisco; o risco usa aprendizado semi-supervisionado sobre toda a base, os perfis usam reforço por agrupamento iterativo e o simulador usa supervisionado guiado pelo tempo de resposta."
+      },
+      "gabarito": "A",
+      "comentario_tecnico": "A alternativa A sintetiza 100% das entregas E1–E3 dos Quesitos 2.1 e 2.2: (i) ML induz padrões/estratégias ajustando parâmetros a partir de dados históricos, opondo-se a regras if-then codificadas manualmente; e (ii) vincula risco de novas operações ao supervisionado (rótulos regular/irregular), agrupamento ao não supervisionado (estrutura de similaridade sem rótulos) e escolha sequencial no simulador ao reforço (recompensas por inconsistências e penalidades pelo tempo). B e D confundem ML com sistemas especialistas; C troca rótulos por recompensas e suprime a penalidade temporal.",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 4,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "indução automática a partir de dados",
+          "oposição a regras manuais do auditor",
+          "supervisionado (rótulos regular/irregular)",
+          "não supervisionado (sem rótulos prévios)",
+          "reforço (recompensas e penalidades)"
+        ],
+        "criterio_pontuacao": "O espelho alerta que citar 'automação ou IA' sem opor ajuste por dados a regras manuais perde pontos em 2.1, e omitir o sinal guia perde nota em 2.2."
+      },
+      "kit_citacao_memoria": [
+        "Mitchell (1997) — Aprendizado de Máquina: melhora de desempenho P em tarefa T mediante experiência E",
+        "Sinal Orientador — Supervisionado: erro sobre rótulo Y; Não Supervisionado: métrica de distância/densidade em X; Reforço: retorno acumulado R_t"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L5: Quesito a (1,50 pt) | L6–L14: Quesito b (3,00 pts)",
+        "paragrafo_modelo_nota10": "O aprendizado de máquina induz padrões decisórios ajustando parâmetros a partir de dados históricos, distinguindo-se de regras codificadas manualmente pelo auditor. No caso, estimar o risco de operações configura aprendizado supervisionado (guiado pelos rótulos regular/irregular); agrupar perfis constitui aprendizado não supervisionado (similaridade intrínseca sem rótulos); e escolher cruzamentos no simulador caracteriza aprendizado por reforço (recompensas por inconsistências e penalidades pelo tempo de consulta)."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Sob a ótica da modelagem analítica,",
+          "Quanto aos paradigmas de aprendizagem,"
+        ],
+        "alerta_gramatical": "Mantenha paralelismo sintático ao enumerar os três paradigmas ('configura..., constitui... e caracteriza...') e nunca use parênteses para anular rasuras."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #06 — Machine Learning na Fiscalização: 3 Paradigmas, Algoritmos e Transfer Learning",
+      "caso_comando_30l": "Um auditor fiscal pretende usar aprendizado de máquina para apoiar a seleção de operações a fiscalizar. A equipe dispõe de um histórico de operações já classificadas como regulares ou irregulares e quer usá-lo para estimar o risco em novas operações. Também pretende agrupar contribuintes com perfis semelhantes a partir de dados fiscais sem rótulos.\nEm um simulador, um agente deve escolher sucessivamente quais cruzamentos de dados realizar durante uma análise. Ele recebe recompensas por identificar inconsistências relevantes e penalidades pelo tempo gasto em cada consulta. A administração já dispõe de um modelo de classificação treinado com operações de um setor econômico e avalia aproveitá-lo em outro setor, para o qual há poucos resultados de fiscalização disponíveis para treinamento.\n\nConsiderando a situação apresentada, redija um texto dissertativo de até 30 linhas que atenda aos seguintes tópicos:\na) defina aprendizado de máquina e diferencie a classificação aprendida com base em dados da classificação por regras definidas manualmente pelo auditor [1,50 ponto];\nb) associe cada uma das três aplicações ao aprendizado supervisionado, não supervisionado ou por reforço, justificando cada associação pelo elemento que orienta o aprendizado [3,00 pontos];\nc) indique um algoritmo adequado para cada um dos três paradigmas e explique brevemente como ele seria usado na respectiva aplicação fiscal [3,00 pontos];\nd) explique o que é aprendizagem por transferência (transfer learning), como o modelo treinado no primeiro setor poderia ser aproveitado no segundo e por que isso é útil diante da escassez de dados rotulados [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #06 • Prof. Felipe Mathias (Meta-08 • DISC.4611.143430)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined06_q2",
+      "caso_id": "GURUJA-INED-06",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito c — Seleção e Aplicação Fiscal de Algoritmos nos 3 Paradigmas",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1 • Algoritmos de ML)",
+      "nivel_motivo": "Testa armadilha clássica de enquadramento algorítmico (Isolation Forest/DBSCAN vs. Q-Learning em MDP sequencial) aliada à exigência de aplicação contextual do barema.",
+      "enunciado": "Para cumprir integralmente as três entregas do Quesito c) da Inédita Guruja #06 (3,00 pontos), o candidato pode indicar XGBoost para estimar a probabilidade de irregularidade de novas operações a partir do histórico rotulado, K-Means para segmentar contribuintes não rotulados em grupos de perfil fiscal homogêneo e DBSCAN para otimizar a política sequencial de escolha de cruzamentos no simulador com recompensas e penalidades.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Embora XGBoost (supervisionado) e K-Means (agrupamento não supervisionado) atendam perfeitamente às entregas E1 e E2 do Quesito 2.3, o DBSCAN é um algoritmo de clusterização espacial baseada em densidade (não supervisionado), e NÃO um algoritmo de aprendizado por reforço! Para a entrega E3 (decisão sequencial no simulador com recompensas e penalidades), deve-se indicar algoritmo de reforço como Q-Learning, SARSA, Deep Q-Network (DQN) ou Policy Gradient (PPO).",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 3,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "Random Forest / XGBoost / Regressão Logística (supervisionado)",
+          "K-Means / Clusterização Hierárquica / DBSCAN (agrupamento)",
+          "Q-Learning / DQN / PPO (reforço no simulador)",
+          "explicação concreta do uso fiscal"
+        ],
+        "criterio_pontuacao": "O espelho frisa: o nome do algoritmo isolado não pontua, e trocar algoritmo de reforço (Q-Learning) por não supervisionado (DBSCAN) zera a entrega E3 (-1,00 pt)."
+      },
+      "kit_citacao_memoria": [
+        "Watkins (1989) — Q-Learning: atualização iterativa de Q(s,a) para aprender política sequencial ótima sob recompensas e custos",
+        "Breiman (2001) & MacQueen (1967) — Random Forest (comitê supervisionado de árvores) e K-Means (particionamento por centroides)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L15–L22: Quesito c (3,00 pts)",
+        "paragrafo_modelo_nota10": "Como algoritmos compatíveis, aplica-se Random Forest no paradigma supervisionado para estimar a probabilidade de irregularidade de novas operações a partir de atributos históricos; K-Means no não supervisionado para particionar contribuintes sem rótulo em grupos de comportamento fiscal semelhante; e Q-Learning no reforço para estimar o valor esperado de cada cruzamento no simulador, maximizando inconsistências relevantes frente ao custo temporal."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "No tocante à instrumentação algorítmica,",
+          "Aplicando cada técnica ao contexto fazendário,"
+        ],
+        "alerta_gramatical": "Use ponto e vírgula para separar as três orações de algoritmos quando já houver vírgulas internas explicativas."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #06 — Machine Learning na Fiscalização: 3 Paradigmas, Algoritmos e Transfer Learning",
+      "caso_comando_30l": "Um auditor fiscal pretende usar aprendizado de máquina para apoiar a seleção de operações a fiscalizar. A equipe dispõe de um histórico de operações já classificadas como regulares ou irregulares e quer usá-lo para estimar o risco em novas operações. Também pretende agrupar contribuintes com perfis semelhantes a partir de dados fiscais sem rótulos.\nEm um simulador, um agente deve escolher sucessivamente quais cruzamentos de dados realizar durante uma análise. Ele recebe recompensas por identificar inconsistências relevantes e penalidades pelo tempo gasto em cada consulta. A administração já dispõe de um modelo de classificação treinado com operações de um setor econômico e avalia aproveitá-lo em outro setor, para o qual há poucos resultados de fiscalização disponíveis para treinamento.\n\nConsiderando a situação apresentada, redija um texto dissertativo de até 30 linhas que atenda aos seguintes tópicos:\na) defina aprendizado de máquina e diferencie a classificação aprendida com base em dados da classificação por regras definidas manualmente pelo auditor [1,50 ponto];\nb) associe cada uma das três aplicações ao aprendizado supervisionado, não supervisionado ou por reforço, justificando cada associação pelo elemento que orienta o aprendizado [3,00 pontos];\nc) indique um algoritmo adequado para cada um dos três paradigmas e explique brevemente como ele seria usado na respectiva aplicação fiscal [3,00 pontos];\nd) explique o que é aprendizagem por transferência (transfer learning), como o modelo treinado no primeiro setor poderia ser aproveitado no segundo e por que isso é útil diante da escassez de dados rotulados [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #06 • Prof. Felipe Mathias (Meta-08 • DISC.4611.143430)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined06_q3",
+      "caso_id": "GURUJA-INED-06",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito d — Aprendizagem por Transferência (Transfer Learning) entre Setores",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 88,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • Ciência de Dados Aplicada ao Fisco)",
+      "nivel_motivo": "Cobra as exatas 4 entregas cumulativas (E1 a E4) do barema de Transfer Learning sem cair na armadilha de transferência cega sem dados do destino.",
+      "enunciado": "No Quesito d) da Inédita Guruja #06 (2,50 pontos), o barema exige quatro entregas cumulativas sobre aprendizagem por transferência entre dois setores econômicos. Assinale a alternativa que contempla integralmente as quatro entregas e respeita a ressalva técnica do espelho.",
+      "alternativas": {
+        "A": "Consiste em treinar do zero um modelo único juntando os dois setores sem distinção, eliminando qualquer necessidade de exemplos rotulados no setor de destino independentemente de semelhança entre eles.",
+        "B": "Define-se pelo reaproveitamento de conhecimento do domínio de origem no destino: parte-se do modelo do 1º setor, adapta-se via fine-tuning com os exemplos do 2º setor e reduz-se a demanda por rótulos se houver padrões comuns.",
+        "C": "Define-se pela conversão de um modelo supervisionado do 1º setor em clusterizador K-Means no 2º setor, dispensando reajuste de parâmetros porque as alíquotas e fraudes setoriais são estatisticamente invariantes.",
+        "D": "Consiste em congelar permanentemente todas as camadas do classificador do 1º setor e aplicá-lo sem exemplos do 2º setor, garantindo ganho automático de acurácia mesmo quando os domínios forem divergentes."
+      },
+      "gabarito": "B",
+      "comentario_tecnico": "A opção B crava as 4 entregas (E1: definição origem → destino; E2: modelo do 1º setor como partida; E3: adaptação via fine-tuning ou nova camada final com os exemplos disponíveis do 2º setor; E4: menor exigência de dados rotulados graças a padrões comuns, condicionada à afinidade entre os setores para evitar negative transfer). A confunde transfer learning com pooling bruto; C inventa conversão em K-Means; D omite a adaptação com dados do 2º setor (E3) e ignora o risco de transferência negativa.",
+      "espelho_p3": {
+        "quesito_label": "Quesito d) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "reaproveitamento origem → destino (E1)",
+          "modelo do 1º setor como ponto de partida (E2)",
+          "ajuste fino / nova camada com dados do 2º setor (E3)",
+          "menor volume de rótulos por padrões comuns (E4)"
+        ],
+        "criterio_pontuacao": "Faltar qualquer uma das 4 entregas derruba de 2,50 para 2,00 pts (ou 1,50 pt se faltarem duas)."
+      },
+      "kit_citacao_memoria": [
+        "Pan & Yang (2010) — Transfer Learning: reaproveitamento de representações de domínio-fonte D_S em tarefa-alvo T_T com poucos rótulos",
+        "Ressalva de Transferência Negativa — O ganho depende da existência de padrões estruturais compartilhados entre os dois setores econômicos"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L23–L30: Quesito d (2,50 pts)",
+        "paragrafo_modelo_nota10": "Por fim, a aprendizagem por transferência consiste em reaproveitar conhecimento aprendido em um domínio de origem para resolver tarefa em domínio de destino correlato. Toma-se o classificador treinado no primeiro setor como ponto de partida, adaptando-o por ajuste fino (fine-tuning) ou reestimativa da camada classificadora com os exemplos auditados do segundo setor, o que aproveita padrões comuns de evasão e reduz o volume necessário de dados rotulados."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, a aprendizagem por transferência consiste em",
+          "Desse modo, ao tomar o modelo do setor de origem,"
+        ],
+        "alerta_gramatical": "Se usar o termo em inglês 'fine-tuning', coloque-o entre parênteses logo após o equivalente em português 'ajuste fino'."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #06 — Machine Learning na Fiscalização: 3 Paradigmas, Algoritmos e Transfer Learning",
+      "caso_comando_30l": "Um auditor fiscal pretende usar aprendizado de máquina para apoiar a seleção de operações a fiscalizar. A equipe dispõe de um histórico de operações já classificadas como regulares ou irregulares e quer usá-lo para estimar o risco em novas operações. Também pretende agrupar contribuintes com perfis semelhantes a partir de dados fiscais sem rótulos.\nEm um simulador, um agente deve escolher sucessivamente quais cruzamentos de dados realizar durante uma análise. Ele recebe recompensas por identificar inconsistências relevantes e penalidades pelo tempo gasto em cada consulta. A administração já dispõe de um modelo de classificação treinado com operações de um setor econômico e avalia aproveitá-lo em outro setor, para o qual há poucos resultados de fiscalização disponíveis para treinamento.\n\nConsiderando a situação apresentada, redija um texto dissertativo de até 30 linhas que atenda aos seguintes tópicos:\na) defina aprendizado de máquina e diferencie a classificação aprendida com base em dados da classificação por regras definidas manualmente pelo auditor [1,50 ponto];\nb) associe cada uma das três aplicações ao aprendizado supervisionado, não supervisionado ou por reforço, justificando cada associação pelo elemento que orienta o aprendizado [3,00 pontos];\nc) indique um algoritmo adequado para cada um dos três paradigmas e explique brevemente como ele seria usado na respectiva aplicação fiscal [3,00 pontos];\nd) explique o que é aprendizagem por transferência (transfer learning), como o modelo treinado no primeiro setor poderia ser aproveitado no segundo e por que isso é útil diante da escassez de dados rotulados [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #06 • Prof. Felipe Mathias (Meta-08 • DISC.4611.143430)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined06_q4",
+      "caso_id": "GURUJA-INED-06",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesitos b/c — Fronteira Aprendizado por Reforço vs. Supervisionado Sequencial",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1)",
+      "nivel_motivo": "Exige precisão conceitual sobre feedback avaliativo tardio (recompensa/penalidade) versus supervisão direta com gabarito ótimo por ação.",
+      "enunciado": "No simulador fiscal descrito na Inédita Guruja #06, a escolha sucessiva de cruzamentos enquadra-se em aprendizado por reforço porque o agente não recebe a cada passo um rótulo indicando qual seria a consulta ótima a executar, mas aprende uma política decisória maximizando o retorno acumulado entre recompensas por inconsistências relevantes e penalidades pelo tempo consumido.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Essa é a distinção de ouro para blindar o Quesito b) na folha de 30 linhas: no aprendizado supervisionado há um supervisor fornecendo o rótulo correto y_i para cada entrada x_i; já no reforço (MDP), o agente interage sequencialmente com o simulador sem gabarito imediato da melhor ação, equilibrando exploração e explotação mediante sinais escalares de recompensa (+inconsistência) e penalidade (-tempo de consulta).",
+      "espelho_p3": {
+        "quesito_label": "Quesito b) — Entrega E3 (1,00 / 3,00 pts)",
+        "palavras_gatilho": [
+          "decisão sequencial de cruzamentos",
+          "aprendizado por reforço",
+          "recompensas por inconsistências",
+          "penalidades pelo tempo gasto"
+        ],
+        "criterio_pontuacao": "Associar ao reforço E explicitar o binômio recompensa/penalidade no simulador garante 100% da entrega E3."
+      },
+      "kit_citacao_memoria": [
+        "Sutton & Barto (2018) — Reinforcement Learning: aprendizado por interação sequencial guiado por sinal escalar de recompensa líquida"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L11–L14: Fecho do Quesito b",
+        "paragrafo_modelo_nota10": "Já a escolha sequencial de cruzamentos no simulador caracteriza aprendizado por reforço, no qual o agente ajusta sua política decisória sem rótulo prévio da ação ótima, guiando-se pelas recompensas obtidas ao revelar inconsistências e pelas penalidades associadas ao tempo de cada consulta."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Já a escolha sequencial de cruzamentos",
+          "Nesse paradigma interativo,"
+        ],
+        "alerta_gramatical": "Atenção à regência: 'guiando-se pelas recompensas' e 'associadas ao tempo' (crase obrigatória se feminino plural: 'associadas às consultas')."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #06 — Machine Learning na Fiscalização: 3 Paradigmas, Algoritmos e Transfer Learning",
+      "caso_comando_30l": "Um auditor fiscal pretende usar aprendizado de máquina para apoiar a seleção de operações a fiscalizar. A equipe dispõe de um histórico de operações já classificadas como regulares ou irregulares e quer usá-lo para estimar o risco em novas operações. Também pretende agrupar contribuintes com perfis semelhantes a partir de dados fiscais sem rótulos.\nEm um simulador, um agente deve escolher sucessivamente quais cruzamentos de dados realizar durante uma análise. Ele recebe recompensas por identificar inconsistências relevantes e penalidades pelo tempo gasto em cada consulta. A administração já dispõe de um modelo de classificação treinado com operações de um setor econômico e avalia aproveitá-lo em outro setor, para o qual há poucos resultados de fiscalização disponíveis para treinamento.\n\nConsiderando a situação apresentada, redija um texto dissertativo de até 30 linhas que atenda aos seguintes tópicos:\na) defina aprendizado de máquina e diferencie a classificação aprendida com base em dados da classificação por regras definidas manualmente pelo auditor [1,50 ponto];\nb) associe cada uma das três aplicações ao aprendizado supervisionado, não supervisionado ou por reforço, justificando cada associação pelo elemento que orienta o aprendizado [3,00 pontos];\nc) indique um algoritmo adequado para cada um dos três paradigmas e explique brevemente como ele seria usado na respectiva aplicação fiscal [3,00 pontos];\nd) explique o que é aprendizagem por transferência (transfer learning), como o modelo treinado no primeiro setor poderia ser aproveitado no segundo e por que isso é útil diante da escassez de dados rotulados [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #06 • Prof. Felipe Mathias (Meta-08 • DISC.4611.143430)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined07_q1",
+      "caso_id": "GURUJA-INED-07",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/e — Regressão Logística em Problema de Classificação vs. Regressão",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 84,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1 • Classificação vs. Regressão)",
+      "nivel_motivo": "Ataca diretamente a confusão terminológica clássica entre o algoritmo 'Regressão Logística' (classificador) e a tarefa de 'regressão' (variável contínua).",
+      "enunciado": "Ao responder aos itens a) e e) da Inédita Guruja #07 (risco de inadimplência na SEFAZ), o candidato incorreria em contradição técnica caso citasse a Regressão Logística como algoritmo aplicável no item a) e, no item e), classificasse o problema como de classificação, haja vista que a Regressão Logística destina-se apenas a problemas de regressão com variável-alvo contínua.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Apesar do nome histórico, a Regressão Logística é um algoritmo clássico de CLASSIFICAÇÃO supervisionada (aplica a função sigmoide/logística para estimar probabilidades e decidir entre classes discretas como 'adimplente' ou 'inadimplente'). Tanto é assim que o próprio Padrão de Resposta Oficial do Prof. Samyr Abdo cita expressamente 'Regressão Logística e Árvore de Decisão' no item a) e conclui no item e) que o modelo utilizado pela SEFAZ é um problema de CLASSIFICAÇÃO!",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e e) — 4,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "aprendizado supervisionado com rótulos",
+          "Regressão Logística e Árvore de Decisão",
+          "classificação (categorias discretas)",
+          "regressão (valores numéricos contínuos)"
+        ],
+        "criterio_pontuacao": "No item a), exige-se identificar supervisionado + justificar pelos rótulos + citar 2 algoritmos válidos; no item e), diferenciar classificação de regressão e cravar classificação."
+      },
+      "kit_citacao_memoria": [
+        "Padrão Oficial Guruja #07 (DISC.4611.143435) — Regressão Logística e Árvore de Decisão para classificar contribuintes em 'adimplente'/'inadimplente'",
+        "Boletim Forense Davi #03 — Nunca citar K-Means como algoritmo supervisionado; preferir Regressão Logística, Árvore de Decisão, Random Forest ou SVM"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L7: Quesito a (2,50 pts) | L25–L30: Quesito e (2,00 pts)",
+        "paragrafo_modelo_nota10": "Trata-se de aprendizado supervisionado, pois o treinamento emprega base histórica rotulada com desfecho conhecido ('adimplente' ou 'inadimplente'), admitindo algoritmos como Regressão Logística e Árvore de Decisão. Ademais, o caso configura problema de classificação — enquadramento do contribuinte em categorias discretas de risco —, distinguindo-se da regressão, voltada a prever grandezas numéricas contínuas, como o montante esperado de débito."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Trata-se de aprendizado supervisionado, pois",
+          "Ademais, sob o prisma da variável-alvo,"
+        ],
+        "alerta_gramatical": "Coloque os rótulos 'adimplente' e 'inadimplente' entre aspas simples ou duplas de forma uniforme em todo o texto."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #07 — Risco de Inadimplência na SEFAZ: Treino/Teste, Overfitting, Underfitting e Classificação",
+      "caso_comando_30l": "Uma Secretaria da Fazenda Estadual desenvolveu modelo de aprendizado de máquina para classificar contribuintes conforme o risco de inadimplência tributária, utilizando base histórica com setor econômico, tempo de atividade, volume de NF-e, histórico de pagamentos, débitos anteriores, frequência de retificações e o resultado final conhecido: 'inadimplente' ou 'adimplente'. A base foi dividida em duas partes: a primeira para o algoritmo aprender padrões e a segunda reservada para avaliar o desempenho em contribuintes que não participaram da aprendizagem. Na implantação piloto, um primeiro modelo obteve desempenho muito elevado na base de aprendizagem, mas significativamente inferior em novos contribuintes; em outro teste, um modelo mais simples apresentou baixo desempenho tanto na base de aprendizagem quanto na de avaliação.\n\nConsiderando a situação apresentada, redija texto dissertativo de até 30 linhas atendendo aos itens a seguir:\na) indique se o modelo é supervisionado ou não supervisionado, justifique pelas características da base utilizada e cite dois algoritmos supervisionados aplicáveis [2,50 pontos];\nb) explique o que são dados de treinamento e dados de teste, relacionando-os às duas partes da base da SEFAZ [2,00 pontos];\nc) conceitue overfitting e identifique qual situação do enunciado o representa [2,00 pontos];\nd) conceitue underfitting e identifique qual situação do enunciado o representa [1,50 ponto];\ne) diferencie, no contexto fiscal do caso, problemas de classificação e de regressão, indicando qual deles foi empregado [2,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #07 • Prof. Samyr Abdo (Meta-08 • DISC.4611.143435)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined07_q2",
+      "caso_id": "GURUJA-INED-07",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesitos b/c/d — Partição Treino/Teste e Diagnóstico de Overfitting vs. Underfitting",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1)",
+      "nivel_motivo": "Exige vincular sem inversão os dois conjuntos de dados e os dois fenômenos patológicos de generalização aos exatos trechos do estudo de caso.",
+      "enunciado": "Nos itens b), c) e d) da Inédita Guruja #07, o barema só concede nota máxima quando o candidato conceitua cada instituto e o vincula expressamente às passagens do caso da SEFAZ. Assinale a opção que realiza esse vínculo sem perda de pontuação.",
+      "alternativas": {
+        "A": "A 1ª parte da base afere generalização (teste) e a 2ª ajusta pesos (treino); o 1º modelo sofreu underfitting por alto viés e o 2º modelo simples sofreu overfitting nos novos contribuintes.",
+        "B": "A 1ª parte calibra rótulos ausentes e a 2ª executa poda; o 1º modelo apresentou alto viés na base histórica e o 2º modelo simples apresentou alta variância por capturar particularidades irrelevantes.",
+        "C": "Ambas as partes participam do ajuste iterativo de hiperparâmetros; o 1º modelo sofreu overfitting por excesso de regularização e o 2º modelo simples sofreu underfitting apenas na base de avaliação.",
+        "D": "A 1ª parte ensina padrões (treino) e a 2ª avalia generalização em inéditos (teste); o 1º modelo sofreu overfitting ao memorizar ruídos e o 2º modelo simples sofreu underfitting com baixo desempenho em ambas."
+      },
+      "gabarito": "D",
+      "comentario_tecnico": "A alternativa D atende a 100% dos níveis máximos dos Quesitos 2.2, 2.3 e 2.4: (i) treino = 1ª parte usada na aprendizagem de padrões e teste = 2ª parte reservada para contribuintes não vistos (generalização); (ii) overfitting = ajuste excessivo a detalhes/ruídos do treino (1º modelo: ótimo no treino, queda acentuada em novos contribuintes); (iii) underfitting = modelo simples demais que não captura a relação entre preditores e alvo (2º modelo: desempenho baixo no treino e na avaliação).",
+      "espelho_p3": {
+        "quesito_label": "Quesitos b), c) e d) — 5,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "treino (1ª parte) vs. teste (2ª parte / generalização)",
+          "overfitting no 1º modelo (memorização de ruídos)",
+          "underfitting no 2º modelo simples (baixo em ambos)"
+        ],
+        "criterio_pontuacao": "No barema da Guruja #07, conceituar overfitting/underfitting sem identificar qual dos dois modelos do texto o representa corta 50% dos pontos de cada item!"
+      },
+      "kit_citacao_memoria": [
+        "Trade-off Viés-Variância — Overfitting (alta variância: erro_treino ≪ erro_teste) vs. Underfitting (alto viés: erro_treino alto e erro_teste alto)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L8–L13: Quesito b | L14–L19: Quesito c | L20–L24: Quesito d",
+        "paragrafo_modelo_nota10": "Os dados de treinamento correspondem à primeira fração da base usada para ajustar padrões fiscais, enquanto os de teste equivalem à segunda fração reservada para aferir generalização em contribuintes inéditos. O overfitting (sobreajuste a ruídos do treino, perdendo generalização) manifesta-se no primeiro modelo, excelente na aprendizagem e fraco em novos contribuintes; já o underfitting (incapacidade de capturar os padrões por simplicidade excessiva) ocorre no segundo modelo, de baixo desempenho em ambas as bases."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Quanto à partição amostral,",
+          "Nesse contexto, o overfitting manifesta-se"
+        ],
+        "alerta_gramatical": "Evite repetir 'base de dados' quatro vezes no mesmo parágrafo; alterne com 'conjunto', 'fração reservada' e 'amostra de avaliação'."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #07 — Risco de Inadimplência na SEFAZ: Treino/Teste, Overfitting, Underfitting e Classificação",
+      "caso_comando_30l": "Uma Secretaria da Fazenda Estadual desenvolveu modelo de aprendizado de máquina para classificar contribuintes conforme o risco de inadimplência tributária, utilizando base histórica com setor econômico, tempo de atividade, volume de NF-e, histórico de pagamentos, débitos anteriores, frequência de retificações e o resultado final conhecido: 'inadimplente' ou 'adimplente'. A base foi dividida em duas partes: a primeira para o algoritmo aprender padrões e a segunda reservada para avaliar o desempenho em contribuintes que não participaram da aprendizagem. Na implantação piloto, um primeiro modelo obteve desempenho muito elevado na base de aprendizagem, mas significativamente inferior em novos contribuintes; em outro teste, um modelo mais simples apresentou baixo desempenho tanto na base de aprendizagem quanto na de avaliação.\n\nConsiderando a situação apresentada, redija texto dissertativo de até 30 linhas atendendo aos itens a seguir:\na) indique se o modelo é supervisionado ou não supervisionado, justifique pelas características da base utilizada e cite dois algoritmos supervisionados aplicáveis [2,50 pontos];\nb) explique o que são dados de treinamento e dados de teste, relacionando-os às duas partes da base da SEFAZ [2,00 pontos];\nc) conceitue overfitting e identifique qual situação do enunciado o representa [2,00 pontos];\nd) conceitue underfitting e identifique qual situação do enunciado o representa [1,50 ponto];\ne) diferencie, no contexto fiscal do caso, problemas de classificação e de regressão, indicando qual deles foi empregado [2,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #07 • Prof. Samyr Abdo (Meta-08 • DISC.4611.143435)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined07_q3",
+      "caso_id": "GURUJA-INED-07",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito b/c — Prevenção de Vazamento de Dados (Data Leakage) e Regularização",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 (P3 • Governança e Qualidade Analítica)",
+      "nivel_motivo": "Aprofunda a finalidade metodológica do conjunto de teste isolado para evitar contaminação otimista na estimativa de generalização.",
+      "enunciado": "No contexto do item b) da Inédita Guruja #07, reservar a segunda parte da base histórica exclusivamente para avaliação final — sem utilizá-la durante o ajuste dos parâmetros de aprendizagem — é indispensável para distinguir se o classificador de inadimplência aprendeu relações generalizáveis ou apenas memorizou particularidades da amostra de treinamento.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Corresponde exatamente ao fecho do 2º parágrafo do Padrão de Resposta Oficial da Inédita #07: separar estritamente os dados de teste (contribuintes que não participaram da etapa de aprendizagem) impede avaliação viciada e revela se houve aprendizado generalizável ou mera memorização da base de treino (overfitting).",
+      "espelho_p3": {
+        "quesito_label": "Quesito b) — 2,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "contribuintes não usados no treinamento",
+          "padrões generalizáveis vs. memorização",
+          "avaliação isenta de desempenho"
+        ],
+        "criterio_pontuacao": "Relacionar explicitamente a 2ª parte da base à verificação de generalização contra memorização fecha o Conceito 3/3 do Quesito 2.2."
+      },
+      "kit_citacao_memoria": [
+        "CRISP-DM / Boas Práticas ML — Isolamento estrito do conjunto de teste (hold-out) até a aferição de capacidade generalizadora"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L8–L13: Quesito b (2,00 pts)",
+        "paragrafo_modelo_nota10": "Os dados de treinamento constituem a primeira parte da base histórica empregada para ensinar ao algoritmo relações entre atributos fiscais e inadimplência, ao passo que os dados de teste formam a segunda parte isolada para avaliar contribuintes inéditos, verificando se o modelo aprendeu padrões generalizáveis ou apenas memorizou o treino."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Ao passo que os dados de teste",
+          "Dessa maneira, verifica-se se"
+        ],
+        "alerta_gramatical": "Regência de 'ensinar': 'ensinar relações ao algoritmo' (OD + OI) ou 'ensinar o algoritmo a identificar' — não misture as duas construções."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #07 — Risco de Inadimplência na SEFAZ: Treino/Teste, Overfitting, Underfitting e Classificação",
+      "caso_comando_30l": "Uma Secretaria da Fazenda Estadual desenvolveu modelo de aprendizado de máquina para classificar contribuintes conforme o risco de inadimplência tributária, utilizando base histórica com setor econômico, tempo de atividade, volume de NF-e, histórico de pagamentos, débitos anteriores, frequência de retificações e o resultado final conhecido: 'inadimplente' ou 'adimplente'. A base foi dividida em duas partes: a primeira para o algoritmo aprender padrões e a segunda reservada para avaliar o desempenho em contribuintes que não participaram da aprendizagem. Na implantação piloto, um primeiro modelo obteve desempenho muito elevado na base de aprendizagem, mas significativamente inferior em novos contribuintes; em outro teste, um modelo mais simples apresentou baixo desempenho tanto na base de aprendizagem quanto na de avaliação.\n\nConsiderando a situação apresentada, redija texto dissertativo de até 30 linhas atendendo aos itens a seguir:\na) indique se o modelo é supervisionado ou não supervisionado, justifique pelas características da base utilizada e cite dois algoritmos supervisionados aplicáveis [2,50 pontos];\nb) explique o que são dados de treinamento e dados de teste, relacionando-os às duas partes da base da SEFAZ [2,00 pontos];\nc) conceitue overfitting e identifique qual situação do enunciado o representa [2,00 pontos];\nd) conceitue underfitting e identifique qual situação do enunciado o representa [1,50 ponto];\ne) diferencie, no contexto fiscal do caso, problemas de classificação e de regressão, indicando qual deles foi empregado [2,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #07 • Prof. Samyr Abdo (Meta-08 • DISC.4611.143435)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined07_q4",
+      "caso_id": "GURUJA-INED-07",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesito a/e — Fronteira Supervisionado vs. Não Supervisionado e Saída do Modelo",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 75,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 TI Q1)",
+      "nivel_motivo": "Treina a escolha de algoritmos estritamente supervisionados de classificação e a formulação exata do contraste classificação × regressão.",
+      "enunciado": "Para garantir os 14 pontos internos da grade da Inédita Guruja #07 sem perder linhas em uma folha de 30 linhas, assinale a alternativa que combina apenas algoritmos aceitos no Quesito a) com a reformulação hipotética exata que converteria o problema fiscal da SEFAZ em regressão no Quesito e).",
+      "alternativas": {
+        "A": "Algoritmos: K-Means e Isolation Forest; seria regressão se o modelo agrupasse contribuintes sem histórico de pagamento por porte.",
+        "B": "Algoritmos: Árvore de Decisão e Apriori; seria regressão se o modelo descobrisse regras de associação entre retificações e setor.",
+        "C": "Algoritmos: Regressão Logística e Random Forest; seria regressão se o objetivo fosse estimar valor numérico contínuo, como o montante do débito.",
+        "D": "Algoritmos: Regressão Linear Simples e DBSCAN; seria regressão se o modelo atribuísse o contribuinte a três faixas nominais de risco."
+      },
+      "gabarito": "C",
+      "comentario_tecnico": "A alternativa C traz dois classificadores supervisionados legítimos (Regressão Logística e Random Forest / Árvore de Decisão) e formula com precisão o contraste do Quesito e): seria regressão se a variável-alvo fosse numérica contínua (valor provável do débito ou montante esperado de arrecadação). A inclui K-Means/Isolation Forest (não supervisionados); B inclui Apriori (regras de associação não supervisionadas); D inclui DBSCAN e confunde faixas nominais discretas (classificação multiclasse/ordinal) com regressão.",
+      "espelho_p3": {
+        "quesito_label": "Síntese Integrada — Quesitos a) e e) (4,50 pts)",
+        "palavras_gatilho": [
+          "dois classificadores supervisionados válidos",
+          "classe discreta vs. valor numérico contínuo",
+          "exemplo fiscal de regressão (montante do débito)"
+        ],
+        "criterio_pontuacao": "Exemplificar a regressão com uma variável fiscal numérica (valor do débito/arrecadação) blinda o Conceito 3/3 do Quesito 2.5."
+      },
+      "kit_citacao_memoria": [
+        "Classificadores Supervisionados Seguros p/ Citar na P3 — Regressão Logística, Árvore de Decisão, Random Forest, Gradient Boosting (XGBoost) e SVM"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L25–L30: Fechamento do Quesito e (2,00 pts)",
+        "paragrafo_modelo_nota10": "Por fim, a classificação enquadra o contribuinte em categoria discreta predefinida ('adimplente' ou 'inadimplente'), enquanto a regressão estima grandeza numérica contínua, como o valor esperado de um débito ou da arrecadação; logo, o modelo adotado pela SEFAZ configura problema de classificação."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, a classificação enquadra",
+          "Logo, o modelo adotado configura"
+        ],
+        "alerta_gramatical": "Use ponto e vírgula antes de 'logo,' ou 'portanto,' quando ligar duas orações coordenadas conclusivas no fecho do texto."
+      },
+      "disciplina_cod": "CD",
+      "disciplina_nome": "Ciência de Dados",
+      "caso_titulo": "Inédita Guruja #07 — Risco de Inadimplência na SEFAZ: Treino/Teste, Overfitting, Underfitting e Classificação",
+      "caso_comando_30l": "Uma Secretaria da Fazenda Estadual desenvolveu modelo de aprendizado de máquina para classificar contribuintes conforme o risco de inadimplência tributária, utilizando base histórica com setor econômico, tempo de atividade, volume de NF-e, histórico de pagamentos, débitos anteriores, frequência de retificações e o resultado final conhecido: 'inadimplente' ou 'adimplente'. A base foi dividida em duas partes: a primeira para o algoritmo aprender padrões e a segunda reservada para avaliar o desempenho em contribuintes que não participaram da aprendizagem. Na implantação piloto, um primeiro modelo obteve desempenho muito elevado na base de aprendizagem, mas significativamente inferior em novos contribuintes; em outro teste, um modelo mais simples apresentou baixo desempenho tanto na base de aprendizagem quanto na de avaliação.\n\nConsiderando a situação apresentada, redija texto dissertativo de até 30 linhas atendendo aos itens a seguir:\na) indique se o modelo é supervisionado ou não supervisionado, justifique pelas características da base utilizada e cite dois algoritmos supervisionados aplicáveis [2,50 pontos];\nb) explique o que são dados de treinamento e dados de teste, relacionando-os às duas partes da base da SEFAZ [2,00 pontos];\nc) conceitue overfitting e identifique qual situação do enunciado o representa [2,00 pontos];\nd) conceitue underfitting e identifique qual situação do enunciado o representa [1,50 ponto];\ne) diferencie, no contexto fiscal do caso, problemas de classificação e de regressão, indicando qual deles foi empregado [2,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #07 • Prof. Samyr Abdo (Meta-08 • DISC.4611.143435)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined08_q1",
+      "caso_id": "GURUJA-INED-08",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — Rito dos 3 Créditos Adicionais e Reabertura (Art. 167, § 2º, CF)",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 89,
+      "nivel_ancora_prova": "TCDF 2021 + SEFAZ/CE 2021 (Créditos Adicionais na CF/88 e Lei 4.320/64)",
+      "nivel_motivo": "Cruza a exceção constitucional dos últimos 4 meses (setembro a dezembro) com a restrição estrita às espécies especial e extraordinário.",
+      "enunciado": "Na situação da SEFAZ/AL narrada na Inédita Guruja #08, como tanto o reforço de R$ 12 milhões para Modernização Tributária (setembro de 2026) quanto o crédito de R$ 18 milhões para o Centro Integrado de Inteligência (20/11/2026) tiveram seus atos autorizativos promulgados nos últimos quatro meses do exercício financeiro, os saldos não empenhados de ambos poderão ser reabertos em 2027 e incorporados à LOA subsequente.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Pegadinha cirúrgica do art. 167, § 2º, da CF/88 destacada expressamente na redação-modelo manuscrita da Guruja #08: embora setembro e novembro integrem os últimos quatro meses do exercício (set–dez), a exceção constitucional de reabertura pelo limite dos saldos para o exercício seguinte alcança EXCLUSIVAMENTE os créditos ESPECIAIS e EXTRAORDINÁRIOS! O reforço de R$ 12 milhões é crédito SUPLEMENTAR (dotação já existente na LOA), razão pela qual se extingue impreterivelmente em 31/12/2026, podendo ser reaberto em 2027 apenas o saldo do crédito especial de R$ 18 milhões aberto em 20/11/2026.",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "suplementar (R$ 12 mi), especial (R$ 18 mi) e extraordinário (R$ 25 mi)",
+          "extraordinário por decreto sem fonte prévia (art. 44 Lei 4.320/64)",
+          "reabertura nos últimos 4 meses (art. 167, § 2º, CF)",
+          "vedada reabertura de crédito suplementar"
+        ],
+        "criterio_pontuacao": "Ressalvar expressamente que a reabertura do art. 167, § 2º da CF aplica-se ao crédito especial de 20/11/2026 e não alcança créditos suplementares fecha os 2,50 pts."
+      },
+      "kit_citacao_memoria": [
+        "CF/88, art. 167, § 2º — 'Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício...'",
+        "Lei nº 4.320/1964, arts. 42, 43 e 44 — Suplementares/especiais exigem lei autorizativa + fonte + decreto; extraordinário abre-se por decreto com imediato conhecimento ao Legislativo"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L10–L15: Quesito b (2,50 pts)",
+        "paragrafo_modelo_nota10": "Em regra, os créditos adicionais vigoram apenas no exercício de abertura. Todavia, o art. 167, § 2º, da CF/88 autoriza que créditos especiais e extraordinários cujo ato autorizativo seja promulgado nos últimos quatro meses do exercício sejam reabertos no orçamento subsequente pelos limites de seus saldos; assim, o saldo do crédito especial aberto em 20/11/2026 poderá ser reaberto em 2027, regra inaplicável a créditos suplementares."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Em regra, os créditos adicionais vigoram",
+          "Todavia, o art. 167, § 2º, da CF/88 autoriza"
+        ],
+        "alerta_gramatical": "Atenção à concordância: 'cujo ato autorizativo seja promulgado' (sem artigo após 'cujo'!)."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #08 — SEFAZ/AL: Créditos Adicionais, Reabertura em 2027, Provisão/Destaque e Art. 9º da LRF",
+      "caso_comando_30l": "Em setembro de 2026, a unidade de planejamento e execução orçamentária e financeira da SEFAZ/AL identificou três necessidades supervenientes: (i) reforço de R$ 12 milhões para a ação Modernização da Administração Tributária Estadual (já contemplada na LOA com R$ 30 milhões), lastreado em excesso de arrecadação comprovado; (ii) implantação do Centro Integrado de Inteligência e Dados Fiscais, sem dotação específica na LOA, orçada em R$ 18 milhões (R$ 10 milhões de superávit financeiro do balanço patrimonial anterior e R$ 8 milhões de anulação parcial de dotações), cuja abertura ocorreu em 20/11/2026, restando saldo sem empenho ao final do exercício; e (iii) despesa urgente e imprevisível de R$ 25 milhões causada por chuvas intensas e calamidade pública em municípios alagoanos. Constituídos os créditos do Centro Integrado, definiu-se que R$ 6 milhões seriam executados por outra unidade gestora da própria SEFAZ/AL e R$ 12 milhões por unidade gestora de outra secretaria estadual, mantido o programa de trabalho, movimentando-se também os recursos financeiros. Por fim, avaliação bimestral apontou risco às metas fiscais da LDO.\n\nCom base na CF/88, na Lei nº 4.320/1964, na LRF e no MCASP, redija texto dissertativo de até 30 linhas atendendo ao seguinte:\na) classifique os créditos adicionais das três situações e indique seus requisitos de abertura e fontes de recursos [2,50 pontos];\nb) analise a vigência dos créditos adicionais e o tratamento aplicável em 2027 ao saldo não empenhado do crédito aberto em 20/11/2026 [2,50 pontos];\nc) identifique e diferencie as modalidades de descentralização orçamentária e financeira aplicáveis aos R$ 6 milhões e aos R$ 12 milhões [2,50 pontos];\nd) distinga abertura de crédito adicional, descentralização orçamentária e descentralização financeira e analise os efeitos da programação financeira e da limitação de empenho e movimentação financeira [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #08 (Meta-08 • DISC.4611.143444)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined08_q2",
+      "caso_id": "GURUJA-INED-08",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito c — Matriz MCASP: Provisão/Destaque × Sub-repasse/Repasse",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 88,
+      "nivel_ancora_prova": "ISS Porto Velho/RO 2026 + TCDF 2021 (Execução Orçamentária e Financeira MCASP)",
+      "nivel_motivo": "Exige acertar simultaneamente os quatro termos técnicos cruzados (orçamentário interno/externo × financeiro interno/externo) aplicados aos valores do caso.",
+      "enunciado": "No Quesito c) da Inédita Guruja #08 (2,50 pontos), a SEFAZ/AL transfere a execução de R$ 6 milhões para outra unidade gestora da própria SEFAZ e de R$ 12 milhões para unidade gestora de outra secretaria estadual, acompanhada dos recursos financeiros. Assinale a classificação exata exigida pelo MCASP e pelo espelho.",
+      "alternativas": {
+        "A": "R$ 6 milhões: destaque (crédito interno) e repasse (financeiro interno); R$ 12 milhões: provisão (crédito externo) e sub-repasse (financeiro externo).",
+        "B": "R$ 6 milhões: provisão (crédito interno) e repasse (financeiro interno); R$ 12 milhões: destaque (crédito externo) e sub-repasse (financeiro externo).",
+        "C": "R$ 6 milhões: provisão (crédito interno) e sub-repasse (financeiro interno); R$ 12 milhões: destaque (crédito externo) e repasse (financeiro externo).",
+        "D": "R$ 6 milhões: transposição (crédito interno) e cota (financeiro interno); R$ 12 milhões: remanejamento (crédito externo) e repasse (financeiro externo)."
+      },
+      "gabarito": "C",
+      "comentario_tecnico": "A alternativa C crava os 4 termos do MCASP exigidos pelo Conceito Máximo (2,50 pts): dentro do mesmo órgão/ministério/secretaria (R$ 6 milhões na própria SEFAZ/AL), a descentralização de crédito é INTERNA = PROVISÃO, acompanhada no plano financeiro pelo SUB-REPASSE; entre órgãos/secretarias distintos (R$ 12 milhões para outra secretaria), a descentralização de crédito é EXTERNA = DESTAQUE, acompanhada no plano financeiro pelo REPASSE. A inverte tudo; B cruza errado o financeiro; D confunde descentralização administrativa (que mantém o programa de trabalho) com realocações orçamentárias (remanejamento/transposição) e cota.",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "provisão (crédito interno — R$ 6 milhões)",
+          "sub-repasse (financeiro interno — R$ 6 milhões)",
+          "destaque (crédito externo — R$ 12 milhões)",
+          "repasse (financeiro externo — R$ 12 milhões)"
+        ],
+        "criterio_pontuacao": "No barema, explicar as diferenças sem classificar nominalmente cada valor (R$ 6 mi e R$ 12 mi) trava a nota em 1,50 / 2,50."
+      },
+      "kit_citacao_memoria": [
+        "Bizu Mnêmônico MCASP — Mesma Pasta = Provisão + Sub-repasse ('PS interno'); Outra Pasta = Destaque + Repasse ('DR externo'; Cota = Órgão Central → Setorial)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L16–L22: Quesito c (2,50 pts)",
+        "paragrafo_modelo_nota10": "Na descentralização orçamentária, a movimentação de crédito entre unidades gestoras do mesmo órgão é interna, denominada provisão (aplicável aos R$ 6 milhões na SEFAZ), enquanto a transferência para unidade de outro órgão é externa, denominada destaque (aplicável aos R$ 12 milhões). No plano financeiro, o sub-repasse acompanha a provisão interna, ao passo que o repasse acompanha o destaque externo."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Na descentralização orçamentária,",
+          "No plano financeiro, por sua vez,"
+        ],
+        "alerta_gramatical": "Grafia oficial com hífen: 'sub-repasse' (prefixo 'sub-' antes de 'r'). Escrever 'subrepasse' sem hífen gera desconto de Grafia (NE_i)!"
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #08 — SEFAZ/AL: Créditos Adicionais, Reabertura em 2027, Provisão/Destaque e Art. 9º da LRF",
+      "caso_comando_30l": "Em setembro de 2026, a unidade de planejamento e execução orçamentária e financeira da SEFAZ/AL identificou três necessidades supervenientes: (i) reforço de R$ 12 milhões para a ação Modernização da Administração Tributária Estadual (já contemplada na LOA com R$ 30 milhões), lastreado em excesso de arrecadação comprovado; (ii) implantação do Centro Integrado de Inteligência e Dados Fiscais, sem dotação específica na LOA, orçada em R$ 18 milhões (R$ 10 milhões de superávit financeiro do balanço patrimonial anterior e R$ 8 milhões de anulação parcial de dotações), cuja abertura ocorreu em 20/11/2026, restando saldo sem empenho ao final do exercício; e (iii) despesa urgente e imprevisível de R$ 25 milhões causada por chuvas intensas e calamidade pública em municípios alagoanos. Constituídos os créditos do Centro Integrado, definiu-se que R$ 6 milhões seriam executados por outra unidade gestora da própria SEFAZ/AL e R$ 12 milhões por unidade gestora de outra secretaria estadual, mantido o programa de trabalho, movimentando-se também os recursos financeiros. Por fim, avaliação bimestral apontou risco às metas fiscais da LDO.\n\nCom base na CF/88, na Lei nº 4.320/1964, na LRF e no MCASP, redija texto dissertativo de até 30 linhas atendendo ao seguinte:\na) classifique os créditos adicionais das três situações e indique seus requisitos de abertura e fontes de recursos [2,50 pontos];\nb) analise a vigência dos créditos adicionais e o tratamento aplicável em 2027 ao saldo não empenhado do crédito aberto em 20/11/2026 [2,50 pontos];\nc) identifique e diferencie as modalidades de descentralização orçamentária e financeira aplicáveis aos R$ 6 milhões e aos R$ 12 milhões [2,50 pontos];\nd) distinga abertura de crédito adicional, descentralização orçamentária e descentralização financeira e analise os efeitos da programação financeira e da limitação de empenho e movimentação financeira [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #08 (Meta-08 • DISC.4611.143444)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined08_q3",
+      "caso_id": "GURUJA-INED-08",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito a — Regime Excepcional do Crédito Extraordinário (Art. 44 da Lei 4.320/64)",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "TCDF 2021 (P3 • Rito dos Créditos Adicionais)",
+      "nivel_motivo": "Explora a dispensa simultânea de autorização legislativa prévia e de indicação prévia de fonte de recursos no crédito extraordinário estadual.",
+      "enunciado": "No enfrentamento do Quesito a) da Inédita Guruja #08, diferentemente dos créditos suplementar (R$ 12 milhões) e especial (R$ 18 milhões) — que dependem de prévia autorização legislativa, indicação de fonte idônea do art. 43 da Lei nº 4.320/1964 e abertura por decreto —, o crédito extraordinário de R$ 25 milhões para calamidade pública independe de autorização legislativa prévia e de prévia indicação da fonte de recursos, sendo aberto por decreto do Executivo com imediato conhecimento ao Poder Legislativo.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Tese literal da redação-modelo manuscrita da Guruja #08 (§ 1º) combinando os arts. 42, 43 e 44 da Lei nº 4.320/1964 e o art. 167, V e § 3º, da CF/88: nos Estados sem previsão de medida provisória (ou sob a regra geral da Lei 4.320/64, art. 44), o crédito extraordinário para despesa urgente e imprevisível (calamidade pública) é aberto diretamente por decreto do Poder Executivo, dando-se imediato conhecimento ao Legislativo e dispensando-se tanto autorização legislativa prévia quanto indicação obrigatória prévia da fonte de recursos.",
+      "espelho_p3": {
+        "quesito_label": "Quesito a) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "despesa urgente e imprevisível (calamidade)",
+          "dispensa de autorização legislativa prévia",
+          "dispensa de indicação prévia de fonte",
+          "decreto do Executivo + imediato conhecimento ao Legislativo (art. 44)"
+        ],
+        "criterio_pontuacao": "Contrastar os requisitos dos suplementares/especiais com as duas dispensas do extraordinário (art. 44 da Lei 4.320/64) garante os 2,50 pts."
+      },
+      "kit_citacao_memoria": [
+        "Lei nº 4.320/1964, art. 44 — 'Os créditos extraordinários serão abertos por decreto do Poder Executivo, que deles dará imediato conhecimento ao Poder Legislativo.'"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L9: Quesito a (2,50 pts)",
+        "paragrafo_modelo_nota10": "Cabe crédito suplementar na primeira situação (reforço de dotação existente), especial na segunda (ausência de dotação específica) e extraordinário na calamidade (despesa urgente e imprevisível). Suplementares e especiais exigem lei autorizativa, justificativa, fontes idôneas (excesso, superávit financeiro do balanço anterior e anulação, art. 43) e decreto; já o extraordinário dispensa autorização e fonte prévias, abrindo-se por decreto com imediato conhecimento ao Legislativo (art. 44 da Lei nº 4.320/1964)."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Cabe crédito suplementar na primeira situação",
+          "Já o extraordinário dispensa"
+        ],
+        "alerta_gramatical": "Especifique sempre 'superávit financeiro apurado no balanço patrimonial do exercício anterior' (não confunda com superávit orçamentário!)."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #08 — SEFAZ/AL: Créditos Adicionais, Reabertura em 2027, Provisão/Destaque e Art. 9º da LRF",
+      "caso_comando_30l": "Em setembro de 2026, a unidade de planejamento e execução orçamentária e financeira da SEFAZ/AL identificou três necessidades supervenientes: (i) reforço de R$ 12 milhões para a ação Modernização da Administração Tributária Estadual (já contemplada na LOA com R$ 30 milhões), lastreado em excesso de arrecadação comprovado; (ii) implantação do Centro Integrado de Inteligência e Dados Fiscais, sem dotação específica na LOA, orçada em R$ 18 milhões (R$ 10 milhões de superávit financeiro do balanço patrimonial anterior e R$ 8 milhões de anulação parcial de dotações), cuja abertura ocorreu em 20/11/2026, restando saldo sem empenho ao final do exercício; e (iii) despesa urgente e imprevisível de R$ 25 milhões causada por chuvas intensas e calamidade pública em municípios alagoanos. Constituídos os créditos do Centro Integrado, definiu-se que R$ 6 milhões seriam executados por outra unidade gestora da própria SEFAZ/AL e R$ 12 milhões por unidade gestora de outra secretaria estadual, mantido o programa de trabalho, movimentando-se também os recursos financeiros. Por fim, avaliação bimestral apontou risco às metas fiscais da LDO.\n\nCom base na CF/88, na Lei nº 4.320/1964, na LRF e no MCASP, redija texto dissertativo de até 30 linhas atendendo ao seguinte:\na) classifique os créditos adicionais das três situações e indique seus requisitos de abertura e fontes de recursos [2,50 pontos];\nb) analise a vigência dos créditos adicionais e o tratamento aplicável em 2027 ao saldo não empenhado do crédito aberto em 20/11/2026 [2,50 pontos];\nc) identifique e diferencie as modalidades de descentralização orçamentária e financeira aplicáveis aos R$ 6 milhões e aos R$ 12 milhões [2,50 pontos];\nd) distinga abertura de crédito adicional, descentralização orçamentária e descentralização financeira e analise os efeitos da programação financeira e da limitação de empenho e movimentação financeira [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #08 (Meta-08 • DISC.4611.143444)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined08_q4",
+      "caso_id": "GURUJA-INED-08",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesito d — Crédito vs. Financeiro e Limitação de Empenho (Arts. 8º e 9º da LRF)",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "SEFAZ/RJ 2025 + TCE/RJ 2022 (LRF Arts. 8º e 9º)",
+      "nivel_motivo": "Exige articular a diferença ontológica entre dotação/crédito e caixa com o gatilho bimestral de contingenciamento do art. 9º da LRF.",
+      "enunciado": "Ao concluir o Quesito d) da Inédita Guruja #08 diante do alerta bimestral de risco às metas fiscais da LDO, assinale a alternativa que distingue com precisão os três institutos de movimentação e descreve o efeito jurídico correto dos arts. 8º e 9º da LRF.",
+      "alternativas": {
+        "A": "O crédito adicional e a provisão ampliam a dotação da LOA, enquanto o repasse transfere autorização legislativa; havendo risco às metas, o art. 9º da LRF anula definitivamente os créditos especiais abertos.",
+        "B": "O crédito adicional altera a autorização orçamentária, a descentralização de crédito transfere só sua execução mantida a finalidade e a financeira move caixa; sob risco bimestral às metas, impõe-se limitação de empenho e movimentação financeira.",
+        "C": "O crédito adicional transfere caixa disponível, a descentralização orçamentária altera o programa de trabalho entre pastas e a financeira cria dotação; sob risco às metas, suspende-se apenas a dívida fundada estadual.",
+        "D": "Os três institutos representam ingresso efetivo de numerário na Conta Única; todavia, a programação financeira quadrimestral do art. 9º da LRF bloqueia prioritariamente despesas constitucionais e serviço da dívida."
+      },
+      "gabarito": "B",
+      "comentario_tecnico": "A alternativa B sintetiza com perfeição o § 4º da redação-modelo manuscrita: (i) crédito adicional altera a autorização/dotação orçamentária; (ii) descentralização orçamentária apenas transfere a atribuição de executar o crédito a outra UG sem ampliar dotação nem mudar o programa de trabalho/finalidade; (iii) descentralização financeira movimenta disponibilidades monetárias para pagamento (crédito ≠ dinheiro em caixa); e (iv) a execução submete-se à programação financeira e ao cronograma mensal de desembolso (art. 8º LRF) e, verificando-se ao fim de um bimestre risco às metas de resultado primário ou nominal da LDO, promove-se limitação de empenho e movimentação financeira nos 30 dias subsequentes (art. 9º LRF, ressalvadas obrigações constitucionais/legais e serviço da dívida).",
+      "espelho_p3": {
+        "quesito_label": "Quesito d) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "crédito adicional altera autorização orçamentária",
+          "descentralização de crédito mantém dotação e finalidade",
+          "descentralização financeira move disponibilidades (caixa)",
+          "programação financeira e limitação de empenho (arts. 8º e 9º LRF)"
+        ],
+        "criterio_pontuacao": "O espelho exige tanto a tríplice distinção conceitual quanto a análise dos efeitos da programação financeira e da limitação do art. 9º da LRF."
+      },
+      "kit_citacao_memoria": [
+        "LC nº 101/2000 (LRF), art. 8º (programação financeira e cronograma de execução mensal de desembolso até 30 dias após a LOA) e art. 9º (contingenciamento bimestral)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L23–L30: Quesito d (2,50 pts)",
+        "paragrafo_modelo_nota10": "Por fim, o crédito adicional altera a autorização orçamentária; a descentralização de crédito apenas transfere sua execução sem ampliar dotação nem mudar a finalidade; e a descentralização financeira movimenta disponibilidades para pagamento, pois crédito não se confunde com caixa. Assim, a execução subordina-se à programação financeira (art. 8º da LRF) e, ante risco bimestral às metas da LDO, sofre limitação de empenho e movimentação financeira (art. 9º da LRF)."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, o crédito adicional altera",
+          "Assim, a execução subordina-se"
+        ],
+        "alerta_gramatical": "Regência de 'subordinar-se' / 'obedecer': exigem preposição 'a' -> 'subordina-se à programação financeira' (com crase)."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #08 — SEFAZ/AL: Créditos Adicionais, Reabertura em 2027, Provisão/Destaque e Art. 9º da LRF",
+      "caso_comando_30l": "Em setembro de 2026, a unidade de planejamento e execução orçamentária e financeira da SEFAZ/AL identificou três necessidades supervenientes: (i) reforço de R$ 12 milhões para a ação Modernização da Administração Tributária Estadual (já contemplada na LOA com R$ 30 milhões), lastreado em excesso de arrecadação comprovado; (ii) implantação do Centro Integrado de Inteligência e Dados Fiscais, sem dotação específica na LOA, orçada em R$ 18 milhões (R$ 10 milhões de superávit financeiro do balanço patrimonial anterior e R$ 8 milhões de anulação parcial de dotações), cuja abertura ocorreu em 20/11/2026, restando saldo sem empenho ao final do exercício; e (iii) despesa urgente e imprevisível de R$ 25 milhões causada por chuvas intensas e calamidade pública em municípios alagoanos. Constituídos os créditos do Centro Integrado, definiu-se que R$ 6 milhões seriam executados por outra unidade gestora da própria SEFAZ/AL e R$ 12 milhões por unidade gestora de outra secretaria estadual, mantido o programa de trabalho, movimentando-se também os recursos financeiros. Por fim, avaliação bimestral apontou risco às metas fiscais da LDO.\n\nCom base na CF/88, na Lei nº 4.320/1964, na LRF e no MCASP, redija texto dissertativo de até 30 linhas atendendo ao seguinte:\na) classifique os créditos adicionais das três situações e indique seus requisitos de abertura e fontes de recursos [2,50 pontos];\nb) analise a vigência dos créditos adicionais e o tratamento aplicável em 2027 ao saldo não empenhado do crédito aberto em 20/11/2026 [2,50 pontos];\nc) identifique e diferencie as modalidades de descentralização orçamentária e financeira aplicáveis aos R$ 6 milhões e aos R$ 12 milhões [2,50 pontos];\nd) distinga abertura de crédito adicional, descentralização orçamentária e descentralização financeira e analise os efeitos da programação financeira e da limitação de empenho e movimentação financeira [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #08 (Meta-08 • DISC.4611.143444)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined09_q1",
+      "caso_id": "GURUJA-INED-09",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — Estabilizadores Automáticos vs. Expansão Discricionária e Conflito com o BC",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "SEFAZ/ES 2022 (P3 • Política Fiscal e Ciclos)",
+      "nivel_motivo": "Exige refutar a falácia da neutralidade fiscal separando queda cíclica de receita de impulso discricionário e deduzindo o efeito sobre a Selic.",
+      "enunciado": "Ao redigir os Quesitos a) e b) da Inédita Guruja #09 (5,00 pontos), o candidato deve avaliar a fala do Ministro da Fazenda — de que a alta do déficit primário seria neutra — e articular as políticas fiscal e monetária. Assinale a opção que atende integralmente aos dois conceitos máximos do espelho.",
+      "alternativas": {
+        "A": "Estabilizadores variam com o ciclo sem nova decisão, enquanto desoneração e gasto permanente são medidas discricionárias (refutando a neutralidade); a expansão fiscal opõe-se à contração monetária e exige juros ainda maiores.",
+        "B": "A fala procede parcialmente, pois a desoneração temporária é estabilizador automático; a política fiscal é contracionista e permite ao Banco Central reduzir os juros básicos sem pressionar a inflação.",
+        "C": "Tanto a queda cíclica da arrecadação quanto o aumento de transferências são estabilizadores automáticos; contudo, como a inflação decorre de choque de oferta, o Banco Central deve adotar política monetária acomodatícia.",
+        "D": "Política discricionária independe de deliberação governamental; logo, a política fiscal é neutra no curto prazo, cabendo exclusivamente à contração monetária estabilizar a razão dívida/PIB sem custo adicional de juros."
+      },
+      "gabarito": "A",
+      "comentario_tecnico": "A alternativa A contempla todos os degraus dos Quesitos 1 e 2 (2,50 + 2,50 pts): (i) diferencia estabilizadores automáticos (oscilação endógena de receitas/despesas com o ciclo, sem nova decisão) de política discricionária (decisões deliberadas); (ii) refuta o Ministro porque a desoneração de combustíveis e o aumento permanente de transferências são medidas discricionárias que retiram a neutralidade; e (iii) classifica a política fiscal como expansionista (amplia demanda agregada) em sentido oposto à política monetária contracionista exigida pela inflação acima da meta, forçando o BC a elevar ainda mais os juros.",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "estabilizadores automáticos vs. política discricionária",
+          "desoneração e gasto permanente afastam neutralidade",
+          "política fiscal expansionista (+demanda agregada)",
+          "política monetária contracionista em sentido oposto (+juros)"
+        ],
+        "criterio_pontuacao": "No Quesito 2, classificar as duas políticas sem explicar que a oposição de sentidos exige juros ainda maiores trava a nota em 1,60 / 2,50!"
+      },
+      "kit_citacao_memoria": [
+        "Macroeconomia Fiscal (Giambiagi & Além) — Impulso Fiscal Estrutural/Discricionário vs. Componente Cíclico (Estabilizadores Automáticos)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L7: Quesito a (2,50 pts) | L8–L14: Quesito b (2,50 pts)",
+        "paragrafo_modelo_nota10": "Estabilizadores automáticos são receitas e despesas que oscilam endogenamente com o ciclo sem nova deliberação, ao passo que a política discricionária decorre de decisões ativas; logo, a desoneração e o gasto permanente refutam a alegada neutralidade. Trata-se de política fiscal expansionista (estimula a demanda agregada), opondo-se à política monetária contracionista exigida pela inflação acima da meta e obrigando o Banco Central a elevar ainda mais os juros."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Ao passo que a política discricionária",
+          "Trata-se de política fiscal expansionista,"
+        ],
+        "alerta_gramatical": "Cuidado com 'trata-se de': o verbo fica sempre no singular ('Trata-se de medidas discricionárias', nunca 'Tratam-se de medidas')."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #09 — Política Fiscal vs. Monetária, Dominância Fiscal e Senhoriagem",
+      "caso_comando_30l": "Em determinado país, após desaceleração econômica, a inflação superou o teto da meta e desancorou expectativas, levando o Banco Central a elevar a taxa básica de juros. Simultaneamente, o governo federal adotou duas medidas: (i) desoneração temporária de tributos sobre combustíveis financiada por emissão de títulos públicos; e (ii) ampliação permanente de gastos correntes com transferências de renda sem receita compensatória, elevando o déficit primário. Questionado, o Ministro da Fazenda alegou que a piora decorreria apenas da queda cíclica da arrecadação e que a política fiscal permaneceria neutra. Analistas registraram alta dos juros longos e do prêmio de risco, alertando que, sem estabilizar a trajetória da dívida pública, novas altas de juros poderiam ser ineficazes contra a inflação.\n\nNa condição de Auditor Fiscal estadual, redija texto dissertativo de até 30 linhas atendendo aos seguintes comandos:\na) diferencie estabilizadores automáticos de política fiscal discricionária e avalie a afirmação do Ministro da Fazenda [2,50 pontos];\nb) classifique justificadamente a política fiscal adotada e indique a política monetária cabível ao Banco Central, relacionando os efeitos da atuação conjunta de ambas [2,50 pontos];\nc) explique o conceito de dominância fiscal e por que, nesse regime, novas elevações da taxa básica de juros podem ser ineficazes ou até inflacionárias [2,50 pontos];\nd) explique por que, sob dominância fiscal, o financiamento do déficit por emissão de moeda (senhoriagem) não soluciona o desequilíbrio fiscal [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #09 (Meta-08 • DISC.4611.143452)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined09_q2",
+      "caso_id": "GURUJA-INED-09",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito c — Mecanismo de Transmissão da Dominância Fiscal (Blanchard)",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 88,
+      "nivel_ancora_prova": "SEFAZ/CE 2021 (P3 • Sustentabilidade da Dívida e Política Monetária)",
+      "nivel_motivo": "Cobra a cadeia causal exata de Blanchard (Selic ↑ → serviço da dívida e risco de default ↑ → prêmio de risco/câmbio ↑ → inflação ↑).",
+      "enunciado": "Sob o regime de dominância fiscal analisado no Quesito c) da Inédita Guruja #09, quando a dívida pública é elevada e carece de âncora fiscal crível, novas elevações da taxa básica de juros ampliam o custo de rolagem da dívida e a percepção de risco de insolvência, elevando o prêmio de risco e pressionando o câmbio e as expectativas, o que pode tornar a alta de juros ineficaz ou até agravar a inflação.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Essa é literalmente a entrega de Conceito Máximo (2,50 / 2,50 pts) do Quesito 3 da Inédita Guruja #09 (modelo clássico de Blanchard, 2004, para o Brasil): sem âncora fiscal e com dívida alta, o canal fiscal-financeiro domina o canal tradicional de demanda/câmbio apreciado — subir a Selic deteriora a trajetória dívida/PIB, eleva a probabilidade percebida de default, deprecia a taxa de câmbio e retroalimenta a inflação!",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "contas públicas condicionam a política monetária",
+          "dívida elevada e ausência de âncora fiscal",
+          "aumento do custo da dívida e risco de insolvência",
+          "prêmio de risco / câmbio / expectativas (efeito inflacionário)"
+        ],
+        "criterio_pontuacao": "Sem conectar a alta de juros ao custo da dívida e ao risco de insolvência, o espelho limita a nota a 1,60 / 2,50."
+      },
+      "kit_citacao_memoria": [
+        "Blanchard (2004) — 'Fiscal Dominance and Inflation Targeting: Lessons from Brazil': efeito perverso da taxa de juros via prêmio de risco soberano e câmbio"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L15–L22: Quesito c (2,50 pts)",
+        "paragrafo_modelo_nota10": "A dominância fiscal configura-se quando a fragilidade das contas públicas subordina e compromete a eficácia da política monetária. Diante de dívida elevada e ausência de âncora fiscal, elevações da taxa básica ampliam o serviço da dívida, o risco de insolvência e o prêmio de risco, depreciando o câmbio e desancorando expectativas, de modo que juros maiores podem falhar em conter a inflação ou até agravá-la."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "A dominância fiscal configura-se quando",
+          "Diante de dívida elevada e ausência de âncora,"
+        ],
+        "alerta_gramatical": "Use 'de modo que' (sem crase e sem 'a' com verbo conjugado) ou 'de modo a falhar' (no infinitivo, nunca 'de modo à')."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #09 — Política Fiscal vs. Monetária, Dominância Fiscal e Senhoriagem",
+      "caso_comando_30l": "Em determinado país, após desaceleração econômica, a inflação superou o teto da meta e desancorou expectativas, levando o Banco Central a elevar a taxa básica de juros. Simultaneamente, o governo federal adotou duas medidas: (i) desoneração temporária de tributos sobre combustíveis financiada por emissão de títulos públicos; e (ii) ampliação permanente de gastos correntes com transferências de renda sem receita compensatória, elevando o déficit primário. Questionado, o Ministro da Fazenda alegou que a piora decorreria apenas da queda cíclica da arrecadação e que a política fiscal permaneceria neutra. Analistas registraram alta dos juros longos e do prêmio de risco, alertando que, sem estabilizar a trajetória da dívida pública, novas altas de juros poderiam ser ineficazes contra a inflação.\n\nNa condição de Auditor Fiscal estadual, redija texto dissertativo de até 30 linhas atendendo aos seguintes comandos:\na) diferencie estabilizadores automáticos de política fiscal discricionária e avalie a afirmação do Ministro da Fazenda [2,50 pontos];\nb) classifique justificadamente a política fiscal adotada e indique a política monetária cabível ao Banco Central, relacionando os efeitos da atuação conjunta de ambas [2,50 pontos];\nc) explique o conceito de dominância fiscal e por que, nesse regime, novas elevações da taxa básica de juros podem ser ineficazes ou até inflacionárias [2,50 pontos];\nd) explique por que, sob dominância fiscal, o financiamento do déficit por emissão de moeda (senhoriagem) não soluciona o desequilíbrio fiscal [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #09 (Meta-08 • DISC.4611.143452)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined09_q3",
+      "caso_id": "GURUJA-INED-09",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito d — Senhoriagem, Imposto Inflacionário e Subordinação Monetária",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 86,
+      "nivel_ancora_prova": "SEFAZ/ES 2022 (P3 • Financiamento do Déficit)",
+      "nivel_motivo": "Testa a armadilha de achar que substituir títulos indexados à Selic por base monetária desindexada estabilizaria a razão dívida/PIB sob dominância fiscal.",
+      "enunciado": "No Quesito d) da Inédita Guruja #09, em cenário de dominância fiscal, substituir a emissão de títulos públicos pela emissão primária de moeda (senhoriagem) constitui alternativa tecnicamente eficaz para eliminar o desequilíbrio fiscal estrutural no médio prazo, pois estanca o crescimento dos juros nominais sem afetar a credibilidade da autoridade monetária.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Conforme o Quesito 4 do espelho (2,50 pts) e o § 4º da redação-modelo manuscrita, a senhoriagem NÃO corrige o desequilíbrio fiscal primário: ela apenas converte o déficit em inflação (imposto inflacionário, corroendo o poder de compra dos saldos monetários). Sob dominância fiscal, monetizar o déficit aprofunda a subordinação da política monetária à fiscal, desancora drasticamente as expectativas e destrói a credibilidade do Banco Central (além de esbarrar na vedação do art. 164, § 1º, da CF/88 no Brasil).",
+      "espelho_p3": {
+        "quesito_label": "Quesito d) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "senhoriagem não corrige desequilíbrio fiscal",
+          "conversão do déficit em imposto inflacionário",
+          "agrava subordinação monetária na dominância fiscal",
+          "desancoragem de expectativas e perda de credibilidade do BC"
+        ],
+        "criterio_pontuacao": "Atenção: dizer apenas 'gera inflação' vale só 0,80 / 2,50! Dizer 'imposto inflacionário' sem ligar à dominância vale 1,60; ligar os 4 pontos vale 2,50."
+      },
+      "kit_citacao_memoria": [
+        "Sargent & Wallace (1981) — 'Some Unpleasant Monetarist Arithmetic': sem ajuste fiscal primário, restrição intertemporal do governo força monetização e mais inflação",
+        "CF/88, art. 164, § 1º — Vedação ao Banco Central de financiar direta ou indiretamente o Tesouro Nacional"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L23–L30: Quesito d (2,50 pts)",
+        "paragrafo_modelo_nota10": "Por fim, financiar o déficit por emissão monetária (senhoriagem) não corrige o desequilíbrio fiscal estrutural, apenas o converte em imposto inflacionário — além de vedado ao Banco Central financiar o Tesouro (art. 164, § 1º, CF). Sob dominância fiscal, monetizar o déficit aprofunda a subordinação da política monetária à fiscal, desancora expectativas e corrói a credibilidade do Banco Central, exigindo-se ajuste fiscal crível para estabilizar a dívida."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, financiar o déficit por emissão monetária",
+          "Sob dominância fiscal, monetizar o déficit"
+        ],
+        "alerta_gramatical": "Grafia exata: 'senhoriagem' (com 'i', não 'senhoragem') e 'desancora' (sem hífen)."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #09 — Política Fiscal vs. Monetária, Dominância Fiscal e Senhoriagem",
+      "caso_comando_30l": "Em determinado país, após desaceleração econômica, a inflação superou o teto da meta e desancorou expectativas, levando o Banco Central a elevar a taxa básica de juros. Simultaneamente, o governo federal adotou duas medidas: (i) desoneração temporária de tributos sobre combustíveis financiada por emissão de títulos públicos; e (ii) ampliação permanente de gastos correntes com transferências de renda sem receita compensatória, elevando o déficit primário. Questionado, o Ministro da Fazenda alegou que a piora decorreria apenas da queda cíclica da arrecadação e que a política fiscal permaneceria neutra. Analistas registraram alta dos juros longos e do prêmio de risco, alertando que, sem estabilizar a trajetória da dívida pública, novas altas de juros poderiam ser ineficazes contra a inflação.\n\nNa condição de Auditor Fiscal estadual, redija texto dissertativo de até 30 linhas atendendo aos seguintes comandos:\na) diferencie estabilizadores automáticos de política fiscal discricionária e avalie a afirmação do Ministro da Fazenda [2,50 pontos];\nb) classifique justificadamente a política fiscal adotada e indique a política monetária cabível ao Banco Central, relacionando os efeitos da atuação conjunta de ambas [2,50 pontos];\nc) explique o conceito de dominância fiscal e por que, nesse regime, novas elevações da taxa básica de juros podem ser ineficazes ou até inflacionárias [2,50 pontos];\nd) explique por que, sob dominância fiscal, o financiamento do déficit por emissão de moeda (senhoriagem) não soluciona o desequilíbrio fiscal [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #09 (Meta-08 • DISC.4611.143452)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined09_q4",
+      "caso_id": "GURUJA-INED-09",
+      "caso_ordem": 4,
+      "quesito_foco": "Síntese de Barema — Diferença entre Nota 0,80, 1,60 e 2,50 nos 4 Quesitos",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "SEFAZ/ES 2022",
+      "nivel_motivo": "Treina o diagnóstico de completude dos 4 elos causais exigidos pela grade progressiva 0 / 0,80 / 1,60 / 2,50 da Guruja #09.",
+      "enunciado": "Na grade oficial da Inédita Guruja #09, candidatos que apenas conceituam os institutos sem fechar o elo causal ficam travados em 0,80 ou 1,60 por quesito. Assinale a alternativa que apresenta a solução estrutural capaz de restaurar a potência da política monetária no caso narrado.",
+      "alternativas": {
+        "A": "Fixação administrativa de teto para os juros de longo prazo combinada com recompra primária de títulos do Tesouro pelo Banco Central.",
+        "B": "Elevação indefinida da taxa básica de juros pelo Banco Central isoladamente, dispensando medidas sobre receitas ou despesas primárias.",
+        "C": "Substituição integral da meta de inflação por meta cambial fixa financiada mediante ampliação permanente de gastos correntes tributáveis.",
+        "D": "Estabelecimento de ajuste e âncora fiscal críveis que estabilizem a trajetória esperada de superávits primários e reduzam o prêmio de risco soberano."
+      },
+      "gabarito": "D",
+      "comentario_tecnico": "A alternativa D sintetiza o fecho analítico admitido pelo Quesito 4 (2,50 pts): como nem altas adicionais de juros (ineficazes sob dominância fiscal, B) nem monetização/recompra primária pelo BC (senhoriagem/vedada pelo art. 164, § 1º, CF, A) resolvem a restrição orçamentária intertemporal do governo, a restauração da potência da política monetária depende de ajuste fiscal crível (âncora fiscal e geração de superávits primários) que afaste o risco de insolvência e reancore expectativas.",
+      "espelho_p3": {
+        "quesito_label": "Fechamento Integrado — Quesitos c) e d)",
+        "palavras_gatilho": [
+          "restrição orçamentária intertemporal",
+          "ajuste / âncora fiscal crível",
+          "trajetória de resultados primários",
+          "reancoragem de expectativas"
+        ],
+        "criterio_pontuacao": "Concluir o 4º parágrafo apontando o ajuste fiscal crível (e não a senhoriagem) como saída sustentável sela os 10,00 pontos."
+      },
+      "kit_citacao_memoria": [
+        "Equação da Dinâmica da Dívida — Δb ≈ (r - g)·b - s: sob r > g elevado, estabilizar a razão dívida/PIB (b) exige superávit primário (s) crível"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L28–L30: Sentença conclusiva da redação",
+        "paragrafo_modelo_nota10": "Portanto, a senhoriagem não constitui saída adequada, cabendo restabelecer uma âncora fiscal crível de geração de resultados primários para estabilizar a trajetória da dívida e devolver eficácia anti-inflacionária à política monetária."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Portanto, a senhoriagem não constitui",
+          "Em síntese, impõe-se restabelecer"
+        ],
+        "alerta_gramatical": "Grafia correta com hífen: 'anti-inflacionária' (prefixo 'anti-' seguido de 'i')."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Inédita Guruja #09 — Política Fiscal vs. Monetária, Dominância Fiscal e Senhoriagem",
+      "caso_comando_30l": "Em determinado país, após desaceleração econômica, a inflação superou o teto da meta e desancorou expectativas, levando o Banco Central a elevar a taxa básica de juros. Simultaneamente, o governo federal adotou duas medidas: (i) desoneração temporária de tributos sobre combustíveis financiada por emissão de títulos públicos; e (ii) ampliação permanente de gastos correntes com transferências de renda sem receita compensatória, elevando o déficit primário. Questionado, o Ministro da Fazenda alegou que a piora decorreria apenas da queda cíclica da arrecadação e que a política fiscal permaneceria neutra. Analistas registraram alta dos juros longos e do prêmio de risco, alertando que, sem estabilizar a trajetória da dívida pública, novas altas de juros poderiam ser ineficazes contra a inflação.\n\nNa condição de Auditor Fiscal estadual, redija texto dissertativo de até 30 linhas atendendo aos seguintes comandos:\na) diferencie estabilizadores automáticos de política fiscal discricionária e avalie a afirmação do Ministro da Fazenda [2,50 pontos];\nb) classifique justificadamente a política fiscal adotada e indique a política monetária cabível ao Banco Central, relacionando os efeitos da atuação conjunta de ambas [2,50 pontos];\nc) explique o conceito de dominância fiscal e por que, nesse regime, novas elevações da taxa básica de juros podem ser ineficazes ou até inflacionárias [2,50 pontos];\nd) explique por que, sob dominância fiscal, o financiamento do déficit por emissão de moeda (senhoriagem) não soluciona o desequilíbrio fiscal [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #09 (Meta-08 • DISC.4611.143452)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined10_q1",
+      "caso_id": "GURUJA-INED-10",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesito a — Ordem Legal Cogente dos 5 Institutos Desonerativos (Art. 7º-A da LC 214/2025)",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 92,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 Trib. Q2 • Regimes e Benefícios IBS/CBS)",
+      "nivel_motivo": "Exige a sequência literal exata dos 5 incisos do art. 7º-A (incluído pela LC 227/2026) e o julgamento técnico das duas primeiras operações.",
+      "enunciado": "No Quesito a) da Inédita Guruja #10 (3,50 pontos), a Distribuidora Caetés escolheu a isenção tanto na 1ª operação (isenção × diferimento) quanto na 2ª (isenção × redução a zero de alíquota). Assinale a opção que apresenta a ordem obrigatória do art. 7º-A da LC nº 214/2025 e o julgamento exato das duas operações.",
+      "alternativas": {
+        "A": "Ordem: isenção, alíquota zero, suspensão conversível em zero, diferimento e redução parcial; logo, o contribuinte acertou nas duas operações por força de lei.",
+        "B": "Ordem: alíquota zero, suspensão com conversão em alíquota zero, isenção, diferimento e redução parcial; a 1ª está correta pela ordem legal (não por opção) e a 2ª está incorreta, prevalecendo a alíquota zero.",
+        "C": "Ordem: alíquota zero, isenção, diferimento, suspensão com conversão em alíquota zero e redução parcial; a 1ª está incorreta por caber diferimento e a 2ª está incorreta por prevalecer a alíquota zero.",
+        "D": "Não há ordem cogente entre isenção e alíquota zero porque ambas zeram o débito; assim, cabe opção do sujeito passivo na 2ª operação, mas na 1ª prevalece obrigatoriamente o diferimento."
+      },
+      "gabarito": "B",
+      "comentario_tecnico": "A alternativa B reproduz com precisão cirúrgica o art. 7º-A, I a V, da LC nº 214/2025 (incluído pela LC nº 227/2026) e o Conceito 3/3 do espelho do Prof. Rabelo: a hierarquia cogente (sem escolha do contribuinte!) é: 1º redução a zero de alíquota; 2º suspensão com conversão em alíquota zero; 3º isenção; 4º diferimento; e 5º redução parcial de alíquota. Por que alíquota zero vem em 1º e isenção em 3º? Porque a alíquota zero MANTÉM o crédito das etapas anteriores, enquanto a isenção ANULA o crédito a montante (salvo lei)! Assim: na 1ª operação (3º vs. 4º), aplica-se isenção pela lei (não por escolha); na 2ª (3º vs. 1º), errou a empresa — prevalece a alíquota zero!",
+      "espelho_p3": {
+        "quesito_label": "Quesito a) — 3,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "vedação de escolha pelo contribuinte (art. 7º-A)",
+          "1º alíquota zero; 2º suspensão c/ conversão; 3º isenção; 4º diferimento; 5º redução",
+          "1ª operação: isenção prevalece pela ordem legal",
+          "2ª operação: incorreta (prevalece redução a zero)"
+        ],
+        "criterio_pontuacao": "Apresentar a ordem de forma incompleta ou invertida derruba o candidato para Conceito 1/3 mesmo acertando a conclusão!"
+      },
+      "kit_citacao_memoria": [
+        "LC nº 214/2025, art. 7º-A, I a V (incluído pela LC nº 227/2026) — Ordem decrescente de favorabilidade na cadeia não cumulativa: Zero > Suspensão->Zero > Isenção > Diferimento > Redução Parcial"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L11: Quesito a (3,50 pts)",
+        "paragrafo_modelo_nota10": "Nos termos do art. 7º-A da LC nº 214/2025 (incluído pela LC nº 227/2026), o contribuinte não escolhe o benefício concorrente, prevalecendo a ordem obrigatória: (i) redução a zero de alíquota; (ii) suspensão com conversão em alíquota zero; (iii) isenção; (iv) diferimento; e (v) redução parcial de alíquota. Logo, na primeira operação, a isenção aplica-se pela precedência legal sobre o diferimento (e não por conveniência); na segunda, a escolha da isenção é incorreta, prevalecendo a redução a zero de alíquota."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Nos termos do art. 7º-A da LC nº 214/2025,",
+          "Logo, na primeira operação,"
+        ],
+        "alerta_gramatical": "Atenção à crase: 'redução a zero' NÃO leva crase ('zero' é numeral masculino!). Escrever 'redução à zero' gera erro de Morfossintaxe (NE_i)."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #10 — Concurso de Benefícios (Art. 7º-A) e Brindes/Bonificações (Art. 5º da LC 214/2025)",
+      "caso_comando_30l": "A Distribuidora Caetés Ltda., estabelecida em Maceió/AL no regime regular do IBS e da CBS, praticou as seguintes condutas auditadas: (1) em operação simultaneamente enquadrada em isenção e diferimento, escolheu a isenção e emitiu NF-e sem destaque; (2) em operação simultaneamente alcançada por isenção e redução a zero de alíquotas, escolheu novamente a isenção, alegando direito de opção pelo benefício mais conveniente; (3) em prestação de serviço contemplada por redução de 30% em uma norma e de 60% em outra, sem previsão de cumulação em nenhuma delas, somou ambas e aplicou redução de 90%; e (4) não recolheu IBS/CBS sobre distribuição gratuita de brindes (canetas, bonés e agendas em feira) nem sobre três bonificações a supermercados — (i) uma caixa extra a cada dez adquiridas, discriminada na NF-e da venda; (ii) unidades extras concedidas apenas a quem atingiu meta ao fim do trimestre; e (iii) unidades extras de bem sujeito a alíquota específica por unidade de medida, discriminadas na NF-e —, alegando não incidência por ausência de contraprestação.\n\nCom base na Lei Complementar nº 214/2025 (com as alterações da LC nº 227/2026), redija texto dissertativo de até 30 linhas abordando:\na) se o contribuinte pode escolher o tratamento aplicável no concurso de institutos desonerativos e se estão corretas as escolhas nas operações 1 e 2 [3,50 pontos];\nb) a regra aplicável ao concurso de reduções de alíquota de normas distintas e a correção da redução de 90% na operação 3 [2,50 pontos];\nc) a procedência da tese sobre fornecimentos sem contraprestação e a incidência do IBS/CBS sobre os brindes e cada uma das três práticas de bonificação [4,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #10 • Prof. Rabelo (Meta-08 • DISC.4611.143456)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined10_q2",
+      "caso_id": "GURUJA-INED-10",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito b — Concurso de Reduções de Alíquota (Art. 7º-A, Parágrafo Único)",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 82,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 Trib. Q2)",
+      "nivel_motivo": "Testa a armadilha de aplicação sucessiva/multiplicativa (1 - 0,7*0,4 = 72%) versus a regra legal expressa da maior redução isolada (60%).",
+      "enunciado": "Na terceira operação da Inédita Guruja #10 — serviço alcançado simultaneamente por redução de 30% em uma norma e por redução de 60% em outra, sem previsão expressa de cumulação —, embora seja vedada a soma aritmética de 90%, o art. 7º-A, parágrafo único, da LC nº 214/2025 determina a aplicação sucessiva dos redutores sobre a alíquota residual, resultando em redução efetiva de 72%.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Armadilha finíssima! Quando inexiste previsão expressa de cumulação entre duas reduções de alíquota aplicáveis à mesma operação, o art. 7º-A, parágrafo único, I e II, da LC nº 214/2025 NÃO manda aplicar redução sucessiva/cascata (72%) nem soma (90%): ele determina taxativamente que PREVALECERÁ A MAIOR REDUÇÃO isoladamente — isto é, aplica-se exclusivamente a redução de 60%!",
+      "espelho_p3": {
+        "quesito_label": "Quesito b) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "art. 7º-A, parágrafo único, I e II",
+          "cumulação depende de previsão expressa",
+          "ausente previsão, prevalece a maior redução",
+          "aplicação exclusiva de 60% (incorreta a soma de 90%)"
+        ],
+        "criterio_pontuacao": "Para fechar Conceito 2/2 (2,50 pts), é obrigatório mencionar AMBAS as regras: (1) exigência de previsão expressa p/ cumular e (2) prevalência da maior redução (60%)."
+      },
+      "kit_citacao_memoria": [
+        "LC nº 214/2025, art. 7º-A, parágrafo único — 'I - somente em caso de previsão expressa haverá a aplicação cumulativa das reduções; e II - não havendo previsão de cumulação, prevalecerá a maior redução.'"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L12–L18: Quesito b (2,50 pts)",
+        "paragrafo_modelo_nota10": "Consoante o art. 7º-A, parágrafo único, da LC nº 214/2025, no concurso de reduções de alíquota sobre a mesma operação — ainda que oriundas de normas distintas —, a cumulação depende de previsão legal expressa; na sua falta, prevalece apenas a maior redução. Portanto, na terceira operação, é incorreta a redução de 90%, aplicando-se exclusivamente a redução de 60%."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Consoante o art. 7º-A, parágrafo único,",
+          "Portanto, na terceira operação,"
+        ],
+        "alerta_gramatical": "Concordância com percentual: 'é incorreta a redução de 90%' (concorda com o núcleo determinado 'a redução')."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #10 — Concurso de Benefícios (Art. 7º-A) e Brindes/Bonificações (Art. 5º da LC 214/2025)",
+      "caso_comando_30l": "A Distribuidora Caetés Ltda., estabelecida em Maceió/AL no regime regular do IBS e da CBS, praticou as seguintes condutas auditadas: (1) em operação simultaneamente enquadrada em isenção e diferimento, escolheu a isenção e emitiu NF-e sem destaque; (2) em operação simultaneamente alcançada por isenção e redução a zero de alíquotas, escolheu novamente a isenção, alegando direito de opção pelo benefício mais conveniente; (3) em prestação de serviço contemplada por redução de 30% em uma norma e de 60% em outra, sem previsão de cumulação em nenhuma delas, somou ambas e aplicou redução de 90%; e (4) não recolheu IBS/CBS sobre distribuição gratuita de brindes (canetas, bonés e agendas em feira) nem sobre três bonificações a supermercados — (i) uma caixa extra a cada dez adquiridas, discriminada na NF-e da venda; (ii) unidades extras concedidas apenas a quem atingiu meta ao fim do trimestre; e (iii) unidades extras de bem sujeito a alíquota específica por unidade de medida, discriminadas na NF-e —, alegando não incidência por ausência de contraprestação.\n\nCom base na Lei Complementar nº 214/2025 (com as alterações da LC nº 227/2026), redija texto dissertativo de até 30 linhas abordando:\na) se o contribuinte pode escolher o tratamento aplicável no concurso de institutos desonerativos e se estão corretas as escolhas nas operações 1 e 2 [3,50 pontos];\nb) a regra aplicável ao concurso de reduções de alíquota de normas distintas e a correção da redução de 90% na operação 3 [2,50 pontos];\nc) a procedência da tese sobre fornecimentos sem contraprestação e a incidência do IBS/CBS sobre os brindes e cada uma das três práticas de bonificação [4,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #10 • Prof. Rabelo (Meta-08 • DISC.4611.143456)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined10_q3",
+      "caso_id": "GURUJA-INED-10",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito c — Brindes e 3 Modalidades de Bonificação (Art. 5º, II e § 1º da LC 214/2025)",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 93,
+      "nivel_ancora_prova": "Molde Cebraspe SEFAZ/AL 2026 (LC nº 214/2025, Art. 5º)",
+      "nivel_motivo": "Exige julgar simultaneamente as 4 situações de fornecimento gratuito do caso (brindes + 3 bonificações), incluindo a contraexceção ad rem do § 1º, II.",
+      "enunciado": "No Quesito c) da Inédita Guruja #10 (4,00 pontos), a auditoria avalia os brindes (canetas, bonés e agendas) e três bonificações a supermercados: (i) 1 caixa extra a cada 10 na NF-e da venda; (ii) unidades extras por meta trimestral; e (iii) unidades extras na NF-e de produto com alíquota específica por unidade de medida. Assinale o julgamento exato.",
+      "alternativas": {
+        "A": "Incidem IBS/CBS sobre os brindes e sobre as bonificações (ii) por depender de evento posterior e (iii) por alíquota específica; não incidem apenas sobre a bonificação (i) incondicional na NF-e.",
+        "B": "Incidem IBS/CBS apenas sobre a bonificação (ii) vinculada à meta trimestral; não incidem sobre os brindes promocionais nem sobre as bonificações (i) e (iii), pois constam da NF-e da venda.",
+        "C": "Incidem IBS/CBS sobre os brindes e sobre a bonificação (ii) por meta trimestral; não incidem sobre as bonificações (i) e (iii), pois a ressalva da NF-e sem evento posterior abrange alíquotas ad rem.",
+        "D": "Não incidem IBS/CBS sobre nenhum dos quatro fornecimentos, visto que o art. 5º da LC nº 214/2025 restringe o fato gerador às operações onerosas, exigindo apenas estorno proporcional de créditos."
+      },
+      "gabarito": "A",
+      "comentario_tecnico": "A alternativa A acerta 4/4 situações exigidas pelo Conceito 4/4 (4,00 pts): (1) o art. 5º, II, inclui expressamente o fornecimento de brindes e bonificações no campo de incidência do IBS/CBS (mesmo sem contraprestação); (2) BRINDES são sempre tributados, pois a exclusão do § 1º, I alcança apenas bonificações; (3) bonificação (i) consta da NF-e E não depende de evento posterior -> NÃO incide (art. 5º, § 1º, I); (4) bonificação (ii) por meta trimestral -> INCIDE (depende de evento posterior); e (5) bonificação (iii) de bem sujeito a alíquota específica (ad rem) por unidade de medida -> INCIDE MESMO CONSTANDO DA NF-E SEM EVENTO POSTERIOR (contraexceção do art. 5º, § 1º, II, pois na tributação por quantidade física toda unidade saída paga o valor fixo por medida!).",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 4,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "incidência expressa no art. 5º, II (mesmo sem contraprestação)",
+          "brindes tributados (sem ressalva legal)",
+          "caixa adicional na NF-e sem evento posterior: não incide (§ 1º, I)",
+          "meta trimestral: incide (evento posterior)",
+          "alíquota específica por unidade: incide mesmo na NF-e (§ 1º, II)"
+        ],
+        "criterio_pontuacao": "Cada uma das 4 situações vale 1 nível na escada 0..4 (4,00 pts); errar a contraexceção da alíquota específica custa 1,00 ponto cheio!"
+      },
+      "kit_citacao_memoria": [
+        "LC nº 214/2025, art. 5º, II e § 1º, I e II — Brindes: tributados; Bonificação na NF-e s/ evento posterior: não incide, SALVO bem com alíquota específica por unidade de medida (tributado!)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L19–L30: Quesito c (4,00 pts)",
+        "paragrafo_modelo_nota10": "Improcede a tese de não incidência sobre operações gratuitas, pois o art. 5º, II, da LC nº 214/2025 tributa expressamente brindes e bonificações. Os brindes sofrem incidência, já que a ressalva legal alcança só bonificações. Nestas: (a) a caixa adicional discriminada na NF-e sem evento posterior não é tributada (§ 1º, I); (b) a bonificação condicionada à meta trimestral é tributada, por depender de evento ulterior; e (c) o produto com alíquota específica por unidade de medida é tributado mesmo constando da NF-e (§ 1º, II)."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Improcede a tese de não incidência,",
+          "Quanto às práticas de bonificação,"
+        ],
+        "alerta_gramatical": "Observe a crase em 'condicionada à meta trimestral' e a ausência de crase em 'sujeito a alíquota específica' (artigo indefinido omitido)."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #10 — Concurso de Benefícios (Art. 7º-A) e Brindes/Bonificações (Art. 5º da LC 214/2025)",
+      "caso_comando_30l": "A Distribuidora Caetés Ltda., estabelecida em Maceió/AL no regime regular do IBS e da CBS, praticou as seguintes condutas auditadas: (1) em operação simultaneamente enquadrada em isenção e diferimento, escolheu a isenção e emitiu NF-e sem destaque; (2) em operação simultaneamente alcançada por isenção e redução a zero de alíquotas, escolheu novamente a isenção, alegando direito de opção pelo benefício mais conveniente; (3) em prestação de serviço contemplada por redução de 30% em uma norma e de 60% em outra, sem previsão de cumulação em nenhuma delas, somou ambas e aplicou redução de 90%; e (4) não recolheu IBS/CBS sobre distribuição gratuita de brindes (canetas, bonés e agendas em feira) nem sobre três bonificações a supermercados — (i) uma caixa extra a cada dez adquiridas, discriminada na NF-e da venda; (ii) unidades extras concedidas apenas a quem atingiu meta ao fim do trimestre; e (iii) unidades extras de bem sujeito a alíquota específica por unidade de medida, discriminadas na NF-e —, alegando não incidência por ausência de contraprestação.\n\nCom base na Lei Complementar nº 214/2025 (com as alterações da LC nº 227/2026), redija texto dissertativo de até 30 linhas abordando:\na) se o contribuinte pode escolher o tratamento aplicável no concurso de institutos desonerativos e se estão corretas as escolhas nas operações 1 e 2 [3,50 pontos];\nb) a regra aplicável ao concurso de reduções de alíquota de normas distintas e a correção da redução de 90% na operação 3 [2,50 pontos];\nc) a procedência da tese sobre fornecimentos sem contraprestação e a incidência do IBS/CBS sobre os brindes e cada uma das três práticas de bonificação [4,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #10 • Prof. Rabelo (Meta-08 • DISC.4611.143456)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined10_q4",
+      "caso_id": "GURUJA-INED-10",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesito c — Brinde Discriminado em Documento Fiscal Próprio",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "Molde Rabelo SEFAZ/AL 2026",
+      "nivel_motivo": "Testa o alerta 'FIQUE DE OLHO!' do espelho da Guruja #10 sobre tentativa de estender a ressalva documental das bonificações aos brindes.",
+      "enunciado": "À luz do art. 5º, II e § 1º, I, da LC nº 214/2025, caso a Distribuidora Caetés houvesse emitido documento fiscal específico discriminando previamente as canetas, bonés e agendas distribuídos na feira, sem condicioná-los a qualquer evento posterior, restaria afastada a incidência do IBS e da CBS sobre esses brindes.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Destaque literal do bloco 'FIQUE DE OLHO!' (P81) do espelho oficial da Guruja #10: o registro do BRINDE em documento fiscal sem evento posterior NÃO afasta a incidência do IBS e da CBS! A norma de exclusão do art. 5º, § 1º, I, refere-se exclusivamente às BONIFICAÇÕES concedidas dentro de uma operação comercial (que na prática reduzem o preço unitário médio dos bens vendidos naquela nota), jamais alcançando brindes promocionais distribuídos gratuitamente.",
+      "espelho_p3": {
+        "quesito_label": "Blindagem Anti-Pegadinha — Quesito c)",
+        "palavras_gatilho": [
+          "brinde ≠ bonificação comercial",
+          "ressalva do § 1º, I exclusiva para bonificações",
+          "incidência plena sobre brindes mesmo documentados"
+        ],
+        "criterio_pontuacao": "Deixar claro na redação que 'as ressalvas legais alcançam apenas as bonificações, sendo os brindes sempre tributados' blinda a nota máxima."
+      },
+      "kit_citacao_memoria": [
+        "Racional Econômico do Art. 5º, § 1º, I — Bonificação incondicional na NF-e equivale a desconto comercial incondicional em mercadoria; brinde é consumo final promocional"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L20–L23: Distinção Brinde vs. Bonificação",
+        "paragrafo_modelo_nota10": "Os brindes (canetas, bonés e agendas) sujeitam-se integralmente ao IBS e à CBS, ainda que documentados, porquanto a exclusão do art. 5º, § 1º, I, da LC nº 214/2025 restringe-se estritamente às bonificações incondicionais constantes da nota fiscal da venda."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Porquanto a exclusão legal restringe-se",
+          "Distintamente das bonificações comerciais,"
+        ],
+        "alerta_gramatical": "'Porquanto' equivale a 'porque/visto que' (conjunção causal escrita em uma única palavra)."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #10 — Concurso de Benefícios (Art. 7º-A) e Brindes/Bonificações (Art. 5º da LC 214/2025)",
+      "caso_comando_30l": "A Distribuidora Caetés Ltda., estabelecida em Maceió/AL no regime regular do IBS e da CBS, praticou as seguintes condutas auditadas: (1) em operação simultaneamente enquadrada em isenção e diferimento, escolheu a isenção e emitiu NF-e sem destaque; (2) em operação simultaneamente alcançada por isenção e redução a zero de alíquotas, escolheu novamente a isenção, alegando direito de opção pelo benefício mais conveniente; (3) em prestação de serviço contemplada por redução de 30% em uma norma e de 60% em outra, sem previsão de cumulação em nenhuma delas, somou ambas e aplicou redução de 90%; e (4) não recolheu IBS/CBS sobre distribuição gratuita de brindes (canetas, bonés e agendas em feira) nem sobre três bonificações a supermercados — (i) uma caixa extra a cada dez adquiridas, discriminada na NF-e da venda; (ii) unidades extras concedidas apenas a quem atingiu meta ao fim do trimestre; e (iii) unidades extras de bem sujeito a alíquota específica por unidade de medida, discriminadas na NF-e —, alegando não incidência por ausência de contraprestação.\n\nCom base na Lei Complementar nº 214/2025 (com as alterações da LC nº 227/2026), redija texto dissertativo de até 30 linhas abordando:\na) se o contribuinte pode escolher o tratamento aplicável no concurso de institutos desonerativos e se estão corretas as escolhas nas operações 1 e 2 [3,50 pontos];\nb) a regra aplicável ao concurso de reduções de alíquota de normas distintas e a correção da redução de 90% na operação 3 [2,50 pontos];\nc) a procedência da tese sobre fornecimentos sem contraprestação e a incidência do IBS/CBS sobre os brindes e cada uma das três práticas de bonificação [4,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #10 • Prof. Rabelo (Meta-08 • DISC.4611.143456)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined11_q1",
+      "caso_id": "GURUJA-INED-11",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — Competência Origem/Destino e Titularidade/Cotitularidade (Arts. 3º e 4º da LC 227/2026)",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 93,
+      "nivel_ancora_prova": "Molde Cebraspe SEFAZ/AL 2026 (LC nº 227/2026, Arts. 3º e 4º)",
+      "nivel_motivo": "Cruza os dois critérios territoriais de competência do art. 3º com a trava de esferas diversas e a condição de 'participante' do art. 4º, § 3º.",
+      "enunciado": "Nos Quesitos a) e b) da Inédita Guruja #11 (5,00 pontos), Alfa (Recife/PE) vendeu com indício de subfaturamento a Beta (Maceió/AL) e Gama (Arapiraca/AL), habilitando-se na fiscalização de Alfa os Estados de AL e PE e o Município de Maceió. Assinale a análise integralmente fiel aos arts. 3º e 4º da LC nº 227/2026.",
+      "alternativas": {
+        "A": "Alagoas fiscaliza Beta e Gama pelo estabelecimento e Alfa pelo destino; contudo, PE e AL não podem ser titular e cotitular em Alfa, pois Maceió deve ocupar uma dessas posições (esferas distintas), ficando o outro Estado como participante.",
+        "B": "Alagoas só pode fiscalizar Beta e Gama, dependendo de delegação expressa de Pernambuco para fiscalizar Alfa; em Alfa, PE será obrigatoriamente titular e AL cotitular, atuando Maceió apenas como observador municipal.",
+        "C": "Alagoas fiscaliza as três empresas pelo critério exclusivo do destino; em Alfa, PE e AL podem figurar como titular e cotitular porque o valor estadual do IBS supera o municipal, cabendo a Maceió a condição de participante.",
+        "D": "Alagoas fiscaliza Beta e Gama pelo estabelecimento e Alfa pelo destino; em Alfa, os três entes habilitados atuam simultaneamente como cotitulares em igualdade procedimental, lavrando três autos de infração autônomos."
+      },
+      "gabarito": "A",
+      "comentario_tecnico": "A alternativa A contempla os Conceitos Máximos dos Quesitos 1.1 e 1.2 (2,00 + 3,00 = 5,00 pts): (1) pelo art. 3º, I e II, 'a' (e § 1º), AL fiscaliza Beta e Gama por estarem situadas em seu território (inc. I) e fiscaliza Alfa (mesmo sediada em Recife/PE!) por realizar operações destinadas ao território alagoano, inclusive diante de indícios (inc. II, 'a' e § 1º); e (2) pelo art. 4º, § 3º, I a III, só há UMA administração titular e UMA cotitular, obrigatoriamente de ESFERAS FEDERATIVAS DIVERSAS (salvo DF ou ausência de interessado de outra esfera). Como Maceió (esfera municipal) se habilitou, Maceió DEVE ser titular ou cotitular com um dos Estados, e o outro Estado habilitado atua na condição jurídica de PARTICIPANTE!",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "art. 3º, I (estabelecimento: Beta/Gama) e II, 'a' (destino: Alfa)",
+          "art. 4º, § 3º, I–III (esferas federativas distintas)",
+          "Maceió obrigatoriamente titular ou cotitular",
+          "Estado excedente atua como participante"
+        ],
+        "criterio_pontuacao": "No Quesito 1.2, esquecer de nomear a condição de 'participante' do outro Estado habilitado rebaixa do Conceito 4 para o Conceito 3!"
+      },
+      "kit_citacao_memoria": [
+        "LC nº 227/2026, art. 3º, I e II, 'a' e § 1º — Competência concorrente pelo território do sujeito passivo e pelo território de destino (inclusive indícios)",
+        "LC nº 227/2026, art. 4º, § 3º, I a III — 1 Titular + 1 Cotitular de esferas diversas; demais habilitados = Participantes (com delegação p/ lançamento)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L6: Quesito a (2,00 pts) | L7–L15: Quesito b (3,00 pts)",
+        "paragrafo_modelo_nota10": "Pelo art. 3º, I e II, 'a', da LC nº 227/2026, Alagoas pode fiscalizar as três empresas: Beta e Gama pelo estabelecimento em seu território e Alfa pelo destino alagoano das operações com indícios de subfaturamento. Contudo, Pernambuco e Alagoas não podem ser titular e cotitular na fiscalização de Alfa (art. 4º, § 3º, I–III), pois exige-se dupla de esferas federativas distintas; habilitado o Município de Maceió, este integrará a titularidade ou cotitularidade com um Estado, figurando o outro Estado como participante."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Pelo art. 3º, I e II, 'a', da LC nº 227/2026,",
+          "Contudo, nos termos do art. 4º, § 3º,"
+        ],
+        "alerta_gramatical": "Grafia oficial sem hífen: 'cotitular' e 'cotitularidade' (prefixo 'co-' aglutina-se diretamente, como em 'coautor' e 'corréu')."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #11 — Fiscalização Compartilhada do IBS na LC 227/2026: Titularidade, Convênio e Multa Punitiva",
+      "caso_comando_30l": "A empresa Alfa, distribuidora estabelecida em Recife/PE, vendeu mercadorias às empresas Beta (Maceió/AL) e Gama (Arapiraca/AL). Diante de indícios de subfaturamento, a SEFAZ/AL registrou em sistema eletrônico interesse em fiscalizar o IBS das três empresas naquele período. Além do Estado de Alagoas, apenas o Estado de Pernambuco e o Município de Maceió (este quanto à empresa Alfa) manifestaram interesse no procedimento sobre o mesmo período e fatos geradores. Ademais, o Estado de Alagoas e o Município de Maceió haviam celebrado convênio atribuindo exclusivamente ao fisco municipal a fiscalização do IBS dos optantes pelo Simples Nacional estabelecidos na capital e, ao fisco estadual, a dos demais contribuintes.\n\nÀ luz da Lei Complementar nº 227/2026, redija texto dissertativo de até 30 linhas abordando necessariamente:\na) a competência do Estado de Alagoas para fiscalizar cada uma das três empresas mencionadas [2,00 pontos];\nb) a possibilidade de as administrações tributárias dos Estados de Pernambuco e de Alagoas figurarem, respectivamente, como titular e cotitular na fiscalização de Alfa [3,00 pontos];\nc) a validade do convênio celebrado entre o Estado de Alagoas e o Município de Maceió [2,00 pontos];\nd) a titularidade dos valores do crédito tributário constituído em auto de infração que contemple o IBS devido ao Município de Arapiraca, multa punitiva e juros de mora sobre essa multa [3,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #11 • Prof. Addan (Meta-08 • DISC.4611.143457)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined11_q2",
+      "caso_id": "GURUJA-INED-11",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito c — Vedação à Segregação Fiscalizatória por Convênio (Art. 4º, Caput, LC 227/2026)",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 83,
+      "nivel_ancora_prova": "Molde Cebraspe SEFAZ/AL 2026 (LC nº 227/2026)",
+      "nivel_motivo": "Contrasta a intuição de cooperação federativa via convênio com a vedação expressa do art. 4º, caput, da LC 227/2026 contra fatiamento por porte/Simples.",
+      "enunciado": "No exame do Quesito c) da Inédita Guruja #11, o convênio celebrado entre o Estado de Alagoas e o Município de Maceió — reservando exclusivamente ao fisco municipal a fiscalização do IBS dos optantes pelo Simples Nacional sediados na capital e ao fisco estadual a dos demais contribuintes — é juridicamente inválido, porquanto o art. 4º, caput, da LC nº 227/2026 veda a segregação de fiscalização entre esferas federativas por atividade econômica, porte do sujeito passivo ou qualquer outro critério.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Tese exata do Conceito 3/3 do Quesito 1.3 (2,00 pts): para impedir 'feudos fiscalizatórios' entre Estados e Municípios, o art. 4º, caput, da LC nº 227/2026 atribui ao CGIBS a coordenação integrada da fiscalização do IBS e VEDA expressamente a segregação de fiscalização entre esferas federativas por atividade econômica (ex.: comércio vs. serviços), porte do sujeito passivo ou qualquer outro critério — o que fulmina de nulidade o convênio que segrega contribuintes pela opção ao Simples Nacional!",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 2,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "convênio inválido / nulo",
+          "art. 4º, caput, da LC nº 227/2026",
+          "vedação à segregação entre esferas federativas",
+          "atividade econômica, porte ou opção pelo Simples Nacional"
+        ],
+        "criterio_pontuacao": "Para fechar Conceito 3/3, além de declarar inválido por vedação à segregação, deve explicitar os critérios vedados (atividade, porte ou outros, incluindo Simples Nacional)."
+      },
+      "kit_citacao_memoria": [
+        "LC nº 227/2026, art. 4º, caput — '...vedada a segregação de fiscalização entre esferas federativas por atividade econômica, porte do sujeito passivo ou qualquer outro critério.'"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L16–L21: Quesito c (2,00 pts)",
+        "paragrafo_modelo_nota10": "Ademais, à luz do art. 4º, caput, da LC nº 227/2026, o convênio entre o Estado de Alagoas e o Município de Maceió é inválido, visto que a norma proíbe a segregação das atividades de fiscalização do IBS entre esferas federativas por atividade econômica, porte do sujeito passivo ou qualquer outro critério, abrangendo a opção pelo Simples Nacional."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Ademais, à luz do art. 4º, caput,",
+          "No tocante ao ajuste bilateral,"
+        ],
+        "alerta_gramatical": "Evite pleonasmos como 'exclusivamente apenas'; mantenha 'proíbe a segregação... por porte ou qualquer outro critério'."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #11 — Fiscalização Compartilhada do IBS na LC 227/2026: Titularidade, Convênio e Multa Punitiva",
+      "caso_comando_30l": "A empresa Alfa, distribuidora estabelecida em Recife/PE, vendeu mercadorias às empresas Beta (Maceió/AL) e Gama (Arapiraca/AL). Diante de indícios de subfaturamento, a SEFAZ/AL registrou em sistema eletrônico interesse em fiscalizar o IBS das três empresas naquele período. Além do Estado de Alagoas, apenas o Estado de Pernambuco e o Município de Maceió (este quanto à empresa Alfa) manifestaram interesse no procedimento sobre o mesmo período e fatos geradores. Ademais, o Estado de Alagoas e o Município de Maceió haviam celebrado convênio atribuindo exclusivamente ao fisco municipal a fiscalização do IBS dos optantes pelo Simples Nacional estabelecidos na capital e, ao fisco estadual, a dos demais contribuintes.\n\nÀ luz da Lei Complementar nº 227/2026, redija texto dissertativo de até 30 linhas abordando necessariamente:\na) a competência do Estado de Alagoas para fiscalizar cada uma das três empresas mencionadas [2,00 pontos];\nb) a possibilidade de as administrações tributárias dos Estados de Pernambuco e de Alagoas figurarem, respectivamente, como titular e cotitular na fiscalização de Alfa [3,00 pontos];\nc) a validade do convênio celebrado entre o Estado de Alagoas e o Município de Maceió [2,00 pontos];\nd) a titularidade dos valores do crédito tributário constituído em auto de infração que contemple o IBS devido ao Município de Arapiraca, multa punitiva e juros de mora sobre essa multa [3,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #11 • Prof. Addan (Meta-08 • DISC.4611.143457)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined11_q3",
+      "caso_id": "GURUJA-INED-11",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito d — Titularidade do IBS Principal vs. Multa Punitiva e Juros (Art. 4º, §§ 1º e 2º, LC 227/2026)",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 95,
+      "nivel_ancora_prova": "Molde Cebraspe SEFAZ/AL 2026 (LC nº 227/2026, Art. 4º, §§ 1º e 2º)",
+      "nivel_motivo": "Exige romper com o princípio de que o acessório segue o principal, separando o IBS municipal de Arapiraca da multa punitiva e dos juros sobre ela.",
+      "enunciado": "No Quesito d) da Inédita Guruja #11 (3,00 pontos), lavra-se auto de infração contemplando o IBS devido ao Município de Arapiraca/AL (que não manifestou interesse na fiscalização), multa punitiva e juros de mora incidentes sobre essa multa. Segundo o art. 4º, §§ 1º a 3º, da LC nº 227/2026, assinale a destinação correta.",
+      "alternativas": {
+        "A": "Tanto o IBS municipal quanto a multa punitiva e os juros sobre ela pertencem a Arapiraca, pois a sanção tributária acessória acompanha a titularidade constitucional da receita principal.",
+        "B": "Nenhum valor é constituído em favor de Arapiraca no auto conjunto, pois sua inércia no sistema eletrônico impede o lançamento da parcela municipal até fiscalização própria ulterior.",
+        "C": "O IBS municipal e os juros de mora sobre a multa pertencem a Arapiraca, destinando-se apenas o principal da multa punitiva ao fundo administrativo próprio do Comitê Gestor do IBS.",
+        "D": "O principal do IBS municipal pertence a Arapiraca (por delegação presumida), mas a multa punitiva e os juros de mora sobre ela pertencem apenas aos entes que fiscalizaram, excluindo-se Arapiraca por não ter se habilitado."
+      },
+      "gabarito": "D",
+      "comentario_tecnico": "A alternativa D entrega os 4 degraus do Conceito 4/4 (3,00 pts) do Quesito 1.4! Veja a engenharia brilhante da LC nº 227/2026: (1) pelo art. 4º, § 3º, IV e V, presume-se delegação do ente não habilitado (Arapiraca) às administrações titular e cotitular para constituir o lançamento pelo somatório das alíquotas estadual + municipal, com crédito principal do IBS individualizado para Arapiraca; CONTUDO, (2) pelo art. 4º, §§ 1º e 2º, o valor correspondente à MULTA PUNITIVA e aos JUROS DE MORA SOBRE ELA INCIDENTES pertence exclusivamente aos entes federativos que PROMOVERAM A FISCALIZAÇÃO (rateado segundo disciplina do CGIBS), ficando Arapiraca excluído dessa parcela punitiva/moratória por não ter manifestado interesse no procedimento!",
+      "espelho_p3": {
+        "quesito_label": "Quesito d) — 3,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "integralidade do auto NÃO pertence a Arapiraca",
+          "IBS principal municipal pertence a Arapiraca",
+          "multa punitiva e juros sobre ela cabem aos entes fiscalizadores (art. 4º, § 1º)",
+          "exclusão de Arapiraca por ausência de habilitação"
+        ],
+        "criterio_pontuacao": "Esquecer os juros de mora sobre a multa (Conceito 3) ou não explicar o motivo da exclusão de Arapiraca — ausência de habilitação (Conceito 4) — impede os 3,00 pts."
+      },
+      "kit_citacao_memoria": [
+        "LC nº 227/2026, art. 4º, § 1º — 'O valor integrante do crédito tributário relativo ao IBS que corresponda a multa punitiva e aos juros de mora sobre ela incidentes pertence aos entes federativos que promoverem a fiscalização...'"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L22–L30: Quesito d (3,00 pts)",
+        "paragrafo_modelo_nota10": "Por fim, nos termos do art. 4º, §§ 1º, 2º e 3º, IV e V, da LC nº 227/2026, a integralidade do crédito constituído não pertencerá ao Município de Arapiraca: embora lhe caiba o valor principal do IBS municipal de destino (lançado por delegação presumida), a multa punitiva e os juros de mora sobre ela incidentes pertencem exclusivamente aos entes que promoveram a fiscalização, excluindo-se Arapiraca por não ter manifestado interesse em participar do procedimento."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, nos termos do art. 4º, §§ 1º e 2º,",
+          "Embora lhe caiba o valor principal,"
+        ],
+        "alerta_gramatical": "Pronome oblíquo após conjunção subordinativa: 'embora lhe caiba' (próclise obrigatória atraída por 'embora'!)."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #11 — Fiscalização Compartilhada do IBS na LC 227/2026: Titularidade, Convênio e Multa Punitiva",
+      "caso_comando_30l": "A empresa Alfa, distribuidora estabelecida em Recife/PE, vendeu mercadorias às empresas Beta (Maceió/AL) e Gama (Arapiraca/AL). Diante de indícios de subfaturamento, a SEFAZ/AL registrou em sistema eletrônico interesse em fiscalizar o IBS das três empresas naquele período. Além do Estado de Alagoas, apenas o Estado de Pernambuco e o Município de Maceió (este quanto à empresa Alfa) manifestaram interesse no procedimento sobre o mesmo período e fatos geradores. Ademais, o Estado de Alagoas e o Município de Maceió haviam celebrado convênio atribuindo exclusivamente ao fisco municipal a fiscalização do IBS dos optantes pelo Simples Nacional estabelecidos na capital e, ao fisco estadual, a dos demais contribuintes.\n\nÀ luz da Lei Complementar nº 227/2026, redija texto dissertativo de até 30 linhas abordando necessariamente:\na) a competência do Estado de Alagoas para fiscalizar cada uma das três empresas mencionadas [2,00 pontos];\nb) a possibilidade de as administrações tributárias dos Estados de Pernambuco e de Alagoas figurarem, respectivamente, como titular e cotitular na fiscalização de Alfa [3,00 pontos];\nc) a validade do convênio celebrado entre o Estado de Alagoas e o Município de Maceió [2,00 pontos];\nd) a titularidade dos valores do crédito tributário constituído em auto de infração que contemple o IBS devido ao Município de Arapiraca, multa punitiva e juros de mora sobre essa multa [3,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #11 • Prof. Addan (Meta-08 • DISC.4611.143457)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined11_q4",
+      "caso_id": "GURUJA-INED-11",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesito b — Exceção Legal de Titular e Cotitular da Mesma Esfera (Art. 4º, § 3º, II, LC 227/2026)",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 90,
+      "nivel_ancora_prova": "Molde Cebraspe SEFAZ/AL 2026 (LC nº 227/2026, Art. 4º, § 3º, II)",
+      "nivel_motivo": "Explora a exceção expressa do inciso II do § 3º do art. 4º (ausência de interessado de esfera diversa) contrastando-a com o cenário em que Maceió se habilitou.",
+      "enunciado": "De acordo com o art. 4º, § 3º, I e II, da LC nº 227/2026, se na fiscalização da empresa Gama (estabelecida em Arapiraca/AL) apenas os Estados de Pernambuco e de Alagoas registrassem interesse — sem habilitação de nenhum município —, ainda assim ambos os Estados estariam impedidos de figurar como titular e cotitular por pertencerem à mesma esfera federativa.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Distinguishing cirúrgico do art. 4º, § 3º, I e II, da LC nº 227/2026: a regra geral (inciso I) exige titular e cotitular de esferas federativas diversas, MAS traz duas ressalvas expressas: (1) Distrito Federal e (2) QUANDO NÃO HOUVER ADMINISTRAÇÃO TRIBUTÁRIA DE ESFERA DIVERSA INTERESSADA EM PARTICIPAR DO PROCEDIMENTO (inciso II: 'a administração tributária titular e cotitular da fiscalização podem ser da mesma esfera federativa')! Na empresa Alfa, PE e AL só ficaram impedidos de formar a dupla titular/cotitular PORQUE o Município de Maceió (esfera diversa) manifestou interesse!",
+      "espelho_p3": {
+        "quesito_label": "Blindagem Fina — Quesito b) (Art. 4º, § 3º, I e II)",
+        "palavras_gatilho": [
+          "regra: esferas federativas diversas",
+          "exceções: Distrito Federal ou ausência de outra esfera interessada",
+          "presença de Maceió aciona a regra geral em Alfa"
+        ],
+        "criterio_pontuacao": "Mostrar na redação que PE e AL só não podem ser titular/cotitular em Alfa 'porque o Município de Maceió (esfera diversa) manifestou interesse' evidencia domínio absoluto da LC 227/2026."
+      },
+      "kit_citacao_memoria": [
+        "LC nº 227/2026, art. 4º, § 3º, II — 'caso não haja administração tributária de esferas federativas diversas interessadas em participar do procedimento... titular e cotitular da fiscalização podem ser da mesma esfera federativa'"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L9–L15: Fundamentação de Maceió no Quesito b",
+        "paragrafo_modelo_nota10": "Como o Município de Maceió manifestou interesse no procedimento sobre Alfa, afasta-se a exceção de ausência de outra esfera (art. 4º, § 3º, II, da LC nº 227/2026), tornando obrigatória sua presença como titular ou cotitular ao lado de um dos Estados e relegando o outro Estado habilitado à condição de participante."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Como o Município de Maceió manifestou interesse,",
+          "Consequentemente, afasta-se a ressalva legal,"
+        ],
+        "alerta_gramatical": "Crase obrigatória em 'relegando o outro Estado à condição de participante' (regência 'relegar a' + 'a condição')."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Inédita Guruja #11 — Fiscalização Compartilhada do IBS na LC 227/2026: Titularidade, Convênio e Multa Punitiva",
+      "caso_comando_30l": "A empresa Alfa, distribuidora estabelecida em Recife/PE, vendeu mercadorias às empresas Beta (Maceió/AL) e Gama (Arapiraca/AL). Diante de indícios de subfaturamento, a SEFAZ/AL registrou em sistema eletrônico interesse em fiscalizar o IBS das três empresas naquele período. Além do Estado de Alagoas, apenas o Estado de Pernambuco e o Município de Maceió (este quanto à empresa Alfa) manifestaram interesse no procedimento sobre o mesmo período e fatos geradores. Ademais, o Estado de Alagoas e o Município de Maceió haviam celebrado convênio atribuindo exclusivamente ao fisco municipal a fiscalização do IBS dos optantes pelo Simples Nacional estabelecidos na capital e, ao fisco estadual, a dos demais contribuintes.\n\nÀ luz da Lei Complementar nº 227/2026, redija texto dissertativo de até 30 linhas abordando necessariamente:\na) a competência do Estado de Alagoas para fiscalizar cada uma das três empresas mencionadas [2,00 pontos];\nb) a possibilidade de as administrações tributárias dos Estados de Pernambuco e de Alagoas figurarem, respectivamente, como titular e cotitular na fiscalização de Alfa [3,00 pontos];\nc) a validade do convênio celebrado entre o Estado de Alagoas e o Município de Maceió [2,00 pontos];\nd) a titularidade dos valores do crédito tributário constituído em auto de infração que contemple o IBS devido ao Município de Arapiraca, multa punitiva e juros de mora sobre essa multa [3,00 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #11 • Prof. Addan (Meta-08 • DISC.4611.143457)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined12_q1",
+      "caso_id": "GURUJA-INED-12",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/d — Compensação Espúria nas Saídas e Efeito Líquido no Registro E110",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 89,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 Geral Q2 • Auditoria da EFD ICMS/IPI)",
+      "nivel_motivo": "Testa a armadilha aritmética de cobrar R$ 14.000,00 em vez de R$ 4.000,00 no E110 e exige os dois reflexos contábeis possíveis (saldo devedor vs. saldo credor).",
+      "enunciado": "Nos Quesitos a) e d) da Inédita Guruja #12 (5,00 pontos), a NF-e 1.502 autorizada (ICMS R$ 10.000) foi omitida, a NF-e 1.503 cancelada sem circulação (ICMS R$ 10.000) foi escriturada com débito, e uma entrada com ICMS de R$ 8.000 foi creditada por R$ 12.000. Assinale o reflexo exato na apuração do ICMS próprio.",
+      "alternativas": {
+        "A": "No Registro E110, o efeito líquido nas saídas é nulo (+R$ 10 mil omitido compensado por -R$ 10 mil indevido), restando glosa de R$ 4.000,00 no crédito de entrada, que eleva o ICMS a recolher ou reduz em R$ 4.000,00 o saldo credor.",
+        "B": "No Registro E110, exige-se o débito omitido de R$ 10.000,00 da NF-e 1.502 sem estornar o débito da NF-e 1.503 declarada, somado à glosa de R$ 4.000,00 na entrada, elevando o imposto devido em R$ 14.000,00.",
+        "C": "No Registro C190 de apuração mensal, tanto as saídas quanto as entradas compensam-se parcialmente, gerando diferença líquida a recolher de R$ 6.000,00 referente apenas à multa isolada por escrituração de nota cancelada.",
+        "D": "No Registro E210 do ICMS próprio, o efeito líquido nas saídas é de R$ 10.000,00 e na entrada é de R$ 12.000,00, resultando em lançamento de ofício de R$ 22.000,00 independentemente do saldo credor acumulado."
+      },
+      "gabarito": "A",
+      "comentario_tecnico": "A alternativa A entrega 100% dos pontos do Quesito 4 (2,50 pts): (1) o registro do Bloco E para apuração do ICMS próprio é o E110 (E210 é ICMS-ST!); (2) nas saídas, como o enunciado afirma que a operação da NF-e 1.503 cancelada NÃO se concretizou, o débito de R$ 10.000,00 nela escriturado era indevido e compensou aritmeticamente o débito omitido de R$ 10.000,00 da NF-e 1.502 -> efeito líquido de imposto nas saídas = ZERO (sem prejuízo de multas formais por obrigação acessória, fora do cálculo do imposto apurado no E110); (3) nas entradas, glosa-se o excesso de crédito de R$ 4.000,00 (R$ 12.000 - R$ 8.000); e (4) o espelho exige citar os DOIS reflexos possíveis conforme o saldo do período: aumenta em R$ 4.000,00 o ICMS a recolher OU reduz em R$ 4.000,00 o saldo credor a transportar!",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e d) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "compensação espúria no confronto global (NF-e 1.502 × 1.503)",
+          "Registro E110 (apuração do ICMS próprio)",
+          "efeito líquido nulo nas saídas (+10.000 e -10.000)",
+          "glosa de crédito de R$ 4.000,00 (12.000 - 8.000)",
+          "aumenta ICMS a recolher OU reduz saldo credor a transportar"
+        ],
+        "criterio_pontuacao": "No Quesito 4, omitir 'ou reduz em igual valor o saldo credor a transportar' perde 0,25 a 0,50 pt na conclusão!"
+      },
+      "kit_citacao_memoria": [
+        "Guia Prático EFD ICMS/IPI v3.2.2 — Registro E110 (Apuração do ICMS — Operações Próprias) vs. Registro E210 (Apuração do ICMS — Substituição Tributária)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L23–L30: Quesito d (2,50 pts)",
+        "paragrafo_modelo_nota10": "Por fim, o registro E110 do Bloco E apura o ICMS próprio. Nas saídas, o débito omitido de R$ 10.000,00 (NF-e 1.502) compensou-se com o débito indevido de R$ 10.000,00 da NF-e 1.503 cancelada, gerando efeito líquido nulo. Nas entradas, houve crédito indevido de R$ 4.000,00 (R$ 12.000,00 escriturados ante R$ 8.000,00 destacados), cuja glosa eleva em R$ 4.000,00 o ICMS a recolher ou reduz em igual montante o saldo credor a transportar."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, o registro E110 do Bloco E",
+          "Cujo estorno eleva em R$ 4.000,00"
+        ],
+        "alerta_gramatical": "Padronize valores monetários com centavos ('R$ 10.000,00' e 'R$ 4.000,00') para evitar oscilação estética na folha."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #12 — Cruzamento NF-e × EFD em Maceió/AL: Compensação Espúria, C100/C170/C190 e E110",
+      "caso_comando_30l": "Em auditoria sobre atacadista de materiais de construção em Maceió/AL (março/2026), o auditor fiscal verificou inicialmente que o total de saídas e de débitos de ICMS nas NF-e autorizadas coincidia com os totais da EFD ICMS/IPI. No cruzamento individualizado, contudo, apurou: NF-e 1.501 (Autorizada, R$ 30.000 / ICMS R$ 6.000 — escriturada); NF-e 1.502 (Autorizada, R$ 50.000 / ICMS R$ 10.000 — não escriturada); NF-e 1.503 (Cancelada sem circulação, R$ 50.000 / ICMS R$ 10.000 — escriturada como regular com débito); e NF-e 1.504 (Autorizada, R$ 20.000 / ICMS R$ 4.000 — escriturada). Nas entradas para revenda, uma NF-e autorizada com destaque de R$ 8.000,00 foi escriturada com crédito de R$ 12.000,00. O contribuinte alegou que a coincidência dos totais globais de saída comprovaria a regularidade fiscal.\n\nDiante do exposto, responda fundamentadamente, em até 30 linhas:\na) assiste razão ao contribuinte quanto às saídas? Identifique as inconsistências e explique por que passaram despercebidas no confronto global [2,50 pontos];\nb) qual informação permite cruzar individual e inequivocamente NF-e e EFD, em qual registro do Bloco C ela consta e qual a finalidade desse registro? [2,50 pontos];\nc) como o auditor utiliza os registros C170 e C190 para auditar as entradas e qual a diferença central de detalhamento entre ambos? [2,50 pontos];\nd) qual registro do Bloco E apura o ICMS próprio e qual o efeito líquido justificado das inconsistências de entrada e saída sobre a apuração do período? [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #12 (Meta-08 • DISC.4611.143458)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined12_q2",
+      "caso_id": "GURUJA-INED-12",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesitos b/c — Chave de 44 Dígitos no C100 e Granularidade C170 vs. C190",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 82,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 + SEFAZ/SE 2025 (EFD Bloco C)",
+      "nivel_motivo": "Testa a composição exata da chave de consolidação do Registro C190 (CST + CFOP + Alíquota, sem NCM nem código do item).",
+      "enunciado": "Ao responder aos Quesitos b) e c) da Inédita Guruja #12, o candidato deve indicar a chave de acesso de 44 dígitos no Registro C100 como identificador unívoco do documento fiscal e esclarecer que, enquanto o Registro C170 detalha individualmente cada item da nota de entrada, o Registro C190 consolida os valores do documento fiscal agrupando-os pela combinação de NCM, CFOP e código interno do produto.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! A primeira metade está perfeita (chave de acesso de 44 dígitos no campo CHV_NFE do Registro C100 + detalhamento por item no C170), MAS o final traz uma pegadinha mortal de EFD: o Registro C190 (Registro Analítico do Documento) NÃO agrupa por NCM nem por código interno do produto (esses ficam no Bloco 0 / 0200 e C170)! O C190 consolida cada documento fiscal exclusivamente pela combinação tripla de CST_ICMS (Código de Situação Tributária), CFOP e ALIQ_ICMS (alíquota do ICMS), valendo 0,75 ponto no espelho!",
+      "espelho_p3": {
+        "quesito_label": "Quesitos b) e c) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "chave de acesso de 44 dígitos (identificador único)",
+          "Registro C100 (dados gerais de entrada e saída)",
+          "Registro C170 (detalhamento individual por item × XML)",
+          "Registro C190 (consolidação por CST, CFOP e alíquota do ICMS)"
+        ],
+        "criterio_pontuacao": "Citar a trinca exata do C190 (CST + CFOP + alíquota do ICMS) vale 0,75 pt isolado no Quesito 3!"
+      },
+      "kit_citacao_memoria": [
+        "Guia Prático EFD ICMS/IPI v3.2.2 — Registro C190: consolidação obrigatória do documento fiscal pela combinação `CST_ICMS` + `CFOP` + `ALIQ_ICMS`"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L9–L14: Quesito b (2,50 pts) | L15–L22: Quesito c (2,50 pts)",
+        "paragrafo_modelo_nota10": "O cruzamento inequívoco utiliza a chave de acesso de 44 dígitos da NF-e, informada no registro C100 do Bloco C, que reúne os dados gerais de cada documento de entrada ou saída. Nas entradas, o registro C170 detalha individualmente cada item (permitindo confrontar quantidade, base, alíquota e ICMS com o XML), enquanto o registro C190 consolida os itens do documento pela combinação de CST, CFOP e alíquota do ICMS."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "O cruzamento inequívoco utiliza",
+          "Enquanto o registro C170 detalha"
+        ],
+        "alerta_gramatical": "Concordância: 'a chave de acesso... informada no registro C100' (feminino) e 'o registro C100, que reúne' (com acento em 'reúne')."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #12 — Cruzamento NF-e × EFD em Maceió/AL: Compensação Espúria, C100/C170/C190 e E110",
+      "caso_comando_30l": "Em auditoria sobre atacadista de materiais de construção em Maceió/AL (março/2026), o auditor fiscal verificou inicialmente que o total de saídas e de débitos de ICMS nas NF-e autorizadas coincidia com os totais da EFD ICMS/IPI. No cruzamento individualizado, contudo, apurou: NF-e 1.501 (Autorizada, R$ 30.000 / ICMS R$ 6.000 — escriturada); NF-e 1.502 (Autorizada, R$ 50.000 / ICMS R$ 10.000 — não escriturada); NF-e 1.503 (Cancelada sem circulação, R$ 50.000 / ICMS R$ 10.000 — escriturada como regular com débito); e NF-e 1.504 (Autorizada, R$ 20.000 / ICMS R$ 4.000 — escriturada). Nas entradas para revenda, uma NF-e autorizada com destaque de R$ 8.000,00 foi escriturada com crédito de R$ 12.000,00. O contribuinte alegou que a coincidência dos totais globais de saída comprovaria a regularidade fiscal.\n\nDiante do exposto, responda fundamentadamente, em até 30 linhas:\na) assiste razão ao contribuinte quanto às saídas? Identifique as inconsistências e explique por que passaram despercebidas no confronto global [2,50 pontos];\nb) qual informação permite cruzar individual e inequivocamente NF-e e EFD, em qual registro do Bloco C ela consta e qual a finalidade desse registro? [2,50 pontos];\nc) como o auditor utiliza os registros C170 e C190 para auditar as entradas e qual a diferença central de detalhamento entre ambos? [2,50 pontos];\nd) qual registro do Bloco E apura o ICMS próprio e qual o efeito líquido justificado das inconsistências de entrada e saída sobre a apuração do período? [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #12 (Meta-08 • DISC.4611.143458)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined12_q3",
+      "caso_id": "GURUJA-INED-12",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito a/b — Escrituração Correta de NF-e Cancelada no Registro C100 (`COD_SIT = 02`)",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 86,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 (P3 • Fraudes e Inconsistências em DF-e/EFD)",
+      "nivel_motivo": "Aprofunda a regra do Guia Prático v3.2.2 sobre documento cancelado no C100 (sem valores monetários nem registros filhos C170/C190).",
+      "enunciado": "Conforme o Guia Prático da EFD ICMS/IPI v3.2.2 aplicável à NF-e nº 1.503 da Inédita Guruja #12, o erro do atacadista não consistiu em informar a nota cancelada de emissão própria no Registro C100, mas sim em escriturá-la como documento regular (`COD_SIT = 00`) com valores de operação, débito de ICMS e registros analíticos, pois na situação cancelada (`COD_SIT = 02`) preenchem-se apenas os campos identificadores e a chave de acesso, sem valores monetários nem registros filhos C170 ou C190.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Domínio cirúrgico de Auditor Fiscal (EFD ICMS/IPI v3.2.2, Registro C100, Exceção 2): documentos fiscais de emissão própria regularmente cancelados (`COD_SIT = 02`) SÃO escriturados no Registro C100 para controle da sequência numérica, preenchendo-se apenas código da situação, indicador de emitente, código do modelo, série, número e chave de acesso (CHV_NFE), deixando vazios todos os campos de valores/ICMS e proibindo a apresentação de registros filhos C170 e C190! Escriturá-la como regular (`00`) com débito de R$ 10.000,00 serviu para mascarar no total global a omissão da NF-e 1.502 autorizada!",
+      "espelho_p3": {
+        "quesito_label": "Aprofundamento Técnico — Quesitos a) e b)",
+        "palavras_gatilho": [
+          "NF-e 1.503 cancelada escriturada como regular",
+          "COD_SIT = 02 (apenas identificação e chave, sem valores)",
+          "mascaramento da omissão da NF-e 1.502 no confronto global"
+        ],
+        "criterio_pontuacao": "Explicar com clareza que a NF-e 1.503 cancelada foi escriturada indevidamente como documento regular com débito de ICMS garante os pontos do Quesito 1."
+      },
+      "kit_citacao_memoria": [
+        "EFD ICMS/IPI v3.2.2 — C100 `COD_SIT = 02` (Documento Cancelado): informa apenas identificação + `CHV_NFE`, sem valores e sem registros filhos C170/C190"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L8: Quesito a (2,50 pts)",
+        "paragrafo_modelo_nota10": "Não assiste razão ao contribuinte, pois a coincidência de totais globais não comprova regularidade escritural. O sujeito passivo omitiu a NF-e 1.502, regularmente autorizada, e escriturou indevidamente como regular, com débito de ICMS, a NF-e 1.503 cancelada; por possuírem idênticos valores de operação (R$ 50.000,00) e de imposto (R$ 10.000,00), os erros compensaram-se no confronto agregado."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Não assiste razão ao contribuinte, pois",
+          "Por possuírem idênticos valores,"
+        ],
+        "alerta_gramatical": "Regência clássica: 'Não assiste razão AO contribuinte' (no sentido de caber direito/razão, 'assistir' é transitivo indireto!)."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #12 — Cruzamento NF-e × EFD em Maceió/AL: Compensação Espúria, C100/C170/C190 e E110",
+      "caso_comando_30l": "Em auditoria sobre atacadista de materiais de construção em Maceió/AL (março/2026), o auditor fiscal verificou inicialmente que o total de saídas e de débitos de ICMS nas NF-e autorizadas coincidia com os totais da EFD ICMS/IPI. No cruzamento individualizado, contudo, apurou: NF-e 1.501 (Autorizada, R$ 30.000 / ICMS R$ 6.000 — escriturada); NF-e 1.502 (Autorizada, R$ 50.000 / ICMS R$ 10.000 — não escriturada); NF-e 1.503 (Cancelada sem circulação, R$ 50.000 / ICMS R$ 10.000 — escriturada como regular com débito); e NF-e 1.504 (Autorizada, R$ 20.000 / ICMS R$ 4.000 — escriturada). Nas entradas para revenda, uma NF-e autorizada com destaque de R$ 8.000,00 foi escriturada com crédito de R$ 12.000,00. O contribuinte alegou que a coincidência dos totais globais de saída comprovaria a regularidade fiscal.\n\nDiante do exposto, responda fundamentadamente, em até 30 linhas:\na) assiste razão ao contribuinte quanto às saídas? Identifique as inconsistências e explique por que passaram despercebidas no confronto global [2,50 pontos];\nb) qual informação permite cruzar individual e inequivocamente NF-e e EFD, em qual registro do Bloco C ela consta e qual a finalidade desse registro? [2,50 pontos];\nc) como o auditor utiliza os registros C170 e C190 para auditar as entradas e qual a diferença central de detalhamento entre ambos? [2,50 pontos];\nd) qual registro do Bloco E apura o ICMS próprio e qual o efeito líquido justificado das inconsistências de entrada e saída sobre a apuração do período? [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #12 (Meta-08 • DISC.4611.143458)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined12_q4",
+      "caso_id": "GURUJA-INED-12",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesito c — Procedimento de Auditoria nas Entradas via XML × C170 × C190",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 + Boletim Forense Davi #04 (AUD Tema 4)",
+      "nivel_motivo": "Exige articular a mecânica de dupla validação (XML `<det>` × C170 e soma agrupada × C190) nas operações de entrada de mercadorias.",
+      "enunciado": "Para obter os 2,50 pontos integrais do Quesito c) da Inédita Guruja #12 sobre a auditoria da NF-e de entrada (destaque de R$ 8.000,00 no XML versus crédito de R$ 12.000,00 na EFD), assinale a opção que descreve o duplo procedimento de confronto nos registros C170 e C190.",
+      "alternativas": {
+        "A": "Confrontar no C170 apenas o somatório mensal das notas emitidas por fornecedor e, no C190, validar individualmente a descrição comercial, o código NCM e a quantidade física de cada mercadoria adquirida para revenda no período.",
+        "B": "Dispensar o exame do C170 nas notas de entrada emitidas por terceiros — por ser registro restrito a saídas próprias — e auditar diretamente no C190 a compensação mensal entre débitos de saída e créditos de entrada do estabelecimento.",
+        "C": "Confrontar no C170 os dados de cada item (quantidade, base, alíquota e ICMS) com os itens do XML da NF-e e, no C190, comparar os totais consolidados por CST, CFOP e alíquota com os agrupamentos apurados a partir dos itens do XML.",
+        "D": "Confrontar no C170 a chave de acesso de 44 dígitos do cabeçalho documental da NF-e e, no C190, recalcular o estoque físico final cruzando as notas de entrada com o inventário físico anual declarado pelo contribuinte no Bloco H."
+      },
+      "gabarito": "C",
+      "comentario_tecnico": "A alternativa C espelha os 4 subitens de pontuação do Quesito 3 (0,50 + 0,75 + 0,75 + 0,50 = 2,50 pts): (1) C170 detalha cada item do documento fiscal (sendo OBRIGATÓRIO nas NF-e de entrada emitidas por terceiros!); (2) confrontam-se item a item quantidade, valor, base de cálculo, alíquota e ICMS com os grupos `<det>` do XML; (3) C190 consolida os itens do documento por combinação de CST, CFOP e alíquota; e (4) comparam-se os totais de cada agrupamento do C190 com a soma correspondente calculada a partir dos itens do XML (detectando imediatamente a majoração fraudulenta de R$ 8.000 para R$ 12.000).",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "C170: detalhamento por item (0,50 pt)",
+          "confronto de base/alíquota/ICMS do item com o XML (0,75 pt)",
+          "C190: consolidação por CST, CFOP e alíquota (0,75 pt)",
+          "comparação dos totais agrupados do C190 com os itens do XML (0,50 pt)"
+        ],
+        "criterio_pontuacao": "Repare na nota quebrada do barema: apenas definir C170 e C190 sem explicar COMO confrontá-los com o XML perde metade do quesito (1,25 pt)!"
+      },
+      "kit_citacao_memoria": [
+        "Regra de Ouro EFD v3.2.2 — Nas NF-e de emissão própria de saída, o C170 é em regra dispensado; nas NF-e de ENTRADA emitidas por terceiros, o C170 é OBRIGATÓRIO!"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L15–L22: Quesito c (2,50 pts)",
+        "paragrafo_modelo_nota10": "O registro C170 detalha individualmente cada item da nota de entrada, permitindo confrontar quantidade, base de cálculo, alíquota e ICMS com os itens do arquivo XML da NF-e. Já o registro C190 consolida o documento por combinação de CST, CFOP e alíquota do ICMS, viabilizando comparar os totais escriturados em cada agrupamento com a soma apurada a partir dos itens do XML."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "O registro C170 detalha individualmente",
+          "Já o registro C190 consolida"
+        ],
+        "alerta_gramatical": "Nunca escreva 'através do registro C170' (desconto de Propriedade Vocabular no Cebraspe!); use 'por meio do registro C170' ou 'mediante o registro C170'."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #12 — Cruzamento NF-e × EFD em Maceió/AL: Compensação Espúria, C100/C170/C190 e E110",
+      "caso_comando_30l": "Em auditoria sobre atacadista de materiais de construção em Maceió/AL (março/2026), o auditor fiscal verificou inicialmente que o total de saídas e de débitos de ICMS nas NF-e autorizadas coincidia com os totais da EFD ICMS/IPI. No cruzamento individualizado, contudo, apurou: NF-e 1.501 (Autorizada, R$ 30.000 / ICMS R$ 6.000 — escriturada); NF-e 1.502 (Autorizada, R$ 50.000 / ICMS R$ 10.000 — não escriturada); NF-e 1.503 (Cancelada sem circulação, R$ 50.000 / ICMS R$ 10.000 — escriturada como regular com débito); e NF-e 1.504 (Autorizada, R$ 20.000 / ICMS R$ 4.000 — escriturada). Nas entradas para revenda, uma NF-e autorizada com destaque de R$ 8.000,00 foi escriturada com crédito de R$ 12.000,00. O contribuinte alegou que a coincidência dos totais globais de saída comprovaria a regularidade fiscal.\n\nDiante do exposto, responda fundamentadamente, em até 30 linhas:\na) assiste razão ao contribuinte quanto às saídas? Identifique as inconsistências e explique por que passaram despercebidas no confronto global [2,50 pontos];\nb) qual informação permite cruzar individual e inequivocamente NF-e e EFD, em qual registro do Bloco C ela consta e qual a finalidade desse registro? [2,50 pontos];\nc) como o auditor utiliza os registros C170 e C190 para auditar as entradas e qual a diferença central de detalhamento entre ambos? [2,50 pontos];\nd) qual registro do Bloco E apura o ICMS próprio e qual o efeito líquido justificado das inconsistências de entrada e saída sobre a apuração do período? [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #12 (Meta-08 • DISC.4611.143458)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined13_q1",
+      "caso_id": "GURUJA-INED-13",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — 4 Atividades do SPED e 3 Categorias de Usuários (Arts. 2º e 3º do Dec. 6.022/2007)",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 87,
+      "nivel_ancora_prova": "SEFAZ/AC 2024 + ISS Aracaju 2021 (Decreto nº 6.022/2007)",
+      "nivel_motivo": "Exige precisão literal simultânea nas 4 atividades unificadas (0,25 pt cada) e na restrição federal da 3ª categoria de usuários do art. 3º, III.",
+      "enunciado": "Nos Quesitos a) e b) da Inédita Guruja #13 (5,00 pontos), o espelho pontua individualmente cada uma das quatro atividades unificadas pelo SPED e cada uma das três categorias legais de usuários do Decreto nº 6.022/2007. Assinale a alternativa que apresenta ambos os róis sem erro normativo.",
+      "alternativas": {
+        "A": "Atividades: emissão, apuração, cruzamento eletrônico e autuação fiscal; Usuários: RFB, fiscos subnacionais independentemente de convênio prévio e todas as pessoas jurídicas transmissoras de escrituração digital regular.",
+        "B": "Atividades: recepção, validação, armazenamento e autenticação; Usuários: RFB, administrações tributárias de Estados/DF/Municípios mediante convênio com a RFB e órgãos/entidades federais reguladores e fiscalizadores.",
+        "C": "Atividades: recepção, validação, armazenamento e autenticação; Usuários: RFB, fiscos estaduais, distrital e municipais mediante convênio e agências reguladoras das esferas federal, estadual, distrital e municipal.",
+        "D": "Atividades: digitação padronizada, validação sintática, guarda substitutiva e homologação tácita; Usuários: RFB, Comitê Gestor do SPED, fiscos conveniados e entidades imunes habilitadas com certificado ICP-Brasil."
+      },
+      "gabarito": "B",
+      "comentario_tecnico": "A alternativa B crava 100% da literalidade dos arts. 2º e 3º do Decreto nº 6.022/2007 exigida pelo Prof. Guilherme Sant'Ana: (1) as 4 atividades unificadas em fluxo único computadorizado (0,25 pt cada = 1,00 pt) são RECEPÇÃO, VALIDAÇÃO, ARMAZENAMENTO e AUTENTICAÇÃO de livros e documentos da escrituração contábil e fiscal de empresários e PJs, INCLUSIVE IMUNES OU ISENTAS; e (2) os 3 usuários (art. 3º, I a III) são: I - Secretaria Especial da Receita Federal do Brasil; II - administrações tributárias dos Estados, do DF e dos Municípios, MEDIANTE CONVÊNIO celebrado com a RFB; e III - órgãos e entidades da administração pública FEDERAL direta e indireta com atribuição legal de regulação, normatização, controle e fiscalização de empresários e PJs (repare na pegadinha da C: agências estaduais/municipais NÃO entram no art. 3º, III; e a associação transmissora NÃO é usuária!).",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "recepção, validação, armazenamento e autenticação (4×0,25)",
+          "fluxo único e informatizado + inclusive imunes ou isentas",
+          "RFB + fiscos subnacionais mediante convênio com a RFB",
+          "órgãos/entidades FEDERAIS de regulação/normatização/controle/fiscalização",
+          "mera transmissão não torna a associação usuária"
+        ],
+        "criterio_pontuacao": "No barema hipergranular da Guruja #13, esquecer 1 das 4 atividades ou omitir a palavra 'federais' / 'convênio com a RFB' desconta imediatamente 0,25 a 0,50 pt."
+      },
+      "kit_citacao_memoria": [
+        "Decreto nº 6.022/2007, art. 2º, caput — 'recepção, validação, armazenamento e autenticação de livros e documentos que integram a escrituração contábil e fiscal dos empresários e das pessoas jurídicas, inclusive imunes ou isentas, mediante fluxo único, computadorizado, de informações'",
+        "Decreto nº 6.022/2007, art. 3º, I, II e III — Rol taxativo dos 3 grupos de usuários do SPED"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L6: Quesito a (2,50 pts) | L7–L14: Quesito b (2,50 pts)",
+        "paragrafo_modelo_nota10": "Consoante o Decreto nº 6.022/2007 (arts. 2º e 3º), o SPED unifica, em fluxo único e informatizado, a recepção, a validação, o armazenamento e a autenticação de livros e documentos contábeis e fiscais de empresários e pessoas jurídicas, inclusive imunes ou isentas. São usuários apenas a Receita Federal, as administrações tributárias de Estados, DF e Municípios conveniadas com a Receita Federal (requisito para a SEFAZ/AL) e os órgãos e entidades federais de regulação, normatização, controle e fiscalização, não conferindo a mera transmissão a condição de usuária à associação."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Consoante o Decreto nº 6.022/2007,",
+          "São usuários apenas a Receita Federal,"
+        ],
+        "alerta_gramatical": "Mantenha os quatro substantivos paralelos com artigo ('a recepção, a validação, o armazenamento e a autenticação')."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #13 — SPED (Decreto nº 6.022/2007): Associação Imune, Usuários, Sigilos e Guarda Documental",
+      "caso_comando_30l": "Em reunião promovida pela Secretaria da Fazenda do Estado de Alagoas, o representante de uma associação imune a impostos, sediada em Maceió, informou que a entidade transmite regularmente sua escrituração por meio do Sistema Público de Escrituração Digital (SPED). Segundo o representante, a transmissão tornaria a associação usuária do sistema e lhe permitiria consultar a escrituração de seus fornecedores para conferir as compras efetuadas. Acrescentou que, por ser imune e já ter transmitido os arquivos, a entidade pretendia descartar os livros e documentos correspondentes.\n\nNa condição de Auditor Fiscal do Estado de Alagoas, redija, em até 30 linhas, texto dissertativo fundamentado no Decreto nº 6.022/2007, abordando:\na) o conceito do SPED, indicando o objeto da escrituração, os sujeitos alcançados, as quatro atividades unificadas pelo sistema e a forma de processamento das informações [2,50 pontos];\nb) as três categorias de usuários do SPED previstas no decreto, a condição para que a SEFAZ/AL integre esse rol e se a mera transmissão confere à associação a condição de usuária [2,50 pontos];\nc) se o acesso da administração tributária estadual aos dados do SPED é irrestrito (especificando os limites aplicáveis) e se a associação pode consultar a escrituração transmitida por seus fornecedores [2,50 pontos];\nd) se a associação pode descartar os livros e documentos após a transmissão, considerando sua imunidade, a responsabilidade pela guarda e a forma e o prazo de conservação [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #13 • Prof. Guilherme Sant'Ana (Meta-08 • DISC.4611.143459)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined13_q2",
+      "caso_id": "GURUJA-INED-13",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito c — Limites de Acesso da SEFAZ/AL, 3 Sigilos e Vedação de Consulta a Fornecedores",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 81,
+      "nivel_ancora_prova": "SEFAZ/SE 2025 (P3 Geral Q2 • Sigilo e Acesso Fiscal)",
+      "nivel_motivo": "Exige os limites constitucionais/legais de competência e as três espécies de sigilo do art. 3º, § 1º, do Decreto 6.022/2007.",
+      "enunciado": "Nos termos do Decreto nº 6.022/2007 aplicáveis ao Quesito c) da Inédita Guruja #13, uma vez celebrado convênio com a Receita Federal, a SEFAZ/AL passa a ter acesso irrestrito a toda a base contábil e fiscal nacional do SPED, ao passo que a associação imune pode consultar, além dos arquivos que ela própria transmitiu, apenas os registros da escrituração dos fornecedores em que seu CNPJ figure como destinatário.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO DUPLO! (1) Pelo art. 3º, § 1º, e art. 5º do Decreto nº 6.022/2007, o acesso da SEFAZ/AL NÃO é irrestrito: limita-se estritamente às informações relativas à sua respectiva COMPETÊNCIA tributária e deve preservar os sigilos COMERCIAL, FISCAL e BANCÁRIO (0,25 pt cada no espelho!). (2) Pelo art. 3º, § 2º, o contribuinte/declarante (a associação imune) tem acesso EXCLUSIVAMENTE às informações por ele próprio transmitidas ao SPED, sendo-lhe vedado consultar a escrituração transmitida por seus fornecedores, ainda que contenha operações realizadas com a associação!",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "acesso limitado à competência da SEFAZ/AL (0,75 pt)",
+          "sigilos comercial, fiscal e bancário (3×0,25 = 0,75 pt)",
+          "acesso da associação aos próprios dados transmitidos (0,50 pt)",
+          "vedação de acesso à escrituração dos fornecedores (0,50 pt)"
+        ],
+        "criterio_pontuacao": "Veja o peso cirúrgico: citar 'sigilo fiscal' sem citar 'comercial e bancário' perde 0,50 pt imediatamente!"
+      },
+      "kit_citacao_memoria": [
+        "Decreto nº 6.022/2007, art. 3º, §§ 1º e 2º — Limite de competência + preservação dos sigilos comercial, fiscal e bancário + acesso do declarante restrito aos dados que ele próprio transmitiu"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L15–L22: Quesito c (2,50 pts)",
+        "paragrafo_modelo_nota10": "O acesso da SEFAZ/AL aos dados do SPED não é irrestrito, limitando-se à sua respectiva competência constitucional e à preservação dos sigilos comercial, fiscal e bancário. Por sua vez, a associação pode consultar apenas as informações que ela própria transmitiu, sendo-lhe vedado acessar a escrituração enviada por seus fornecedores, mesmo quanto às compras com ela realizadas."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "O acesso da SEFAZ/AL aos dados do SPED não é irrestrito,",
+          "Por sua vez, a associação pode consultar"
+        ],
+        "alerta_gramatical": "Ênclise com gerúndio precedido de vírgula ('sendo-lhe vedado') é construção culta exemplar; só não use hífen se houver advérbio antes ('não lhe sendo vedado')."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #13 — SPED (Decreto nº 6.022/2007): Associação Imune, Usuários, Sigilos e Guarda Documental",
+      "caso_comando_30l": "Em reunião promovida pela Secretaria da Fazenda do Estado de Alagoas, o representante de uma associação imune a impostos, sediada em Maceió, informou que a entidade transmite regularmente sua escrituração por meio do Sistema Público de Escrituração Digital (SPED). Segundo o representante, a transmissão tornaria a associação usuária do sistema e lhe permitiria consultar a escrituração de seus fornecedores para conferir as compras efetuadas. Acrescentou que, por ser imune e já ter transmitido os arquivos, a entidade pretendia descartar os livros e documentos correspondentes.\n\nNa condição de Auditor Fiscal do Estado de Alagoas, redija, em até 30 linhas, texto dissertativo fundamentado no Decreto nº 6.022/2007, abordando:\na) o conceito do SPED, indicando o objeto da escrituração, os sujeitos alcançados, as quatro atividades unificadas pelo sistema e a forma de processamento das informações [2,50 pontos];\nb) as três categorias de usuários do SPED previstas no decreto, a condição para que a SEFAZ/AL integre esse rol e se a mera transmissão confere à associação a condição de usuária [2,50 pontos];\nc) se o acesso da administração tributária estadual aos dados do SPED é irrestrito (especificando os limites aplicáveis) e se a associação pode consultar a escrituração transmitida por seus fornecedores [2,50 pontos];\nd) se a associação pode descartar os livros e documentos após a transmissão, considerando sua imunidade, a responsabilidade pela guarda e a forma e o prazo de conservação [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #13 • Prof. Guilherme Sant'Ana (Meta-08 • DISC.4611.143459)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined13_q3",
+      "caso_id": "GURUJA-INED-13",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito d — Imunidade Tributária e Obrigação de Guarda de Livros/Documentos (Art. 4º Dec. 6.022/07)",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "ISS Aracaju 2021 + SEEC/DF 2021",
+      "nivel_motivo": "Articula o art. 4º do Decreto 6.022/2007 com a autonomia das obrigações acessórias em entidades imunes (arts. 9º, § 1º, e 195, p.ú., CTN).",
+      "enunciado": "Conforme o art. 4º do Decreto nº 6.022/2007 (Quesito d da Inédita Guruja #13), a recepção e a autenticação da escrituração digital no SPED não dispensam a associação — ainda que imune a impostos — de manter sob sua guarda e responsabilidade os livros e documentos correspondentes, na forma e nos prazos estabelecidos pela legislação tributária aplicável.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Reproduz os 4 elementos pontuados no Quesito 4 (0,75 + 0,75 + 0,50 + 0,50 = 2,50 pts): (1) a emissão/transmissão no SPED NÃO dispensa a guarda dos livros e documentos (art. 4º do Decreto nº 6.022/2007); (2) a responsabilidade permanece com a associação mesmo sendo imune (a imunidade atinge apenas a obrigação principal de impostos, nunca obrigações acessórias — art. 9º, § 1º, e art. 194/195, parágrafo único, do CTN); (3) na FORMA e (4) nos PRAZOS previstos na legislação aplicável (em regra até a prescrição dos créditos tributários decorrentes das operações a que se refiram).",
+      "espelho_p3": {
+        "quesito_label": "Quesito d) — 2,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "transmissão não dispensa a guarda (0,75 pt)",
+          "responsabilidade mantida mesmo sendo imune (0,75 pt)",
+          "na forma da legislação aplicável (0,50 pt)",
+          "nos prazos da legislação aplicável (0,50 pt)"
+        ],
+        "criterio_pontuacao": "Repare que 'forma' (0,50) e 'prazos' (0,50) valem juntos 1,00 ponto inteiro no Quesito 4 — jamais encerre a frase sem mencionar ambos!"
+      },
+      "kit_citacao_memoria": [
+        "Decreto nº 6.022/2007, art. 4º — 'A emissão e a escrituração de livros e documentos contábeis e fiscais na forma deste Decreto não dispensam o empresário e as pessoas jurídicas, inclusive imunes ou isentas, de manter sob sua guarda e responsabilidade os livros e documentos na forma e prazos previstos na legislação aplicável.'"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L23–L30: Quesito d (2,50 pts)",
+        "paragrafo_modelo_nota10": "Por fim, nos termos do art. 4º do Decreto nº 6.022/2007, a transmissão da escrituração ao SPED não autoriza o descarte nem dispensa a guarda (tampouco transfere ao fisco o dever de arquivo): mesmo gozando de imunidade a impostos, a associação permanece responsável pela conservação dos livros e documentos, na forma e pelos prazos previstos na legislação aplicável."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, nos termos do art. 4º do Decreto nº 6.022/2007,",
+          "Mesmo gozando de imunidade a impostos,"
+        ],
+        "alerta_gramatical": "Cuidado para não escrever 'não dispensa o descarte' (dupla negação ambígua!): escreva 'não autoriza o descarte nem dispensa a guarda'."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #13 — SPED (Decreto nº 6.022/2007): Associação Imune, Usuários, Sigilos e Guarda Documental",
+      "caso_comando_30l": "Em reunião promovida pela Secretaria da Fazenda do Estado de Alagoas, o representante de uma associação imune a impostos, sediada em Maceió, informou que a entidade transmite regularmente sua escrituração por meio do Sistema Público de Escrituração Digital (SPED). Segundo o representante, a transmissão tornaria a associação usuária do sistema e lhe permitiria consultar a escrituração de seus fornecedores para conferir as compras efetuadas. Acrescentou que, por ser imune e já ter transmitido os arquivos, a entidade pretendia descartar os livros e documentos correspondentes.\n\nNa condição de Auditor Fiscal do Estado de Alagoas, redija, em até 30 linhas, texto dissertativo fundamentado no Decreto nº 6.022/2007, abordando:\na) o conceito do SPED, indicando o objeto da escrituração, os sujeitos alcançados, as quatro atividades unificadas pelo sistema e a forma de processamento das informações [2,50 pontos];\nb) as três categorias de usuários do SPED previstas no decreto, a condição para que a SEFAZ/AL integre esse rol e se a mera transmissão confere à associação a condição de usuária [2,50 pontos];\nc) se o acesso da administração tributária estadual aos dados do SPED é irrestrito (especificando os limites aplicáveis) e se a associação pode consultar a escrituração transmitida por seus fornecedores [2,50 pontos];\nd) se a associação pode descartar os livros e documentos após a transmissão, considerando sua imunidade, a responsabilidade pela guarda e a forma e o prazo de conservação [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #13 • Prof. Guilherme Sant'Ana (Meta-08 • DISC.4611.143459)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ined13_q4",
+      "caso_id": "GURUJA-INED-13",
+      "caso_ordem": 4,
+      "quesito_foco": "Checklist Integral — As 18 Microentregas do Barema do Decreto nº 6.022/2007",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "ISS Aracaju 2021 (P3 • Documentação Digital Fiscal)",
+      "nivel_motivo": "Simula a revisão final contra o espelho de 18 microitens do Decreto 6.022/2007 para eliminar perdas silenciosas de 0,25/0,50 pt.",
+      "enunciado": "Ao revisar seu rascunho de 30 linhas para a Inédita Guruja #13, um candidato quer evitar as três omissões mais comuns apontadas pela banca no Decreto nº 6.022/2007. Assinale a opção cujas três afirmações são verdadeiras e indispensáveis para fechar 10,00 pontos.",
+      "alternativas": {
+        "A": "A autenticação digital no SPED dispensa a guarda física/digital pelo contribuinte após cinco dias; o acesso da SEFAZ/AL independe de convênio; e o sigilo protegido restringe-se ao fiscal.",
+        "B": "Órgãos estaduais de regulação ambiental são usuários natos do art. 3º, III; a transmissão torna o declarante usuário restrito; e a imunidade constitucional afasta multas por extravio documental.",
+        "C": "Apenas sociedades empresárias com fins lucrativos integram o SPED; os municípios não podem figurar como usuários; e o declarante pode consultar notas omitidas na EFD de seus fornecedores.",
+        "D": "O SPED alcança escriturações contábil e fiscal inclusive de PJs imunes ou isentas; a SEFAZ/AL integra os usuários mediante convênio com a RFB; e a conservação submete-se à forma e aos prazos legais."
+      },
+      "gabarito": "D",
+      "comentario_tecnico": "A alternativa D reúne três pilares que somam pontos cruciais nos Quesitos 1, 2 e 4: (1) alcance a empresários e PJs, INCLUSIVE imunes ou isentas (art. 2º — 0,50 pt); (2) exigência expressa de CONVÊNIO com a RFB para participação da SEFAZ/AL como usuária (art. 3º, II — 0,50 pt); e (3) remissão expressa tanto à FORMA quanto aos PRAZOS de guarda na legislação aplicável (art. 4º — 1,00 pt).",
+      "espelho_p3": {
+        "quesito_label": "Auditoria Final de Barema — 10,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "inclusive imunes ou isentas (0,50 pt)",
+          "convênio com a Receita Federal (0,50 pt)",
+          "forma e prazos da legislação aplicável (1,00 pt)"
+        ],
+        "criterio_pontuacao": "Esses três detalhes sozinhos respondem por 2,00 dos 10,00 pontos da questão!"
+      },
+      "kit_citacao_memoria": [
+        "Checklist Rápido Dec. 6.022/07 — Art. 2º (4 verbos + imunes/isentas) | Art. 3º (3 usuários + convênio RFB + 3 sigilos) | Art. 4º (guarda: forma + prazos)"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L23–L30: Fechamento limpo do Quesito d",
+        "paragrafo_modelo_nota10": "A transmissão ao SPED não autoriza o descarte nem dispensa a guarda dos livros e documentos: mesmo sendo imune, a associação continua integralmente responsável por sua conservação, na forma e pelos prazos estabelecidos na legislação aplicável (art. 4º do Decreto nº 6.022/2007)."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "A transmissão ao SPED não autoriza o descarte,",
+          "Mesmo sendo imune, a associação continua"
+        ],
+        "alerta_gramatical": "Regência nominal: 'responsável POR sua conservação' ou 'responsável PELA guarda' (evite 'responsável em guardar')."
+      },
+      "disciplina_cod": "AUD",
+      "disciplina_nome": "Auditoria Fiscal",
+      "caso_titulo": "Inédita Guruja #13 — SPED (Decreto nº 6.022/2007): Associação Imune, Usuários, Sigilos e Guarda Documental",
+      "caso_comando_30l": "Em reunião promovida pela Secretaria da Fazenda do Estado de Alagoas, o representante de uma associação imune a impostos, sediada em Maceió, informou que a entidade transmite regularmente sua escrituração por meio do Sistema Público de Escrituração Digital (SPED). Segundo o representante, a transmissão tornaria a associação usuária do sistema e lhe permitiria consultar a escrituração de seus fornecedores para conferir as compras efetuadas. Acrescentou que, por ser imune e já ter transmitido os arquivos, a entidade pretendia descartar os livros e documentos correspondentes.\n\nNa condição de Auditor Fiscal do Estado de Alagoas, redija, em até 30 linhas, texto dissertativo fundamentado no Decreto nº 6.022/2007, abordando:\na) o conceito do SPED, indicando o objeto da escrituração, os sujeitos alcançados, as quatro atividades unificadas pelo sistema e a forma de processamento das informações [2,50 pontos];\nb) as três categorias de usuários do SPED previstas no decreto, a condição para que a SEFAZ/AL integre esse rol e se a mera transmissão confere à associação a condição de usuária [2,50 pontos];\nc) se o acesso da administração tributária estadual aos dados do SPED é irrestrito (especificando os limites aplicáveis) e se a associação pode consultar a escrituração transmitida por seus fornecedores [2,50 pontos];\nd) se a associação pode descartar os livros e documentos após a transmissão, considerando sua imunidade, a responsabilidade pela guarda e a forma e o prazo de conservação [2,50 pontos].",
+      "fonte_p3": "GURUJA_INEDITAS",
+      "fonte_p3_badge": "🦉 Inédita Guruja",
+      "banca_orgao_ano": "Inédita Guruja #13 • Prof. Guilherme Sant'Ana (Meta-08 • DISC.4611.143459)",
+      "origem_camada": "P3_GURUJA_INEDITA_CASO",
+      "nivel_label": "Difícil"
     },
     {
       "id_unico": "p3_gur_ant01_q1",
@@ -19181,19 +25206,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.5 Banco de Dados Relacional: Chaves (PK/FK), Formas Normais (3FN) e Cardinalidades",
       "modalidade": "MC",
-      "nivel_num": 2,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-01",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a/b — Chaves Relacionais e Terceira Forma Normal (3FN)",
-      "enunciado": "Ao redigir os Quesitos a) e b) da Discursiva Comentada #01 (PCDF 2025), o candidato deve conceituar PK/FK e os requisitos da 3FN. Assinale a alternativa que apresenta integralmente as três condições da 3FN conforme o espelho Guruja.",
+      "quesito_foco": "Quesitos 1 e 2 — PK/FK (Simples ou Composta) e Requisitos Cumulativos da 1FN à 3FN",
+      "enunciado": "No espelho oficial do Cebraspe para a Discursiva PCDF 2025 (#3238450), o item 2 exige descrever a 3ª Forma Normal (3FN) incluindo expressamente os requisitos herdados das formas normais precedentes. Assinale a formulação que atende sem lacunas aos itens 1 e 2 do padrão da banca.",
       "alternativas": {
-        "A": "Possuir PK única por registro (atributos atômicos), ter todos os atributos não chave dependentes da PK completa e dependentes diretamente da PK sem transitividade.",
-        "B": "Permitir atributos multivalorados na coluna principal, desde que todos os atributos não chave dependam apenas de parte da PK composta e contenham dependência transitiva.",
-        "C": "Adotar exclusivamente PK simples de campo único sem chave composta, eliminando todas as chaves estrangeiras para suprimir dependências diretas entre tabelas distintas.",
-        "D": "Garantir que todo atributo não chave dependa de outro atributo descritivo não chave antes de vincular-se indiretamente à chave primária da tabela pai referenciada."
+        "A": "PK identifica univocamente cada tupla (simples ou composta) e FK referencia a PK de outra relação; a 3FN exige PK única com atributos atômicos (1FN), dependência funcional da PK completa (2FN) e dependência direta da PK sem transitividade.",
+        "B": "PK é obrigatoriamente um atributo artificial simples e FK referencia qualquer coluna indexada de outra relação; a 3FN exige apenas ausência de dependência transitiva entre não chaves, dispensando checar dependências parciais em chaves compostas.",
+        "C": "PK identifica registros permitindo no máximo uma ocorrência nula e FK materializa herança física; a 3FN exige eliminação de grupos multivalorados (1FN), ausência de dependências multivaloradas independentes (2FN) e chaves candidatas disjuntas.",
+        "D": "PK e FK constituem restrições físicas exclusivas de tabelas particionadas; a 3FN exige atributos indivisíveis (1FN), dependência funcional de cada atributo não chave a qualquer subconjunto próprio da PK composta (2FN) e ausência de ciclos."
       },
       "gabarito": "A",
-      "comentario_tecnico": "Gabarito: A. Conforme o item 2 do espelho PCDF 2025: para estar na 3FN, a tabela deve ter (i) chave primária única identificando cada registro (com valores atômicos — 1FN), (ii) todos os atributos não chave dependentes da chave primária completa (2FN) e (iii) todos os atributos não chave dependentes diretamente da chave primária, sem dependência transitiva (3FN). B inverte 2FN com 3FN; C proíbe PK composta; D exige que FKs dependam transitivamente de atributos descritivos.",
+      "comentario_tecnico": "A alternativa A espelha literalmente os itens 1 e 2 do padrão oficial do Cebraspe (PCDF 2025): (1) PK pode ser simples ou composta, e FK é campo ou conjunto de campos que referencia PK de outra tabela; e (2) na redação discursiva, definir 3FN citando apenas 'ausência de dependência transitiva' perde pontos porque o comando pediu explicitamente os requisitos das formas normais precedentes (1FN: PK única / atomicidade; 2FN: dependência da chave primária COMPLETA; 3FN: dependência DIRETA da PK).",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e b) — 4,50 / 10,00 pts",
         "palavras_gatilho": [
@@ -19219,13 +25244,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite escrever 'para registrar cada registro'; substitua por 'para identificar cada registro' (evitando eco lexical)."
       },
-      "nivel_label": "Fácil",
-      "nivel_score_100": 35,
-      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (Discursiva Banco de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a/b — Chaves Relacionais e Terceira Forma Normal (3FN)' do caso GURUJA-ANT-01.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (#3238450) + SEFAZ/RJ 2025",
+      "nivel_motivo": "Exige enunciar sem omissão os 3 degraus cumulativos até a 3FN (1FN + 2FN + 3FN) e a definição exata de PK/FK composta exigidos no espelho PCDF 2025.",
       "caso_titulo": "Discursiva Comentada #01 — Banco de Dados Relacional: Chaves, 3FN e Cardinalidades (PCDF 2025)",
       "caso_comando_30l": "Um órgão público projeta uma base relacional para gerenciar o cadastro de cidadãos/clientes e seus respectivos telefones de contato, mediante o relacionamento de PROPRIEDADE entre as entidades CLIENTE e TELEFONE. Para garantir integridade referencial, eliminar redundâncias e evitar anomalias de atualização, a equipe de dados deve aplicar corretamente os fundamentos de modelagem relacional.\n\nRedija um texto dissertativo de até 30 linhas atendendo aos seguintes itens:\na) conceitue chave primária (primary key) e chave estrangeira (foreign key), explicitando sua função relacional [2,00 pontos];\nb) apresente as condições necessárias e cumulativas para que uma tabela atenda à Terceira Forma Normal (3FN) [2,50 pontos];\nc) descreva as três variações clássicas de cardinalidade entre entidades (1:1, 1:N/N:1 e N:M) [2,50 pontos];\nd) especifique a estrutura tabular adequada para representar o relacionamento PROPRIEDADE entre CLIENTE (atributos CPF e NOME) e TELEFONE (atributos CPF, DDD e TELEFONE), indicando chaves primárias e estrangeira [3,00 pontos].",
-      "banca_orgao_ano": "Cebraspe • PCDF 2025"
+      "banca_orgao_ano": "Cebraspe • PCDF 2025 (#3238450 • Meta-08 [EXTRA] DISC.4610.123249)"
     },
     {
       "id_unico": "p3_gur_ant01_q2",
@@ -19236,14 +25261,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.5 Banco de Dados Relacional: Chaves (PK/FK), Formas Normais (3FN) e Cardinalidades",
       "modalidade": "CE",
-      "nivel_num": 2,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-01",
       "caso_ordem": 2,
-      "quesito_foco": "Quesito c — Variações de Cardinalidade (1:1, 1:N e N:M)",
-      "enunciado": "No Quesito c) da Discursiva Comentada #01 (PCDF 2025), na cardinalidade 1:N (ou N:1), uma instância da primeira entidade pode relacionar-se com várias ocorrências na segunda entidade, mas cada instância da segunda entidade só pode estar relacionada a uma única ocorrência da primeira.",
+      "quesito_foco": "Quesito 3 — Assimetria Bidirecional das Cardinalidades (1:1, 1:N e N:M) e Migração de FK",
+      "enunciado": "Na redação do item 3 da Discursiva PCDF 2025, para descrever rigorosamente as variações de cardinalidade sem ambiguidade, cumpre explicitar os dois sentidos de cada vínculo: no 1:1, cada instância relaciona-se a no máximo uma da outra; no 1:N (ou N:1), uma instância da primeira associa-se a várias da segunda, mas cada instância da segunda vincula-se a uma única da primeira (migrando a FK para o lado N); e, no N:M, múltiplas ocorrências associam-se reciprocamente, exigindo tabela própria na conversão relacional.",
       "alternativas": null,
       "gabarito": "CERTO",
-      "comentario_tecnico": "Gabarito: CERTO. Reproduz exatamente o item 3 do espelho comentado da PCDF 2025: 1:1 (cada instância liga-se a uma e somente uma da outra); 1:N ou N:1 (uma instância da primeira liga-se a várias da segunda, mas cada da segunda liga-se a uma única da primeira); e N:M (várias de um lado ligam-se a várias do outro, reciprocamente).",
+      "comentario_tecnico": "CERTO! No espelho oficial do Cebraspe (P29 do arquivo DISC.4610.123249), o examinador exige a leitura nos DOIS sentidos do 1:N ('uma instância relaciona-se com várias na outra entidade, MAS cada instância da outra entidade só pode estar relacionada a uma única ocorrência da primeira'). Omitir a restrição de retorno ('mas cada instância da segunda...') transforma a frase em N:M e custa nota!",
       "espelho_p3": {
         "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
         "palavras_gatilho": [
@@ -19268,13 +25293,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na redação discursiva, evite abreviações informais como 'etc.'; enumere sempre os três casos completos."
       },
-      "nivel_label": "Fácil",
-      "nivel_score_100": 35,
-      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (Discursiva Banco de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito c — Variações de Cardinalidade (1:1, 1:N e N:M)' do caso GURUJA-ANT-01.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 75,
+      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (#3238450)",
+      "nivel_motivo": "Exige precisão bidirecional na definição das três cardinalidades (especialmente a assimetria do 1:N) e sua consequência estrutural na migração de chaves.",
       "caso_titulo": "Discursiva Comentada #01 — Banco de Dados Relacional: Chaves, 3FN e Cardinalidades (PCDF 2025)",
       "caso_comando_30l": "Um órgão público projeta uma base relacional para gerenciar o cadastro de cidadãos/clientes e seus respectivos telefones de contato, mediante o relacionamento de PROPRIEDADE entre as entidades CLIENTE e TELEFONE. Para garantir integridade referencial, eliminar redundâncias e evitar anomalias de atualização, a equipe de dados deve aplicar corretamente os fundamentos de modelagem relacional.\n\nRedija um texto dissertativo de até 30 linhas atendendo aos seguintes itens:\na) conceitue chave primária (primary key) e chave estrangeira (foreign key), explicitando sua função relacional [2,00 pontos];\nb) apresente as condições necessárias e cumulativas para que uma tabela atenda à Terceira Forma Normal (3FN) [2,50 pontos];\nc) descreva as três variações clássicas de cardinalidade entre entidades (1:1, 1:N/N:1 e N:M) [2,50 pontos];\nd) especifique a estrutura tabular adequada para representar o relacionamento PROPRIEDADE entre CLIENTE (atributos CPF e NOME) e TELEFONE (atributos CPF, DDD e TELEFONE), indicando chaves primárias e estrangeira [3,00 pontos].",
-      "banca_orgao_ano": "Cebraspe • PCDF 2025"
+      "banca_orgao_ano": "Cebraspe • PCDF 2025 (#3238450 • Meta-08 [EXTRA] DISC.4610.123249)"
     },
     {
       "id_unico": "p3_gur_ant01_q3",
@@ -19285,19 +25310,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.5 Banco de Dados Relacional: Chaves (PK/FK), Formas Normais (3FN) e Cardinalidades",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-01",
       "caso_ordem": 3,
-      "quesito_foco": "Quesito d — Modelagem CLIENTE e TELEFONE (PROPRIEDADE)",
-      "enunciado": "Ao resolver o Quesito d) da Discursiva Comentada #01 (PCDF 2025) para o relacionamento PROPRIEDADE entre CLIENTE e TELEFONE, assinale a alternativa que especifica corretamente as tabelas, chaves primárias e chave estrangeira exigidas pelo espelho.",
+      "quesito_foco": "Quesito 4 — Transformação Relacional de CLIENTE × TELEFONE (PK Composta Tripla + FK)",
+      "enunciado": "No item 4 da Discursiva PCDF 2025, pede-se representar em tabelas relacionais o vínculo PROPRIEDADE entre CLIENTE (NOME, CPF) e TELEFONE (DDD, NÚMERO). Assinale a estrutura tabular que atende ao espelho oficial do Cebraspe sem violar a 1FN nem impedir múltiplos telefones por cliente ou compartilhamento familiar de linha fixa.",
       "alternativas": {
-        "A": "CLIENTE tem PK composta (CPF, NOME), enquanto TELEFONE usa apenas o campo TELEFONE como PK simples e dispensa qualquer FK de ligação.",
-        "B": "CLIENTE tem PK CPF e NOME, enquanto TELEFONE adota apenas CPF como PK simples e DDD como FK, permitindo no máximo um número por titular.",
-        "C": "CLIENTE incorpora os campos DDD e TELEFONE como FK multivalorada em sua própria estrutura, dispensando tabela separada de contatos.",
-        "D": "CLIENTE contém CPF (PK) e NOME, e TELEFONE contém CPF, DDD e TELEFONE com PK composta pelos três campos e FK em CPF apontando a CLIENTE."
+        "A": "CLIENTE(CPF [PK], NOME, DDD [FK], TELEFONE [FK]) e TELEFONE(DDD [PK], TELEFONE [PK]), evitando duplicidade do número telefônico.",
+        "B": "CLIENTE(CPF [PK], NOME) e TELEFONE(CPF [PK/FK], DDD, TELEFONE), definindo apenas o CPF como chave primária simples da tabela TELEFONE.",
+        "C": "CLIENTE(NOME [PK], CPF) e TELEFONE(DDD, TELEFONE [PK], NOME [FK]), pois o número sem DDD já identifica nacionalmente a linha.",
+        "D": "CLIENTE(CPF [PK], NOME) e TELEFONE(CPF [PK/FK], DDD [PK], TELEFONE [PK]), compondo a PK com os três campos e usando CPF como FK para CLIENTE."
       },
       "gabarito": "D",
-      "comentario_tecnico": "Gabarito: D. Conforme o item 4 do espelho PCDF 2025: CLIENTE contém (CPF, NOME) com PK = CPF; TELEFONE contém (CPF, DDD, TELEFONE) com PK composta = (CPF, DDD, TELEFONE) e FK = CPF referenciando CLIENTE. A coloca apenas TELEFONE como PK (impedindo números iguais em DDDs distintos ou compartilhamento); B coloca apenas CPF como PK em TELEFONE (impediria um cliente ter 2 telefones!); C cria FK na direção inversa violando a 1FN.",
+      "comentario_tecnico": "A alternativa D reproduz exatamente o item 4 do espelho oficial PCDF 2025 (P30): CLIENTE(CPF [PK], NOME) e TELEFONE(CPF, DDD, TELEFONE) com PK composta pelos TRÊS atributos (CPF, DDD, TELEFONE) e FK = CPF referenciando CLIENTE! Veja por que os distratores perdem nota: em B, colocar só CPF como PK em TELEFONE impediria um cliente de ter 2 telefones! Em A, colocar telefone dentro de CLIENTE limitaria a 1 telefone ou violaria a 1FN com campo multivalorado!",
       "espelho_p3": {
         "quesito_label": "Quesito d) — 3,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19323,13 +25348,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe a regência de 'vincular-se a' sem artigo definido antes de nome próprio de tabela em maiúsculas ('vinculada a CLIENTE')."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (Discursiva Banco de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito d — Modelagem CLIENTE e TELEFONE (PROPRIEDADE)' do caso GURUJA-ANT-01.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (#3238450 • Item 4)",
+      "nivel_motivo": "Testa a transformação conceitual-relacional exata exigida pelo item 4 do espelho PCDF 2025 (PK composta tripla em TELEFONE sem violar 1FN nem impedir múltiplos aparelhos).",
       "caso_titulo": "Discursiva Comentada #01 — Banco de Dados Relacional: Chaves, 3FN e Cardinalidades (PCDF 2025)",
       "caso_comando_30l": "Um órgão público projeta uma base relacional para gerenciar o cadastro de cidadãos/clientes e seus respectivos telefones de contato, mediante o relacionamento de PROPRIEDADE entre as entidades CLIENTE e TELEFONE. Para garantir integridade referencial, eliminar redundâncias e evitar anomalias de atualização, a equipe de dados deve aplicar corretamente os fundamentos de modelagem relacional.\n\nRedija um texto dissertativo de até 30 linhas atendendo aos seguintes itens:\na) conceitue chave primária (primary key) e chave estrangeira (foreign key), explicitando sua função relacional [2,00 pontos];\nb) apresente as condições necessárias e cumulativas para que uma tabela atenda à Terceira Forma Normal (3FN) [2,50 pontos];\nc) descreva as três variações clássicas de cardinalidade entre entidades (1:1, 1:N/N:1 e N:M) [2,50 pontos];\nd) especifique a estrutura tabular adequada para representar o relacionamento PROPRIEDADE entre CLIENTE (atributos CPF e NOME) e TELEFONE (atributos CPF, DDD e TELEFONE), indicando chaves primárias e estrangeira [3,00 pontos].",
-      "banca_orgao_ano": "Cebraspe • PCDF 2025"
+      "banca_orgao_ano": "Cebraspe • PCDF 2025 (#3238450 • Meta-08 [EXTRA] DISC.4610.123249)"
     },
     {
       "id_unico": "p3_gur_ant01_q4",
@@ -19340,14 +25365,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.5 Banco de Dados Relacional: Chaves (PK/FK), Formas Normais (3FN) e Cardinalidades",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-01",
       "caso_ordem": 4,
-      "quesito_foco": "Quesito a/d — Papel Duplo de Atributo em Chave Composta",
-      "enunciado": "Na modelagem da tabela TELEFONE do caso PCDF 2025, um mesmo atributo — no caso, o CPF — não pode atuar simultaneamente como componente da chave primária composta da tabela e como chave estrangeira referenciando CLIENTE, pois a normalização relacional proíbe sobreposição de restrições PK e FK.",
+      "quesito_foco": "Quesitos 2 e 4 — Dependência Parcial (Violação de 2FN) na Tabela TELEFONE",
+      "enunciado": "Na modelagem PCDF 2025 da tabela TELEFONE com chave primária composta (CPF, DDD, TELEFONE), caso o projetista incluísse nessa mesma tabela o atributo NOME_CLIENTE (dependente funcionalmente apenas de CPF), a tabela permaneceria na 2ª Forma Normal (2FN), violando tão somente a 3ª Forma Normal (3FN) por dependência transitiva.",
       "alternativas": null,
       "gabarito": "ERRADO",
-      "comentario_tecnico": "Gabarito: ERRADO. Em bancos de dados relacionais (especialmente em entidades fracas ou tabelas de atributos multivalorados e associativas), é absolutamente padrão e recomendável que um atributo (como CPF em TELEFONE) integre a chave primária composta e seja, ao mesmo tempo, chave estrangeira para a tabela pai (CLIENTE).",
+      "comentario_tecnico": "ERRADO! Armadilha clássica de formas normais em chaves compostas: como a PK de TELEFONE é COMPOSTA por `(CPF, DDD, TELEFONE)` e o atributo não chave `NOME_CLIENTE` dependeria funcionalmente APENAS DE PARTE DA PK (`CPF -> NOME_CLIENTE`), trata-se de DEPENDÊNCIA FUNCIONAL PARCIAL, que viola diretamente a **2ª Forma Normal (2FN)** (e, por consequência, também impede estar na 3FN, mas a violação primária é de 2FN, não de dependência transitiva entre não chaves!).",
       "espelho_p3": {
         "quesito_label": "Quesito d) — 3,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19372,13 +25397,13 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite redundância em 'ao mesmo tempo simultaneamente'; escolha apenas um termo ('simultaneamente')."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (Discursiva Banco de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito a/d — Papel Duplo de Atributo em Chave Composta' do caso GURUJA-ANT-01.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
+      "nivel_ancora_prova": "Cebraspe • PCDF 2025 (#3238450)",
+      "nivel_motivo": "Testa simultaneamente a 2FN em chave composta tripla (CPF, DDD, TELEFONE) e a cumulação de papéis PK parcial + FK.",
       "caso_titulo": "Discursiva Comentada #01 — Banco de Dados Relacional: Chaves, 3FN e Cardinalidades (PCDF 2025)",
       "caso_comando_30l": "Um órgão público projeta uma base relacional para gerenciar o cadastro de cidadãos/clientes e seus respectivos telefones de contato, mediante o relacionamento de PROPRIEDADE entre as entidades CLIENTE e TELEFONE. Para garantir integridade referencial, eliminar redundâncias e evitar anomalias de atualização, a equipe de dados deve aplicar corretamente os fundamentos de modelagem relacional.\n\nRedija um texto dissertativo de até 30 linhas atendendo aos seguintes itens:\na) conceitue chave primária (primary key) e chave estrangeira (foreign key), explicitando sua função relacional [2,00 pontos];\nb) apresente as condições necessárias e cumulativas para que uma tabela atenda à Terceira Forma Normal (3FN) [2,50 pontos];\nc) descreva as três variações clássicas de cardinalidade entre entidades (1:1, 1:N/N:1 e N:M) [2,50 pontos];\nd) especifique a estrutura tabular adequada para representar o relacionamento PROPRIEDADE entre CLIENTE (atributos CPF e NOME) e TELEFONE (atributos CPF, DDD e TELEFONE), indicando chaves primárias e estrangeira [3,00 pontos].",
-      "banca_orgao_ano": "Cebraspe • PCDF 2025"
+      "banca_orgao_ano": "Cebraspe • PCDF 2025 (#3238450 • Meta-08 [EXTRA] DISC.4610.123249)"
     },
     {
       "id_unico": "p3_gur_ant02_q1",
@@ -19389,19 +25414,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.6 Arquitetura e Engenharia de Dados: Pipelines ETL e ELT, Data Warehouse e Data Lakehouse",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-02",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a/b — Etapas e Diferenças Estruturais ETL vs. ELT",
-      "enunciado": "Ao redigir os Quesitos a) e b) da Discursiva Comentada #02 (ANATEL 2023) comparando ETL e ELT, assinale a alternativa que retrata fielmente a ordem das etapas e as diferenças técnicas descritas no espelho Guruja.",
+      "quesito_foco": "Quesitos a/b — Os 5 Eixos Estruturais de Comparação ETL vs. ELT (ANATEL 2023)",
+      "enunciado": "Para obter pontuação máxima nos Quesitos a) e b) da Discursiva ANATEL 2023 (7,00 pontos), o candidato deve contrastar ETL e ELT nos cinco eixos técnicos do espelho. Assinale a opção que realiza esse contraste sem inversão arquitetural.",
       "alternativas": {
-        "A": "No ETL a carga antecede a transformação dentro do data warehouse em nuvem; no ELT o processamento exige servidor secundário prévio apenas para tabelas estruturadas.",
-        "B": "O ETL é mais rápido em grandes volumes não estruturados como imagens e vídeos, enquanto o ELT limita-se a planilhas tabulares em bancos relacionais legados locais.",
-        "C": "No ETL a transformação ocorre antes da carga em servidor secundário (dados estruturados); no ELT carrega-se primeiro no DW destino e transforma-se depois em paralelo.",
-        "D": "O ELT suprime integralmente a etapa de transformação e higienização de registros, armazenando dados brutos sem possibilidade de tratamento analítico posterior."
+        "A": "O ETL carrega dados brutos diretamente no Data Lakehouse com schema-on-read e mascara PII apenas na consulta final, enquanto o ELT exige servidor staging intermediário e aceita somente dados relacionais tabulares.",
+        "B": "Ambos executam a limpeza e a deduplicação dentro do banco transacional OLTP antes da extração, distinguindo-se apenas porque o ETL processa fluxos contínuos em memória e o ELT opera exclusivamente em janelas noturnas.",
+        "C": "O ETL transforma em área staging antes da carga (melhor p/ estruturados e mascaramento prévio de PII), enquanto o ELT carrega o dado bruto e transforma no destino em nuvem com paralelismo massivo e suporte a não estruturados.",
+        "D": "O ELT suprime a etapa de transformação ao impor schema-on-write rígido na captura dos dados brutos, ao passo que o ETL posterga toda tipagem, limpeza e governança de acesso granular para a camada de visualização BI."
       },
       "gabarito": "C",
-      "comentario_tecnico": "Gabarito: C. Conforme o espelho ANATEL 2023: no ETL, a transformação é a 2ª etapa (ocorre em servidor intermediário, ideal para dados estruturados) antes da carga (3ª); no ELT, a carga ocorre em 2º lugar diretamente no data warehouse/lakehouse destino e a transformação em 3º, aproveitando paralelismo em nuvem para dados estruturados e não estruturados (imagens/documentos). A e B invertem o local/compatibilidade; D afirma que ELT não transforma dados.",
+      "comentario_tecnico": "A alternativa C condensa os 5 eixos do espelho ANATEL 2023 em estrutura pronta para o 2º parágrafo da redação: (1) local: staging secundário pré-carga no ETL vs. motor MPP do próprio Cloud DW/Lakehouse no ELT; (2) formatos: estruturados (schema-on-write) no ETL vs. estruturados, semi (XML DF-e/JSON) e não estruturados (schema-on-read) no ELT; (3) velocidade/escala: gargalo no servidor ETL vs. paralelismo elástico no ELT; (4) custos de modelagem prévia menor na ingestão ELT; e (5) PII/sigilo: sanitização antes de gravar no destino via ETL vs. governança RBAC/MFA nativa no destino ELT.",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e b) — 7,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19427,10 +25452,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Ao usar estrangeirismos técnicos consagrados (data warehouse, staging), dispense aspas repetidas após a primeira ocorrência."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • ANATEL 2023 (Discursiva Ciência de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a/b — Etapas e Diferenças Estruturais ETL vs. ELT' do caso GURUJA-ANT-02.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "Cebraspe • ANATEL 2023 (Discursiva ETL vs. ELT) + SEFAZ/SE 2025 (TI Q2)",
+      "nivel_motivo": "Exige comparar ETL e ELT simultaneamente nos 5 eixos estruturais cobrados pelo espelho ANATEL 2023 (local, formatos, paralelismo, custo e PII).",
       "caso_titulo": "Discursiva Comentada #02 — Engenharia de Dados: ETL vs. ELT em Pipelines Analíticos (ANATEL 2023)",
       "caso_comando_30l": "Na modernização da infraestrutura de integração de dados de uma agência reguladora (aplicável integralmente ao ambiente analítico fazendário), a equipe de engenharia avalia a adoção de pipelines baseados em ETL (Extract, Transform, Load) ou ELT (Extract, Load, Transform) para consolidar bases estruturadas legadas, documentos, imagens e fluxos contínuos de sensores.\n\nConsiderando as arquiteturas modernas de ingestão de dados, redija um texto dissertativo de até 30 linhas que aborde:\na) as três etapas envolvidas nas abordagens ETL e ELT e a inversão operacional entre elas [3,00 pontos];\nb) as principais diferenças entre ETL e ELT quanto a local de transformação/carga, compatibilidade de tipos de dados, velocidade/escalabilidade, custos e segurança/PII [4,00 pontos];\nc) exemplos concretos de cenários em que a abordagem ETL revela-se mais indicada do que a abordagem ELT [3,00 pontos].",
       "banca_orgao_ano": "Cebraspe • ANATEL 2023"
@@ -19444,14 +25469,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.6 Arquitetura e Engenharia de Dados: Pipelines ETL e ELT, Data Warehouse e Data Lakehouse",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-02",
       "caso_ordem": 2,
-      "quesito_foco": "Quesito b — Custos e Segurança de Dados Pessoais (PII)",
-      "enunciado": "Segundo a comparação técnica do espelho ANATEL 2023 (Quesito b), a abordagem ETL demanda menor esforço de proteção de dados pessoais (PII) do que a ELT, visto que os servidores intermediários de transformação do ETL já fornecem nativamente controle de acesso granular e autenticação multifatorial sem necessidade de rotinas personalizadas.",
+      "quesito_foco": "Quesito b/c — Sigilo Fiscal / PII e Restrição Regulatória contra Pouso Bruto em ELT",
+      "enunciado": "Na comparação de governança e custos do espelho ANATEL 2023, a abordagem ETL dispensa planejamento prévio de esquema e elimina servidores intermediários, mas é contraindicada quando normas estritas de sigilo exigem anonimizar ou expurgar dados pessoais sensíveis (PII) antes que qualquer cópia bruta seja gravada no repositório analítico de destino.",
       "alternativas": null,
       "gabarito": "ERRADO",
-      "comentario_tecnico": "Gabarito: ERRADO. É justamente o inverso segundo o espelho ANATEL 2023! No ETL, os desenvolvedores precisam construir soluções personalizadas (como mascaramento de PII) no pipeline intermediário para proteger os dados antes/durante o trânsito. Já as plataformas ELT modernas (em data warehouses na nuvem) oferecem recursos nativos de controle de acesso granular e autenticação multifatorial diretamente no destino, além de menor custo de pilha de sistemas.",
+      "comentario_tecnico": "ERRADO DUPLO! O item inverte exatamente os polos: (1) quem dispensa servidores intermediários dedicados e modelagem rígida pré-carga é o **ELT** (no ETL há custo e latência de staging + schema-on-write); e (2) quando uma política estrita de sigilo fiscal/LGPD PROÍBE que o dado sensível bruto pouse na zona raw do repositório analítico em nuvem, o **ETL** (transformação/mascaramento ANTES da carga) torna-se altamente indicado!",
       "espelho_p3": {
         "quesito_label": "Quesito b) — 4,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19477,10 +25502,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'informações de identificação pessoal (PII)', evite pluralizar a sigla em português ('PII', nunca 'PIIs' em texto formal)."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • ANATEL 2023 (Discursiva Ciência de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito b — Custos e Segurança de Dados Pessoais (PII)' do caso GURUJA-ANT-02.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Cebraspe • ANATEL 2023 + SEFAZ/RJ 2025",
+      "nivel_motivo": "Explora o trade-off crítico de conformidade LGPD/sigilo fiscal quando dados brutos sensíveis não podem sequer pousar sem anonimização no repositório analítico.",
       "caso_titulo": "Discursiva Comentada #02 — Engenharia de Dados: ETL vs. ELT em Pipelines Analíticos (ANATEL 2023)",
       "caso_comando_30l": "Na modernização da infraestrutura de integração de dados de uma agência reguladora (aplicável integralmente ao ambiente analítico fazendário), a equipe de engenharia avalia a adoção de pipelines baseados em ETL (Extract, Transform, Load) ou ELT (Extract, Load, Transform) para consolidar bases estruturadas legadas, documentos, imagens e fluxos contínuos de sensores.\n\nConsiderando as arquiteturas modernas de ingestão de dados, redija um texto dissertativo de até 30 linhas que aborde:\na) as três etapas envolvidas nas abordagens ETL e ELT e a inversão operacional entre elas [3,00 pontos];\nb) as principais diferenças entre ETL e ELT quanto a local de transformação/carga, compatibilidade de tipos de dados, velocidade/escalabilidade, custos e segurança/PII [4,00 pontos];\nc) exemplos concretos de cenários em que a abordagem ETL revela-se mais indicada do que a abordagem ELT [3,00 pontos].",
       "banca_orgao_ano": "Cebraspe • ANATEL 2023"
@@ -19549,14 +25574,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Ciência de Dados",
       "topico_edital": "6.6 Arquitetura e Engenharia de Dados: Pipelines ETL e ELT, Data Warehouse e Data Lakehouse",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-02",
       "caso_ordem": 4,
-      "quesito_foco": "Quesito c — Arquiteturas Híbridas (ETL + ELT)",
-      "enunciado": "Em arquiteturas analíticas corporativas complexas que consomem múltiplas fontes heterogêneas, as abordagens ETL e ELT não são mutuamente excludentes, podendo coexistir em pipelines híbridos para otimizar desempenho e adequação ao formato de cada origem de dados.",
+      "quesito_foco": "Quesito c — Os 4 Cenários em que o ETL Prevalece ou Opera em Pipeline Híbrido",
+      "enunciado": "Conforme o Quesito c) do espelho ANATEL 2023, mesmo diante da escalabilidade do ELT em nuvem, o uso de ETL permanece tecnicamente justificável em migrações pontuais de bancos legados com esquemas fixos, em fluxos contínuos de sensores IoT (nos quais filtrar e agregar na borda evita inundar o armazenamento analítico), em experimentações exploratórias e em arquiteturas corporativas híbridas que combinam ETL e ELT conforme a fonte.",
       "alternativas": null,
       "gabarito": "CERTO",
-      "comentario_tecnico": "Gabarito: CERTO. O espelho ANATEL 2023 destaca explicitamente no tópico 'Análise complexa' que ETL e ELT podem ser usados em conjunto: engenheiros/cientistas configuram pipelines ETL para determinadas fontes (p. ex., legados estruturados ou IoT) e ELT para outras (p. ex., dados não estruturados), elevando a eficiência global da plataforma.",
+      "comentario_tecnico": "CERTO! Reúne os exatos 4 cenários pontuados no 3º parágrafo do espelho ANATEL 2023 (3,00 pts): (i) bancos legados/fornecedores externos com formato predeterminado; (ii) streaming/IoT com filtragem pré-carga para não saturar rede e storage com ruído bruto; (iii) experimentação exploratória de fontes; e (iv) pipelines híbridos (ex.: ETL p/ mainframes fiscais + ELT p/ XMLs de NF-e no Lakehouse).",
       "espelho_p3": {
         "quesito_label": "Quesito c) — 3,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19581,10 +25606,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "O verbo 'coexistir' e a locução 'podem operar' concordam com o sujeito composto 'ETL e ELT'."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • ANATEL 2023 (Discursiva Ciência de Dados)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito c — Arquiteturas Híbridas (ETL + ELT)' do caso GURUJA-ANT-02.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "Cebraspe • ANATEL 2023 (Quesito c)",
+      "nivel_motivo": "Exige fundamentar os 4 cenários específicos do espelho em que o ETL prevalece ou compõe arquitetura híbrida com ELT (legados, IoT, experimentação e híbridos).",
       "caso_titulo": "Discursiva Comentada #02 — Engenharia de Dados: ETL vs. ELT em Pipelines Analíticos (ANATEL 2023)",
       "caso_comando_30l": "Na modernização da infraestrutura de integração de dados de uma agência reguladora (aplicável integralmente ao ambiente analítico fazendário), a equipe de engenharia avalia a adoção de pipelines baseados em ETL (Extract, Transform, Load) ou ELT (Extract, Load, Transform) para consolidar bases estruturadas legadas, documentos, imagens e fluxos contínuos de sensores.\n\nConsiderando as arquiteturas modernas de ingestão de dados, redija um texto dissertativo de até 30 linhas que aborde:\na) as três etapas envolvidas nas abordagens ETL e ELT e a inversão operacional entre elas [3,00 pontos];\nb) as principais diferenças entre ETL e ELT quanto a local de transformação/carga, compatibilidade de tipos de dados, velocidade/escalabilidade, custos e segurança/PII [4,00 pontos];\nc) exemplos concretos de cenários em que a abordagem ETL revela-se mais indicada do que a abordagem ELT [3,00 pontos].",
       "banca_orgao_ano": "Cebraspe • ANATEL 2023"
@@ -19598,19 +25623,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.1 Funções Econômicas do Estado (Estabilizadora e Distributiva) e 4.3 Resultados Fiscais (Primário e Nominal)",
       "modalidade": "MC",
-      "nivel_num": 2,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-03",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a/b — Funções Estabilizadora e Distributiva do Estado",
-      "enunciado": "Ao redigir os Quesitos a) e b) da Discursiva Comentada #03 (SEFAZ/ES 2022), o candidato deve distinguir com precisão a função estabilizadora da função distributiva. Assinale a alternativa fiel ao espelho Guruja.",
+      "quesito_foco": "Quesitos a/b — Coordenação Estabilizadora e Instrumentos Fiscais da Função Distributiva",
+      "enunciado": "Na Discursiva Comentada #03 (SEFAZ/ES 2022), em contexto de desaceleração com alta da desigualdade e da razão dívida/PIB, o candidato deve articular nos Quesitos a) e b) as funções estabilizadora e distributiva. Assinale a formulação tecnicamente irrepreensível para os dois parágrafos iniciais.",
       "alternativas": {
-        "A": "A função estabilizadora usa políticas fiscal e monetária visando preços e emprego; a distributiva combina tributação progressiva e transferências sociais.",
-        "B": "A função estabilizadora visa exclusivamente à progressividade tributária sobre grandes fortunas, enquanto a distributiva controla a taxa básica de juros contra a inflação.",
-        "C": "A função estabilizadora limita-se a pagar benefícios assistenciais em períodos recessivos, ao passo que a função distributiva foca no fornecimento de bens públicos puros.",
-        "D": "Ambas as funções prescindem da política tributária, operando apenas por meio de emissão primária de moeda para elevar o superávit nominal das estatais dependentes."
+        "A": "A estabilizadora coordena políticas fiscal e monetária para suavizar ciclos visando pleno emprego, estabilidade de preços e crescimento sustentável; a distributiva combina tributação progressiva e transferências focalizadas.",
+        "B": "A estabilizadora restringe-se ao controle cambial pelo Tesouro estadual, enquanto a distributiva opera prioritariamente pela elevação de alíquotas uniformes sobre o consumo básico combinada com subsídios a monopólios naturais.",
+        "C": "A estabilizadora corrige falhas microeconômicas de bens não rivais e externalidades locais, ao passo que a distributiva utiliza exclusivamente a taxa básica de juros do Banco Central para alterar a repartição funcional da renda.",
+        "D": "Ambas as funções exigem políticas pró-cíclicas em recessões — corte de transferências sociais e aumento de impostos indiretos —, visto que a teoria de Musgrave proíbe déficits cíclicos mesmo sob desemprego involuntário."
       },
       "gabarito": "A",
-      "comentario_tecnico": "Gabarito: A. Conforme o espelho SEFAZ/ES 2022: a função estabilizadora usa políticas fiscal e monetária para suavizar flutuações econômicas e buscar crescimento sustentável, estabilidade de preços e alto nível de emprego; já a função distributiva usa tributação (ex.: progressiva sobre a renda) e gastos/transferências (ex.: Bolsa Família) para reduzir desigualdades de renda e riqueza. B, C e D misturam os objetivos ou atribuem à função distributiva a correção de inflação.",
+      "comentario_tecnico": "A alternativa A sintetiza os 5,00 pontos dos Quesitos a) e b) do espelho SEFAZ/ES 2022: (1) função estabilizadora = manejo coordenado das políticas fiscal e monetária para atenuar ciclos econômicos, buscando o trinômio estabilidade de preços + elevado nível de emprego + crescimento sustentável; e (2) função distributiva = atuação pelo lado da receita (tributação progressiva sobre renda/patrimônio) e pelo lado da despesa (transferências diretas focalizadas e serviços sociais) para mitigar desigualdades.",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19636,10 +25661,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite escrever 'nível geral de preços e manutenção de elevados níveis' repetindo 'nível/níveis' na mesma frase; varie para 'patamares'."
       },
-      "nivel_label": "Fácil",
-      "nivel_score_100": 35,
+      "nivel_label": "Difícil",
+      "nivel_score_100": 77,
       "nivel_ancora_prova": "Selecionada Guruja • SEFAZ/ES 2022 (Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a/b — Funções Estabilizadora e Distributiva do Estado' do caso GURUJA-ANT-03.",
+      "nivel_motivo": "Exige contrastar instrumentos tributários/orçamentários das funções estabilizadora e distributiva sem confundir progressividade com regressividade sobre consumo.",
       "caso_titulo": "Discursiva Comentada #03 — Funções do Estado e Resultados Primário vs. Nominal (SEFAZ/ES 2022)",
       "caso_comando_30l": "Em cenário de desaceleração econômica acompanhada de aumento da desigualdade social e elevação da razão dívida/PIB, a Secretaria de Fazenda estadual elabora nota técnica sobre o papel da política fiscal e os indicadores adequados para monitorar o ajuste das contas públicas e a trajetória do endividamento.\n\nRedija um texto dissertativo de até 30 linhas abordando necessariamente os aspectos a seguir:\na) o conceito, os instrumentos e os objetivos da função estabilizadora do governo [2,50 pontos];\nb) a articulação entre a política fiscal e a função distributiva do Estado, com exemplos de instrumentos tributários e de gasto público [2,50 pontos];\nc) o conceito de déficit primário e as razões pelas quais esse indicador mede o esforço fiscal corrente para o ajuste das contas [2,50 pontos];\nd) o conceito de déficit nominal e sua relevância específica para acompanhar a evolução da dívida pública (NFSP) [2,50 pontos].",
       "banca_orgao_ano": "Selecionada Guruja • SEFAZ/ES 2022"
@@ -19653,14 +25678,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.1 Funções Econômicas do Estado (Estabilizadora e Distributiva) e 4.3 Resultados Fiscais (Primário e Nominal)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-03",
       "caso_ordem": 2,
-      "quesito_foco": "Quesito c — Déficit Primário e Esforço Fiscal Corrente",
-      "enunciado": "Na fundamentação do Quesito c) da Discursiva Comentada #03 (SEFAZ/ES 2022), o déficit primário — calculado pela diferença negativa entre receitas e despesas primárias, excluídos os encargos com juros da dívida pública — é o indicador adequado para avaliar o esforço fiscal corrente da gestão sem distorção pelos custos do endividamento anterior.",
+      "quesito_foco": "Quesito c — Apuração do Resultado Primário e Isolamento do Estoque Herdado de Dívida",
+      "enunciado": "Na fundamentação do Quesito c) da Discursiva SEFAZ/ES 2022, o resultado primário — apurado pelo confronto entre receitas e despesas não financeiras, expurgando-se receitas/despesas de juros e operações de crédito ou amortização do principal — constitui o termômetro adequado do esforço fiscal discricionário corrente porque isola a gestão orçamentária atual do custo financeiro herdado do estoque pretérito da dívida pública.",
       "alternativas": null,
       "gabarito": "CERTO",
-      "comentario_tecnico": "Gabarito: CERTO. Reproduz com exatidão o 3º parágrafo do espelho SEFAZ/ES 2022: ao excluir os juros da dívida pública, o resultado primário isola o resultado das decisões fiscais correntes de arrecadação e despesa, sendo o indicador próprio para orientar medidas de ajuste e medir o esforço fiscal.",
+      "comentario_tecnico": "CERTO! Formulação de nível Auditor Fiscal pronta para ir à folha de 30 linhas: o resultado primário (critério 'acima da linha' pela STN: receitas primárias menos despesas primárias, excluindo juros, aplicações financeiras, operações de crédito, amortizações e privatizações) mede o esforço fiscal corrente do governo e sua contribuição autônoma para reduzir (superávit) ou ampliar (déficit) a dívida líquida.",
       "espelho_p3": {
         "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
         "palavras_gatilho": [
@@ -19686,10 +25711,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na expressão 'excluídos os encargos', o particípio concorda no masculino plural com 'os encargos'."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Selecionada Guruja • SEFAZ/ES 2022 (Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito c — Déficit Primário e Esforço Fiscal Corrente' do caso GURUJA-ANT-03.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Selecionada Guruja • SEFAZ/ES 2022 + STN/BACEN",
+      "nivel_motivo": "Exige precisar quais receitas e despesas são expurgadas na apuração do resultado primário (juros ativos/passivos e operações patrimoniais/financeiras).",
       "caso_titulo": "Discursiva Comentada #03 — Funções do Estado e Resultados Primário vs. Nominal (SEFAZ/ES 2022)",
       "caso_comando_30l": "Em cenário de desaceleração econômica acompanhada de aumento da desigualdade social e elevação da razão dívida/PIB, a Secretaria de Fazenda estadual elabora nota técnica sobre o papel da política fiscal e os indicadores adequados para monitorar o ajuste das contas públicas e a trajetória do endividamento.\n\nRedija um texto dissertativo de até 30 linhas abordando necessariamente os aspectos a seguir:\na) o conceito, os instrumentos e os objetivos da função estabilizadora do governo [2,50 pontos];\nb) a articulação entre a política fiscal e a função distributiva do Estado, com exemplos de instrumentos tributários e de gasto público [2,50 pontos];\nc) o conceito de déficit primário e as razões pelas quais esse indicador mede o esforço fiscal corrente para o ajuste das contas [2,50 pontos];\nd) o conceito de déficit nominal e sua relevância específica para acompanhar a evolução da dívida pública (NFSP) [2,50 pontos].",
       "banca_orgao_ano": "Selecionada Guruja • SEFAZ/ES 2022"
@@ -19703,19 +25728,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.1 Funções Econômicas do Estado (Estabilizadora e Distributiva) e 4.3 Resultados Fiscais (Primário e Nominal)",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-03",
       "caso_ordem": 3,
-      "quesito_foco": "Quesito d — Déficit Nominal e Dinâmica da Dívida Pública",
-      "enunciado": "Ao redigir o Quesito d) da Discursiva Comentada #03 (SEFAZ/ES 2022) sobre o acompanhamento da evolução da dívida pública, assinale a alternativa que expressa integralmente a tese do espelho.",
+      "quesito_foco": "Quesito d — Resultado Nominal, NFSP e Coexistência de Superávit Primário com Alta da Dívida",
+      "enunciado": "Para conquistar os 2,50 pontos integrais do Quesito d) da Discursiva SEFAZ/ES 2022 sobre o monitoramento da trajetória do endividamento público, assinale a alternativa que articula resultado primário, juros nominais, resultado nominal (NFSP) e variação do estoque da dívida.",
       "alternativas": {
-        "A": "O resultado primário basta para projetar a dívida pública total, pois juros nominais são meramente contábeis e não elevam a necessidade de financiamento.",
-        "B": "O déficit nominal exclui os juros da dívida e inclui apenas receitas de privatização, medindo exclusivamente a eficiência tributária de curto prazo.",
-        "C": "Sempre que o governo alcança qualquer superávit primário positivo, torna-se matematicamente impossível haver déficit nominal ou elevação da dívida.",
-        "D": "O déficit nominal soma resultado primário e juros nominais da dívida, refletindo a NFSP e permitindo que a dívida cresça mesmo com superávit primário."
+        "A": "O resultado nominal deduz a inflação oficial (IPCA) da conta de juros nominais, coincidindo com o conceito de resultado operacional e impedindo aumento da dívida líquida sempre que houver equilíbrio fiscal primário.",
+        "B": "A geração de superávit primário positivo garante, por identidade contábil estrita, resultado nominal superavitário e queda nominal do estoque da dívida pública independentemente do nível vigente da taxa básica Selic.",
+        "C": "O déficit nominal mensura apenas as despesas primárias obrigatórias acrescidas das amortizações contratuais do principal, desconsiderando juros apropriados por competência sobre títulos da dívida pública mobiliária.",
+        "D": "O resultado nominal agrega ao primário os juros nominais líquidos, espelhando a NFSP; assim, juros superiores ao superávit primário geram déficit nominal e expandem a dívida, ao lado de ajustes patrimoniais e cambiais."
       },
       "gabarito": "D",
-      "comentario_tecnico": "Gabarito: D. Conforme o 4º parágrafo do espelho SEFAZ/ES 2022: para analisar a evolução da dívida pública, o conceito relevante é o déficit nominal, que engloba o resultado primário mais os juros nominais incidentes sobre a dívida. Mesmo com superávit primário, juros elevados podem ampliar o endividamento; assim, o nominal traduz a Necessidade de Financiamento do Setor Público (NFSP), embora ajustes patrimoniais e cambiais também influenciem o estoque. A, B e C negam o impacto dos juros ou confundem com resultado primário.",
+      "comentario_tecnico": "A alternativa D entrega todos os elementos de excelência do 4º parágrafo do espelho SEFAZ/ES 2022 (inclusive a ressalva fina final!): (1) Resultado Nominal = Resultado Primário + Juros Nominais Líquidos (= NFSP nominal); (2) mesmo com superávit primário, se os encargos de juros nominais superarem esse superávit, ocorre DÉFICIT NOMINAL e crescimento da dívida; e (3) a variação total do estoque da dívida reflete a NFSP acrescida de ajustes patrimoniais (reconhecimento de esqueletos/privatizações) e cambiais.",
       "espelho_p3": {
         "quesito_label": "Quesito d) — 2,50 / 10,00 pts",
         "palavras_gatilho": [
@@ -19741,10 +25766,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Evite redundância em 'necessidade de financiamento do setor público (NFSP)' escrevendo a sigla apenas se for retomá-la depois."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Selecionada Guruja • SEFAZ/ES 2022 (Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito d — Déficit Nominal e Dinâmica da Dívida Pública' do caso GURUJA-ANT-03.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "Selecionada Guruja • SEFAZ/ES 2022 (Quesito d)",
+      "nivel_motivo": "Conecta resultado primário, conta de juros nominais, NFSP e ajustes patrimoniais/cambiais na evolução do estoque da dívida pública.",
       "caso_titulo": "Discursiva Comentada #03 — Funções do Estado e Resultados Primário vs. Nominal (SEFAZ/ES 2022)",
       "caso_comando_30l": "Em cenário de desaceleração econômica acompanhada de aumento da desigualdade social e elevação da razão dívida/PIB, a Secretaria de Fazenda estadual elabora nota técnica sobre o papel da política fiscal e os indicadores adequados para monitorar o ajuste das contas públicas e a trajetória do endividamento.\n\nRedija um texto dissertativo de até 30 linhas abordando necessariamente os aspectos a seguir:\na) o conceito, os instrumentos e os objetivos da função estabilizadora do governo [2,50 pontos];\nb) a articulação entre a política fiscal e a função distributiva do Estado, com exemplos de instrumentos tributários e de gasto público [2,50 pontos];\nc) o conceito de déficit primário e as razões pelas quais esse indicador mede o esforço fiscal corrente para o ajuste das contas [2,50 pontos];\nd) o conceito de déficit nominal e sua relevância específica para acompanhar a evolução da dívida pública (NFSP) [2,50 pontos].",
       "banca_orgao_ano": "Selecionada Guruja • SEFAZ/ES 2022"
@@ -19808,19 +25833,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: PPA, LDO, LOA, Classificação Orçamentária e Créditos Adicionais (CF/88 e Lei nº 4.320/1964)",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-04",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a/b — Vigência e Conteúdo de PPA e LDO (TCDF 2021)",
-      "enunciado": "Ao redigir os Quesitos a) e b) da Discursiva Comentada #04 (TCDF 2021) sobre o modelo orçamentário da CF/88, assinale a alternativa que expõe corretamente a vigência dos instrumentos, o elo da LDO e o conteúdo constitucional do PPA.",
+      "quesito_foco": "Quesitos a/b — Vigência Não Coincidente do PPA (ADCT Art. 35) e Conteúdo Constitucional de PPA e LDO",
+      "enunciado": "Nos Quesitos a) e b) da Discursiva TCDF 2021 (5,00 pontos), o candidato deve precisar as vigências e os conteúdos constitucionais do PPA e da LDO (art. 165, §§ 1º e 2º, da CF/88 c/c art. 35, § 2º, I, do ADCT). Assinale a alternativa isenta de imprecisão constitucional.",
       "alternativas": {
-        "A": "O PPA tem vigência anual para fixar despesas correntes, ao passo que a LDO vigora por quatro anos para aprovar créditos adicionais extraordinários.",
-        "B": "O PPA (4 anos) fixa regionalmente diretrizes, objetivos e metas para despesas de capital, delas decorrentes e duração continuada; a LDO liga o PPA à LOA anual.",
-        "C": "O PPA abrange exclusivamente despesas de capital puras sem contemplar programas de duração continuada, enquanto a LOA seleciona prioridades plurianuais.",
-        "D": "A LDO substitui integralmente o PPA no último ano de mandato, não dispondo sobre alterações tributárias nem sobre política das agências oficiais de fomento."
+        "A": "O PPA vigora nos quatro anos coincidentes com o mandato eletivo, fixando metas apenas para investimentos diretos; a LDO vigora por dois exercícios financeiros, dispõe sobre restos a pagar e aprova créditos suplementares.",
+        "B": "O PPA vigora do 2º ano do mandato ao fim do 1º do seguinte, fixando regionalmente diretrizes, objetivos e metas para despesas de capital, delas decorrentes e programas continuados; a LDO liga o PPA à LOA, orienta alterações tributárias e agências de fomento.",
+        "C": "O PPA vigora por quatro exercícios sem regionalização obrigatória, abrangendo todas as despesas correntes de pessoal e custeio ordinário; a LDO restringe-se a estimar receitas, fixar dotações anuais e autorizar operações ARO.",
+        "D": "O PPA vigora do 1º ao 4º ano do mandato com metas globais não regionalizadas para estatais dependentes; a LDO possui vigência bienal, cabendo exclusivamente à LOA dispor sobre alterações tributárias e política das agências de fomento."
       },
       "gabarito": "B",
-      "comentario_tecnico": "Gabarito: B. Conforme os itens 1, 2 e 3 do espelho TCDF 2021: PPA vigora por 4 anos; LDO e LOA têm vigência anual (podendo a LDO alcançar ~18 meses da aprovação até o fim do exercício seguinte). A LDO atua como elo intermediário selecionando no PPA as prioridades para a LOA. O PPA estabelece de forma regionalizada diretrizes, objetivos e metas para despesas de capital, outras delas decorrentes e programas de duração continuada. A confunde PPA com LOA; C restringe o PPA apenas a investimentos omitindo duração continuada; D inverte o papel da LDO.",
+      "comentario_tecnico": "A alternativa B reúne todos os gatilhos de nota máxima dos Quesitos a) e b): (1) vigência quadrienal do PPA deslocada em 1 ano frente ao mandato (do início do 2º ano ao término do 1º ano do mandato seguinte — art. 35, § 2º, I, ADCT, garantindo continuidade); (2) sigla DOM regionalizada (Diretrizes, Objetivos e Metas) para despesas de capital + outras delas decorrentes (custeio futuro gerado pelo investimento!) + programas de duração continuada (art. 165, § 1º, CF); e (3) papel de elo anual da LDO (~18 meses entre aprovação e fim da execução, art. 165, § 2º, CF + art. 4º da LRF).",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -19846,10 +25871,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'de forma regionalizada', cuide para não separar o sujeito do verbo com vírgula única."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • TCDF 2021 (Discursiva AFO/Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a/b — Vigência e Conteúdo de PPA e LDO (TCDF 2021)' do caso GURUJA-ANT-04.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 81,
+      "nivel_ancora_prova": "Cebraspe • TCDF 2021 (Discursiva Ciclo Orçamentário) + SEFAZ/CE 2021",
+      "nivel_motivo": "Cruza o descasamento temporal do PPA no art. 35, § 2º, I do ADCT com o conteúdo constitucional taxativo do art. 165, §§ 1º e 2º da CF/88 (pós-EC 109/2021).",
       "caso_titulo": "Discursiva Comentada #04 — Ciclo Orçamentário (PPA, LDO, LOA), Classificações e Créditos Adicionais (TCDF 2021)",
       "caso_comando_30l": "No âmbito do processo orçamentário brasileiro disciplinado pela Constituição Federal de 1988 (art. 165 e seguintes) e pela Lei nº 4.320/1964, a integração entre planejamento de médio prazo e execução financeira anual depende da correta articulação das leis orçamentárias, das classificações das contas e dos mecanismos de alteração orçamentária.\n\nRedija um texto dissertativo de até 30 linhas que contemple objetivamente os seguintes pontos:\na) os três instrumentos jurídicos do modelo orçamentário brasileiro, suas respectivas vigências e a relação de dependência entre eles [2,50 pontos];\nb) o conteúdo constitucional fundamental do PPA e o papel intermediário e conteúdo essencial da LDO [2,50 pontos];\nc) as três esferas/orçamentos que compõem a LOA e as principais classificações orçamentárias da despesa e da receita [2,50 pontos];\nd) a distinção entre créditos orçamentários e créditos adicionais, bem como a classificação e o rito de abertura dos suplementares, especiais e extraordinários [2,50 pontos].",
       "banca_orgao_ano": "Cebraspe • TCDF 2021"
@@ -19863,14 +25888,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: PPA, LDO, LOA, Classificação Orçamentária e Créditos Adicionais (CF/88 e Lei nº 4.320/1964)",
       "modalidade": "CE",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-04",
       "caso_ordem": 2,
-      "quesito_foco": "Quesito c — Composição Tríplice da LOA e Classificações",
-      "enunciado": "Na estrutura da Lei Orçamentária Anual (Quesito c da Discursiva TCDF 2021), a LOA é composta por três orçamentos — fiscal, de investimento das empresas estatais em que o ente detenha a maioria do capital social com direito a voto e da seguridade social —, utilizando classificações como institucional, funcional, programática, por natureza e por fonte de recursos.",
+      "quesito_foco": "Quesito c — As 3 Esferas da LOA (Estatais Dependentes vs. Independentes) e Classificações MCASP",
+      "enunciado": "Na estruturação do Quesito c) da Discursiva TCDF 2021 (art. 165, § 5º, I a III, da CF/88 c/c MCASP), a LOA compreende os orçamentos fiscal, da seguridade social e de investimento das empresas em que o ente, direta ou indiretamente, detenha a maioria do capital social com direito a voto (excetuadas na prática deste último as estatais dependentes, cujas receitas e despesas integram integralmente os orçamentos fiscal e da seguridade), estruturando-se a despesa pelas classificações institucional, funcional, por estrutura programática e por natureza (além da fonte/destinação de recursos).",
       "alternativas": null,
       "gabarito": "CERTO",
-      "comentario_tecnico": "Gabarito: CERTO. Reproduz exatamente os itens 4 e 5 do espelho TCDF 2021 (art. 165, § 5º, CF/88): a LOA compreende os orçamentos fiscal, de investimento (estatais com maioria do capital votante) e da seguridade social, organizando-se pelas classificações institucional, funcional, programática, natureza da despesa/receita, fonte de recursos, IDUSO, esfera orçamentária e identificador de resultado primário.",
+      "comentario_tecnico": "CERTO! Tese completíssima que blinda qualquer examinador de AFO/Finanças Públicas: cita literalmente o art. 165, § 5º, I, II e III, da CF/88 ('maioria do capital social com direito a voto'), acrescenta o corte técnico do MCASP/LRF (art. 2º, III: estatais dependentes constam integralmente no orçamento fiscal/seguridade, ficando no Orçamento de Investimento apenas os investimentos das estatais não dependentes) e enumera todas as classificações da despesa (institucional, funcional, programática, natureza [CE/GND/MA/ED] e fonte).",
       "espelho_p3": {
         "quesito_label": "Quesito c) — 2,50 / 10,00 pts",
         "palavras_gatilho": [
@@ -19896,10 +25921,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'empresas em que o ente detenha', o subjuntivo 'detenha' indica requisito normativo genérico."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • TCDF 2021 (Discursiva AFO/Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito c — Composição Tríplice da LOA e Classificações' do caso GURUJA-ANT-04.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 79,
+      "nivel_ancora_prova": "Cebraspe • TCDF 2021 (Quesito c — Art. 165, § 5º, CF e MCASP)",
+      "nivel_motivo": "Exige a distinção constitucional precisa das estatais no Orçamento de Investimento vs. estatais dependentes (art. 2º, III, LRF) e as 5 classificações orçamentárias.",
       "caso_titulo": "Discursiva Comentada #04 — Ciclo Orçamentário (PPA, LDO, LOA), Classificações e Créditos Adicionais (TCDF 2021)",
       "caso_comando_30l": "No âmbito do processo orçamentário brasileiro disciplinado pela Constituição Federal de 1988 (art. 165 e seguintes) e pela Lei nº 4.320/1964, a integração entre planejamento de médio prazo e execução financeira anual depende da correta articulação das leis orçamentárias, das classificações das contas e dos mecanismos de alteração orçamentária.\n\nRedija um texto dissertativo de até 30 linhas que contemple objetivamente os seguintes pontos:\na) os três instrumentos jurídicos do modelo orçamentário brasileiro, suas respectivas vigências e a relação de dependência entre eles [2,50 pontos];\nb) o conteúdo constitucional fundamental do PPA e o papel intermediário e conteúdo essencial da LDO [2,50 pontos];\nc) as três esferas/orçamentos que compõem a LOA e as principais classificações orçamentárias da despesa e da receita [2,50 pontos];\nd) a distinção entre créditos orçamentários e créditos adicionais, bem como a classificação e o rito de abertura dos suplementares, especiais e extraordinários [2,50 pontos].",
       "banca_orgao_ano": "Cebraspe • TCDF 2021"
@@ -19913,19 +25938,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: PPA, LDO, LOA, Classificação Orçamentária e Créditos Adicionais (CF/88 e Lei nº 4.320/1964)",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-04",
       "caso_ordem": 3,
-      "quesito_foco": "Quesito d — Créditos Orçamentários e Adicionais",
-      "enunciado": "Ao concluir o Quesito d) da Discursiva Comentada #04 (TCDF 2021) sobre créditos orçamentários e adicionais, assinale a alternativa que apresenta todas as classificações e regimes de abertura corretos.",
+      "quesito_foco": "Quesito d — Crédito Inicial vs. Adicional e Limite da Exclusividade da LOA (Art. 165, § 8º, CF)",
+      "enunciado": "Ao redigir o Quesito d) da Discursiva TCDF 2021 (2,50 pontos), o candidato deve distinguir créditos orçamentários iniciais de créditos adicionais e especificar o regime constitucional de autorização das três espécies. Assinale a opção integralmente correta.",
       "alternativas": {
-        "A": "Créditos especiais reforçam dotações já existentes por decreto independente de lei, enquanto suplementares criam programas novos por medida provisória.",
-        "B": "Créditos extraordinários exigem prévia aprovação de lei ordinária específica antes do decreto de abertura, mesmo em cenários de guerra ou calamidade.",
-        "C": "Suplementares e especiais dependem de autorização legislativa prévia; extraordinários (urgência) abrem-se por decreto com ciência ao Legislativo.",
-        "D": "Uma vez abertos no exercício financeiro, os créditos adicionais permanecem extraorçamentários e não se incorporam ao orçamento vigente do ente federativo."
+        "A": "Créditos iniciais constam da LOA e adicionais retificam o orçamento: a própria LOA pode conter autorização prévia para abertura tanto de créditos suplementares quanto de especiais até limite fixado, dispensando lei específica ulterior.",
+        "B": "Créditos iniciais fixam despesas novas durante o exercício e adicionais compõem a proposta original: especiais reforçam dotações insuficientes com fonte prévia, enquanto suplementares atendem programas inéditos por decreto autônomo.",
+        "C": "Créditos iniciais são fixados na LOA e adicionais ajustam a execução: suplementares (reforço, admitida autorização prévia na LOA — art. 165, § 8º, CF) e especiais (dotação nova, lei específica) exigem fonte; extraordinários dispensam lei e fonte prévias.",
+        "D": "Créditos iniciais e adicionais exigem sempre indicação prévia de superávit financeiro ou excesso de arrecadação antes da abertura por decreto, vedando-se reabrir créditos especiais ou extraordinários autorizados em novembro ou dezembro."
       },
       "gabarito": "C",
-      "comentario_tecnico": "Gabarito: C. Conforme o item 6 do espelho TCDF 2021: créditos adicionais dividem-se em suplementares (reforço de dotação existente), especiais (nova necessidade sem dotação prévia) — ambos dependentes de autorização legislativa — e extraordinários (despesas imprevisíveis e urgentes, como guerra, comoção interna ou calamidade pública), abertos diretamente por decreto/MP do Executivo com ciência imediata ao Legislativo. A e B invertem suplementar/especial ou a autorização legislativa; D afirma que extraordinários não se incorporam ao orçamento.",
+      "comentario_tecnico": "A alternativa C blinda uma das maiores pegadinhas constitucionais em discursivas de orçamento (art. 165, § 8º, da CF/88 — princípio da exclusividade): a própria LOA PODE autorizar previamente a abertura de créditos SUPLEMENTARES (e ARO), MAS JAMAIS pode conter autorização prévia para créditos ESPECIAIS (estes exigem sempre lei específica autônoma, pois criam programação nova!). Além disso, C crava o regime de fontes e abertura das três modalidades.",
       "espelho_p3": {
         "quesito_label": "Quesito d) — 2,50 / 10,00 pts",
         "palavras_gatilho": [
@@ -19951,10 +25976,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe que 'atender a uma necessidade' (ou 'suprir despesas') mantém a regência verbal correta."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • TCDF 2021 (Discursiva AFO/Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito d — Créditos Orçamentários e Adicionais' do caso GURUJA-ANT-04.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Cebraspe • TCDF 2021 (Quesito d — CF Art. 167 e Lei 4.320/64 Arts. 40–46)",
+      "nivel_motivo": "Exige contrastar crédito orçamentário inicial com adicional e precisar a exceção de autorização prévia na própria LOA (art. 165, § 8º, CF) exclusiva para suplementares.",
       "caso_titulo": "Discursiva Comentada #04 — Ciclo Orçamentário (PPA, LDO, LOA), Classificações e Créditos Adicionais (TCDF 2021)",
       "caso_comando_30l": "No âmbito do processo orçamentário brasileiro disciplinado pela Constituição Federal de 1988 (art. 165 e seguintes) e pela Lei nº 4.320/1964, a integração entre planejamento de médio prazo e execução financeira anual depende da correta articulação das leis orçamentárias, das classificações das contas e dos mecanismos de alteração orçamentária.\n\nRedija um texto dissertativo de até 30 linhas que contemple objetivamente os seguintes pontos:\na) os três instrumentos jurídicos do modelo orçamentário brasileiro, suas respectivas vigências e a relação de dependência entre eles [2,50 pontos];\nb) o conteúdo constitucional fundamental do PPA e o papel intermediário e conteúdo essencial da LDO [2,50 pontos];\nc) as três esferas/orçamentos que compõem a LOA e as principais classificações orçamentárias da despesa e da receita [2,50 pontos];\nd) a distinção entre créditos orçamentários e créditos adicionais, bem como a classificação e o rito de abertura dos suplementares, especiais e extraordinários [2,50 pontos].",
       "banca_orgao_ano": "Cebraspe • TCDF 2021"
@@ -20224,19 +26249,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: Etapas da Receita Orçamentária e Estágios de Execução da Despesa (Lei nº 4.320/1964 e CTN)",
       "modalidade": "MC",
-      "nivel_num": 2,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-06",
       "caso_ordem": 1,
-      "quesito_foco": "Quesito a/b — Ordem Sistemática da Receita (PLAR) e Conceitos",
-      "enunciado": "Na redação dos Quesitos a) e b) da Discursiva Comentada #06 (SEPLAN/RR 2023), o candidato deve apresentar em ordem sistemática as etapas da receita orçamentária e descrevê-las. Assinale a alternativa que reproduz fielmente o espelho Guruja.",
+      "quesito_foco": "Quesitos a/b — Sequência PLAR da Receita, Exceções ao Lançamento e Unidade de Tesouraria (Art. 56)",
+      "enunciado": "Para alcançar nota máxima nos Quesitos a) e b) da Discursiva SEPLAN/RR 2023 (etapas da receita orçamentária na Lei nº 4.320/1964, no CTN e no MCASP), assinale a alternativa que apresenta a ordem sistemática, os conceitos legais e a ressalva técnica sobre a obrigatoriedade das etapas.",
       "alternativas": {
-        "A": "Previsão (LOA/LRF), Lançamento (art. 142 do CTN), Arrecadação (entrega aos agentes) e Recolhimento (transferência ao Tesouro sob unidade de caixa).",
-        "B": "Previsão, Arrecadação (inscrição do débito tributário pelo banco), Lançamento (entrega do valor pelo contribuinte) e Recolhimento (estimativa final na LDO).",
-        "C": "Fixação na LOA, Lançamento na conta única, Recolhimento pelos contribuintes na rede bancária e Arrecadação final pelo Tesouro sob o princípio da anualidade.",
-        "D": "Previsão, Lançamento (obrigatório em toda receita originária e derivada), Recolhimento aos bancos comerciais e Arrecadação final pela unidade de tesouraria."
+        "A": "Previsão (estimativa na LOA, art. 12 LRF), Lançamento (verifica procedência, devedor e montante — art. 53 da Lei 4.320/64 e art. 142 CTN, dispensado em certas receitas não tributárias), Arrecadação (entrega aos agentes) e Recolhimento (repasse à Conta Única, art. 56).",
+        "B": "Previsão (planejamento quadrienal vinculante no PPA), Arrecadação (constituição formal do crédito tributário pelo auditor fiscal), Lançamento (pagamento pelo sujeito passivo na rede bancária credenciada) e Recolhimento (escrituração contábil da variação aumentativa).",
+        "C": "Lançamento (etapa prévia obrigatória sem exceção para 100% das receitas correntes, originárias e transferências), Previsão (teto máximo de ingresso na LOA), Recolhimento (pagamento pelo contribuinte ao agente bancário) e Arrecadação (transferência final ao Tesouro).",
+        "D": "Previsão (autorização legal que impede arrecadar acima do estimado na LOA sem crédito adicional), Lançamento (exclusivamente de ofício para impostos estaduais), Arrecadação (repasse interbancário à Conta Única) e Recolhimento (pagamento pelo sujeito passivo)."
       },
       "gabarito": "A",
-      "comentario_tecnico": "Gabarito: A. Conforme o Item 1 do espelho SEPLAN/RR 2023 (PLAR): (1) Previsão (estimativa constante na LOA segundo metodologias e LRF); (2) Lançamento (ato da repartição que verifica procedência do crédito, devedor e inscreve débito; art. 142 do CTN no tributário); (3) Arrecadação (entrega dos recursos pelos contribuintes aos agentes arrecadadores/bancos); e (4) Recolhimento (transferência à conta específica do Tesouro sob unidade de tesouraria/caixa). B, C e D invertem lançamento/arrecadação/recolhimento.",
+      "comentario_tecnico": "A alternativa A eleva o padrão da resposta de 'decorada básica' para 'nível Auditor Fiscal Nota 10': (1) apresenta a sequência PLAR (Previsão [planejamento, art. 12 LRF] -> Execução: Lançamento [art. 53 Lei 4.320/64 e art. 142 CTN], Arrecadação e Recolhimento); (2) crava a diferença clássica entre ARRECADAÇÃO (contribuinte -> agente arrecadador/banco) e RECOLHIMENTO (banco -> Conta Única do Tesouro, em estrita observância ao princípio da unidade de tesouraria/caixa do art. 56 da Lei 4.320/64); e (3) registra a ressalva do MCASP de que nem toda receita passa pelo lançamento (ex.: doações em espécie, cota-parte de transferências ou certas receitas originárias ingressam direto na arrecadação).",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e b) — 6,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -20262,10 +26287,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Em 'ao Tesouro', evite confundir 'Tesouro' (órgão/caixa público) com grafias informais ou minúsculas."
       },
-      "nivel_label": "Fácil",
-      "nivel_score_100": 35,
-      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Discursiva Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito a/b — Ordem Sistemática da Receita (PLAR) e Conceitos' do caso GURUJA-ANT-06.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Discursiva Receita e Despesa)",
+      "nivel_motivo": "Exige não apenas a ordem PLAR, mas as ressalvas do MCASP de que nem toda receita percorre a etapa de lançamento (art. 53 Lei 4.320/64 vs. art. 142 CTN) e o princípio da unidade de tesouraria.",
       "caso_titulo": "Discursiva Comentada #06 — Etapas da Receita Orçamentária e Estágios da Despesa (SEPLAN/RR 2023)",
       "caso_comando_30l": "A execução orçamentária e financeira da administração pública obedece a sequências legais rígidas estabelecidas na Lei nº 4.320/1964, no Código Tributário Nacional (CTN) e na Lei de Responsabilidade Fiscal (LC nº 101/2000), assegurando controle arrecadatório e regularidade dos dispêndios.\n\nRedija um texto dissertativo de até 30 linhas atendendo ao que se pede:\na) enumere, em ordem sistemática, as quatro etapas da receita orçamentária e os três estágios de execução da despesa orçamentária [2,00 pontos];\nb) descreva cada uma das etapas da receita orçamentária (previsão, lançamento, arrecadação e recolhimento), indicando o conceito legal do lançamento tributário e o princípio aplicável ao recolhimento [4,00 pontos];\nc) descreva cada um dos estágios de execução da despesa orçamentária (empenho, liquidação e pagamento), explicitando os três elementos apurados na liquidação e a condição prévia obrigatória ao pagamento [4,00 pontos].",
       "banca_orgao_ano": "Cebraspe • SEPLAN/RR 2023"
@@ -20279,14 +26304,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: Etapas da Receita Orçamentária e Estágios de Execução da Despesa (Lei nº 4.320/1964 e CTN)",
       "modalidade": "CE",
-      "nivel_num": 2,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-06",
       "caso_ordem": 2,
-      "quesito_foco": "Quesito a/c — Estágios de Execução da Despesa Orçamentária",
-      "enunciado": "Quando o comando discursivo solicita exclusivamente os estágios de execução da despesa orçamentária na forma da Lei nº 4.320/1964 (como na prova SEPLAN/RR 2023), a resposta deve apresentar exatamente três estágios em ordem sistemática — empenho, liquidação e pagamento —, não se incluindo a fixação como estágio da execução.",
+      "quesito_foco": "Quesito c — Separação Planejamento vs. Execução e as 3 Modalidades de Empenho (Art. 60, §§ 1º a 3º)",
+      "enunciado": "Quando o comando discursivo do Cebraspe solicita especificamente os estágios da execução da despesa orçamentária na Lei nº 4.320/1964 (como em SEPLAN/RR 2023 e CAM DEP 2026), o candidato deve circunscrever a sequência aos três estágios de execução — empenho (ordinário, por estimativa ou global, conforme o art. 60, §§ 1º a 3º), liquidação (art. 63) e pagamento (arts. 62 e 64) —, abstendo-se de incluir a fixação como estágio executivo por pertencer à etapa prévia de planejamento orçamentário.",
       "alternativas": null,
       "gabarito": "CERTO",
-      "comentario_tecnico": "Gabarito: CERTO. Conforme o Item 2.1 e a nota didática do espelho SEPLAN/RR 2023: embora o ciclo completo da despesa envolva Fixação–Empenho–Liquidação–Pagamento, a fase de EXECUÇÃO da despesa na Lei nº 4.320/1964 compõe-se estritamente de três estágios: empenho, liquidação e pagamento (ELP).",
+      "comentario_tecnico": "CERTO! Vacina cirúrgica confirmada tanto no espelho SEPLAN/RR 2023 quanto no Boletim Forense #01 (CAM DEP 2026): no MCASP, as ETAPAS da despesa dividem-se em Planejamento (fixação/programação/licitação) e Execução (empenho, liquidação e pagamento). Quando a banca pede os estágios da EXECUÇÃO da despesa na Lei 4.320/64, são exatamente TRÊS (empenho [ordinário, estimativo ou global], liquidação e pagamento).",
       "espelho_p3": {
         "quesito_label": "Quesitos a) e c) — 6,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -20311,10 +26336,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na enumeração dos três estágios, mantenha substantivos paralelos sem artigos misturados ('empenho, liquidação e pagamento')."
       },
-      "nivel_label": "Fácil",
-      "nivel_score_100": 35,
-      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Discursiva Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito a/c — Estágios de Execução da Despesa Orçamentária' do caso GURUJA-ANT-06.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 76,
+      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 + Câmara dos Deputados 2026",
+      "nivel_motivo": "Distingue a etapa de planejamento da despesa (fixação) dos três estágios estritos da execução (arts. 58–65) e das três modalidades de empenho (ordinário, estimativo e global).",
       "caso_titulo": "Discursiva Comentada #06 — Etapas da Receita Orçamentária e Estágios da Despesa (SEPLAN/RR 2023)",
       "caso_comando_30l": "A execução orçamentária e financeira da administração pública obedece a sequências legais rígidas estabelecidas na Lei nº 4.320/1964, no Código Tributário Nacional (CTN) e na Lei de Responsabilidade Fiscal (LC nº 101/2000), assegurando controle arrecadatório e regularidade dos dispêndios.\n\nRedija um texto dissertativo de até 30 linhas atendendo ao que se pede:\na) enumere, em ordem sistemática, as quatro etapas da receita orçamentária e os três estágios de execução da despesa orçamentária [2,00 pontos];\nb) descreva cada uma das etapas da receita orçamentária (previsão, lançamento, arrecadação e recolhimento), indicando o conceito legal do lançamento tributário e o princípio aplicável ao recolhimento [4,00 pontos];\nc) descreva cada um dos estágios de execução da despesa orçamentária (empenho, liquidação e pagamento), explicitando os três elementos apurados na liquidação e a condição prévia obrigatória ao pagamento [4,00 pontos].",
       "banca_orgao_ano": "Cebraspe • SEPLAN/RR 2023"
@@ -20328,19 +26353,19 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: Etapas da Receita Orçamentária e Estágios de Execução da Despesa (Lei nº 4.320/1964 e CTN)",
       "modalidade": "MC",
-      "nivel_num": 3,
+      "nivel_num": 4,
       "caso_id": "GURUJA-ANT-06",
       "caso_ordem": 3,
-      "quesito_foco": "Quesito c — Empenho (Art. 58) e Liquidação (Art. 63, § 1º)",
-      "enunciado": "Ao detalhar o Quesito c) da Discursiva Comentada #06 (SEPLAN/RR 2023) conforme a Lei nº 4.320/1964, assinale a alternativa que descreve corretamente o empenho e os três fins apurados na liquidação.",
+      "quesito_foco": "Quesito c — Conceito Legal do Empenho (Art. 58) e Dupla Tríade da Liquidação (Art. 63, §§ 1º e 2º)",
+      "enunciado": "Para gabaritar o detalhamento técnico do Quesito c) da Discursiva SEPLAN/RR 2023 na Lei nº 4.320/1964, o candidato deve enunciar o conceito legal do art. 58 e a dupla tríade da liquidação (art. 63, §§ 1º e 2º). Assinale a opção que contempla ambos os dispositivos com rigor literal.",
       "alternativas": {
-        "A": "Empenho é a entrega efetiva de numerário ao credor antes da entrega do bem, e liquidação é a reserva orçamentária que verifica apenas o limite global da LOA.",
-        "B": "Empenho cria obrigação de pagamento (com reserva de dotação), e liquidação verifica o direito adquirido apurando origem/objeto, importância exata e a quem pagar.",
-        "C": "Empenho dispensa autoridade competente quando há licitação prévia, enquanto a liquidação verifica exclusivamente o saldo bancário da conta única do Tesouro.",
-        "D": "Liquidação precede o empenho para apurar origem e objeto da despesa, permitindo ao empenho extinguir definitivamente a obrigação perante o credor por cheque."
+        "A": "Empenho constitui direito adquirido líquido e certo do fornecedor no ato de sua emissão (art. 58); liquidação verifica apenas a disponibilidade financeira na Conta Única com base no edital licitatório, na proposta comercial e na ordem bancária.",
+        "B": "Empenho é ato de autoridade que cria obrigação de pagamento pendente ou não de condição (art. 58); liquidação verifica o direito adquirido apurando origem/objeto, importância exata e a quem pagar (§ 1º), via contrato, nota de empenho e comprovantes (§ 2º).",
+        "C": "Empenho é facultativo em despesas contratuais parceladas ou estimativas (art. 60); liquidação apura origem, valor estimado e saldo de dotação disponível com base apenas na proposta vencedora do certame, no cronograma mensal e no decreto de programação.",
+        "D": "Empenho transfere imediatamente a titularidade do numerário ao credor antes da prestação (art. 58); liquidação homologa a posteriori o pagamento já efetuado com base no extrato bancário, no relatório quadrimestral da LRF e no parecer do controle externo."
       },
       "gabarito": "B",
-      "comentario_tecnico": "Gabarito: B. Pelo art. 58 da Lei nº 4.320/1964, empenho é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição, consistindo na reserva de dotação orçamentária para fim específico. Pelo art. 63, § 1º, a liquidação verifica o direito adquirido do credor para apurar: (I) origem e objeto do que se deve pagar; (II) importância exata a pagar; e (III) a quem se deve pagar para extinguir a obrigação. A, C e D trocam os conceitos.",
+      "comentario_tecnico": "A alternativa B entrega na íntegra o ouro legislativo dos arts. 58 e 63, §§ 1º e 2º, da Lei nº 4.320/1964: (1) art. 58: ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição (repare na pegadinha da A: o empenho isolado NÃO cria direito adquirido líquido ao pagamento sem o implemento da condição verificada na liquidação!); (2) art. 63, § 1º (3 fins da liquidação): I - origem e objeto do que se deve pagar; II - importância exata a pagar; III - a quem se deve pagar para extinguir a obrigação; e (3) art. 63, § 2º (3 bases documentais): I - contrato/ajuste/acordo; II - nota de empenho; e III - comprovantes da entrega de material ou da prestação efetiva do serviço.",
       "espelho_p3": {
         "quesito_label": "Quesito c) — 4,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -20366,10 +26391,10 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Observe a grafia e concordância de 'pendente ou não de implemento de condição' e evite abreviar '§ 1º' no meio da frase sem referência ao artigo."
       },
-      "nivel_label": "Médio",
-      "nivel_score_100": 55,
-      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Discursiva Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (MC) focado em 'Quesito c — Empenho (Art. 58) e Liquidação (Art. 63, § 1º)' do caso GURUJA-ANT-06.",
+      "nivel_label": "Difícil",
+      "nivel_score_100": 80,
+      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Quesito c — Arts. 58 e 63 da Lei 4.320/64)",
+      "nivel_motivo": "Exige dominar simultaneamente os 3 objetivos da liquidação (art. 63, § 1º, I–III) e os 3 documentos-base obrigatórios da liquidação (art. 63, § 2º, I–III).",
       "caso_titulo": "Discursiva Comentada #06 — Etapas da Receita Orçamentária e Estágios da Despesa (SEPLAN/RR 2023)",
       "caso_comando_30l": "A execução orçamentária e financeira da administração pública obedece a sequências legais rígidas estabelecidas na Lei nº 4.320/1964, no Código Tributário Nacional (CTN) e na Lei de Responsabilidade Fiscal (LC nº 101/2000), assegurando controle arrecadatório e regularidade dos dispêndios.\n\nRedija um texto dissertativo de até 30 linhas atendendo ao que se pede:\na) enumere, em ordem sistemática, as quatro etapas da receita orçamentária e os três estágios de execução da despesa orçamentária [2,00 pontos];\nb) descreva cada uma das etapas da receita orçamentária (previsão, lançamento, arrecadação e recolhimento), indicando o conceito legal do lançamento tributário e o princípio aplicável ao recolhimento [4,00 pontos];\nc) descreva cada um dos estágios de execução da despesa orçamentária (empenho, liquidação e pagamento), explicitando os três elementos apurados na liquidação e a condição prévia obrigatória ao pagamento [4,00 pontos].",
       "banca_orgao_ano": "Cebraspe • SEPLAN/RR 2023"
@@ -20383,14 +26408,14 @@ window.DAVI_P3_DB = {
       "disciplina_nome": "Finanças Públicas",
       "topico_edital": "4.2 Orçamento Público: Etapas da Receita Orçamentária e Estágios de Execução da Despesa (Lei nº 4.320/1964 e CTN)",
       "modalidade": "CE",
-      "nivel_num": 2,
+      "nivel_num": 5,
       "caso_id": "GURUJA-ANT-06",
       "caso_ordem": 4,
-      "quesito_foco": "Quesito c — Condição Prévia ao Pagamento da Despesa",
-      "enunciado": "Na execução da despesa orçamentária regulada pela Lei nº 4.320/1964 (Quesito c da Discursiva SEPLAN/RR 2023), admite-se excepcionalmente efetuar o pagamento ao credor mediante ordem bancária antes da liquidação da despesa, desde que o empenho prévio já tenha promovido a reserva de dotação orçamentária.",
+      "quesito_foco": "Quesito c — Ordem Inversível (Art. 62) vs. Regime de Adiantamento / Suprimento de Fundos (Art. 68)",
+      "enunciado": "De acordo com o MCASP e os arts. 62 e 68 da Lei nº 4.320/1964, o regime de adiantamento (suprimento de fundos) constitui exceção legal que inverte a ordem dos estágios da execução da despesa pública, autorizando o pagamento diretamente ao servidor suprido antes do estágio de liquidação, o qual só se realiza no momento ulterior da aprovação da prestação de contas.",
       "alternativas": null,
       "gabarito": "ERRADO",
-      "comentario_tecnico": "Gabarito: ERRADO. Conforme o art. 62 da Lei nº 4.320/1964 e o Item 2.2 do espelho SEPLAN/RR 2023, o pagamento da despesa só será efetuado quando ordenado após sua regular liquidação! O empenho prévio apenas reserva a dotação, jamais substituindo ou dispensando a prévia verificação do direito adquirido do credor na liquidação.",
+      "comentario_tecnico": "ERRADO! Clássica pegadinha nível N5 de Cebraspe / MCASP (Parte I — Suprimento de Fundos)! Mesmo no regime de adiantamento / suprimento de fundos (art. 68 da Lei 4.320/64), **NÃO HÁ INVERSÃO DOS ESTÁGIOS DA DESPESA**! Segundo o MCASP, o suprimento de fundos percorre rigorosamente os 3 estágios na ordem legal: 1º) Empenho ordinário em nome do servidor suprido; 2º) LIQUIDAÇÃO formal no ato da concessão do suprimento ao servidor (verificando o ato concessório); e 3º) Pagamento (disponibilização do limite/numerário ao suprido), ocorrendo depois a aplicação e a prestação de contas! Jamais há pagamento antes da liquidação (art. 62 da Lei 4.320/64)!",
       "espelho_p3": {
         "quesito_label": "Quesito c) — 4,00 / 10,00 pts",
         "palavras_gatilho": [
@@ -20415,13 +26440,418 @@ window.DAVI_P3_DB = {
         ],
         "alerta_gramatical": "Na expressão 'só pode ser efetuado após a regular liquidação', mantenha a ordem direta para maior clareza."
       },
-      "nivel_label": "Fácil",
-      "nivel_score_100": 35,
-      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 (Discursiva Finanças Públicas)",
-      "nivel_motivo": "Treino estratégico de rua (CE) focado em 'Quesito c — Condição Prévia ao Pagamento da Despesa' do caso GURUJA-ANT-06.",
+      "nivel_label": "Muito Difícil",
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "Cebraspe • SEPLAN/RR 2023 + SEFAZ/CE 2021 (Suprimento de Fundos Art. 68 vs. Art. 62)",
+      "nivel_motivo": "Testa a pegadinha avançada de achar que o regime de adiantamento / suprimento de fundos (art. 68) violaria a ordem empenho → liquidação → pagamento do art. 62.",
       "caso_titulo": "Discursiva Comentada #06 — Etapas da Receita Orçamentária e Estágios da Despesa (SEPLAN/RR 2023)",
       "caso_comando_30l": "A execução orçamentária e financeira da administração pública obedece a sequências legais rígidas estabelecidas na Lei nº 4.320/1964, no Código Tributário Nacional (CTN) e na Lei de Responsabilidade Fiscal (LC nº 101/2000), assegurando controle arrecadatório e regularidade dos dispêndios.\n\nRedija um texto dissertativo de até 30 linhas atendendo ao que se pede:\na) enumere, em ordem sistemática, as quatro etapas da receita orçamentária e os três estágios de execução da despesa orçamentária [2,00 pontos];\nb) descreva cada uma das etapas da receita orçamentária (previsão, lançamento, arrecadação e recolhimento), indicando o conceito legal do lançamento tributário e o princípio aplicável ao recolhimento [4,00 pontos];\nc) descreva cada um dos estágios de execução da despesa orçamentária (empenho, liquidação e pagamento), explicitando os três elementos apurados na liquidação e a condição prévia obrigatória ao pagamento [4,00 pontos].",
       "banca_orgao_ano": "Cebraspe • SEPLAN/RR 2023"
+    },
+    {
+      "id_unico": "p3_gur_ant07_q1",
+      "caso_id": "GURUJA-ANT-07",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — Estágios de Execução (Sem Fixação) e RPNP vs. DEA na Virada de 31/12",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 86,
+      "nivel_ancora_prova": "Cebraspe • Câmara dos Deputados 2026 (#3857663 • Q2)",
+      "nivel_motivo": "Ataca diretamente os dois erros que mais tiram pontos em 30 linhas nesse caso: gastar linhas com 'fixação' e confundir RPNP com DEA.",
+      "enunciado": "Na Discursiva Extra #07 (Câmara dos Deputados 2026), o empenho da manutenção predial foi regularmente emitido em dezembro, mas parte do serviço só foi executada no exercício seguinte. Assinale a análise que garante pontuação máxima nos Quesitos a) e b) à luz da Lei nº 4.320/1964.",
+      "alternativas": {
+        "A": "A execução compreende fixação, empenho, liquidação e pagamento; a fração executada no ano seguinte configura despesa de exercícios anteriores (art. 37), exigindo novo empenho em dotação específica.",
+        "B": "A execução percorre empenho prévio (art. 60), liquidação após efetiva prestação (art. 63) e pagamento pós-liquidação (art. 62); havendo empenho válido em dezembro sem execução até 31/12, a fração pendente inscreve-se em restos a pagar não processados (art. 36).",
+        "C": "A execução exige empenho, liquidação em dezembro de todo o contrato e pagamento diferido; por ter sido empenhada no exercício correto, a fração pendente de execução em 31/12 inscreve-se em restos a pagar processados.",
+        "D": "A execução abrange empenho, liquidação e pagamento; contudo, é vedado inscrever serviços contínuos ou de manutenção em restos a pagar, impondo-se a anulação obrigatória em 31/12 e o pagamento extraorçamentário como DEA sem novo empenho."
+      },
+      "gabarito": "B",
+      "comentario_tecnico": "A alternativa B corrige cirurgicamente os pontos diagnosticados no Boletim Forense #01: (1) na EXECUÇÃO da despesa orçamentária (arts. 58 a 65 da Lei 4.320/64), os estágios são EMPENHO (vedada despesa sem prévio empenho, art. 60), LIQUIDAÇÃO (verificação do direito adquirido pelos títulos/documentos da efetiva prestação, art. 63) e PAGAMENTO (somente após regular liquidação, art. 62) — não gaste 4 linhas com 'fixação', que é etapa do planejamento!; e (2) como o empenho foi REGULARMENTE emitido em dezembro, em 31/12 a parcela ainda não executada/não liquidada inscreve-se em RESTOS A PAGAR NÃO PROCESSADOS (art. 36), distinguindo-se da DEA (art. 37, que pressupõe ausência/insuficiência de empenho na época própria ou cancelamento posterior do RP, correndo à conta de dotação específica do orçamento vigente).",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 6,75 / 10,00 pts",
+        "palavras_gatilho": [
+          "empenho prévio (arts. 58 e 60), liquidação (art. 63) e pagamento pós-liquidação (art. 62)",
+          "Restos a Pagar processados vs. não processados (art. 36)",
+          "DEA: sem empenho na época ou RP cancelado + dotação específica (art. 37)",
+          "enquadramento como Restos a Pagar Não Processados (RPNP)"
+        ],
+        "criterio_pontuacao": "Economizar as linhas de 'fixação' permite citar os arts. 36, 37, 60, 62 e 63 da Lei 4.320/64 e fechar 100% dos dois quesitos."
+      },
+      "kit_citacao_memoria": [
+        "Lei nº 4.320/1964, arts. 36 e 37 — RP (empenhada e não paga até 31/12: processada = liquidada; não processada = a liquidar) × DEA (orçamentária, elemento 92)",
+        "Lei nº 4.320/1964, arts. 60, 62 e 63 — Vedação de despesa sem prévio empenho e pagamento estritamente subordinado à regular liquidação"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L10: Quesito a (3,25 pts) | L11–L20: Quesito b (3,50 pts)",
+        "paragrafo_modelo_nota10": "Na Lei nº 4.320/1964, a execução da despesa compreende o empenho prévio (arts. 58 e 60), a liquidação mediante comprovação da prestação (art. 63) e o pagamento após regular liquidação (art. 62), cabendo liquidar em dezembro apenas a fração executada. Enquanto as despesas de exercícios anteriores (art. 37) decorrem de obrigações sem empenho na época própria ou de restos cancelados (exigindo dotação específica), os restos a pagar (art. 36) pressupõem empenho até 31/12, enquadrando-se a parcela executada no ano seguinte como restos a pagar não processados."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Na Lei nº 4.320/1964, a execução da despesa compreende",
+          "Enquanto as despesas de exercícios anteriores decorrem de"
+        ],
+        "alerta_gramatical": "Vacina do Boletim #01: escreva 'pagar AO fornecedor' (OI de pessoa), 'direito DE receber' (nunca 'em receber') e 'A situação configura' (nunca 'A situação trata-se de'!)."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Discursiva Extra #07 — Despesa em Fim de Exercício, Restos a Pagar vs. DEA e Retenção Tributária (CAM DEP 2026)",
+      "caso_comando_30l": "Determinada unidade administrativa realizou procedimento para contratação de serviços de manutenção predial no final do exercício financeiro. O empenho foi regularmente emitido em dezembro, porém parte dos serviços foi executada somente no exercício seguinte. Além disso, verificou-se que, no momento do pagamento, não houve a retenção de tributos incidentes sobre a prestação do serviço. Diante da situação, a chefia solicitou manifestação técnica acerca da regularidade da execução da despesa e das providências administrativas cabíveis.\n\nCom base nessa situação hipotética, redija texto dissertativo de até 30 linhas atendendo ao que se pede a seguir:\na) cite as etapas de execução da despesa pública na Lei nº 4.320/1964 e explique sua correta aplicação temporal ao caso [3,25 pontos];\nb) apresente a distinção entre despesas de exercícios anteriores (DEA) e restos a pagar (processados e não processados), esclarecendo qual instituto configura a parcela executada no ano seguinte [3,50 pontos];\nc) aborde a obrigatoriedade de retenção e recolhimento na fonte de tributos incidentes sobre serviços tomados pelo poder público e as consequências administrativas e fiscais de sua inobservância [3,25 pontos].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • CAM DEP 2026",
+      "banca_orgao_ano": "Cebraspe • Câmara dos Deputados 2026 (#3857663 • DISC.4610.123251)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant07_q2",
+      "caso_id": "GURUJA-ANT-07",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito b — Hipótese Superveniente de Conversão de RPNP em DEA (Art. 37 da Lei 4.320/64)",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 81,
+      "nivel_ancora_prova": "Cebraspe • Câmara dos Deputados 2026 + SEPLAN/RR 2023",
+      "nivel_motivo": "Explora a ponte dinâmica entre RPNP e DEA quando ocorre cancelamento da inscrição em restos a pagar subsistindo o direito do credor.",
+      "enunciado": "No cenário da Discursiva Extra #07 (CAM DEP 2026), embora a fração empenhada em dezembro e pendente de execução em 31/12 deva ser inscrita em restos a pagar não processados (pagamento extraorçamentário no exercício seguinte), caso tal inscrição venha a ser cancelada antes da liquidação e a contratada comprove posteriormente a efetiva execução do serviço com direito adquirido subsistindo, a quitação passará a depender de novo empenho orçamentário à conta de despesas de exercícios anteriores (art. 37 da Lei nº 4.320/1964).",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Domínio completo da mecânica contábil-orçamentária (Lei 4.320/64, art. 37, c/c Decreto 93.872/1986, arts. 67 e 68, e MCASP): (1) o pagamento de Restos a Pagar no exercício seguinte é EXTRAORÇAMENTÁRIO (pois já consumiu orçamento no empenho de dezembro); CONTUDO, (2) se o RP for cancelado (prescrição administrativa/validade de RPNP) permanecendo válido o direito do credor que prestou o serviço, o pagamento futuro torna-se despesa ORÇAMENTÁRIA mediante novo empenho na rubrica Despesas de Exercícios Anteriores (DEA, elemento 92)!",
+      "espelho_p3": {
+        "quesito_label": "Blindagem Conceitual — Quesito b) (RP Extraorçamentário × DEA Orçamentária)",
+        "palavras_gatilho": [
+          "pagamento de RP é extraorçamentário",
+          "cancelamento de RP com direito do credor → vira DEA",
+          "DEA é despesa orçamentária (novo empenho em dotação específica)"
+        ],
+        "criterio_pontuacao": "Contrastar a natureza extraorçamentária do pagamento de RP com a exigência de dotação orçamentária específica na DEA garante o Conceito 3/3."
+      },
+      "kit_citacao_memoria": [
+        "Lei nº 4.320/1964, art. 37 — Abrange os restos a pagar com prescrição interrompida / cancelados cuja obrigação do credor subsista"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L15–L20: Fecho do Quesito b",
+        "paragrafo_modelo_nota10": "Assim, por contar com empenho válido em dezembro e execução pendente em 31/12, a parcela configura restos a pagar não processados (execução extraorçamentária no ano seguinte), só se convertendo em despesa de exercícios anteriores caso o resto a pagar fosse cancelado subsistindo o direito do prestador."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Assim, por contar com empenho válido,",
+          "Ressalte-se que só se converteria em DEA"
+        ],
+        "alerta_gramatical": "Grafia oficial sem hífen: 'extraorçamentária' (vogais distintas 'a' + 'o')."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Discursiva Extra #07 — Despesa em Fim de Exercício, Restos a Pagar vs. DEA e Retenção Tributária (CAM DEP 2026)",
+      "caso_comando_30l": "Determinada unidade administrativa realizou procedimento para contratação de serviços de manutenção predial no final do exercício financeiro. O empenho foi regularmente emitido em dezembro, porém parte dos serviços foi executada somente no exercício seguinte. Além disso, verificou-se que, no momento do pagamento, não houve a retenção de tributos incidentes sobre a prestação do serviço. Diante da situação, a chefia solicitou manifestação técnica acerca da regularidade da execução da despesa e das providências administrativas cabíveis.\n\nCom base nessa situação hipotética, redija texto dissertativo de até 30 linhas atendendo ao que se pede a seguir:\na) cite as etapas de execução da despesa pública na Lei nº 4.320/1964 e explique sua correta aplicação temporal ao caso [3,25 pontos];\nb) apresente a distinção entre despesas de exercícios anteriores (DEA) e restos a pagar (processados e não processados), esclarecendo qual instituto configura a parcela executada no ano seguinte [3,50 pontos];\nc) aborde a obrigatoriedade de retenção e recolhimento na fonte de tributos incidentes sobre serviços tomados pelo poder público e as consequências administrativas e fiscais de sua inobservância [3,25 pontos].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • CAM DEP 2026",
+      "banca_orgao_ano": "Cebraspe • Câmara dos Deputados 2026 (#3857663 • DISC.4610.123251)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant07_q3",
+      "caso_id": "GURUJA-ANT-07",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito c — Omissão de Retenção Tributária na Fonte, Regularização e Art. 157, I da CF/88",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 85,
+      "nivel_ancora_prova": "Cebraspe • Câmara dos Deputados 2026 + Tema 1130/STF",
+      "nivel_motivo": "Exige combinar responsabilidade tributária na fonte (CTN art. 45/121 + LC 116 art. 6º), providências financeiras/disciplinares e titularidade estadual do IRRF.",
+      "enunciado": "No Quesito c) da Discursiva Extra #07 (3,25 pontos), constatou-se que o órgão público pagou o serviço de manutenção predial pelo valor bruto, sem reter os tributos incidentes na fonte. Assinale o conjunto completo de fundamentos e providências exigido pelo espelho (contextualizado também para a administração estadual).",
+      "alternativas": {
+        "A": "Por gozar de imunidade tributária recíproca (art. 150, VI, 'a', CF), o órgão público fica dispensado de figurar como responsável retentor na fonte, cabendo apenas comunicar ao fisco competente para cobrar o valor diretamente da empresa contratada.",
+        "B": "A retenção na fonte constitui faculdade operacional restrita às autarquias federais; omitida a retenção no pagamento, extingue-se a obrigação principal da prestadora e aplica-se unicamente advertência disciplinar formal ao ordenador de despesas.",
+        "C": "O órgão é responsável legal pela retenção na fonte no pagamento (IRRF — pertencente ao Estado pelo art. 157, I, CF —, contribuições e ISS); a omissão exige recolher com encargos legais, compensar ou ressarcir junto à contratada e apurar falta funcional.",
+        "D": "A retenção tributária deveria ter ocorrido no ato da emissão da nota de empenho em dezembro; omitida no pagamento, a unidade deve anular retroativamente a liquidação e inscrever o servidor responsável diretamente em dívida ativa tributária."
+      },
+      "gabarito": "C",
+      "comentario_tecnico": "A alternativa C fecha todas as entregas do Quesito 3: (1) a imunidade recíproca não dispensa o ente público das obrigações de responsável tributário/retentor na fonte sobre rendimentos e serviços pagos a terceiros (CTN, arts. 9º, § 1º, 45, p.ú., e 121, p.ú., II; LC 116/2003, art. 6º); (2) no âmbito estadual (ex.: SEFAZ/AL), o IRRF retido na fonte pertence integralmente ao Estado (art. 157, I, CF/88, Tema 1130/STF); e (3) a inobservância no pagamento (momento do fato gerador da retenção) obriga a Administração a apurar e recolher o tributo com acréscimos moratórios (juros/multa), reter/compensar em faturas vincendas ou cobrar ressarcimento do prestador pelo principal (que recebeu valor bruto a maior) e apurar a responsabilidade administrativa/funcional e civil pelo ônus dos encargos moratórios!",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 3,25 / 10,00 pts",
+        "palavras_gatilho": [
+          "responsabilidade legal pela retenção no pagamento (IRRF, contribuições, ISS)",
+          "recolhimento com acréscimos moratórios (juros e multa)",
+          "compensação em pagamentos futuros ou ressarcimento junto à contratada",
+          "apuração de responsabilidade funcional/administrativa do agente omisso"
+        ],
+        "criterio_pontuacao": "O Boletim #01 alerta: mencionar apenas punição disciplinar sem indicar o recolhimento com encargos e o ressarcimento do principal junto à contratada corta mais da metade do quesito!"
+      },
+      "kit_citacao_memoria": [
+        "CTN, arts. 9º, § 1º, 45, parágrafo único, e 121, parágrafo único, II — Imunidade do ente público não afasta responsabilidade legal de retenção na fonte",
+        "CF/88, art. 157, I & STF Tema 1130 — Pertence aos Estados e ao DF o produto da arrecadação do IR incidente na fonte sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e fundações"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L21–L30: Quesito c (3,25 pts)",
+        "paragrafo_modelo_nota10": "Por fim, a Administração figura como responsável tributária legal pela retenção na fonte e recolhimento de tributos no pagamento de serviços (IRRF — pertencente ao Estado pelo art. 157, I, da CF —, contribuições e ISS, conforme arts. 45 e 121 do CTN e art. 6º da LC nº 116/2003). A omissão impõe apurar e recolher os tributos com acréscimos legais, compensar ou exigir ressarcimento do principal perante a contratada e apurar a responsabilidade funcional pelos encargos suportados."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por fim, a Administração figura como responsável",
+          "A omissão impõe apurar e recolher"
+        ],
+        "alerta_gramatical": "Vacina do Boletim #01: confira sempre a palavra final da linha 30 ('fornecedor' vs. 'fornecer') antes de entregar o caderno!"
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Discursiva Extra #07 — Despesa em Fim de Exercício, Restos a Pagar vs. DEA e Retenção Tributária (CAM DEP 2026)",
+      "caso_comando_30l": "Determinada unidade administrativa realizou procedimento para contratação de serviços de manutenção predial no final do exercício financeiro. O empenho foi regularmente emitido em dezembro, porém parte dos serviços foi executada somente no exercício seguinte. Além disso, verificou-se que, no momento do pagamento, não houve a retenção de tributos incidentes sobre a prestação do serviço. Diante da situação, a chefia solicitou manifestação técnica acerca da regularidade da execução da despesa e das providências administrativas cabíveis.\n\nCom base nessa situação hipotética, redija texto dissertativo de até 30 linhas atendendo ao que se pede a seguir:\na) cite as etapas de execução da despesa pública na Lei nº 4.320/1964 e explique sua correta aplicação temporal ao caso [3,25 pontos];\nb) apresente a distinção entre despesas de exercícios anteriores (DEA) e restos a pagar (processados e não processados), esclarecendo qual instituto configura a parcela executada no ano seguinte [3,50 pontos];\nc) aborde a obrigatoriedade de retenção e recolhimento na fonte de tributos incidentes sobre serviços tomados pelo poder público e as consequências administrativas e fiscais de sua inobservância [3,25 pontos].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • CAM DEP 2026",
+      "banca_orgao_ano": "Cebraspe • Câmara dos Deputados 2026 (#3857663 • DISC.4610.123251)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant07_q4",
+      "caso_id": "GURUJA-ANT-07",
+      "caso_ordem": 4,
+      "quesito_foco": "Quesito a/c — Momento Jurídico da Retenção Tributária vs. Liquidação (Lei 4.320/64)",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Cebraspe • Câmara dos Deputados 2026",
+      "nivel_motivo": "Distingue a apuração/registro contábil da retenção na liquidação da efetivação financeira no pagamento e da vedação de inversão de estágios.",
+      "enunciado": "Na execução da despesa pública regida pelos arts. 62 e 63 da Lei nº 4.320/1964, é vedado à unidade administrativa liquidar e pagar em dezembro a integralidade do empenho de manutenção predial sob promessa de conclusão futura do serviço no exercício seguinte, pois a liquidação exige comprovação documental do implemento da condição — a efetiva prestação da parcela — como pressuposto indispensável à ordem de pagamento.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Aplicação direta dos arts. 62 e 63, § 2º, III, da Lei nº 4.320/1964 ao cronograma do caso: o pagamento só pode ser ordenado após a regular liquidação (art. 62), e a liquidação tem por base os comprovantes da entrega de material ou da PRESTAÇÃO EFETIVA DO SERVIÇO (art. 63, § 2º, III). Pagar antecipadamente em dezembro parcela só executada no ano seguinte violaria frontalmente a ordem legal dos estágios (configurando liquidação irregular/fictícia)!",
+      "espelho_p3": {
+        "quesito_label": "Quesito a) — Aplicação Temporal ao Caso (3,25 pts)",
+        "palavras_gatilho": [
+          "ordem rígida: empenho → liquidação → pagamento",
+          "art. 63, § 2º, III (comprovante da prestação efetiva)",
+          "art. 62 (pagamento somente após regular liquidação)"
+        ],
+        "criterio_pontuacao": "Aplicar a sequência dos estágios à cronologia do enunciado (empenho em dez. vs. execução parcial no ano seguinte) é requisito expresso do comando 1."
+      },
+      "kit_citacao_memoria": [
+        "Lei nº 4.320/1964, art. 62 ('O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação') e art. 63, § 2º, III"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L7–L10: Aplicação temporal do Quesito a",
+        "paragrafo_modelo_nota10": "Como o art. 62 da Lei nº 4.320/1964 subordina o pagamento à regular liquidação mediante atesto da efetiva prestação do serviço (art. 63, § 2º, III), somente a fração executada em dezembro poderia ser liquidada e paga naquele exercício."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Como o art. 62 da Lei nº 4.320/1964 subordina",
+          "Desse modo, somente a fração executada"
+        ],
+        "alerta_gramatical": "Crase obrigatória em 'subordina o pagamento à regular liquidação' ('subordinar X a Y' + 'a regular liquidação')."
+      },
+      "disciplina_cod": "FINP",
+      "disciplina_nome": "Finanças Públicas",
+      "caso_titulo": "Discursiva Extra #07 — Despesa em Fim de Exercício, Restos a Pagar vs. DEA e Retenção Tributária (CAM DEP 2026)",
+      "caso_comando_30l": "Determinada unidade administrativa realizou procedimento para contratação de serviços de manutenção predial no final do exercício financeiro. O empenho foi regularmente emitido em dezembro, porém parte dos serviços foi executada somente no exercício seguinte. Além disso, verificou-se que, no momento do pagamento, não houve a retenção de tributos incidentes sobre a prestação do serviço. Diante da situação, a chefia solicitou manifestação técnica acerca da regularidade da execução da despesa e das providências administrativas cabíveis.\n\nCom base nessa situação hipotética, redija texto dissertativo de até 30 linhas atendendo ao que se pede a seguir:\na) cite as etapas de execução da despesa pública na Lei nº 4.320/1964 e explique sua correta aplicação temporal ao caso [3,25 pontos];\nb) apresente a distinção entre despesas de exercícios anteriores (DEA) e restos a pagar (processados e não processados), esclarecendo qual instituto configura a parcela executada no ano seguinte [3,50 pontos];\nc) aborde a obrigatoriedade de retenção e recolhimento na fonte de tributos incidentes sobre serviços tomados pelo poder público e as consequências administrativas e fiscais de sua inobservância [3,25 pontos].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • CAM DEP 2026",
+      "banca_orgao_ano": "Cebraspe • Câmara dos Deputados 2026 (#3857663 • DISC.4610.123251)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant08_q1",
+      "caso_id": "GURUJA-ANT-08",
+      "caso_ordem": 1,
+      "quesito_foco": "Quesitos a/b — As 11 Modalidades do Art. 156 do CTN vs. As 5 Hipóteses do Art. 27 da LC 214/2025",
+      "modalidade": "MC",
+      "nivel_num": 5,
+      "nivel_score_100": 87,
+      "nivel_ancora_prova": "Cebraspe • Procurador do Estado PGE/PI 2025 (#3585385 • Q2)",
+      "nivel_motivo": "Exige separar causas de extinção (art. 156 CTN, com dação restrita a imóveis) de exclusão/suspensão e dominar as 5 hipóteses do art. 27 da LC 214/25.",
+      "enunciado": "Nos Quesitos a) e b) da Discursiva Extra #08 (PGE/PI — 5,00 pontos), o candidato deve listar sem contaminação as formas de extinção do art. 156 do CTN e as hipóteses específicas do art. 27 da LC nº 214/2025 para o IBS e a CBS. Assinale a alternativa isenta de erro normativo.",
+      "alternativas": {
+        "A": "CTN (art. 156): pagamento, compensação, transação, remissão, prescrição, decadência, conversão de depósito, homologação, consignação, isenção, anistia e dação em bens móveis; LC 214/25 (art. 27): o split payment revoga e substitui todas as hipóteses codificadas no CTN.",
+        "B": "CTN (art. 156): pagamento, compensação, transação, moratória, parcelamento, depósito integral, prescrição, decadência, consignação, reclamação administrativa e decisão liminar; LC 214/25 (art. 27): extinguem os débitos de IBS/CBS unicamente o split payment e a compensação.",
+        "C": "CTN (art. 156): pagamento, compensação, transação, remissão, prescrição/decadência, conversão de depósito, pagamento antecipado e homologação, consignação, decisões adm. irreformável e judicial transitada e dação em imóveis; LC 214/25 (art. 27): contribuinte, split payment, adquirente, responsável e compensação.",
+        "D": "CTN (art. 156): pagamento, compensação, transação, remissão, prescrição, decadência, homologação, consignação, decisões definitivas e dação em bens móveis ou títulos públicos; LC 214/25 (art. 27): o recolhimento pelo adquirente extingue exclusivamente os débitos da CBS federal."
+      },
+      "gabarito": "C",
+      "comentario_tecnico": "A alternativa C crava as 11 modalidades do art. 156, I a XI, do CTN (sem esquecer pagamento antecipado e homologação [VII], decisão administrativa irreformável [IX], decisão judicial passada em julgado [X] e a restrição da dação em pagamento a BENS IMÓVEIS [XI]) e as 5 hipóteses cumulativas do art. 27 da LC nº 214/2025! A mistura extinção com exclusão (isenção/anistia — art. 175) e bens móveis; B mistura com suspensão (moratória/parcelamento/depósito/liminar — art. 151); D erra bens móveis/títulos e inventa vedação ao IBS.",
+      "espelho_p3": {
+        "quesito_label": "Quesitos a) e b) — 5,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "11 incisos do art. 156 do CTN (dação restrita a bens imóveis)",
+          "homologação (VII) + decisões adm. irreformável (IX) e judicial transitada (X)",
+          "art. 27 LC 214/25 (soma-se ao CTN): contribuinte, split payment, adquirente, responsável e compensação"
+        ],
+        "criterio_pontuacao": "Vacina do Boletim #02: jamais escreva 'além de outras modalidades não citadas' — cite explicitamente homologação e decisões irreformáveis/transitadas!"
+      },
+      "kit_citacao_memoria": [
+        "CTN, art. 156, I a XI — 11 modalidades taxativas de extinção (XI: dação em pagamento em BENS IMÓVEIS; jamais incluir moratória/parcelamento [151] ou isenção/anistia [175])",
+        "LC nº 214/2025, art. 27 — 5 modalidades específicas de extinção dos débitos de IBS e CBS"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L1–L8: Quesito a (2,50 pts) | L9–L14: Quesito b (2,50 pts)",
+        "paragrafo_modelo_nota10": "Pelo art. 156 do CTN, extinguem o crédito tributário: pagamento, compensação, transação, remissão, prescrição e decadência, conversão de depósito em renda, pagamento antecipado e homologação, consignação em pagamento, decisão administrativa irreformável, decisão judicial passada em julgado e dação em pagamento em bens imóveis. Somam-se a elas, no art. 27 da LC nº 214/2025, cinco hipóteses para o IBS e a CBS: pagamento pelo contribuinte, recolhimento na liquidação financeira (split payment), recolhimento pelo adquirente, recolhimento por responsável legal e compensação com créditos."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Pelo art. 156 do CTN, extinguem o crédito tributário:",
+          "Somam-se a elas, no art. 27 da LC nº 214/2025,"
+        ],
+        "alerta_gramatical": "Vacina do Boletim #02: evite 'extinto por cinco hipóteses' (desvio de Propriedade Vocabular) — use 'extingue-se em cinco hipóteses' ou 'mediante cinco modalidades'."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Discursiva Extra #08 — Extinção no CTN (Art. 156) vs. LC 214/2025 (Art. 27) e Split Payment (PGE/PI)",
+      "caso_comando_30l": "O enfrentamento da evasão tributária não se resolve apenas por normas repressivas ou antielusivas como o art. 116, parágrafo único, do CTN, demandando engenharia fiscal preventiva e sistêmica na arrecadação dos novos tributos sobre o consumo.\n\nConsiderando esse contexto como unicamente motivador, redija texto dissertativo de até 30 linhas, fundamentado no CTN e na Lei Complementar nº 214/2025, atendendo ao que se pede a seguir:\na) descreva as formas tradicionais de extinção do crédito tributário previstas no art. 156 do CTN [2,50 pontos];\nb) apresente as hipóteses específicas de extinção dos débitos de IBS e de CBS constantes do art. 27 da Lei Complementar nº 214/2025 [2,50 pontos];\nc) discorra sobre o conceito, os sujeitos obrigados e a operacionalização do split payment no recolhimento do IBS e da CBS [3,50 pontos];\nd) informe o momento exato em que ocorre a extinção do crédito tributário no split payment e seu efeito sobre o creditamento do adquirente [1,50 ponto].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • PGE/PI",
+      "banca_orgao_ano": "Cebraspe • Procurador do Estado PGE/PI (#3585385 • DISC.4610.123252)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant08_q2",
+      "caso_id": "GURUJA-ANT-08",
+      "caso_ordem": 2,
+      "quesito_foco": "Quesito c — Operacionalização do Split Payment e Contingência de 3 Dias Úteis (Arts. 31–32 LC 214/25)",
+      "modalidade": "CE",
+      "nivel_num": 5,
+      "nivel_score_100": 88,
+      "nivel_ancora_prova": "Cebraspe • PGE/PI 2025 + LC nº 214/2025 (Arts. 31 e 32)",
+      "nivel_motivo": "Testa a regra fina de contingência do art. 32, § 4º, II, 'b', da LC 214/2025 (indisponibilidade da consulta eletrônica CGIBS/RFB e prazo de 3 dias úteis).",
+      "enunciado": "Na operacionalização do split payment disciplinada pelos arts. 31 e 32 da LC nº 214/2025 (Quesito c da Discursiva PGE/PI), os prestadores de serviços de pagamento eletrônico (incluindo PIX e cartões no varejo) segregam automaticamente o IBS ao CGIBS e a CBS à RFB na liquidação financeira; caso o sistema de consulta conjunta esteja indisponível no ato da liquidação, o prestador fica dispensado de reter os tributos, cabendo ao fornecedor recolhê-los integralmente no encerramento mensal.",
+      "alternativas": null,
+      "gabarito": "ERRADO",
+      "comentario_tecnico": "ERRADO! Pegadinha de alto nível sobre o art. 32, § 4º, II, 'a' e 'b', da LC nº 214/2025 (destacada na Régua Estrita V2 do Boletim #02!): na hipótese de indisponibilidade da consulta eletrônica ao sistema do CGIBS/RFB no momento da liquidação financeira, o prestador de serviço de pagamento NÃO fica dispensado da retenção! Pelo contrário: ele deve segregar e recolher os valores destacados no documento fiscal (sem abater eventuais créditos/extinções prévias), e o CGIBS e a RFB procederão à devolução de eventual excedente ao contribuinte fornecedor em ATÉ 3 (TRÊS) DIAS ÚTEIS!",
+      "espelho_p3": {
+        "quesito_label": "Quesito c) — 3,50 / 10,00 pts",
+        "palavras_gatilho": [
+          "segregação automática na liquidação financeira (art. 31)",
+          "obrigatório p/ PSPs e operadoras (PIX, débito/crédito, varejo)",
+          "direcionamento: IBS ao CGIBS e CBS à RFB",
+          "contingência: retenção integral + devolução do excedente em até 3 dias úteis (art. 32, § 4º, II, 'b')"
+        ],
+        "criterio_pontuacao": "Citar a trinca PSPs (PIX/cartões) + duplo destino (CGIBS/RFB) + contingência de 3 dias úteis fecha 100% tanto na régua PGE/PI quanto na régua estrita SEFAZ/AL!"
+      },
+      "kit_citacao_memoria": [
+        "LC nº 214/2025, art. 31 e art. 32, § 4º, II, 'b' — Split payment obrigatório nos meios eletrônicos e devolução de excedente retido em contingência em até 3 dias úteis"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L15–L24: Quesito c (3,50 pts)",
+        "paragrafo_modelo_nota10": "Consoante os arts. 31 e 32 da LC nº 214/2025, o split payment consiste na segregação automática do IBS e da CBS na liquidação financeira, obrigatória para prestadores de serviços de pagamento e operadoras de cartões e PIX, inclusive no varejo. Mediante consulta vinculada ao documento fiscal, direciona-se o IBS ao CGIBS e a CBS à RFB, repassando-se o valor líquido ao fornecedor; em contingência de consulta, retém-se o total destacado com devolução do excedente em até três dias úteis (art. 32, § 4º, II, 'b')."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Consoante os arts. 31 e 32 da LC nº 214/2025,",
+          "Mediante consulta vinculada ao documento fiscal,"
+        ],
+        "alerta_gramatical": "Vacina do Boletim #02: jamais escreva 'sendo que' nem 'temos o split payment' — mantenha sintaxe impessoal direta."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Discursiva Extra #08 — Extinção no CTN (Art. 156) vs. LC 214/2025 (Art. 27) e Split Payment (PGE/PI)",
+      "caso_comando_30l": "O enfrentamento da evasão tributária não se resolve apenas por normas repressivas ou antielusivas como o art. 116, parágrafo único, do CTN, demandando engenharia fiscal preventiva e sistêmica na arrecadação dos novos tributos sobre o consumo.\n\nConsiderando esse contexto como unicamente motivador, redija texto dissertativo de até 30 linhas, fundamentado no CTN e na Lei Complementar nº 214/2025, atendendo ao que se pede a seguir:\na) descreva as formas tradicionais de extinção do crédito tributário previstas no art. 156 do CTN [2,50 pontos];\nb) apresente as hipóteses específicas de extinção dos débitos de IBS e de CBS constantes do art. 27 da Lei Complementar nº 214/2025 [2,50 pontos];\nc) discorra sobre o conceito, os sujeitos obrigados e a operacionalização do split payment no recolhimento do IBS e da CBS [3,50 pontos];\nd) informe o momento exato em que ocorre a extinção do crédito tributário no split payment e seu efeito sobre o creditamento do adquirente [1,50 ponto].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • PGE/PI",
+      "banca_orgao_ano": "Cebraspe • Procurador do Estado PGE/PI (#3585385 • DISC.4610.123252)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Muito Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant08_q3",
+      "caso_id": "GURUJA-ANT-08",
+      "caso_ordem": 3,
+      "quesito_foco": "Quesito d — Momento Exato da Extinção e Destravamento do Crédito do Adquirente",
+      "modalidade": "CE",
+      "nivel_num": 4,
+      "nivel_score_100": 82,
+      "nivel_ancora_prova": "Cebraspe • PGE/PI 2025 (#3585385 • Q2)",
+      "nivel_motivo": "Conecta a extinção instantânea na liquidação financeira (art. 27) à condição de apropriação de crédito da não cumulatividade ampla (arts. 28 e 47).",
+      "enunciado": "No Quesito d) da Discursiva Extra #08 (PGE/PI), por constituir modalidade autônoma prevista no art. 27 da LC nº 214/2025, a extinção do débito tributário no split payment consuma-se no exato momento da liquidação financeira mediante a retenção e o repasse automáticos — recebendo o fornecedor apenas o valor líquido —, o que satisfaz de imediato a condição de efetivo recolhimento para apropriação do crédito pelo adquirente contribuinte.",
+      "alternativas": null,
+      "gabarito": "CERTO",
+      "comentario_tecnico": "CERTO! Síntese perfeita do item 4 do Espelho Oficial da Banca Cebraspe (PGE/PI): diferente do regime atual (em que a apuração e o recolhimento só ocorrem após o encerramento mensal), no split payment a extinção do crédito/débito ocorre no EXATO MOMENTO DA LIQUIDAÇÃO FINANCEIRA da operação; o fornecedor recebe apenas o valor líquido sem os tributos e, como a não cumulatividade do IBS/CBS condiciona o crédito do adquirente à extinção do débito na etapa anterior, o split payment destrava instantaneamente esse crédito!",
+      "espelho_p3": {
+        "quesito_label": "Quesito d) — 1,50 / 10,00 pt",
+        "palavras_gatilho": [
+          "hipótese autônoma de extinção (art. 27 LC 214/25)",
+          "exato momento da liquidação financeira (retenção e repasse)",
+          "fornecedor recebe apenas o valor líquido",
+          "admissão imediata do crédito pelo adquirente"
+        ],
+        "criterio_pontuacao": "Mencionar tanto o marco temporal exato (liquidação financeira) quanto o reflexo na liberação do crédito do adquirente blinda 100% do item 4."
+      },
+      "kit_citacao_memoria": [
+        "Espelho Oficial Cebraspe PGE/PI (Item 4) — Extinção no exato momento da liquidação financeira + recebimento líquido pelo fornecedor + liberação do crédito do adquirente"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L25–L30: Quesito d (1,50 pt)",
+        "paragrafo_modelo_nota10": "Por configurar modalidade autônoma (art. 27 da LC nº 214/2025), a extinção do débito no split payment opera-se no exato momento da liquidação financeira mediante retenção e repasse automáticos, recebendo o fornecedor apenas o valor líquido e liberando-se de imediato o crédito ao adquirente contribuinte sob a não cumulatividade condicionada ao efetivo recolhimento."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Por configurar modalidade autônoma,",
+          "Dessa forma, opera-se no exato momento"
+        ],
+        "alerta_gramatical": "Vacina do Boletim #02: escreva 'direito DE constituir / pretensão DE cobrar' (preposição 'de', jamais 'em'!)."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Discursiva Extra #08 — Extinção no CTN (Art. 156) vs. LC 214/2025 (Art. 27) e Split Payment (PGE/PI)",
+      "caso_comando_30l": "O enfrentamento da evasão tributária não se resolve apenas por normas repressivas ou antielusivas como o art. 116, parágrafo único, do CTN, demandando engenharia fiscal preventiva e sistêmica na arrecadação dos novos tributos sobre o consumo.\n\nConsiderando esse contexto como unicamente motivador, redija texto dissertativo de até 30 linhas, fundamentado no CTN e na Lei Complementar nº 214/2025, atendendo ao que se pede a seguir:\na) descreva as formas tradicionais de extinção do crédito tributário previstas no art. 156 do CTN [2,50 pontos];\nb) apresente as hipóteses específicas de extinção dos débitos de IBS e de CBS constantes do art. 27 da Lei Complementar nº 214/2025 [2,50 pontos];\nc) discorra sobre o conceito, os sujeitos obrigados e a operacionalização do split payment no recolhimento do IBS e da CBS [3,50 pontos];\nd) informe o momento exato em que ocorre a extinção do crédito tributário no split payment e seu efeito sobre o creditamento do adquirente [1,50 ponto].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • PGE/PI",
+      "banca_orgao_ano": "Cebraspe • Procurador do Estado PGE/PI (#3585385 • DISC.4610.123252)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Difícil"
+    },
+    {
+      "id_unico": "p3_gur_ant08_q4",
+      "caso_id": "GURUJA-ANT-08",
+      "caso_ordem": 4,
+      "quesito_foco": "Síntese Estrutural — Foco nos 4 Comandos vs. Texto Motivador (Art. 116, P.Ú., CTN)",
+      "modalidade": "MC",
+      "nivel_num": 4,
+      "nivel_score_100": 78,
+      "nivel_ancora_prova": "Cebraspe • PGE/PI 2025",
+      "nivel_motivo": "Treina gestão de orçamento de 30 linhas contra a armadilha do texto motivador (norma antielisiva do art. 116, p.ú., do CTN) alertada pela Guruja.",
+      "enunciado": "No guia estratégico da atividade DISC.4610.123252 (PGE/PI), a Guruja alerta sobre uma armadilha clássica de orçamento de linhas diante do texto motivador que menciona o art. 116, parágrafo único, do CTN. Assinale a estratégia de alocação de 30 linhas e de conteúdo técnico que maximiza a nota líquida no Cebraspe.",
+      "alternativas": {
+        "A": "Dedicar o 1º parágrafo (8 linhas) à norma geral antielisiva do art. 116, parágrafo único, do CTN citada no texto motivador e resumir o art. 156 citando apenas cinco exemplos seguidos da fórmula aberta 'entre outras modalidades legais'.",
+        "B": "Substituir a enumeração exaustiva do art. 156 do CTN pelas causas suspensivas do art. 151 e explicar que, no split payment simplificado aplicável ao varejo, a extinção do crédito só se aperfeiçoa após o encerramento mensal.",
+        "C": "Unificar os Quesitos a) e b) sustentando que o art. 27 da LC nº 214/2025 revogou tacitamente o art. 156 do CTN para todos os tributos sobre o consumo, reservando 18 linhas para dissertar sobre justiça fiscal e regressividade.",
+        "D": "Ignorar dissertações sobre o art. 116 do texto motivador e atacar direto os 4 comandos: art. 156 CTN completo (~8L), art. 27 LC 214/25 (~6L), mecânica do split payment nos arts. 31–32 (~10L) e marco instantâneo de extinção/crédito (~6L)."
+      },
+      "gabarito": "D",
+      "comentario_tecnico": "A alternativa D traduz a regra de ouro das Dicas #03, #04 e #18 da Guruja + Boletim Forense #02: o texto motivador (que citava sonegação e art. 116, parágrafo único, do CTN) vale ZERO ponto no barema! Gastar linhas com ele rouba o espaço necessário para enunciar as 11 modalidades do art. 156 do CTN, as 5 hipóteses do art. 27 da LC 214/2025, a trinca operacional dos arts. 31–32 e o marco instantâneo da liquidação financeira.",
+      "espelho_p3": {
+        "quesito_label": "Arquitetura de 30 Linhas — 10,00 / 10,00 pts",
+        "palavras_gatilho": [
+          "zero linhas desperdiçadas no texto motivador (art. 116 CTN)",
+          "4 parágrafos proporcionais aos pesos (8L + 6L + 10L + 6L = 30L)",
+          "enumeração fechada sem 'entre outras não citadas'"
+        ],
+        "criterio_pontuacao": "Atacar diretamente os 4 comandos sem introdução genérica preserva as 30 linhas para cravar 100% dos dispositivos legais e diluir 2×NE/30."
+      },
+      "kit_citacao_memoria": [
+        "Regra Cebraspe 30L (Dica Guruja #04 e #18) — Texto motivador não pontua: 1 parágrafo direto por comando, proporcional ao peso do barema"
+      ],
+      "mapa_30_linhas": {
+        "alocacao_linhas": "L01–L08: Q1 (2,50) | L09–L14: Q2 (2,50) | L15–L24: Q3 (3,50) | L25–L30: Q4 (1,50)",
+        "paragrafo_modelo_nota10": "Estruture o texto em quatro parágrafos diretos (8 + 6 + 10 + 6 linhas), abrindo o primeiro já no art. 156 do CTN sem repetir o texto motivador sobre sonegação, garantindo densidade normativa máxima nas 30 linhas e diluição ótima na fórmula NQ = NC - 2×NE/TL."
+      },
+      "vacina_portugues_ne": {
+        "conectivos_recomendados": [
+          "Consoante o art. 156 do CTN,",
+          "Somando-se ao rol codificado,",
+          "Nos termos dos arts. 31 e 32,",
+          "Por constituir modalidade autônoma,"
+        ],
+        "alerta_gramatical": "Jamais anote nome da prova ou tempo gasto nas margens da folha definitiva (Subitem 9.4 do Edital: anulação por marca identificadora!)."
+      },
+      "disciplina_cod": "RETRI",
+      "disciplina_nome": "Reforma Tributária",
+      "caso_titulo": "Discursiva Extra #08 — Extinção no CTN (Art. 156) vs. LC 214/2025 (Art. 27) e Split Payment (PGE/PI)",
+      "caso_comando_30l": "O enfrentamento da evasão tributária não se resolve apenas por normas repressivas ou antielusivas como o art. 116, parágrafo único, do CTN, demandando engenharia fiscal preventiva e sistêmica na arrecadação dos novos tributos sobre o consumo.\n\nConsiderando esse contexto como unicamente motivador, redija texto dissertativo de até 30 linhas, fundamentado no CTN e na Lei Complementar nº 214/2025, atendendo ao que se pede a seguir:\na) descreva as formas tradicionais de extinção do crédito tributário previstas no art. 156 do CTN [2,50 pontos];\nb) apresente as hipóteses específicas de extinção dos débitos de IBS e de CBS constantes do art. 27 da Lei Complementar nº 214/2025 [2,50 pontos];\nc) discorra sobre o conceito, os sujeitos obrigados e a operacionalização do split payment no recolhimento do IBS e da CBS [3,50 pontos];\nd) informe o momento exato em que ocorre a extinção do crédito tributário no split payment e seu efeito sobre o creditamento do adquirente [1,50 ponto].",
+      "fonte_p3": "GURUJA_ANTERIORES",
+      "fonte_p3_badge": "🦉🎯 Selecionada Guruja • PGE/PI",
+      "banca_orgao_ano": "Cebraspe • Procurador do Estado PGE/PI (#3585385 • DISC.4610.123252)",
+      "origem_camada": "P3_GURUJA_ANTERIOR_CASO",
+      "nivel_label": "Difícil"
     },
     {
       "id_unico": "p3_cespe_aud_01_q1",
