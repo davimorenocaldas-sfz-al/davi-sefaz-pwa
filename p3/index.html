@@ -1395,6 +1395,204 @@
     .hw-btn.active-rua { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
     .hw-btn.active-pronta { border-color: var(--p3-gold); background: var(--p3-gold-soft); color: var(--p3-gold); }
     .hw-btn.active-escrita { border-color: var(--success); background: var(--success-bg); color: var(--success); }
+
+    /* ==================== BUSCA SEMPRE VISÍVEL, STRIPS 1-TOQUE & LISTA RÁPIDA ==================== */
+    .p3-always-search-wrap {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .p3-search-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+    }
+    .p3-search-input-shell {
+      position: relative;
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+    }
+    .p3-search-input-shell .p3-s-ico {
+      position: absolute;
+      left: 9px;
+      font-size: 0.8rem;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .p3-search-input-shell input.form-control {
+      padding-left: 28px;
+      padding-right: 28px;
+      height: 36px;
+      font-size: 0.81rem;
+      border-color: var(--p3-gold-border);
+    }
+    .p3-search-input-shell input.form-control:focus {
+      outline: none;
+      border-color: var(--p3-gold);
+      box-shadow: 0 0 0 1px var(--p3-gold);
+    }
+    .p3-search-clear-inline {
+      position: absolute;
+      right: 5px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .p3-search-clear-inline:hover {
+      color: var(--danger);
+    }
+    .p3-list-toggle-btn {
+      height: 36px;
+      padding: 0 9px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+    .p3-list-toggle-btn.active {
+      border-color: var(--p3-gold);
+      background: var(--p3-gold-soft);
+      color: var(--p3-gold);
+    }
+    .p3-search-scope-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 6px 9px;
+      border-radius: 8px;
+      background: var(--p3-gold-soft);
+      border: 1px dashed var(--p3-gold);
+      font-size: 0.74rem;
+      color: var(--text-main);
+    }
+    .p3-search-results-drawer {
+      border: 1px solid var(--p3-gold-border);
+      border-radius: 9px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+    .p3-search-results-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 6px 9px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: var(--p3-gold);
+    }
+    .p3-search-results-list {
+      max-height: 270px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .p3-search-result-item {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      padding: 7px 9px;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: background 0.12s ease;
+    }
+    .p3-search-result-item:last-child { border-bottom: none; }
+    .p3-search-result-item:hover,
+    .p3-search-result-item.is-current {
+      background: var(--p3-gold-soft);
+    }
+    .p3-search-result-meta {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      font-size: 0.69rem;
+      font-weight: 800;
+      color: var(--text-secondary);
+    }
+    .p3-search-result-snippet {
+      font-size: 0.76rem;
+      line-height: 1.38;
+      color: var(--text-main);
+      overflow-wrap: anywhere;
+    }
+    mark.p3-hl {
+      background: rgba(216, 166, 87, 0.34);
+      color: inherit;
+      padding: 0 2px;
+      border-radius: 3px;
+      font-weight: 800;
+    }
+    .quick-disc-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 4px;
+      margin-top: 6px;
+    }
+    @media (max-width: 420px) {
+      .quick-disc-strip {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+      .quick-disc-strip .quick-fonte-btn {
+        font-size: 0.66rem;
+        padding: 5px 2px;
+      }
+    }
+    .quick-status-strip {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .quick-status-pill {
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.69rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .quick-status-pill.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+      box-shadow: inset 0 0 0 1px var(--primary);
+    }
+    .caso-mini-filter-inp {
+      height: 29px !important;
+      font-size: 0.74rem !important;
+      padding: 2px 7px !important;
+      margin-bottom: 3px;
+      border-style: dashed !important;
+    }
   </style>
   <!-- P3_INLINE_BUNDLE_SLOT -->
   <script>
@@ -1404,7 +1602,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-22T20:51:45.145394+00:00",
+  "gerado_em": "2026-12-25T15:37:01.346676+00:00",
   "total_casos_30l": 62,
   "total_ineditas_p3": 312,
   "total_arsenal_curado_0tok": 80,
@@ -31561,8 +31759,27 @@ window.DAVI_P3_DB = {
           <span id="lblFilterArrow">▲ Recolher</span>
         </button>
 
+        <div class="p3-always-search-wrap" id="p3AlwaysSearchWrap">
+          <div class="p3-search-bar-row">
+            <div class="p3-search-input-shell">
+              <span class="p3-s-ico" aria-hidden="true">🔍</span>
+              <input type="search" id="inpSearchP3" class="form-control" autocomplete="off" spellcheck="false"
+                placeholder="Buscar tema, lei, prova, ID ou palavra (ex: 5900, lc214, c170, al 2021, lrf)..."
+                oninput="onP3SearchInput()" onkeydown="onP3SearchKeydown(event)" />
+              <button type="button" id="btnClearSearchP3" class="p3-search-clear-inline hidden" onclick="clearP3Search()" title="Limpar busca (Esc)" aria-label="Limpar busca">✕</button>
+            </div>
+            <button type="button" class="btn-sm p3-list-toggle-btn" id="btnToggleSearchResultsListP3" onclick="toggleP3SearchResultsList()" title="Abrir/fechar lista clicável das questões filtradas para saltar direto">
+              📋 <span id="lblSearchListCountP3">Lista</span>
+            </button>
+          </div>
+          <div id="p3SearchHiddenMatchesHint" class="p3-search-scope-hint hidden"></div>
+          <div id="p3SearchResultsDrawer" class="p3-search-results-drawer hidden"></div>
+        </div>
+
+        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"></div>
         <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 4 fontes de discursivas"></div>
         <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"></div>
+        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"></div>
         <div class="active-filter-chips hidden" id="p3ActiveFilterChips"></div>
 
         <div id="p3FilterBody">
@@ -31630,8 +31847,11 @@ window.DAVI_P3_DB = {
               </select>
             </div>
 
-            <div class="form-group">
-              <label for="fltCaso">Questão Discursiva (62)</label>
+            <div class="form-group span-2">
+              <label for="fltCaso">Questão Discursiva (filtrar na lista ou escolher abaixo)</label>
+              <input type="search" id="inpFilterCasoSelectP3" class="form-control caso-mini-filter-inp" autocomplete="off"
+                placeholder="🔎 Filtrar discursivas no seletor (ex: al 2021, massagueira, ciap)..."
+                oninput="onCasoDropdownFilterInputP3(this.value)" />
               <select id="fltCaso" class="form-control" onchange="onP3FilterChange(true)">
                 <option value="ALL">📄 Todas as 62 Discursivas</option>
               </select>
@@ -31659,14 +31879,6 @@ window.DAVI_P3_DB = {
                 <option value="direct">⚡ 1 Toque (Corrige na hora)</option>
                 <option value="confirm">🔒 2 Toques (Confirmar)</option>
               </select>
-            </div>
-
-            <div class="form-group">
-              <label for="inpSearchP3">Busca Textual 🔍</label>
-              <div class="search-row">
-                <input type="search" id="inpSearchP3" class="form-control" placeholder="Ex: sefaz/al, siafi, c170, sinter, lrf..." oninput="onP3FilterChange(true)" />
-                <button type="button" class="btn-sm" onclick="clearP3Search()" title="Limpar busca">✕</button>
-              </div>
             </div>
           </div>
 
@@ -31703,9 +31915,10 @@ window.DAVI_P3_DB = {
           </div>
         </div>
 
-        <div class="quick-fonte-strip" id="p3CasosQuickFonteStrip" style="margin-bottom:8px;"></div>
+        <div class="quick-fonte-strip" id="p3CasosQuickFonteStrip" style="margin-bottom:6px;"></div>
+        <div class="quick-disc-strip" id="p3CasosQuickDiscStrip" style="margin-bottom:8px;"></div>
 
-        <div class="filter-grid" style="margin-bottom:10px;">
+        <div class="filter-grid" style="margin-bottom:8px;">
           <div class="form-group">
             <label for="fltCasosTabFonte">Fonte da Discursiva (1 a 4)</label>
             <select id="fltCasosTabFonte" class="form-control" onchange="renderCasosTab()">
@@ -31748,11 +31961,15 @@ window.DAVI_P3_DB = {
               <option value="CONTEST">🚨 Contestadas (erro/revisão)</option>
             </select>
           </div>
-          <div class="form-group">
-            <label for="inpCasosTabSearch">Buscar Discursiva / Prova 🔍</label>
-            <input type="search" id="inpCasosTabSearch" class="form-control" placeholder="Ex: sefaz/al 2021, ciap, massagueira, pcdf..." oninput="renderCasosTab()" />
+          <div class="form-group span-2">
+            <label for="inpCasosTabSearch">Buscar Discursiva / Comando / Lei / Prova 🔍</label>
+            <div class="search-row">
+              <input type="search" id="inpCasosTabSearch" class="form-control" placeholder="Ex: sefaz/al 2021, 5900, lc214, ciap, massagueira, lrf..." oninput="renderCasosTab()" />
+              <button type="button" class="btn-sm" onclick="clearCasosTabSearchP3()" title="Limpar busca de discursivas">✕</button>
+            </div>
           </div>
         </div>
+        <div class="active-filter-chips hidden" id="p3CasosActiveChips" style="margin-bottom:8px;"></div>
         <div id="casosListContainer"></div>
       </div>
     </section>
@@ -32132,6 +32349,10 @@ window.DAVI_P3_DB = {
     let p3MentalTimerInterval = null;
     let p3ActiveModalCasoId = "";
     let p3SpeechRate = 1.2;
+    let p3SearchListOpen = false;
+    let p3SearchListPinnedManual = false;
+    let p3SearchListAutoClosedFor = "";
+    let p3CasoDropdownFilter = "";
 
     function createEmptyP3Progress() {
       return {
@@ -32197,14 +32418,61 @@ window.DAVI_P3_DB = {
       return ymd > P3_EXAM_EVE_ISO ? P3_EXAM_EVE_ISO : ymd;
     }
 
-    function normalizeSearchStr(s) {
+    function foldAccentsLowerP3(s) {
       return String(s || "")
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .replace(/[-./]/g, " ")
+        .toLowerCase();
+    }
+
+    function normalizeSearchStr(s) {
+      return foldAccentsLowerP3(s)
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
         .replace(/\s+/g, " ")
         .trim();
+    }
+
+    function buildRichSearchHaystackP3(parts) {
+      const rawJoined = (parts || []).filter(Boolean).join(" ");
+      const folded = foldAccentsLowerP3(rawJoined);
+      const splitWords = folded
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      const intraCompact = folded
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      const noLeadingZeros = splitWords.replace(/\b0+(\d+)\b/g, "$1");
+      const alphaNumMerged = [];
+      const anRe = /\b([a-z]{1,12})\s+(?:no\s+|n\s+|nº\s+)?0*(\d{1,5})\b/g;
+      let m;
+      while ((m = anRe.exec(splitWords)) !== null) {
+        alphaNumMerged.push(`${m[1]}${m[2]}`);
+      }
+      return `${splitWords} ${intraCompact} ${noLeadingZeros} ${alphaNumMerged.join(" ")}`.trim();
+    }
+
+    function parseSearchTokensP3(rawQuery) {
+      const folded = foldAccentsLowerP3(rawQuery)
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (!folded) return [];
+      return folded.split(" ").filter(Boolean).map((tk) => tk.replace(/^0+(\d+)$/, "$1"));
+    }
+
+    function matchesSearchHayP3(hay, qTokens) {
+      if (!qTokens || !qTokens.length) return true;
+      const target = hay || "";
+      for (const tk of qTokens) {
+        if (!target.includes(tk)) return false;
+      }
+      return true;
     }
 
     /* ==================== INDEXEDDB + LOCALSTORAGE DUAL ENGINE ==================== */
@@ -32674,18 +32942,31 @@ window.DAVI_P3_DB = {
     }
 
     /* ==================== FILTROS CUMULATIVOS & CONTADORES ==================== */
+    function onCasoDropdownFilterInputP3(rawVal) {
+      p3CasoDropdownFilter = String(rawVal || "");
+      populateCasosDropdownP3();
+    }
+
     function populateCasosDropdownP3() {
       const sel = document.getElementById("fltCaso");
+      if (!sel) return;
       const disc = document.getElementById("fltDisciplina").value;
       const fonteEl = document.getElementById("fltFonteP3");
       const fonte = fonteEl ? fonteEl.value : "ALL";
       const curVal = sel.value || "ALL";
-      const casos = p3Db.casos.filter((c) => {
+      const casoFilterTokens = parseSearchTokensP3(p3CasoDropdownFilter);
+      const baseCasos = p3Db.casos.filter((c) => {
         if (fonte !== "ALL" && !matchesFonteP3(c, fonte)) return false;
         if (disc !== "ALL" && c.disciplina_cod !== disc) return false;
         return true;
       });
-      let html = `<option value="ALL">📄 Todas as Discursivas (${casos.length})</option>`;
+      const casos = casoFilterTokens.length
+        ? baseCasos.filter((c) => c.caso_id === curVal || matchesSearchHayP3(c.__searchHay || "", casoFilterTokens))
+        : baseCasos;
+      const allLbl = casoFilterTokens.length
+        ? `🔎 Discursivas filtradas (${casos.length}/${baseCasos.length})`
+        : `📄 Todas as Discursivas (${casos.length})`;
+      let html = `<option value="ALL">${dmEscapeHtml(allLbl)}</option>`;
       for (const c of casos) {
         let solvedInCase = 0;
         for (const q of p3Db.questoes) {
@@ -32696,7 +32977,7 @@ window.DAVI_P3_DB = {
         }
         const effCaseNiv = getEffectiveCaseNivelP3(c);
         const fMeta = FONTE_META_P3[c.fonte_p3] || FONTE_META_P3.ANTIGRAVITY;
-        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/4) — ${dmEscapeHtml(c.titulo.slice(0, 32))}</option>`;
+        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/4) — ${dmEscapeHtml(c.titulo.slice(0, 36))}</option>`;
       }
       sel.innerHTML = html;
       if ([...sel.options].some((o) => o.value === curVal)) sel.value = curVal;
@@ -32713,7 +32994,7 @@ window.DAVI_P3_DB = {
       const nivEl = document.getElementById("fltNivel");
       const niv = nivEl ? nivEl.value : "ALL";
       const caso = document.getElementById("fltCaso").value;
-      const qTokens = normalizeSearchStr(document.getElementById("inpSearchP3").value).split(" ").filter(Boolean);
+      const qTokens = parseSearchTokensP3(document.getElementById("inpSearchP3").value);
 
       const matchesBase = (q, ignoreField) => {
         if (ignoreField !== "fonte" && !matchesFonteP3(q, fonte)) return false;
@@ -32723,10 +33004,7 @@ window.DAVI_P3_DB = {
         if (ignoreField !== "mod" && mod !== "ALL" && q.modalidade !== mod) return false;
         if (ignoreField !== "nivel" && !matchesNivelP3(q, niv)) return false;
         if (ignoreField !== "caso" && caso !== "ALL" && q.caso_id !== caso) return false;
-        if (qTokens.length > 0) {
-          const hay = q.__searchHay || "";
-          for (const tk of qTokens) if (!hay.includes(tk)) return false;
-        }
+        if (qTokens.length > 0 && !matchesSearchHayP3(q.__searchHay, qTokens)) return false;
         return true;
       };
 
@@ -32743,16 +33021,19 @@ window.DAVI_P3_DB = {
         CONTEST: "🚨 Contestadas",
         ELIMINATED: "🗑️ Eliminadas"
       };
+      const statusCounts = {};
       for (const opt of stSel.options) {
         let cnt = 0;
         for (const q of p3Db.questoes) {
           if (!matchesBase(q, "status")) continue;
           if (matchesStatusP3(evalQuestionFlagsP3(q), opt.value)) cnt++;
         }
+        statusCounts[opt.value] = cnt;
         opt.textContent = `${stLabels[opt.value] || opt.value} (${cnt})`;
       }
 
       const curSt = stSel.value;
+      renderQuickStatusStripP3(statusCounts);
 
       const fonteCounts = {};
       if (fonteEl) {
@@ -32784,6 +33065,7 @@ window.DAVI_P3_DB = {
         RETRI: "⚖️ Reforma Tributária",
         FINP: "🏛️ Finanças Públicas"
       };
+      const discCounts = {};
       for (const opt of discSel.options) {
         let cnt = 0;
         for (const q of p3Db.questoes) {
@@ -32791,8 +33073,10 @@ window.DAVI_P3_DB = {
           if (opt.value !== "ALL" && q.disciplina_cod !== opt.value) continue;
           if (matchesStatusP3(evalQuestionFlagsP3(q), curSt)) cnt++;
         }
+        discCounts[opt.value] = cnt;
         opt.textContent = `${discBaseLabels[opt.value] || opt.value} (${cnt})`;
       }
+      renderQuickDiscStripP3(discCounts);
 
       if (nivEl) {
         const nivLabels = {
@@ -32818,6 +33102,60 @@ window.DAVI_P3_DB = {
         }
         renderQuickNivelAndActiveChipsP3(quickCounts);
       }
+    }
+
+    function renderQuickDiscStripP3(discCounts) {
+      const stripEl = document.getElementById("p3QuickDiscStrip");
+      const discEl = document.getElementById("fltDisciplina");
+      if (!stripEl || !discEl) return;
+      const curDisc = discEl.value || "ALL";
+      const items = [
+        { val: "ALL", lbl: "📚 4 Mat." },
+        { val: "CD", lbl: "📊 CD" },
+        { val: "AUD", lbl: "🔍 AUD" },
+        { val: "RETRI", lbl: "⚖️ RETRI" },
+        { val: "FINP", lbl: "🏛️ FINP" }
+      ];
+      stripEl.innerHTML = items.map((it) => {
+        const isAct = curDisc === it.val;
+        const cnt = (discCounts && typeof discCounts[it.val] === "number") ? discCounts[it.val] : "";
+        return `<button type="button" class="quick-fonte-btn ${isAct ? "active" : ""}" data-quick-disc="${it.val}" onclick="setQuickDiscFilterP3('${it.val}')"><span>${it.lbl}</span><span class="qf-cnt">(${cnt}q)</span></button>`;
+      }).join("");
+    }
+
+    function setQuickDiscFilterP3(val) {
+      const discEl = document.getElementById("fltDisciplina");
+      if (!discEl) return;
+      discEl.value = (discEl.value === val && val !== "ALL") ? "ALL" : val;
+      populateCasosDropdownP3();
+      onP3FilterChange(true);
+    }
+
+    function renderQuickStatusStripP3(statusCounts) {
+      const stripEl = document.getElementById("p3QuickStatusStrip");
+      const stEl = document.getElementById("fltStatus");
+      if (!stripEl || !stEl) return;
+      const curSt = stEl.value || "UNSOLVED";
+      const items = [
+        { val: "UNSOLVED", lbl: "☐ Não Resolv." },
+        { val: "ALL", lbl: "📚 Todas" },
+        { val: "ERRORS", lbl: "❌ Erros" },
+        { val: "ERRORS_2PLUS", lbl: "🔁 2x+" },
+        { val: "FSRS_DUE", lbl: "🧠 FSRS" },
+        { val: "FAV", lbl: "⭐ Fav" }
+      ];
+      stripEl.innerHTML = items.map((it) => {
+        const isAct = curSt === it.val;
+        const cnt = (statusCounts && typeof statusCounts[it.val] === "number") ? statusCounts[it.val] : 0;
+        return `<button type="button" class="quick-status-pill ${isAct ? "active" : ""}" data-quick-status="${it.val}" onclick="setQuickStatusFilterP3('${it.val}')">${it.lbl} (${cnt})</button>`;
+      }).join("");
+    }
+
+    function setQuickStatusFilterP3(val) {
+      const stEl = document.getElementById("fltStatus");
+      if (!stEl) return;
+      stEl.value = (stEl.value === val && val !== "UNSOLVED") ? "UNSOLVED" : val;
+      onP3FilterChange(true);
     }
 
     function renderQuickFonteStripP3(fonteCounts) {
@@ -32918,9 +33256,13 @@ window.DAVI_P3_DB = {
         chipsEl.classList.add("hidden");
       } else {
         chipsEl.classList.remove("hidden");
-        chipsEl.innerHTML = chips.map((c) =>
+        const chipsHtml = chips.map((c) =>
           `<button type="button" class="active-filter-chip" onclick="clearSingleP3Filter('${c.key}')" title="Toque para remover este filtro">${dmEscapeHtml(c.txt)} <span>✕</span></button>`
         ).join("");
+        const clearAllChip = chips.length >= 2
+          ? `<button type="button" class="active-filter-chip" style="border-color:var(--border-strong); color:var(--text-secondary); background:var(--bg-elevated);" onclick="resetAllP3Filters()" title="Limpar todos os filtros ativos">🧹 Limpar (${chips.length})</button>`
+          : "";
+        chipsEl.innerHTML = chipsHtml + clearAllChip;
       }
     }
 
@@ -32941,7 +33283,10 @@ window.DAVI_P3_DB = {
       else if (key === "mod") document.getElementById("fltModalidade").value = "ALL";
       else if (key === "escopo") document.getElementById("fltEscopo").value = "INEDITAS_160";
       else if (key === "status") document.getElementById("fltStatus").value = "UNSOLVED";
-      else if (key === "search") document.getElementById("inpSearchP3").value = "";
+      else if (key === "search") {
+        document.getElementById("inpSearchP3").value = "";
+        if (!p3SearchListPinnedManual) p3SearchListOpen = false;
+      }
       onP3FilterChange(true);
     }
 
@@ -32956,7 +33301,7 @@ window.DAVI_P3_DB = {
       const niv = nivEl ? nivEl.value : "ALL";
       const caso = document.getElementById("fltCaso").value;
       const st = document.getElementById("fltStatus").value;
-      const srch = normalizeSearchStr(document.getElementById("inpSearchP3").value);
+      const srch = parseSearchTokensP3(document.getElementById("inpSearchP3").value).join(" ");
       return `${fonte}|${escopo}|${fmt}|${disc}|${mod}|${niv}|${caso}|${st}|${srch}`;
     }
 
@@ -32983,7 +33328,7 @@ window.DAVI_P3_DB = {
       const niv = nivEl ? nivEl.value : "ALL";
       const caso = document.getElementById("fltCaso").value;
       const st = document.getElementById("fltStatus").value;
-      const qTokens = normalizeSearchStr(document.getElementById("inpSearchP3").value).split(" ").filter(Boolean);
+      const qTokens = parseSearchTokensP3(document.getElementById("inpSearchP3").value);
 
       return p3Db.questoes.filter((q) => {
         if (!matchesFonteP3(q, fonte)) return false;
@@ -32993,12 +33338,236 @@ window.DAVI_P3_DB = {
         if (mod !== "ALL" && q.modalidade !== mod) return false;
         if (!matchesNivelP3(q, niv)) return false;
         if (caso !== "ALL" && q.caso_id !== caso) return false;
-        if (qTokens.length > 0) {
-          const hay = q.__searchHay || "";
-          for (const tk of qTokens) if (!hay.includes(tk)) return false;
-        }
+        if (qTokens.length > 0 && !matchesSearchHayP3(q.__searchHay, qTokens)) return false;
         return matchesStatusP3(evalQuestionFlagsP3(q), st);
       });
+    }
+
+    function highlightSearchSnippetP3(rawText, rawQuery, maxLen = 155) {
+      const clean = String(rawText || "").replace(/\s+/g, " ").trim();
+      if (!clean) return "";
+      const rawTerms = String(rawQuery || "")
+        .trim()
+        .split(/[\s/,;]+/)
+        .map((t) => t.trim())
+        .filter((t) => t.length >= 2);
+      let sliceStart = 0;
+      if (rawTerms.length) {
+        const lowClean = foldAccentsLowerP3(clean);
+        for (const t of rawTerms) {
+          const ft = foldAccentsLowerP3(t);
+          const pos = lowClean.indexOf(ft);
+          if (pos > 45) {
+            sliceStart = Math.max(0, pos - 32);
+            break;
+          }
+        }
+      }
+      let snippet = (sliceStart > 0 ? "…" : "") + clean.slice(sliceStart, sliceStart + maxLen);
+      if (sliceStart + maxLen < clean.length) snippet += "…";
+      if (!rawTerms.length) return dmEscapeHtml(snippet);
+
+      const foldSnip = foldAccentsLowerP3(snippet);
+      const ranges = [];
+      for (const t of rawTerms) {
+        const ft = foldAccentsLowerP3(t);
+        if (!ft || ft.length < 2 || foldSnip.length !== snippet.length) continue;
+        let from = 0;
+        while (from < foldSnip.length) {
+          const idx = foldSnip.indexOf(ft, from);
+          if (idx < 0) break;
+          ranges.push([idx, idx + ft.length]);
+          from = idx + ft.length;
+        }
+      }
+      if (!ranges.length) return dmEscapeHtml(snippet);
+      ranges.sort((a, b) => a[0] - b[0]);
+      const merged = [ranges[0]];
+      for (let i = 1; i < ranges.length; i++) {
+        const last = merged[merged.length - 1];
+        if (ranges[i][0] <= last[1]) last[1] = Math.max(last[1], ranges[i][1]);
+        else merged.push(ranges[i]);
+      }
+      let out = "";
+      let cur = 0;
+      for (const [s, e] of merged) {
+        if (s > cur) out += dmEscapeHtml(snippet.slice(cur, s));
+        out += `<mark class="p3-hl">${dmEscapeHtml(snippet.slice(s, e))}</mark>`;
+        cur = e;
+      }
+      if (cur < snippet.length) out += dmEscapeHtml(snippet.slice(cur));
+      return out;
+    }
+
+    function renderSearchAssistAndResultsP3() {
+      const inp = document.getElementById("inpSearchP3");
+      const rawQuery = inp ? inp.value : "";
+      const trimQuery = rawQuery.trim();
+      const qTokens = parseSearchTokensP3(rawQuery);
+      const clearBtn = document.getElementById("btnClearSearchP3");
+      if (clearBtn) clearBtn.classList.toggle("hidden", !trimQuery);
+
+      const listBtn = document.getElementById("btnToggleSearchResultsListP3");
+      const listLbl = document.getElementById("lblSearchListCountP3");
+      if (listLbl) listLbl.textContent = `Lista (${p3Filtered.length})`;
+      if (listBtn) listBtn.classList.toggle("active", p3SearchListOpen);
+
+      const hintEl = document.getElementById("p3SearchHiddenMatchesHint");
+      if (hintEl) {
+        if (qTokens.length > 0) {
+          let globalNonElimMatches = 0;
+          for (const q of p3Db.questoes) {
+            const fl = evalQuestionFlagsP3(q);
+            if (fl.isEliminated) continue;
+            if (matchesSearchHayP3(q.__searchHay, qTokens)) globalNonElimMatches++;
+          }
+          const hiddenMatches = Math.max(0, globalNonElimMatches - p3Filtered.length);
+          if (hiddenMatches > 0) {
+            hintEl.classList.remove("hidden");
+            hintEl.innerHTML = `
+              <span>🔎 <strong>+${hiddenMatches}</strong> questão(ões) encontrada(s) fora do recorte atual (ex.: já resolvidas ou outra fonte/escopo)</span>
+              <button type="button" class="btn-sm gold" id="btnUnlockSearchScopeP3" onclick="unlockAllScopeForSearchP3()">🔓 Ver Todas (${globalNonElimMatches})</button>`;
+          } else {
+            hintEl.innerHTML = "";
+            hintEl.classList.add("hidden");
+          }
+        } else {
+          hintEl.innerHTML = "";
+          hintEl.classList.add("hidden");
+        }
+      }
+
+      const drawerEl = document.getElementById("p3SearchResultsDrawer");
+      if (!drawerEl) return;
+      if (!p3SearchListOpen || !p3Filtered.length) {
+        drawerEl.innerHTML = "";
+        drawerEl.classList.add("hidden");
+        return;
+      }
+
+      drawerEl.classList.remove("hidden");
+      const maxItems = 40;
+      const shown = p3Filtered.slice(0, maxItems);
+      const blindMode = !!isBlindRedoModeP3();
+      const rowsHtml = shown.map((q, idx) => {
+        const fl = evalQuestionFlagsP3(q);
+        const effNiv = getEffectiveNivelP3(q);
+        const fMeta = FONTE_META_P3[q.fonte_p3] || FONTE_META_P3.ANTIGRAVITY;
+        const dMeta = DISC_META_P3[q.disciplina_cod] || { icon: "📘" };
+        const stIcon = (!fl.hasAnswer || blindMode) ? "☐" : (fl.isHit ? "✅" : "❌");
+        const prefixTitle = q.caso_titulo ? `[${q.caso_id}] ${q.caso_titulo} — ` : (q.topico_edital ? `${q.topico_edital} — ` : "");
+        const snipHtml = highlightSearchSnippetP3(`${prefixTitle}${q.enunciado || ""}`, trimQuery, 155);
+        return `
+          <button type="button" class="p3-search-result-item ${idx === p3CurrentIndex ? "is-current" : ""}" data-jump-qid="${dmEscapeHtml(q.id_unico)}" onclick="jumpToSearchedQuestionP3('${q.id_unico}')">
+            <div class="p3-search-result-meta">
+              <span>${stIcon} #${idx + 1}/${p3Filtered.length}</span>
+              <span>• ${dmEscapeHtml(q.id_unico)}</span>
+              <span>• ${dmEscapeHtml(fMeta.shortChip)}</span>
+              <span>• ${dMeta.icon} ${dmEscapeHtml(q.disciplina_cod)}</span>
+              <span>• N${effNiv.num}/5</span>
+              <span>• ${q.modalidade === "MC" ? "MC" : "C/E"}</span>
+            </div>
+            <div class="p3-search-result-snippet">${snipHtml}</div>
+          </button>`;
+      }).join("");
+
+      const moreFooter = p3Filtered.length > maxItems
+        ? `<div style="padding:6px 9px; font-size:0.71rem; color:var(--text-muted); border-top:1px solid var(--border);">Mostrando as primeiras ${maxItems} de ${p3Filtered.length} questões — digite mais palavras na busca para refinar.</div>`
+        : "";
+
+      drawerEl.innerHTML = `
+        <div class="p3-search-results-head">
+          <span>📋 ${qTokens.length ? `Resultados da busca (${p3Filtered.length}) — toque p/ abrir` : `Fila atual (${p3Filtered.length}) — toque p/ saltar`}</span>
+          <button type="button" class="btn-sm" onclick="closeP3SearchResultsList()">▲ Ocultar lista</button>
+        </div>
+        <div class="p3-search-results-list">${rowsHtml}</div>
+        ${moreFooter}`;
+    }
+
+    function toggleP3SearchResultsList() {
+      p3SearchListOpen = !p3SearchListOpen;
+      p3SearchListPinnedManual = p3SearchListOpen;
+      if (!p3SearchListOpen) {
+        const inp = document.getElementById("inpSearchP3");
+        p3SearchListAutoClosedFor = inp ? inp.value.trim() : "";
+      }
+      renderSearchAssistAndResultsP3();
+    }
+
+    function closeP3SearchResultsList() {
+      p3SearchListOpen = false;
+      p3SearchListPinnedManual = false;
+      const inp = document.getElementById("inpSearchP3");
+      p3SearchListAutoClosedFor = inp ? inp.value.trim() : "";
+      renderSearchAssistAndResultsP3();
+    }
+
+    function jumpToSearchedQuestionP3(qid) {
+      const idx = p3Filtered.findIndex((q) => q.id_unico === qid);
+      if (idx < 0) return;
+      p3CurrentIndex = idx;
+      p3DraftChoice = null;
+      p3ElimDrawerOpenFor = "";
+      p3ContestDrawerOpenKey = "";
+      if (!p3SearchListPinnedManual) {
+        p3SearchListOpen = false;
+        const inp = document.getElementById("inpSearchP3");
+        p3SearchListAutoClosedFor = inp ? inp.value.trim() : "";
+      }
+      renderSearchAssistAndResultsP3();
+      renderCurrentP3Question();
+      persistP3FiltersState();
+    }
+
+    function unlockAllScopeForSearchP3() {
+      const fonteEl = document.getElementById("fltFonteP3");
+      if (fonteEl) fonteEl.value = "ALL";
+      document.getElementById("fltEscopo").value = "ALL_240";
+      document.getElementById("fltFormato").value = "ALL";
+      document.getElementById("fltDisciplina").value = "ALL";
+      document.getElementById("fltModalidade").value = "ALL";
+      const nivEl = document.getElementById("fltNivel");
+      if (nivEl) nivEl.value = "ALL";
+      populateCasosDropdownP3();
+      document.getElementById("fltCaso").value = "ALL";
+      document.getElementById("fltStatus").value = "ALL";
+      p3SearchListOpen = true;
+      onP3FilterChange(true);
+      showP3Toast("🔓 Busca expandida para todas as 392 questões (incluindo já resolvidas)!");
+    }
+
+    function onP3SearchInput() {
+      const inp = document.getElementById("inpSearchP3");
+      const val = inp ? inp.value.trim() : "";
+      if (val.length >= 2) {
+        if (p3SearchListAutoClosedFor !== val) {
+          p3SearchListOpen = true;
+        }
+      } else if (!val && !p3SearchListPinnedManual) {
+        p3SearchListOpen = false;
+        p3SearchListAutoClosedFor = "";
+      }
+      onP3FilterChange(true);
+    }
+
+    function onP3SearchKeydown(ev) {
+      if (!ev) return;
+      if (ev.key === "Escape") {
+        const inp = document.getElementById("inpSearchP3");
+        if (p3SearchListOpen) {
+          ev.preventDefault();
+          closeP3SearchResultsList();
+        } else if (inp && inp.value) {
+          ev.preventDefault();
+          clearP3Search();
+        }
+      } else if (ev.key === "Enter") {
+        ev.preventDefault();
+        if (p3Filtered.length > 0) {
+          closeP3SearchResultsList();
+          if (ev.target && typeof ev.target.blur === "function") ev.target.blur();
+        }
+      }
     }
 
     function pickBestNextIndexP3(list, sig, excludeQid = "", preferRandom = false, startFromIdx = 0) {
@@ -33062,6 +33631,7 @@ window.DAVI_P3_DB = {
       p3ElimDrawerOpenFor = "";
       p3ContestDrawerOpenKey = "";
       renderHeaderKpisP3();
+      renderSearchAssistAndResultsP3();
       renderCurrentP3Question();
       persistP3FiltersState();
     }
@@ -33091,6 +33661,8 @@ window.DAVI_P3_DB = {
 
     function clearP3Search() {
       document.getElementById("inpSearchP3").value = "";
+      if (!p3SearchListPinnedManual) p3SearchListOpen = false;
+      p3SearchListAutoClosedFor = "";
       onP3FilterChange(true);
     }
 
@@ -33103,10 +33675,16 @@ window.DAVI_P3_DB = {
       document.getElementById("fltModalidade").value = "ALL";
       const nivEl = document.getElementById("fltNivel");
       if (nivEl) nivEl.value = "ALL";
+      p3CasoDropdownFilter = "";
+      const casoInp = document.getElementById("inpFilterCasoSelectP3");
+      if (casoInp) casoInp.value = "";
       populateCasosDropdownP3();
       document.getElementById("fltCaso").value = "ALL";
       document.getElementById("fltStatus").value = "UNSOLVED";
       document.getElementById("inpSearchP3").value = "";
+      p3SearchListOpen = false;
+      p3SearchListPinnedManual = false;
+      p3SearchListAutoClosedFor = "";
       p3PrevStatusBeforeQuickFsrs = "";
       p3BlindRedoDoneSession = {};
       p3VisitedBySig = {};
@@ -33118,7 +33696,7 @@ window.DAVI_P3_DB = {
     function toggleP3FiltersCollapse() {
       p3FiltersCollapsed = !p3FiltersCollapsed;
       document.getElementById("p3FilterBody").classList.toggle("hidden", p3FiltersCollapsed);
-      document.getElementById("lblFilterArrow").textContent = p3FiltersCollapsed ? "▼ Expandir" : "▲ Recolher";
+      document.getElementById("lblFilterArrow").textContent = p3FiltersCollapsed ? "▼ Mais Filtros" : "▲ Recolher";
       persistP3FiltersState();
     }
 
@@ -34850,6 +35428,37 @@ window.DAVI_P3_DB = {
       renderCasosTab();
     }
 
+    function setCasosQuickDiscP3(val) {
+      const dSel = document.getElementById("fltCasosTabDisc");
+      if (!dSel) return;
+      dSel.value = (dSel.value === val && val !== "ALL") ? "ALL" : val;
+      renderCasosTab();
+    }
+
+    function clearCasosTabSearchP3() {
+      const inp = document.getElementById("inpCasosTabSearch");
+      if (inp) inp.value = "";
+      renderCasosTab();
+    }
+
+    function resetCasosTabFiltersP3() {
+      if (document.getElementById("fltCasosTabFonte")) document.getElementById("fltCasosTabFonte").value = "ALL";
+      if (document.getElementById("fltCasosTabDisc")) document.getElementById("fltCasosTabDisc").value = "ALL";
+      if (document.getElementById("fltCasosTabNivel")) document.getElementById("fltCasosTabNivel").value = "ALL";
+      if (document.getElementById("fltCasosTabEscrita")) document.getElementById("fltCasosTabEscrita").value = "ALL";
+      if (document.getElementById("inpCasosTabSearch")) document.getElementById("inpCasosTabSearch").value = "";
+      renderCasosTab();
+    }
+
+    function clearSingleCasosTabFilterP3(key) {
+      if (key === "fonte" && document.getElementById("fltCasosTabFonte")) document.getElementById("fltCasosTabFonte").value = "ALL";
+      else if (key === "disc" && document.getElementById("fltCasosTabDisc")) document.getElementById("fltCasosTabDisc").value = "ALL";
+      else if (key === "nivel" && document.getElementById("fltCasosTabNivel")) document.getElementById("fltCasosTabNivel").value = "ALL";
+      else if (key === "escrita" && document.getElementById("fltCasosTabEscrita")) document.getElementById("fltCasosTabEscrita").value = "ALL";
+      else if (key === "search" && document.getElementById("inpCasosTabSearch")) document.getElementById("inpCasosTabSearch").value = "";
+      renderCasosTab();
+    }
+
     function matchesCasoEscritaFilterP3(mastery, escFilter, casoId) {
       if (!escFilter || escFilter === "ALL") return true;
       if (escFilter === "CONTEST") return isCaseContestedP3(casoId);
@@ -34871,12 +35480,15 @@ window.DAVI_P3_DB = {
       const escSel = document.getElementById("fltCasosTabEscrita");
       const escFilter = escSel ? escSel.value : "ALL";
       const srchInp = document.getElementById("inpCasosTabSearch");
-      const tokens = normalizeSearchStr(srchInp ? srchInp.value : "").split(" ").filter(Boolean);
+      const rawSearchVal = srchInp ? srchInp.value.trim() : "";
+      const tokens = parseSearchTokensP3(rawSearchVal);
 
       const matchesSearch = (c) => {
         if (!tokens.length) return true;
-        const hay = normalizeSearchStr(`${c.caso_id} ${c.titulo} ${c.topico_edital} ${c.banca_orgao_ano || ""} ${c.fonte_p3_badge || ""}`);
-        return tokens.every((tk) => hay.includes(tk));
+        const hay = c.__searchHay || buildRichSearchHaystackP3([
+          c.caso_id, c.titulo, c.topico_edital, c.banca_orgao_ano || "", c.fonte_p3_badge || "", c.comando_30l || ""
+        ]);
+        return matchesSearchHayP3(hay, tokens);
       };
 
       // Atualizar contadores vivos nos seletores da Aba 62 Discursivas
@@ -34921,12 +35533,30 @@ window.DAVI_P3_DB = {
       const fonteAndSearchMatched = p3Db.casos.filter((c) =>
         matchesFonteP3(c, fonteFilter) && matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), escFilter, c.caso_id) && matchesSearch(c)
       );
+      const discCounts = { ALL: 0, CD: 0, AUD: 0, RETRI: 0, FINP: 0 };
+      for (const c of fonteAndSearchMatched) {
+        if (nivFilter !== "ALL" && String(getEffectiveCaseNivelP3(c).num) !== nivFilter) continue;
+        discCounts.ALL++;
+        if (discCounts[c.disciplina_cod] !== undefined) discCounts[c.disciplina_cod]++;
+      }
       if (discSel) {
         const dLabels = { ALL: "📚 Todas as 4 Matérias", CD: "📊 Ciência de Dados", AUD: "🔍 Auditoria Fiscal", RETRI: "⚖️ Reforma Tributária", FINP: "🏛️ Finanças Públicas" };
         for (const opt of discSel.options) {
-          const cnt = fonteAndSearchMatched.filter((c) => (opt.value === "ALL" || c.disciplina_cod === opt.value) && (nivFilter === "ALL" || String(getEffectiveCaseNivelP3(c).num) === nivFilter)).length;
-          opt.textContent = `${dLabels[opt.value] || opt.value} (${cnt})`;
+          opt.textContent = `${dLabels[opt.value] || opt.value} (${discCounts[opt.value] || 0})`;
         }
+      }
+      const casosDiscStripEl = document.getElementById("p3CasosQuickDiscStrip");
+      if (casosDiscStripEl) {
+        const dStripItems = [
+          { val: "ALL", lbl: "📚 4 Mat." },
+          { val: "CD", lbl: "📊 CD" },
+          { val: "AUD", lbl: "🔍 AUD" },
+          { val: "RETRI", lbl: "⚖️ RETRI" },
+          { val: "FINP", lbl: "🏛️ FINP" }
+        ];
+        casosDiscStripEl.innerHTML = dStripItems.map((it) =>
+          `<button type="button" class="quick-fonte-btn ${disc === it.val ? "active" : ""}" data-casos-quick-disc="${it.val}" onclick="setCasosQuickDiscP3('${it.val}')"><span>${it.lbl}</span><span class="qf-cnt">(${discCounts[it.val] || 0})</span></button>`
+        ).join("");
       }
 
       const discMatched = fonteAndSearchMatched.filter((c) => disc === "ALL" || c.disciplina_cod === disc);
@@ -34966,12 +35596,31 @@ window.DAVI_P3_DB = {
         }
       }
 
+      const casosChipsEl = document.getElementById("p3CasosActiveChips");
+      if (casosChipsEl) {
+        const cChips = [];
+        if (fonteFilter !== "ALL") cChips.push({ k: "fonte", t: (FONTE_META_P3[fonteFilter] || {}).shortChip || fonteFilter });
+        if (disc !== "ALL") cChips.push({ k: "disc", t: `${(DISC_META_P3[disc] || {}).icon || "📘"} ${disc}` });
+        if (nivFilter !== "ALL") cChips.push({ k: "nivel", t: `⚖️ Nível ${nivFilter}/5` });
+        if (escFilter !== "ALL") cChips.push({ k: "escrita", t: `🏠 ${escFilter}` });
+        if (rawSearchVal) cChips.push({ k: "search", t: `🔍 “${rawSearchVal.slice(0, 18)}”` });
+        if (!cChips.length) {
+          casosChipsEl.innerHTML = "";
+          casosChipsEl.classList.add("hidden");
+        } else {
+          casosChipsEl.classList.remove("hidden");
+          casosChipsEl.innerHTML = cChips.map((ch) =>
+            `<button type="button" class="active-filter-chip" onclick="clearSingleCasosTabFilterP3('${ch.k}')">${dmEscapeHtml(ch.t)} <span>✕</span></button>`
+          ).join("") + (cChips.length >= 2 ? `<button type="button" class="active-filter-chip" style="border-color:var(--border-strong); color:var(--text-secondary); background:var(--bg-elevated);" onclick="resetCasosTabFiltersP3()">🧹 Limpar (${cChips.length})</button>` : "");
+        }
+      }
+
       const list = discMatched.filter((c) => nivFilter === "ALL" || String(getEffectiveCaseNivelP3(c).num) === nivFilter);
       if (!list.length) {
         document.getElementById("casosListContainer").innerHTML = `
           <div class="p3-mod-box" style="text-align:center; padding:18px 12px;">
             <div style="font-size:0.88rem; font-weight:800; margin-bottom:8px;">Nenhuma questão discursiva encontrada neste recorte.</div>
-            <button type="button" class="btn-sm gold" onclick="if(document.getElementById('fltCasosTabFonte'))document.getElementById('fltCasosTabFonte').value='ALL'; document.getElementById('fltCasosTabDisc').value='ALL'; document.getElementById('fltCasosTabNivel').value='ALL'; if(document.getElementById('fltCasosTabEscrita'))document.getElementById('fltCasosTabEscrita').value='ALL'; if(document.getElementById('inpCasosTabSearch'))document.getElementById('inpCasosTabSearch').value=''; renderCasosTab();">🧹 Limpar Filtros de Discursivas</button>
+            <button type="button" class="btn-sm gold" onclick="resetCasosTabFiltersP3()">🧹 Limpar Filtros de Discursivas</button>
           </div>`;
         return;
       }
@@ -36194,6 +36843,17 @@ window.DAVI_P3_DB = {
     document.addEventListener("keydown", (ev) => {
       const tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toUpperCase() : "";
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (ev.key === "/" || ((ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === "k")) {
+        const targetSearchId = p3ActiveTab === "casos"
+          ? "inpCasosTabSearch"
+          : (p3ActiveTab === "guruja" ? "inpSearchGurujaP3" : "inpSearchP3");
+        const sEl = document.getElementById(targetSearchId);
+        if (sEl && typeof sEl.focus === "function") {
+          ev.preventDefault();
+          sEl.focus();
+        }
+        return;
+      }
       if (p3ActiveTab === "guruja" && p3GurujaMode === "card") {
         if (ev.key === "ArrowLeft") { ev.preventDefault(); stepGurujaCardP3(-1); }
         else if (ev.key === "ArrowRight") { ev.preventDefault(); stepGurujaCardP3(1); }
@@ -36245,28 +36905,54 @@ window.DAVI_P3_DB = {
       }
 
       p3CasoById = {};
-      for (const c of (p3Db.casos || [])) p3CasoById[c.caso_id] = c;
+      for (const c of (p3Db.casos || [])) {
+        p3CasoById[c.caso_id] = c;
+        const baremaParts = (c.quesitos_barema || []).map((b) => `${b.descricao || ""} ${(b.palavras_chave || []).join(" ")}`).join(" ");
+        c.__searchHay = buildRichSearchHaystackP3([
+          c.caso_id,
+          c.titulo,
+          c.disciplina_cod,
+          c.disciplina_nome,
+          c.topico_edital,
+          c.banca_orgao_ano || "",
+          c.fonte_p3 || "",
+          c.fonte_p3_badge || "",
+          c.comando_30l || "",
+          c.resposta_modelo_30l || "",
+          baremaParts,
+          (c.kit_citacao_caso || []).join(" ")
+        ]);
+      }
       p3QuestionById = {};
       for (const q of (p3Db.questoes || [])) {
         p3QuestionById[q.id_unico] = q;
         const esp = q.espelho_p3 || {};
-        q.__searchHay = normalizeSearchStr([
+        const m30 = q.mapa_30_linhas || {};
+        const parentCaso = q.caso_id ? p3CasoById[q.caso_id] : null;
+        q.__searchHay = buildRichSearchHaystackP3([
           q.id_unico,
+          q.disciplina_cod,
           q.disciplina_nome,
           q.topico_edital,
+          q.quesito_foco || "",
           q.caso_id,
           q.caso_titulo,
+          parentCaso ? parentCaso.comando_30l : "",
           q.fonte_p3 || "",
           q.fonte_p3_badge || "",
           q.fonte_p3_label || "",
           q.banca_orgao_ano || "",
           q.enunciado,
           q.alternativas ? Object.values(q.alternativas).join(" ") : "",
+          q.comentario_tecnico || "",
+          esp.quesito_label || "",
+          esp.criterio_pontuacao || "",
           (esp.palavras_gatilho || []).join(" "),
           (q.kit_citacao_memoria || []).join(" "),
+          m30.paragrafo_modelo_nota10 || "",
           q.nivel_label || "",
           q.nivel_ancora_prova || ""
-        ].join(" "));
+        ]);
       }
 
       // 2) Restaurar progresso isolado (LWW entre localStorage e IndexedDB)
@@ -36291,10 +36977,10 @@ window.DAVI_P3_DB = {
 
       populateCasosDropdownP3();
 
-      // Suporte a deep-links (?fonte=CESPE_AUDITOR_ANT&disc=RETRI&caso=RETRI-CASO-01&formato=CASO&nivel=4&status=CONTEST)
+      // Suporte a deep-links (?fonte=CESPE_AUDITOR_ANT&disc=RETRI&caso=RETRI-CASO-01&formato=CASO&nivel=4&status=CONTEST&search=5900)
       const params = new URLSearchParams(window.location.search);
       let restoredQid = "";
-      if (savedFlt && !params.has("disc") && !params.has("caso") && !params.has("nivel") && !params.has("fonte") && !params.has("status")) {
+      if (savedFlt && !params.has("disc") && !params.has("caso") && !params.has("nivel") && !params.has("fonte") && !params.has("status") && !params.has("search")) {
         // Auto-cura única de snapshots v1.0/v1.1 onde jumpToP3QuestionId/trainFullCaseTrack forçavam status='ALL' ou travavam 1 caso
         let needLegacyHeal = savedFlt.schema_ver !== "1.2";
         try {
@@ -36362,14 +37048,19 @@ window.DAVI_P3_DB = {
           const sv = params.get("status").toUpperCase();
           if (stEl && [...stEl.options].some((o) => o.value === sv)) stEl.value = sv;
         }
+        if (params.get("search")) {
+          document.getElementById("inpSearchP3").value = params.get("search");
+          p3SearchListOpen = true;
+        }
       }
 
       document.getElementById("p3FilterBody").classList.toggle("hidden", p3FiltersCollapsed);
-      document.getElementById("lblFilterArrow").textContent = p3FiltersCollapsed ? "▼ Expandir" : "▲ Recolher";
+      document.getElementById("lblFilterArrow").textContent = p3FiltersCollapsed ? "▼ Mais Filtros" : "▲ Recolher";
 
       applyP3Filters(restoredQid);
       if (!restoredQid && savedFlt && typeof savedFlt.currentIndex === "number" && savedFlt.currentIndex < p3Filtered.length) {
         p3CurrentIndex = Math.max(0, savedFlt.currentIndex);
+        renderSearchAssistAndResultsP3();
         renderCurrentP3Question();
       }
       p3FilterPersistenceReady = true;

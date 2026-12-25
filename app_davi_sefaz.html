@@ -537,6 +537,181 @@
       background: var(--bg-elevated);
     }
 
+    /* Global Instant Question Search, Jump List & Active Filter Chips */
+    .obj-quick-search-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .filter-card.mobile-collapsed .obj-quick-search-wrap {
+      margin-top: 8px;
+      margin-bottom: 4px;
+    }
+    .obj-search-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+    .obj-search-input-shell {
+      position: relative;
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+    }
+    .obj-search-input-shell .obj-s-ico {
+      position: absolute;
+      left: 10px;
+      font-size: 0.82rem;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .obj-search-input-shell input.form-control {
+      padding-left: 30px;
+      padding-right: 30px;
+      height: 36px;
+      font-size: 0.82rem;
+      width: 100%;
+    }
+    .obj-search-clear-btn {
+      position: absolute;
+      right: 6px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .obj-search-clear-btn:hover {
+      color: var(--danger);
+    }
+    .obj-list-toggle-btn {
+      height: 36px;
+      padding: 0 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .obj-list-toggle-btn.active {
+      border-color: var(--primary);
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--primary);
+    }
+    .obj-search-scope-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px dashed var(--warning);
+      font-size: 0.76rem;
+      color: var(--text-main);
+    }
+    .obj-search-results-drawer {
+      border: 1px solid var(--border-strong, var(--border));
+      border-radius: 9px;
+      background: var(--bg-subtle, var(--bg-card));
+      overflow: hidden;
+    }
+    .obj-search-results-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 6px 10px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .obj-search-results-list {
+      max-height: 270px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .obj-search-result-item {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      padding: 7px 10px;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: background 0.12s ease;
+    }
+    .obj-search-result-item:last-child { border-bottom: none; }
+    .obj-search-result-item:hover,
+    .obj-search-result-item.is-current {
+      background: rgba(16, 185, 129, 0.12);
+    }
+    .obj-search-result-meta {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--text-muted);
+    }
+    .obj-search-result-snippet {
+      font-size: 0.78rem;
+      line-height: 1.38;
+      color: var(--text-main);
+      overflow-wrap: anywhere;
+    }
+    mark.obj-hl {
+      background: rgba(245, 158, 11, 0.32);
+      color: inherit;
+      padding: 0 2px;
+      border-radius: 3px;
+      font-weight: 800;
+    }
+    .obj-active-chips-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+    .obj-active-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      border: 1px solid rgba(16, 185, 129, 0.42);
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--primary);
+      cursor: pointer;
+      max-width: 100%;
+    }
+    .obj-active-chip:hover {
+      border-color: var(--primary);
+    }
+
     /* Quick Score & Mode Strip */
     .score-strip {
       display: flex;
@@ -6326,7 +6501,7 @@ window.DAVI_QUESTOES_DB = {
   "edital_taxonomy_version": "sefaz-al-2026-16d-111t-163s",
   "lei_integral_version": "dispositivos-legais-v2.0",
   "doutrina_version": "doutrina-referencias-v1.0",
-  "gerado_em": "2026-12-22T20:51:39.869590+00:00",
+  "gerado_em": "2026-12-25T15:36:58.396984+00:00",
   "hostname_gerador": "devbox",
   "total_questoes": 2505,
   "baterias": [
@@ -299830,6 +300005,26 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
           <span>🔍 Filtros, Disciplina &amp; Diagnóstico Neuro-CIA</span>
           <span id="mobileFilterArrow">▲ Recolher</span>
         </button>
+
+        <div class="obj-quick-search-wrap" id="objQuickSearchWrap">
+          <div class="obj-search-bar-row">
+            <div class="obj-search-input-shell">
+              <span class="obj-s-ico" aria-hidden="true">🔍</span>
+              <input type="search" id="inpSearchQuestaoObj" class="form-control" autocomplete="off" spellcheck="false"
+                placeholder="Buscar nas 2.505 questões por tema, lei, artigo, ID ou palavra (ex: 5900, lc214, c170, split, git)..."
+                aria-label="Buscar questões no banco objetivo"
+                oninput="onObjGlobalSearchInput()" onkeydown="onObjGlobalSearchKeydown(event)" />
+              <button type="button" id="btnClearSearchQuestaoObj" class="obj-search-clear-btn hidden" onclick="clearObjGlobalSearch()" title="Limpar busca (Esc)" aria-label="Limpar busca">✕</button>
+            </div>
+            <button type="button" class="btn-sm obj-list-toggle-btn" id="btnToggleObjSearchResultsList" onclick="toggleObjSearchResultsList()" title="Abrir/fechar lista clicável das questões filtradas">
+              📋 <span id="lblObjSearchListCount">Lista</span>
+            </button>
+          </div>
+          <div id="objSearchScopeHint" class="obj-search-scope-hint hidden"></div>
+          <div id="objSearchResultsDrawer" class="obj-search-results-drawer hidden"></div>
+        </div>
+        <div class="obj-active-chips-row hidden" id="objActiveFilterChips"></div>
+
         <div class="filter-grid">
           <div class="form-group">
             <label>Modo de Operação</label>
@@ -301049,6 +301244,86 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       return String(q.texto_base).trim().slice(0, 120);
     }
 
+    let objSearchListOpen = false;
+    let objSearchListPinnedManual = false;
+    let objSearchListAutoClosedFor = "";
+
+    function getObjGlobalSearchRaw() {
+      const el = document.getElementById("inpSearchQuestaoObj");
+      return el ? String(el.value || "") : "";
+    }
+
+    function foldObjAccentsLower(s) {
+      return String(s || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase();
+    }
+
+    function buildObjRichSearchHaystack(parts) {
+      const rawJoined = (parts || []).filter(Boolean).join(" ");
+      const folded = foldObjAccentsLower(rawJoined);
+      const splitWords = folded
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      const intraCompact = folded
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      const noLeadingZeros = splitWords.replace(/\b0+(\d+)\b/g, "$1");
+      const alphaNumMerged = [];
+      const anRe = /\b([a-z]{1,12})\s+(?:no\s+|n\s+|nº\s+)?0*(\d{1,5})\b/g;
+      let m;
+      while ((m = anRe.exec(splitWords)) !== null) {
+        alphaNumMerged.push(`${m[1]}${m[2]}`);
+      }
+      return `${splitWords} ${intraCompact} ${noLeadingZeros} ${alphaNumMerged.join(" ")}`.trim();
+    }
+
+    function parseObjGlobalSearchTokens(rawQuery) {
+      const folded = foldObjAccentsLower(rawQuery)
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/([a-z0-9])[-._]([a-z0-9])/g, "$1$2")
+        .replace(/[-./_,;:()[\]#"'`]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (!folded) return [];
+      return folded.split(" ").filter(Boolean).map(tk => tk.replace(/^0+(\d+)$/, "$1"));
+    }
+
+    function ensureObjQuestionSearchHay(q) {
+      if (!q) return "";
+      if (typeof q.__objSearchHay === "string" && q.__objSearchHay) return q.__objSearchHay;
+      q.__objSearchHay = buildObjRichSearchHaystack([
+        q.id_unico,
+        q.bateria_id,
+        q.bloco_disciplina,
+        q.sigla_bloco,
+        q.tema_subitem,
+        q.topico_edital,
+        q.subtopico_edital,
+        typeof getQuestionFonteOrigem === "function" ? getQuestionFonteOrigem(q) : (q.fonte_origem || ""),
+        typeof getQuestionModelo === "function" ? getQuestionModelo(q) : (q.modelo_gerador || ""),
+        q.texto_base,
+        q.enunciado,
+        q.anatomia_pegadinha,
+        q.pilula_flashcard
+      ]);
+      return q.__objSearchHay;
+    }
+
+    function matchesObjGlobalSearch(q, tokens) {
+      if (!tokens || !tokens.length) return true;
+      const hay = ensureObjQuestionSearchHay(q);
+      for (const tk of tokens) {
+        if (!hay.includes(tk)) return false;
+      }
+      return true;
+    }
+
     function getCurrentFilterSessionSig() {
       const bat = (document.getElementById("fltBateria") || {}).value || "ALL";
       const vizQ = (document.getElementById("fltVizQuality") || {}).value || "ALL";
@@ -301062,7 +301337,9 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const marc = (document.getElementById("fltMarcadorLulu") || {}).value || "ALL";
       const st = tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
       const diag = (document.getElementById("fltDiagCausa") || {}).value || "ALL";
-      return [bat, vizQ, disc, topEd, subEd, niv, prob, mod, fonte, marc, st, diag].join("|");
+      const srchKey = parseObjGlobalSearchTokens(getObjGlobalSearchRaw()).join(" ");
+      const baseSig = [bat, vizQ, disc, topEd, subEd, niv, prob, mod, fonte, marc, st, diag].join("|");
+      return srchKey ? `${baseSig}|${srchKey}` : baseSig;
     }
 
     function setSelectValueIfValid(selectId, targetVal, fallbackVal) {
@@ -301105,6 +301382,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         status: lockedStatusFilter || getVal("fltStatus", "UNSOLVED"),
         tempStatusOverride: tempStatusFilterOverride || "",
         diagCausa: getVal("fltDiagCausa", "ALL"),
+        searchQuery: getObjGlobalSearchRaw(),
         prevQuickFsrs: (prevStateBeforeQuickFsrs && typeof prevStateBeforeQuickFsrs === "object")
           ? { ...prevStateBeforeQuickFsrs }
           : null,
@@ -301175,6 +301453,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       setSelectValueIfValid("fltFonteOrigem", saved.fonteOrigem, "ALL");
       setSelectValueIfValid("fltMarcadorLulu", saved.marcadorLulu, "ALL");
       setSelectValueIfValid("fltDiagCausa", saved.diagCausa, "ALL");
+      const srchInp = document.getElementById("inpSearchQuestaoObj");
+      if (srchInp) {
+        srchInp.value = typeof saved.searchQuery === "string" ? saved.searchQuery : "";
+      }
 
       const rawDisc = String(saved.disciplina || "ALL").trim();
       const canonDisc = (!rawDisc || rawDisc === "ALL") ? "ALL" : normalizeCanonicalDisciplina(rawDisc);
@@ -305015,8 +305297,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const statusCounts = Object.fromEntries(statusOptionValues.map(v => [v, 0]));
       const diagOptionValues = selDiag ? [...selDiag.options].map(o => o.value) : [];
       const diagCounts = Object.fromEntries(diagOptionValues.map(v => [v, 0]));
+      const objSearchTokens = parseObjGlobalSearchTokens(getObjGlobalSearchRaw());
 
       for (const q of db.questoes) {
+        if (objSearchTokens.length > 0 && !matchesObjGlobalSearch(q, objSearchTokens)) continue;
         const mBat = (bat === "ALL" || q.bateria_id === bat);
         const qVizTier = classifyQuestionVizQuality(q);
         const mVizQ = (vizQFlt === "ALL" || qVizTier === vizQFlt);
@@ -305298,6 +305582,12 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         el.classList.toggle("filter-active", isAct);
         if (isAct) activeCount++;
       }
+      const srchInpEl = document.getElementById("inpSearchQuestaoObj");
+      if (srchInpEl) {
+        const hasSearchAct = objSearchTokens.length > 0;
+        srchInpEl.classList.toggle("filter-active", hasSearchAct);
+        if (hasSearchAct) activeCount++;
+      }
       if (selStatus) {
         selStatus.classList.toggle("filter-active", Boolean(st && st !== "ALL" && st !== "UNSOLVED"));
       }
@@ -305321,6 +305611,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         const el = document.getElementById(id);
         if (el) el.value = "ALL";
       }
+      const srchEl = document.getElementById("inpSearchQuestaoObj");
+      if (srchEl) srchEl.value = "";
+      if (!objSearchListPinnedManual) objSearchListOpen = false;
+      objSearchListAutoClosedFor = "";
       populateTopicosDropdown("ALL");
       populateSubtopicosDropdown("ALL", "ALL");
       applyFilters();
@@ -306520,8 +306814,10 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       const mod = document.getElementById("fltModelo") ? document.getElementById("fltModelo").value : "ALL";
       const fonteFlt = document.getElementById("fltFonteOrigem") ? document.getElementById("fltFonteOrigem").value : "ALL";
       const marcFlt = document.getElementById("fltMarcadorLulu") ? document.getElementById("fltMarcadorLulu").value : "ALL";
+      const objSearchTokens = parseObjGlobalSearchTokens(getObjGlobalSearchRaw());
 
       filteredQuestions = db.questoes.filter(q => {
+        if (objSearchTokens.length > 0 && !matchesObjGlobalSearch(q, objSearchTokens)) return false;
         if (bat !== "ALL" && q.bateria_id !== bat) return false;
         if (vizQFlt !== "ALL" && classifyQuestionVizQuality(q) !== vizQFlt) return false;
         if (disc !== "ALL" && q.bloco_disciplina !== disc) return false;
@@ -306563,6 +306859,333 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
       loadQuestionStateForCurrent();
       renderAllResolver();
       savePersistedFilterState();
+    }
+
+    function onObjGlobalSearchInput() {
+      const val = getObjGlobalSearchRaw().trim();
+      if (val.length >= 2) {
+        if (objSearchListAutoClosedFor !== val) {
+          objSearchListOpen = true;
+        }
+      } else if (!val && !objSearchListPinnedManual) {
+        objSearchListOpen = false;
+        objSearchListAutoClosedFor = "";
+      }
+      applyFilters(Boolean(tempStatusFilterOverride));
+    }
+
+    function onObjGlobalSearchKeydown(ev) {
+      if (!ev) return;
+      if (ev.key === "Escape") {
+        if (objSearchListOpen) {
+          ev.preventDefault();
+          closeObjSearchResultsList();
+        } else if (getObjGlobalSearchRaw()) {
+          ev.preventDefault();
+          clearObjGlobalSearch();
+        }
+      } else if (ev.key === "Enter") {
+        ev.preventDefault();
+        if (filteredQuestions.length > 0) {
+          closeObjSearchResultsList();
+          if (ev.target && typeof ev.target.blur === "function") ev.target.blur();
+        }
+      }
+    }
+
+    function clearObjGlobalSearch() {
+      const el = document.getElementById("inpSearchQuestaoObj");
+      if (el) el.value = "";
+      if (!objSearchListPinnedManual) objSearchListOpen = false;
+      objSearchListAutoClosedFor = "";
+      applyFilters(Boolean(tempStatusFilterOverride));
+    }
+
+    function toggleObjSearchResultsList() {
+      objSearchListOpen = !objSearchListOpen;
+      objSearchListPinnedManual = objSearchListOpen;
+      if (!objSearchListOpen) {
+        objSearchListAutoClosedFor = getObjGlobalSearchRaw().trim();
+      }
+      renderObjSearchAssistAndChips();
+    }
+
+    function closeObjSearchResultsList() {
+      objSearchListOpen = false;
+      objSearchListPinnedManual = false;
+      objSearchListAutoClosedFor = getObjGlobalSearchRaw().trim();
+      renderObjSearchAssistAndChips();
+    }
+
+    function jumpToSearchedQuestionObj(qid) {
+      if (!Array.isArray(filteredQuestions)) return;
+      const idx = filteredQuestions.findIndex(q => q && q.id_unico === qid);
+      if (idx < 0) return;
+      if (!objSearchListPinnedManual) {
+        objSearchListOpen = false;
+        objSearchListAutoClosedFor = getObjGlobalSearchRaw().trim();
+      }
+      goToQuestion(idx);
+    }
+
+    function unlockGlobalSearchScopeObj() {
+      userManuallyChangedProbFilter = true;
+      prevStateBeforeQuickFsrs = null;
+      const ids = ["fltBateria", "fltVizQuality", "fltDisciplina", "fltTopicoEdital", "fltSubtopicoEdital", "fltNivel", "fltProb", "fltModelo", "fltFonteOrigem", "fltMarcadorLulu", "fltDiagCausa"];
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (el) el.value = "ALL";
+      }
+      lockedStatusFilter = "ALL";
+      tempStatusFilterOverride = "";
+      const stEl = document.getElementById("fltStatus");
+      if (stEl) stEl.value = "ALL";
+      populateTopicosDropdown("ALL");
+      populateSubtopicosDropdown("ALL", "ALL");
+      objSearchListOpen = true;
+      applyFilters();
+      if (typeof showNbmToast === "function") {
+        showNbmToast("🔓 Busca expandida para todas as 2.505 questões (incluindo resolvidas e fora do Top 160)!");
+      }
+    }
+
+    function clearSingleObjFilter(key) {
+      if (key === "prob") {
+        userManuallyChangedProbFilter = true;
+        const el = document.getElementById("fltProb");
+        if (el) el.value = "ALL";
+      } else if (key === "disc") {
+        const el = document.getElementById("fltDisciplina");
+        if (el) el.value = "ALL";
+        populateTopicosDropdown("ALL");
+        populateSubtopicosDropdown("ALL", "ALL");
+      } else if (key === "topico") {
+        const dVal = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+        const el = document.getElementById("fltTopicoEdital");
+        if (el) el.value = "ALL";
+        populateSubtopicosDropdown(dVal, "ALL");
+      } else if (key === "subtopico") {
+        const el = document.getElementById("fltSubtopicoEdital");
+        if (el) el.value = "ALL";
+      } else if (key === "nivel") {
+        const el = document.getElementById("fltNivel");
+        if (el) el.value = "ALL";
+      } else if (key === "viz") {
+        const el = document.getElementById("fltVizQuality");
+        if (el) el.value = "ALL";
+      } else if (key === "fonte") {
+        const el = document.getElementById("fltFonteOrigem");
+        if (el) el.value = "ALL";
+      } else if (key === "modelo") {
+        const el = document.getElementById("fltModelo");
+        if (el) el.value = "ALL";
+      } else if (key === "lulu") {
+        const el = document.getElementById("fltMarcadorLulu");
+        if (el) el.value = "ALL";
+      } else if (key === "diag") {
+        const el = document.getElementById("fltDiagCausa");
+        if (el) el.value = "ALL";
+      } else if (key === "bateria") {
+        const el = document.getElementById("fltBateria");
+        if (el) el.value = "ALL";
+      } else if (key === "status") {
+        lockedStatusFilter = "UNSOLVED";
+        tempStatusFilterOverride = "";
+        const el = document.getElementById("fltStatus");
+        if (el) el.value = "UNSOLVED";
+      } else if (key === "search") {
+        const el = document.getElementById("inpSearchQuestaoObj");
+        if (el) el.value = "";
+        if (!objSearchListPinnedManual) objSearchListOpen = false;
+        objSearchListAutoClosedFor = "";
+      }
+      applyFilters();
+    }
+
+    function highlightObjSearchSnippet(rawText, rawQuery, maxLen = 155) {
+      const clean = String(rawText || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      if (!clean) return "";
+      const rawTerms = String(rawQuery || "")
+        .trim()
+        .split(/[\s/,;]+/)
+        .map(t => t.trim())
+        .filter(t => t.length >= 2);
+      let sliceStart = 0;
+      if (rawTerms.length) {
+        const lowClean = foldObjAccentsLower(clean);
+        for (const t of rawTerms) {
+          const ft = foldObjAccentsLower(t);
+          const pos = lowClean.indexOf(ft);
+          if (pos > 45) {
+            sliceStart = Math.max(0, pos - 32);
+            break;
+          }
+        }
+      }
+      let snippet = (sliceStart > 0 ? "…" : "") + clean.slice(sliceStart, sliceStart + maxLen);
+      if (sliceStart + maxLen < clean.length) snippet += "…";
+      if (!rawTerms.length) return dmEscapeHtml(snippet);
+
+      const foldSnip = foldObjAccentsLower(snippet);
+      const ranges = [];
+      for (const t of rawTerms) {
+        const ft = foldObjAccentsLower(t);
+        if (!ft || ft.length < 2 || foldSnip.length !== snippet.length) continue;
+        let from = 0;
+        while (from < foldSnip.length) {
+          const idx = foldSnip.indexOf(ft, from);
+          if (idx < 0) break;
+          ranges.push([idx, idx + ft.length]);
+          from = idx + ft.length;
+        }
+      }
+      if (!ranges.length) return dmEscapeHtml(snippet);
+      ranges.sort((a, b) => a[0] - b[0]);
+      const merged = [ranges[0]];
+      for (let i = 1; i < ranges.length; i++) {
+        const last = merged[merged.length - 1];
+        if (ranges[i][0] <= last[1]) last[1] = Math.max(last[1], ranges[i][1]);
+        else merged.push(ranges[i]);
+      }
+      let out = "";
+      let cur = 0;
+      for (const [s, e] of merged) {
+        if (s > cur) out += dmEscapeHtml(snippet.slice(cur, s));
+        out += `<mark class="obj-hl">${dmEscapeHtml(snippet.slice(s, e))}</mark>`;
+        cur = e;
+      }
+      if (cur < snippet.length) out += dmEscapeHtml(snippet.slice(cur));
+      return out;
+    }
+
+    function renderObjSearchAssistAndChips() {
+      const rawQuery = getObjGlobalSearchRaw();
+      const trimQuery = rawQuery.trim();
+      const qTokens = parseObjGlobalSearchTokens(rawQuery);
+      const clearBtn = document.getElementById("btnClearSearchQuestaoObj");
+      if (clearBtn) clearBtn.classList.toggle("hidden", !trimQuery);
+
+      const totalFiltered = Array.isArray(filteredQuestions) ? filteredQuestions.length : 0;
+      const listBtn = document.getElementById("btnToggleObjSearchResultsList");
+      const listLbl = document.getElementById("lblObjSearchListCount");
+      if (listLbl) listLbl.textContent = `Lista (${totalFiltered})`;
+      if (listBtn) listBtn.classList.toggle("active", objSearchListOpen);
+
+      const hintEl = document.getElementById("objSearchScopeHint");
+      if (hintEl && db && Array.isArray(db.questoes)) {
+        if (qTokens.length > 0) {
+          let globalMatches = 0;
+          for (const q of db.questoes) {
+            const fl = evalQuestionStatusFlags(q);
+            if (fl.eliminada) continue;
+            if (matchesObjGlobalSearch(q, qTokens)) globalMatches++;
+          }
+          const hiddenMatches = Math.max(0, globalMatches - totalFiltered);
+          if (hiddenMatches > 0) {
+            hintEl.classList.remove("hidden");
+            hintEl.innerHTML = `
+              <span>🔎 Mostrando <strong>${totalFiltered}</strong> de <strong>${globalMatches}</strong> encontradas nas 2.505 questões (há itens resolvidos ou fora do Top 160)</span>
+              <button type="button" class="btn-sm" id="btnUnlockObjSearchScope" style="border-color:var(--warning); color:var(--warning); font-weight:800;" onclick="unlockGlobalSearchScopeObj()">🔓 Ver Todas (${globalMatches})</button>`;
+          } else {
+            hintEl.innerHTML = "";
+            hintEl.classList.add("hidden");
+          }
+        } else {
+          hintEl.innerHTML = "";
+          hintEl.classList.add("hidden");
+        }
+      }
+
+      const drawerEl = document.getElementById("objSearchResultsDrawer");
+      if (drawerEl) {
+        if (!objSearchListOpen || totalFiltered === 0) {
+          drawerEl.innerHTML = "";
+          drawerEl.classList.add("hidden");
+        } else {
+          drawerEl.classList.remove("hidden");
+          const maxItems = 40;
+          const shown = filteredQuestions.slice(0, maxItems);
+          const isBlind = Boolean(activeBlindRedoModeKey) || (modoOperacao === "simulado" && !blindSimuladoRevealed);
+          const rowsHtml = shown.map((q, idx) => {
+            const fl = evalQuestionStatusFlags(q);
+            const stIcon = (!fl.answered || isBlind) ? "☐" : (fl.r && fl.r.escolha === "BRANCO" ? "⚪" : (fl.r && fl.r.acertou ? "✅" : "❌"));
+            const nNum = getQuestionNivelNum(q);
+            const fSlug = getQuestionFonteOrigem(q);
+            const snipHtml = highlightObjSearchSnippet(`${q.tema_subitem ? q.tema_subitem + " — " : ""}${q.enunciado || ""}`, trimQuery, 155);
+            return `
+              <button type="button" class="obj-search-result-item ${idx === currentIndex ? "is-current" : ""}" data-obj-jump-qid="${escapeHtmlAttr(q.id_unico)}" onclick="jumpToSearchedQuestionObj('${escapeHtmlAttr(q.id_unico)}')">
+                <div class="obj-search-result-meta">
+                  <span>${stIcon} #${idx + 1}/${totalFiltered}</span>
+                  <span>• ${dmEscapeHtml(q.id_unico)}</span>
+                  <span>• ${dmEscapeHtml(q.bloco_disciplina || "")}</span>
+                  <span>• N${nNum}/5</span>
+                  ${fSlug ? `<span>• ${dmEscapeHtml(fSlug)}</span>` : ""}
+                </div>
+                <div class="obj-search-result-snippet">${snipHtml}</div>
+              </button>`;
+          }).join("");
+          const moreFooter = totalFiltered > maxItems
+            ? `<div style="padding:6px 10px; font-size:0.72rem; color:var(--text-muted); border-top:1px solid var(--border);">Mostrando as primeiras ${maxItems} de ${totalFiltered} questões — digite mais termos na busca para refinar.</div>`
+            : "";
+          drawerEl.innerHTML = `
+            <div class="obj-search-results-head">
+              <span>📋 ${qTokens.length ? `Resultados da busca (${totalFiltered}) — toque p/ saltar` : `Fila filtrada (${totalFiltered}) — toque p/ saltar`}</span>
+              <button type="button" class="btn-sm" onclick="closeObjSearchResultsList()">▲ Ocultar lista</button>
+            </div>
+            <div class="obj-search-results-list">${rowsHtml}</div>
+            ${moreFooter}`;
+        }
+      }
+
+      const chipsEl = document.getElementById("objActiveFilterChips");
+      if (!chipsEl) return;
+      const chips = [];
+      const probVal = (document.getElementById("fltProb") || {}).value || "ALL";
+      const discVal = (document.getElementById("fltDisciplina") || {}).value || "ALL";
+      const topEl = document.getElementById("fltTopicoEdital");
+      const topVal = topEl ? (topEl.value || "ALL") : "ALL";
+      const subEl = document.getElementById("fltSubtopicoEdital");
+      const subVal = subEl ? (subEl.value || "ALL") : "ALL";
+      const nivVal = (document.getElementById("fltNivel") || {}).value || "ALL";
+      const vizVal = (document.getElementById("fltVizQuality") || {}).value || "ALL";
+      const fonteVal = (document.getElementById("fltFonteOrigem") || {}).value || "ALL";
+      const modVal = (document.getElementById("fltModelo") || {}).value || "ALL";
+      const luluVal = (document.getElementById("fltMarcadorLulu") || {}).value || "ALL";
+      const diagVal = (document.getElementById("fltDiagCausa") || {}).value || "ALL";
+      const batVal = (document.getElementById("fltBateria") || {}).value || "ALL";
+      const stVal = tempStatusFilterOverride || lockedStatusFilter || "UNSOLVED";
+
+      if (trimQuery) chips.push({ k: "search", t: `🔍 “${trimQuery.slice(0, 20)}”` });
+      if (probVal !== "ALL") chips.push({ k: "prob", t: probVal === "PROVA_20_12" ? "🚨 Top 160 (1:1)" : `🎯 Radar: ${probVal}` });
+      if (discVal !== "ALL") chips.push({ k: "disc", t: `📘 ${discVal}` });
+      if (topVal !== "ALL") {
+        const topOpt = topEl && [...topEl.options].find(o => o.value === topVal);
+        const topLbl = topOpt ? getStaticOptionBaseLabel(topOpt).slice(0, 28) : topVal;
+        chips.push({ k: "topico", t: `📌 ${topLbl}` });
+      }
+      if (subVal !== "ALL") {
+        const subOpt = subEl && [...subEl.options].find(o => o.value === subVal);
+        const subLbl = subOpt ? getStaticOptionBaseLabel(subOpt).slice(0, 28) : subVal;
+        chips.push({ k: "subtopico", t: `📎 ${subLbl}` });
+      }
+      if (nivVal !== "ALL") chips.push({ k: "nivel", t: nivVal === "RANGE_1_2" ? "⚡ Nível 1–2/5" : `⚖️ Nível ${nivVal}/5` });
+      if (fonteVal !== "ALL") chips.push({ k: "fonte", t: `📚 ${fonteVal}` });
+      if (vizVal !== "ALL") chips.push({ k: "viz", t: `🎨 ${vizVal}` });
+      if (luluVal !== "ALL") chips.push({ k: "lulu", t: `🏷️ Lulu: ${luluVal}` });
+      if (modVal !== "ALL") chips.push({ k: "modelo", t: `🤖 ${modVal.slice(0, 22)}` });
+      if (diagVal !== "ALL") chips.push({ k: "diag", t: `🩺 ${diagVal}` });
+      if (batVal !== "ALL") chips.push({ k: "bateria", t: `📦 ${batVal.slice(0, 20)}` });
+      if (stVal !== "UNSOLVED") chips.push({ k: "status", t: `📋 Status: ${stVal}` });
+
+      if (!chips.length) {
+        chipsEl.innerHTML = "";
+        chipsEl.classList.add("hidden");
+      } else {
+        chipsEl.classList.remove("hidden");
+        chipsEl.innerHTML = chips.map(ch =>
+          `<button type="button" class="obj-active-chip" data-obj-chip="${escapeHtmlAttr(ch.k)}" onclick="clearSingleObjFilter('${escapeHtmlAttr(ch.k)}')" title="Toque para remover este filtro">${dmEscapeHtml(ch.t)} <span>✕</span></button>`
+        ).join("");
+      }
     }
 
     function loadQuestionStateForCurrent() {
@@ -306630,6 +307253,7 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
 
     function renderAllResolver() {
       updateCumulativeFilterCounts();
+      renderObjSearchAssistAndChips();
       updateQuickFsrsButtonUI();
       renderLiveScoreStrip();
       renderQuestionMap();
@@ -313385,6 +314009,15 @@ window.DAVI_INITIAL_PROGRESS = {"schema_version": "2.4", "respostas": {}, "recal
         const activeEl = document.activeElement;
         if (activeEl && (["INPUT", "TEXTAREA", "SELECT"].includes(activeEl.tagName) || activeEl.isContentEditable)) return;
         if (document.getElementById("viewResolver").classList.contains("hidden")) return;
+
+        if (e.key === "/" || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
+          const sInp = document.getElementById("inpSearchQuestaoObj");
+          if (sInp && typeof sInp.focus === "function") {
+            e.preventDefault();
+            sInp.focus();
+          }
+          return;
+        }
 
         const key = e.key.toUpperCase();
         if (key === "C" && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); selectOption("CERTO"); }

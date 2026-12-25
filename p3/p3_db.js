@@ -4,7 +4,7 @@ window.DAVI_P3_DB = {
   "prova_alvo": "SEFAZ/AL 2026 — 2ª Etapa Discursiva P3 (10/01/2027)",
   "corte_normativo": "2026-08-25",
   "formula_cebraspe": "NQ_i = NC_i - 2 * (NE_i / TL_i)",
-  "gerado_em": "2026-12-22T20:51:45.145394+00:00",
+  "gerado_em": "2026-12-25T15:37:01.346676+00:00",
   "total_casos_30l": 62,
   "total_ineditas_p3": 312,
   "total_arsenal_curado_0tok": 80,
