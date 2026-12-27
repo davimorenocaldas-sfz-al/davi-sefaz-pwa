@@ -2720,6 +2720,7 @@
     let p3QuestionRenderStartMs = Date.now();
     let p3LastShownQid = "";
     let p3AttemptBaseFsrsByQid = {};
+    let p3BaremaBaseFsrsByKey = {};
     let p3PendingSprint60Sketches = {};
     let p3Sprint60DebounceTimer = null;
     let p3ConfPairIdx = 0;
@@ -3133,12 +3134,75 @@
       idbSetP3("filters_v1", snap);
     }
 
+    function cmpCodepointP3(a, b) {
+      const sa = String(a == null ? "" : a);
+      const sb = String(b == null ? "" : b);
+      return sa < sb ? -1 : (sa > sb ? 1 : 0);
+    }
+
+    function parseGurujaFontPctP3(rawVal) {
+      if (rawVal === null || rawVal === undefined || typeof rawVal === "boolean" || typeof rawVal === "object") return null;
+      let num = NaN;
+      if (typeof rawVal === "number") {
+        num = rawVal;
+      } else if (typeof rawVal === "string") {
+        const trimmed = rawVal.trim();
+        if (!trimmed) return null;
+        num = Number(trimmed);
+      } else {
+        return null;
+      }
+      if (!Number.isFinite(num)) return null;
+      return Math.max(85, Math.min(130, Math.trunc(num)));
+    }
+
     function stableJsonP3(val) {
       if (val === null || val === undefined) return "null";
       if (typeof val !== "object") return JSON.stringify(val);
       if (Array.isArray(val)) return "[" + val.map((x) => stableJsonP3(x)).join(",") + "]";
-      const keys = Object.keys(val).sort();
+      const keys = Object.keys(val).sort(cmpCodepointP3);
       return "{" + keys.map((k) => JSON.stringify(k) + ":" + stableJsonP3(val[k])).join(",") + "}";
+    }
+
+    function normalizeHistListP3(list) {
+      const hMap = new Map();
+      const hCombined = (Array.isArray(list) ? list : [])
+        .filter((h) => h && h.ts)
+        .sort((x, y) => cmpCodepointP3(stableJsonP3(x), stableJsonP3(y)));
+      for (const h of hCombined) {
+        const kTs = String(h.ts);
+        const prevH = hMap.get(kTs);
+        hMap.set(kTs, JSON.parse(JSON.stringify(prevH ? { ...prevH, ...h } : h)));
+      }
+      return [...hMap.values()].sort((x, y) => cmpCodepointP3(x.ts, y.ts)).slice(-40);
+    }
+
+    function normalizeSingleRespP3(entry) {
+      const cloned = JSON.parse(JSON.stringify(entry));
+      if (!cloned.fsrs || typeof cloned.fsrs !== "object" || Array.isArray(cloned.fsrs)) {
+        delete cloned.fsrs;
+      }
+      if (cloned.eliminada !== undefined || Boolean(cloned.eliminada_updated_at)) {
+        cloned.eliminada = !!cloned.eliminada;
+        cloned.eliminada_motivo_cod = String(cloned.eliminada_motivo_cod || "");
+        cloned.eliminada_motivo_texto = String(cloned.eliminada_motivo_texto || "");
+        cloned.eliminada_updated_at = String(cloned.eliminada_updated_at || "");
+      }
+      if (cloned.nivel_usuario !== undefined || Boolean(cloned.nivel_usuario_updated_at)) {
+        cloned.nivel_usuario_updated_at = String(cloned.nivel_usuario_updated_at || "");
+      }
+      if (cloned.contestada !== undefined || Boolean(cloned.contestada_updated_at)) {
+        cloned.contestada = !!cloned.contestada;
+        cloned.contestacao_alvo = cloned.contestada ? String(cloned.contestacao_alvo || "") : "";
+        cloned.contestacao_categoria = cloned.contestada ? String(cloned.contestacao_categoria || "") : "";
+        cloned.contestacao_detalhe = cloned.contestada ? String(cloned.contestacao_detalhe || "") : "";
+        cloned.contestacao_motivo = cloned.contestada ? String(cloned.contestacao_motivo || "") : "";
+        cloned.contestada_updated_at = String(cloned.contestada_updated_at || cloned.contestada_em || cloned.updated_at || "");
+      }
+      if (Array.isArray(cloned.historico)) {
+        cloned.historico = normalizeHistListP3(cloned.historico);
+      }
+      return cloned;
     }
 
     function mergeP3ProgressObjects(a, b) {
@@ -3148,27 +3212,25 @@
       const out = createEmptyP3Progress();
       const tsRootA = String(a.updated_at || "");
       const tsRootB = String(b.updated_at || "");
-      out.updated_at = tsRootB >= tsRootA ? tsRootB : tsRootA;
+      out.updated_at = cmpCodepointP3(tsRootB, tsRootA) >= 0 ? tsRootB : tsRootA;
 
-      const allQids = new Set([...Object.keys(a.respostas || {}), ...Object.keys(b.respostas || {})]);
+      const allQids = [...new Set([...Object.keys(a.respostas || {}), ...Object.keys(b.respostas || {})])].sort(cmpCodepointP3);
       for (const qid of allQids) {
-        const ra = (a.respostas || {})[qid];
-        const rb = (b.respostas || {})[qid];
-        if (!ra) {
-          const cloned = JSON.parse(JSON.stringify(rb));
-          if (Array.isArray(cloned.historico)) cloned.historico = cloned.historico.slice(-40);
-          out.respostas[qid] = cloned;
+        const raRaw = (a.respostas || {})[qid];
+        const rbRaw = (b.respostas || {})[qid];
+        if (!raRaw || typeof raRaw !== "object" || Array.isArray(raRaw)) {
+          if (rbRaw && typeof rbRaw === "object" && !Array.isArray(rbRaw)) out.respostas[qid] = normalizeSingleRespP3(rbRaw);
           continue;
         }
-        if (!rb) {
-          const cloned = JSON.parse(JSON.stringify(ra));
-          if (Array.isArray(cloned.historico)) cloned.historico = cloned.historico.slice(-40);
-          out.respostas[qid] = cloned;
+        if (!rbRaw || typeof rbRaw !== "object" || Array.isArray(rbRaw)) {
+          out.respostas[qid] = normalizeSingleRespP3(raRaw);
           continue;
         }
+        const ra = normalizeSingleRespP3(raRaw);
+        const rb = normalizeSingleRespP3(rbRaw);
         const tsA = String(ra.updated_at || "");
         const tsB = String(rb.updated_at || "");
-        const bNewer = tsB !== tsA ? (tsB > tsA) : (stableJsonP3(rb) >= stableJsonP3(ra));
+        const bNewer = tsB !== tsA ? (cmpCodepointP3(tsB, tsA) > 0) : (cmpCodepointP3(stableJsonP3(rb), stableJsonP3(ra)) >= 0);
         const win = JSON.parse(JSON.stringify(bNewer ? { ...ra, ...rb } : { ...rb, ...ra }));
 
         const validFsrsA = (ra.fsrs && typeof ra.fsrs === "object" && !Array.isArray(ra.fsrs)) ? ra.fsrs : null;
@@ -3177,7 +3239,7 @@
           if (validFsrsA && validFsrsB) {
             const msA = Number(validFsrsA.last_review_ms || 0);
             const msB = Number(validFsrsB.last_review_ms || 0);
-            const pickB = msB !== msA ? (msB > msA) : (stableJsonP3(validFsrsB) >= stableJsonP3(validFsrsA));
+            const pickB = msB !== msA ? (msB > msA) : (cmpCodepointP3(stableJsonP3(validFsrsB), stableJsonP3(validFsrsA)) >= 0);
             win.fsrs = JSON.parse(JSON.stringify(pickB ? validFsrsB : validFsrsA));
           } else if (validFsrsA) {
             win.fsrs = JSON.parse(JSON.stringify(validFsrsA));
@@ -3188,8 +3250,8 @@
           }
         }
 
-        const hasElA = ra.eliminada !== undefined;
-        const hasElB = rb.eliminada !== undefined;
+        const hasElA = (ra.eliminada !== undefined) || Boolean(ra.eliminada_updated_at);
+        const hasElB = (rb.eliminada !== undefined) || Boolean(rb.eliminada_updated_at);
         if (hasElA || hasElB) {
           let elimSrc = rb;
           if (hasElB && !hasElA) elimSrc = rb;
@@ -3197,21 +3259,21 @@
           else {
             const elTsA = String(ra.eliminada_updated_at || "");
             const elTsB = String(rb.eliminada_updated_at || "");
-            if (elTsB !== elTsA) elimSrc = elTsB > elTsA ? rb : ra;
+            if (elTsB !== elTsA) elimSrc = cmpCodepointP3(elTsB, elTsA) > 0 ? rb : ra;
             else {
               const sigA = stableJsonP3({ e: !!ra.eliminada, c: ra.eliminada_motivo_cod || "", t: ra.eliminada_motivo_texto || "" });
               const sigB = stableJsonP3({ e: !!rb.eliminada, c: rb.eliminada_motivo_cod || "", t: rb.eliminada_motivo_texto || "" });
-              elimSrc = sigB >= sigA ? rb : ra;
+              elimSrc = cmpCodepointP3(sigB, sigA) >= 0 ? rb : ra;
             }
           }
           win.eliminada = !!elimSrc.eliminada;
-          win.eliminada_motivo_cod = elimSrc.eliminada_motivo_cod || "";
-          win.eliminada_motivo_texto = elimSrc.eliminada_motivo_texto || "";
-          win.eliminada_updated_at = elimSrc.eliminada_updated_at || "";
+          win.eliminada_motivo_cod = String(elimSrc.eliminada_motivo_cod || "");
+          win.eliminada_motivo_texto = String(elimSrc.eliminada_motivo_texto || "");
+          win.eliminada_updated_at = String(elimSrc.eliminada_updated_at || "");
         }
 
-        const hasNivA = ra.nivel_usuario !== undefined;
-        const hasNivB = rb.nivel_usuario !== undefined;
+        const hasNivA = (ra.nivel_usuario !== undefined) || Boolean(ra.nivel_usuario_updated_at);
+        const hasNivB = (rb.nivel_usuario !== undefined) || Boolean(rb.nivel_usuario_updated_at);
         if (hasNivA || hasNivB) {
           let nivSrc = rb;
           if (hasNivB && !hasNivA) nivSrc = rb;
@@ -3219,11 +3281,15 @@
           else {
             const nTsA = String(ra.nivel_usuario_updated_at || "");
             const nTsB = String(rb.nivel_usuario_updated_at || "");
-            if (nTsB !== nTsA) nivSrc = nTsB > nTsA ? rb : ra;
-            else nivSrc = (Number(rb.nivel_usuario || 0) >= Number(ra.nivel_usuario || 0)) ? rb : ra;
+            if (nTsB !== nTsA) nivSrc = cmpCodepointP3(nTsB, nTsA) > 0 ? rb : ra;
+            else {
+              const nvA = Number(ra.nivel_usuario || 0);
+              const nvB = Number(rb.nivel_usuario || 0);
+              nivSrc = ((Number.isFinite(nvB) ? nvB : 0) >= (Number.isFinite(nvA) ? nvA : 0)) ? rb : ra;
+            }
           }
           win.nivel_usuario = nivSrc.nivel_usuario;
-          win.nivel_usuario_updated_at = nivSrc.nivel_usuario_updated_at || "";
+          win.nivel_usuario_updated_at = String(nivSrc.nivel_usuario_updated_at || "");
         }
 
         const raHasContest = (ra.contestada !== undefined) || Boolean(ra.contestada_updated_at);
@@ -3235,32 +3301,23 @@
           else {
             const cTsA = String(ra.contestada_updated_at || ra.contestada_em || ra.updated_at || "");
             const cTsB = String(rb.contestada_updated_at || rb.contestada_em || rb.updated_at || "");
-            if (cTsB !== cTsA) contestSrc = cTsB > cTsA ? rb : ra;
+            if (cTsB !== cTsA) contestSrc = cmpCodepointP3(cTsB, cTsA) > 0 ? rb : ra;
             else {
-              const sigA = stableJsonP3({ c: !!ra.contestada, m: ra.contestacao_motivo || "", d: ra.contestacao_detalhe || "", u: ra.contestada_updated_at || ra.contestada_em || "" });
-              const sigB = stableJsonP3({ c: !!rb.contestada, m: rb.contestacao_motivo || "", d: rb.contestacao_detalhe || "", u: rb.contestada_updated_at || rb.contestada_em || "" });
-              contestSrc = sigB >= sigA ? rb : ra;
+              const sigA = stableJsonP3({ c: !!ra.contestada, m: ra.contestacao_motivo || "", d: ra.contestacao_detalhe || "", u: cTsA });
+              const sigB = stableJsonP3({ c: !!rb.contestada, m: rb.contestacao_motivo || "", d: rb.contestacao_detalhe || "", u: cTsB });
+              contestSrc = cmpCodepointP3(sigB, sigA) >= 0 ? rb : ra;
             }
           }
           win.contestada = !!contestSrc.contestada;
-          win.contestacao_alvo = win.contestada ? (contestSrc.contestacao_alvo || "") : "";
-          win.contestacao_categoria = win.contestada ? (contestSrc.contestacao_categoria || "") : "";
-          win.contestacao_detalhe = win.contestada ? (contestSrc.contestacao_detalhe || "") : "";
-          win.contestacao_motivo = win.contestada ? (contestSrc.contestacao_motivo || "") : "";
+          win.contestacao_alvo = win.contestada ? String(contestSrc.contestacao_alvo || "") : "";
+          win.contestacao_categoria = win.contestada ? String(contestSrc.contestacao_categoria || "") : "";
+          win.contestacao_detalhe = win.contestada ? String(contestSrc.contestacao_detalhe || "") : "";
+          win.contestacao_motivo = win.contestada ? String(contestSrc.contestacao_motivo || "") : "";
           if (contestSrc.contestada_em) win.contestada_em = contestSrc.contestada_em;
-          win.contestada_updated_at = contestSrc.contestada_updated_at || contestSrc.contestada_em || "";
+          win.contestada_updated_at = String(contestSrc.contestada_updated_at || contestSrc.contestada_em || contestSrc.updated_at || "");
         }
 
-        const hMap = new Map();
-        const hCombined = [...(ra.historico || []), ...(rb.historico || [])]
-          .filter((h) => h && h.ts)
-          .sort((x, y) => stableJsonP3(x).localeCompare(stableJsonP3(y)));
-        for (const h of hCombined) {
-          const kTs = String(h.ts);
-          const prevH = hMap.get(kTs);
-          hMap.set(kTs, JSON.parse(JSON.stringify(prevH ? { ...prevH, ...h } : h)));
-        }
-        win.historico = [...hMap.values()].sort((x, y) => String(x.ts).localeCompare(String(y.ts))).slice(-40);
+        win.historico = normalizeHistListP3([...(ra.historico || []), ...(rb.historico || [])]);
         out.respostas[qid] = win;
       }
 
@@ -3269,7 +3326,7 @@
         if (!cb) return JSON.parse(JSON.stringify(ca));
         const tsA = String(ca.updated_at || "");
         const tsB = String(cb.updated_at || "");
-        const bNewer = tsB !== tsA ? (tsB > tsA) : (stableJsonP3(cb) >= stableJsonP3(ca));
+        const bNewer = tsB !== tsA ? (cmpCodepointP3(tsB, tsA) > 0) : (cmpCodepointP3(stableJsonP3(cb), stableJsonP3(ca)) >= 0);
         const older = bNewer ? ca : cb;
         const newer = bNewer ? cb : ca;
         const mergedTc = JSON.parse(JSON.stringify({ ...older, ...newer }));
@@ -3282,14 +3339,23 @@
         }
         return mergedTc;
       };
-      const tcA = a.treino_casos || {};
-      const tcB = b.treino_casos || {};
-      const allCaseEntries = [...Object.entries(tcA), ...Object.entries(tcB)].sort((x, y) => String(x[0]).localeCompare(String(y[0])));
-      for (const [rawCid, val] of allCaseEntries) {
-        if (!val || typeof val !== "object") continue;
+      const tcBuckets = new Map();
+      for (const [rawCid, val] of [...Object.entries(a.treino_casos || {}), ...Object.entries(b.treino_casos || {})]) {
+        if (!val || typeof val !== "object" || Array.isArray(val)) continue;
         const safeCid = sanitizeGurujaCardIdP3(rawCid);
         if (!safeCid) continue;
-        out.treino_casos[safeCid] = mergeTwoTreinoCasos(out.treino_casos[safeCid], val);
+        if (!tcBuckets.has(safeCid)) tcBuckets.set(safeCid, []);
+        tcBuckets.get(safeCid).push(val);
+      }
+      for (const safeCid of [...tcBuckets.keys()].sort(cmpCodepointP3)) {
+        const items = tcBuckets.get(safeCid).slice().sort((x, y) => {
+          const tx = String(x.updated_at || "");
+          const ty = String(y.updated_at || "");
+          return cmpCodepointP3(tx, ty) || cmpCodepointP3(stableJsonP3(x), stableJsonP3(y));
+        });
+        let acc = null;
+        for (const item of items) acc = mergeTwoTreinoCasos(acc, item);
+        if (acc) out.treino_casos[safeCid] = acc;
       }
 
       const eMap = new Map();
@@ -3297,11 +3363,11 @@
         if (ev && ev.ts) {
           const ek = `${ev.qid || ""}_${ev.ts}`;
           const prevE = eMap.get(ek);
-          if (!prevE || stableJsonP3(ev) >= stableJsonP3(prevE)) eMap.set(ek, ev);
+          if (!prevE || cmpCodepointP3(stableJsonP3(ev), stableJsonP3(prevE)) >= 0) eMap.set(ek, ev);
         }
       }
       out.historico_eliminacoes = [...eMap.entries()]
-        .sort((x, y) => String(x[1].ts || "").localeCompare(String(y[1].ts || "")) || String(x[0]).localeCompare(String(y[0])))
+        .sort((x, y) => cmpCodepointP3((x[1] && x[1].ts) || "", (y[1] && y[1].ts) || "") || cmpCodepointP3(x[0], y[0]))
         .map((x) => x[1])
         .slice(-1000);
 
@@ -3310,11 +3376,11 @@
         if (ev && ev.ts) {
           const hk = `${ev.key || ev.id || ""}_${ev.ts}`;
           const prevHc = hcMap.get(hk);
-          if (!prevHc || stableJsonP3(ev) >= stableJsonP3(prevHc)) hcMap.set(hk, ev);
+          if (!prevHc || cmpCodepointP3(stableJsonP3(ev), stableJsonP3(prevHc)) >= 0) hcMap.set(hk, ev);
         }
       }
       out.historico_contestacoes = [...hcMap.entries()]
-        .sort((x, y) => String(x[1].ts || "").localeCompare(String(y[1].ts || "")) || String(x[0]).localeCompare(String(y[0])))
+        .sort((x, y) => cmpCodepointP3((x[1] && x[1].ts) || "", (y[1] && y[1].ts) || "") || cmpCodepointP3(x[0], y[0]))
         .map((x) => x[1])
         .slice(-1000);
 
@@ -3323,15 +3389,26 @@
         if (!ib) return ia;
         const tsA = (typeof ia === "object" && ia) ? String(ia.ts || "") : "";
         const tsB = (typeof ib === "object" && ib) ? String(ib.ts || "") : "";
-        if (tsB !== tsA) return tsB > tsA ? ib : ia;
-        return stableJsonP3(ib) >= stableJsonP3(ia) ? ib : ia;
+        if (tsB !== tsA) return cmpCodepointP3(tsB, tsA) > 0 ? ib : ia;
+        return cmpCodepointP3(stableJsonP3(ib), stableJsonP3(ia)) >= 0 ? ib : ia;
       };
-      const glA = a.guruja_lidas || {};
-      const glB = b.guruja_lidas || {};
-      for (const [rawGid, val] of [...Object.entries(glA), ...Object.entries(glB)].sort((x, y) => String(x[0]).localeCompare(String(y[0])))) {
+      const glBuckets = new Map();
+      for (const [rawGid, val] of [...Object.entries(a.guruja_lidas || {}), ...Object.entries(b.guruja_lidas || {})]) {
+        if (!val) continue;
         const gid = sanitizeGurujaCardIdP3(rawGid);
         if (!gid) continue;
-        out.guruja_lidas[gid] = mergeTwoGurujaLidas(out.guruja_lidas[gid], val);
+        if (!glBuckets.has(gid)) glBuckets.set(gid, []);
+        glBuckets.get(gid).push(val);
+      }
+      for (const gid of [...glBuckets.keys()].sort(cmpCodepointP3)) {
+        const items = glBuckets.get(gid).slice().sort((x, y) => {
+          const tx = (typeof x === "object" && x) ? String(x.ts || "") : "";
+          const ty = (typeof y === "object" && y) ? String(y.ts || "") : "";
+          return cmpCodepointP3(tx, ty) || cmpCodepointP3(stableJsonP3(x), stableJsonP3(y));
+        });
+        let acc = null;
+        for (const item of items) acc = mergeTwoGurujaLidas(acc, item);
+        if (acc) out.guruja_lidas[gid] = acc;
       }
 
       const cMap = new Map();
@@ -3345,11 +3422,11 @@
           else {
             const ctA = String(prev.updated_at || "");
             const ctB = String(cand.updated_at || "");
-            if (ctB !== ctA ? (ctB > ctA) : (stableJsonP3(cand) >= stableJsonP3(prev))) cMap.set(safeId, cand);
+            if (ctB !== ctA ? (cmpCodepointP3(ctB, ctA) > 0) : (cmpCodepointP3(stableJsonP3(cand), stableJsonP3(prev)) >= 0)) cMap.set(safeId, cand);
           }
         }
       }
-      out.guruja_custom_cards = [...cMap.values()].sort((x, y) => String(x.id).localeCompare(String(y.id)));
+      out.guruja_custom_cards = [...cMap.values()].sort((x, y) => cmpCodepointP3(x.id, y.id));
 
       const gErrMap = new Map();
       for (const ge of [...(a.dnp_glossario_erros || []), ...(b.dnp_glossario_erros || [])]) {
@@ -3365,31 +3442,36 @@
           else {
             const gtA = String(prev.updated_at || "");
             const gtB = String(cand.updated_at || "");
-            if (gtB !== gtA ? (gtB > gtA) : (stableJsonP3(cand) >= stableJsonP3(prev))) gErrMap.set(normKey, cand);
+            if (gtB !== gtA ? (cmpCodepointP3(gtB, gtA) > 0) : (cmpCodepointP3(stableJsonP3(cand), stableJsonP3(prev)) >= 0)) gErrMap.set(normKey, cand);
           }
         }
       }
       out.dnp_glossario_erros = [...gErrMap.entries()]
-        .sort((x, y) => String(y[1].updated_at || "").localeCompare(String(x[1].updated_at || "")) || String(x[0]).localeCompare(String(y[0])))
+        .sort((x, y) => cmpCodepointP3((y[1] && y[1].updated_at) || "", (x[1] && x[1].updated_at) || "") || cmpCodepointP3(x[0], y[0]))
         .map((x) => x[1]);
 
-      const validFontA = (a.guruja_font_pct !== null && a.guruja_font_pct !== undefined && Number.isFinite(Number(a.guruja_font_pct)))
-        ? Math.max(85, Math.min(130, parseInt(a.guruja_font_pct, 10) || 100))
-        : null;
-      const validFontB = (b.guruja_font_pct !== null && b.guruja_font_pct !== undefined && Number.isFinite(Number(b.guruja_font_pct)))
-        ? Math.max(85, Math.min(130, parseInt(b.guruja_font_pct, 10) || 100))
-        : null;
-      const fontTsA = String(a.guruja_font_updated_at || a.updated_at || "");
-      const fontTsB = String(b.guruja_font_updated_at || b.updated_at || "");
+      const validFontA = parseGurujaFontPctP3(a.guruja_font_pct);
+      const validFontB = parseGurujaFontPctP3(b.guruja_font_pct);
+      const fontTsA = (a.guruja_font_updated_at !== undefined) ? String(a.guruja_font_updated_at || "") : String(a.updated_at || "");
+      const fontTsB = (b.guruja_font_updated_at !== undefined) ? String(b.guruja_font_updated_at || "") : String(b.updated_at || "");
       if (validFontA !== null && validFontB !== null) {
-        if (fontTsB !== fontTsA) out.guruja_font_pct = fontTsB > fontTsA ? validFontB : validFontA;
-        else out.guruja_font_pct = Math.max(validFontA, validFontB);
+        if (fontTsB !== fontTsA) {
+          const bWins = cmpCodepointP3(fontTsB, fontTsA) > 0;
+          out.guruja_font_pct = bWins ? validFontB : validFontA;
+          out.guruja_font_updated_at = bWins ? fontTsB : fontTsA;
+        } else {
+          out.guruja_font_pct = Math.max(validFontA, validFontB);
+          out.guruja_font_updated_at = fontTsB;
+        }
       } else if (validFontA !== null) {
         out.guruja_font_pct = validFontA;
+        out.guruja_font_updated_at = fontTsA;
       } else if (validFontB !== null) {
         out.guruja_font_pct = validFontB;
+        out.guruja_font_updated_at = fontTsB;
       } else {
         out.guruja_font_pct = 100;
+        out.guruja_font_updated_at = "";
       }
       return out;
     }
@@ -3466,9 +3548,14 @@
 
     /* ==================== FSRS-4.5 POWER-LAW RETA FINAL + INTERLEAVING (10/01/2027) ==================== */
     function computeFsrsRetrievabilityP3(stability, elapsedDays) {
-      const s = Math.max(0.15, Number(stability) || 0.55);
-      const t = Math.max(0, Number(elapsedDays) || 0);
-      return Math.pow(1 + (19 / 81) * (t / s), -0.5);
+      const sNum = Number(stability);
+      const tNum = Number(elapsedDays);
+      if (!Number.isFinite(sNum) || sNum <= 0) return 0;
+      if (!Number.isFinite(tNum)) return tNum > 0 ? 0 : 1;
+      const s = Math.max(0.15, sNum);
+      const t = Math.max(0, tNum);
+      const res = Math.pow(1 + (19 / 81) * (t / s), -0.5);
+      return Number.isFinite(res) ? res : 0;
     }
 
     function computeFsrsRetaFinalP3(prevFsrs, gradeInput, opts) {
@@ -3514,7 +3601,8 @@
         } else {
           const spacingBoost = 1 + 0.35 * Math.max(0, 1 - prevR);
           const gradeFactor = grade === 2 ? 0.28 : (grade === 4 ? 1.35 : 1.0);
-          const growth = 1 + (1.75 * (11 - difficulty) * Math.pow(stability, -0.22)) * gradeFactor * spacingBoost;
+          let growth = 1 + (1.75 * (11 - difficulty) * Math.pow(stability, -0.22)) * gradeFactor * spacingBoost;
+          if (grade === 2) growth = Math.min(1.5, growth);
           stability = Math.min(365, Math.max(0.45, stability * growth));
         }
       }
@@ -3530,7 +3618,7 @@
       if (grade === 1 || hiper) {
         nextInterval = 1;
       } else if (grade === 2) {
-        const g2Raw = Math.max(1, Math.round(stability * 0.6));
+        const g2Raw = Math.max(1, Math.floor(stability * 0.6));
         nextInterval = nowYmd < P3_EXAM_EVE_ISO ? Math.min(2, g2Raw, maxHorizonLag) : Math.min(2, g2Raw);
       } else {
         const rawInt = Math.max(1, Math.round(stability * (grade === 4 ? 0.9 : 0.75)));
@@ -5326,6 +5414,7 @@
 
       const baseFsrs = prev.fsrs ? JSON.parse(JSON.stringify(prev.fsrs)) : null;
       p3AttemptBaseFsrsByQid[q.id_unico] = baseFsrs;
+      if (!p3LastShownQid) p3LastShownQid = q.id_unico;
       const fsrsObj = computeFsrsRetaFinalP3(baseFsrs, fsrsGrade, { nowMs, nowYmd: today, hipercorrecao });
 
       p3Progress.respostas[q.id_unico] = {
@@ -6248,9 +6337,18 @@
           if (!p3QuestionById[qid]) continue;
           const prev = p3Progress.respostas[qid] || {};
           if (prev.eliminada) continue;
-          const keepCabeca = prev.evocacao === "CABECA" && prev.fsrs && Number(prev.fsrs.reps) >= 2 && w === 0.5;
+          const bKey = `${casoId}::${qid}`;
+          if (!Object.prototype.hasOwnProperty.call(p3BaremaBaseFsrsByKey, bKey)) {
+            p3BaremaBaseFsrsByKey[bKey] = {
+              fsrs: prev.fsrs ? JSON.parse(JSON.stringify(prev.fsrs)) : null,
+              evocacao: prev.evocacao || ""
+            };
+          }
+          const baseSnap = p3BaremaBaseFsrsByKey[bKey];
+          const baseFsrs = baseSnap ? baseSnap.fsrs : null;
+          const keepCabeca = baseSnap && baseSnap.evocacao === "CABECA" && baseFsrs && Number(baseFsrs.reps) >= 2 && w === 0.5;
           const grade = w === 0 ? 1 : 2;
-          const nextFsrs = computeFsrsRetaFinalP3(prev.fsrs, grade, { nowYmd: today, hipercorrecao: false });
+          const nextFsrs = computeFsrsRetaFinalP3(baseFsrs, grade, { nowYmd: today, hipercorrecao: false });
           p3Progress.respostas[qid] = {
             ...prev,
             escolha: prev.escolha || "PULAR",
@@ -6476,6 +6574,7 @@
       stopMentalTimerP3();
       stopExam65TimerP3();
       stopCaseSpeechP3();
+      p3BaremaBaseFsrsByKey = {};
       p3Sprint60Active = true;
       p3Sprint60Revealed = false;
       p3Sprint60Sec = 60;
@@ -6926,6 +7025,7 @@
       stopMentalTimerP3();
       stopSprint60TimerP3();
       stopExam65TimerP3();
+      p3BaremaBaseFsrsByKey = {};
       p3Sprint60Active = false;
       p3MentalTimerSec = 90;
       p3StreetClozeActive = true;
@@ -6940,6 +7040,7 @@
       stopMentalTimerP3();
       stopSprint60TimerP3();
       stopExam65TimerP3();
+      p3BaremaBaseFsrsByKey = {};
       p3Sprint60Active = false;
       p3StreetClozeActive = false;
       p3StreetClozeRevealed = {};
@@ -7984,11 +8085,11 @@
       { id: "N4", pat: "PAT-03", foco: "Vírgula Pós-Oração Final", wrong: "Para que a SEFAZ/AL figure como usuária do SPED é necessário convênio prévio.", culprit: "SPED é necessário", tokens: ["Para que a SEFAZ/AL", "figure como usuária do", "SPED é necessário", "convênio prévio."], fix: "Para que a SEFAZ/AL figure como usuária do SPED, é necessário convênio prévio.", rule: "SE abrir frase com oração adverbial final/condicional anteposta ('Para que...') → ENTÃO vírgula antes do verbo principal!" },
       { id: "N5", pat: "PAT-04", foco: "Paralelismo ('dos Estados, DF...')", wrong: "As administrações tributárias dos Estados, Distrito Federal e Municípios atuam integradas.", culprit: "Estados, Distrito Federal e Municípios", tokens: ["As administrações", "tributárias dos", "Estados, Distrito Federal e Municípios", "atuam integradas."], fix: "As administrações tributárias dos Estados, do Distrito Federal e dos Municípios atuam de forma integrada.", rule: "SE usar 'dos' ou 'à' no 1º núcleo coordenado → ENTÃO repita 'do / dos / à' em TODOS os núcleos!" },
       { id: "N6", pat: "PAT-05", foco: "Haplografia (-temente)", wrong: "A entrega persiste, indepentemente de eventual condição imune da entidade.", culprit: "indepentemente", tokens: ["A entrega", "persiste,", "indepentemente", "de eventual condição imune."], fix: "A obrigação persiste, independentemente de eventual condição imune da entidade.", rule: "SE escrever polissílabo com sílabas repetidas (-temente) → ENTÃO soletre sílaba a sílaba (in-de-pen-den-te-men-te)!" },
-      { id: "N7", pat: "PAT-06", foco: "Hífen & Apóstrofo em Siglas", wrong: "A Diretoria-Executiva disciplina a guarda das NF-e's transmitidas.", culprit: "das NF-e's", tokens: ["A Diretoria Executiva", "disciplina", "a guarda", "das NF-e's", "transmitidas."], fix: "A Diretoria Executiva disciplina a guarda das NF-es transmitidas.", rule: "SE pluralizar sigla no português formal → ENTÃO acrescente apenas '-s' sem apóstrofo ('NF-es', jamais 'NF-e\\'s')!" },
+      { id: "N7", pat: "PAT-06", foco: "Hífen & Apóstrofo em Siglas", wrong: "A Diretoria-Executiva disciplina a guarda das NF-e's transmitidas.", culprit: "das NF-e's", tokens: ["A Diretoria-Executiva", "disciplina", "a guarda", "das NF-e's", "transmitidas."], fix: "A Diretoria Executiva disciplina a guarda das NF-es transmitidas.", rule: "SE pluralizar sigla no português formal → ENTÃO acrescente apenas '-s' sem apóstrofo ('NF-es', jamais 'NF-e\\'s')!" },
       { id: "N8", pat: "PAT-07", foco: "Concordância 'que têm'", wrong: "Os benefícios fiscais que tem vigência até 2032 exigem compensação.", culprit: "que tem", tokens: ["Os benefícios fiscais", "que tem", "vigência até 2032", "exigem compensação."], fix: "Os benefícios fiscais que têm vigência até 2032 exigem compensação.", rule: "SE o antecedente de 'que' for plural → ENTÃO 'têm / vêm' leva circunflexo obrigatório!" },
       { id: "N9", pat: "PAT-08", foco: "Lista Negra PV ('através de')", wrong: "A compensação financeira ocorre através de fundo específico da União.", culprit: "através de", tokens: ["A compensação", "financeira ocorre", "através de", "fundo específico."], fix: "A compensação financeira ocorre por meio de fundo específico da União.", rule: "SE indicar instrumento ou meio → ENTÃO troque 'através de' por 'por meio de' ou 'mediante'!" },
       { id: "N10", pat: "PAT-08", foco: "Inversão Normativa ('Em desacordo com...')", wrong: "Em desacordo com o Decreto 6.022/2007, a mera transmissão não torna o ente usuário.", culprit: "Em desacordo com", tokens: ["Em desacordo com", "o Decreto 6.022/2007,", "a mera transmissão", "não gera acesso."], fix: "Nos termos do Decreto nº 6.022/2007, contrariamente ao alegado, a mera transmissão não confere condição de usuária.", rule: "SE quiser invocar o amparo da norma contra tese errada → ENTÃO use 'Nos termos do..., contrariamente ao alegado'!" },
-      { id: "N11", pat: "PAT-05", foco: "Acento Indevido em Conjunção ('é' por 'e')", wrong: "A integração abrange os Estados, os Municípios e os órgãos é entidades federais.", culprit: "é entidades", tokens: ["A integração abrange", "os Estados,", "os Municípios e", "os órgãos", "é entidades federais."], fix: "A integração abrange os Estados, os Municípios e os órgãos e as entidades federais.", rule: "SE coordenar dois substantivos → ENTÃO use conjunção 'e' sem acento (nunca 'é' do verbo ser)!" },
+      { id: "N11", pat: "PAT-05", foco: "Acento Indevido em Conjunção ('é' por 'e')", wrong: "A integração abrange os Estados, os Municípios e os órgãos é entidades federais.", culprit: "é entidades federais.", tokens: ["A integração abrange", "os Estados,", "os Municípios e", "os órgãos", "é entidades federais."], fix: "A integração abrange os Estados, os Municípios e os órgãos e as entidades federais.", rule: "SE coordenar dois substantivos → ENTÃO use conjunção 'e' sem acento (nunca 'é' do verbo ser)!" },
       { id: "N12", pat: "PAT-07", foco: "Vírgula Isolando Advérbio do Complemento", wrong: "A associação mantém a guarda dos documentos pelo prazo, comumente, de cinco anos.", culprit: ", comumente, de", tokens: ["A associação mantém", "a guarda dos documentos", "pelo prazo", ", comumente, de", "cinco anos."], fix: "A associação mantém a guarda dos documentos na forma e nos prazos previstos na legislação aplicável.", rule: "SE o advérbio modificar diretamente o adjunto seguinte → ENTÃO não o isole com par de vírgulas antes da preposição!" }
     ];
 
@@ -8363,7 +8464,7 @@
               <h3 style="font-size:0.96rem; font-weight:900; color:var(--success);">💉 Vacina Anti-NEi (Frases Reais #00–#08 • ${dmEscapeHtml(neiDrill.pat)})</h3>
               <p style="font-size:0.75rem; color:var(--text-muted);">Toque no trecho culpado pelo desconto gramatical para treinar detecção automática (${p3NeiDrillIdx + 1}/${P3_VACINA_ANTI_NEI_DRILLS.length}).</p>
             </div>
-            <span class="badge">${dmEscapeHtml(neiDrill.foco)}</span>
+            <span class="badge">${p3NeiDrillRevealed ? dmEscapeHtml(neiDrill.foco) : `Caça-Erro #${String(p3NeiDrillIdx + 1).padStart(2, "0")}`}</span>
           </div>
           <div class="p3-mod-box" style="margin-bottom:8px;">
             <div style="font-size:0.84rem; margin-bottom:7px;"><strong>Frase Real com Desvio:</strong> “${dmEscapeHtml(neiDrill.wrong)}”</div>
@@ -8567,6 +8668,7 @@
     function adjustGurujaFontP3(delta) {
       const cur = parseInt(p3Progress.guruja_font_pct || 100, 10) || 100;
       p3Progress.guruja_font_pct = Math.max(85, Math.min(130, cur + delta));
+      p3Progress.guruja_font_updated_at = new Date().toISOString();
       saveP3Progress();
       renderGurujaP3();
     }
@@ -9457,10 +9559,17 @@
     });
 
     window.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "hidden") persistP3FiltersState();
-      else if (document.visibilityState === "visible") p3QuestionRenderStartMs = Date.now();
+      if (document.visibilityState === "hidden") {
+        if (typeof flushSprint60SketchP3 === "function") flushSprint60SketchP3();
+        persistP3FiltersState();
+      } else if (document.visibilityState === "visible") {
+        p3QuestionRenderStartMs = Date.now();
+      }
     });
-    window.addEventListener("pagehide", () => persistP3FiltersState());
+    window.addEventListener("pagehide", () => {
+      if (typeof flushSprint60SketchP3 === "function") flushSprint60SketchP3();
+      persistP3FiltersState();
+    });
 
     async function bootP3App() {
       syncThemeUiP3();
