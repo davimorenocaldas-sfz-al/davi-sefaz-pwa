@@ -16,6 +16,9 @@
   <script>
     (function () {
       try {
+        if (typeof sessionStorage !== "undefined") sessionStorage.removeItem("DAVI_STAY_OBJETIVA_SESSION");
+      } catch (_) {}
+      try {
         var now = new Date();
         var h = now.getHours();
         var isDay = (h >= 6 && h < 18);
@@ -1749,6 +1752,13 @@
     }
 
     /* ==================== PERFORMANCE + NEURO/PSYCHOLOGY ENGINE CSS ==================== */
+    @media (max-width: 820px) {
+      #p3FilterBody:not(.p3-filters-open-mobile) { display: none; }
+    }
+    #p3QuickDiscStrip { min-height: 40px; }
+    #p3QuickFonteStrip { min-height: 82px; }
+    #p3QuickNivelStrip { min-height: 30px; }
+    #p3QuickStatusStrip { min-height: 28px; }
     #questionCardContainer { min-height: 280px; }
     #casosListContainer .p3-mod-box,
     #gurujaP3Container .guruja-card,
@@ -1993,10 +2003,10 @@
       </div>
 
       <div class="kpi-strip">
-        <span class="kpi-pill gold" id="pillNpdEstimate" onclick="switchP3Tab('painel')" title="Nota Estimada da 2ª Etapa P3 (/40,00 pts — mínimo eliminatório 20,00 pts)">🏆 NPD: 0,0 / 40</span>
+        <span class="kpi-pill gold" id="pillNpdEstimate" onclick="switchP3Tab('painel')" title="Nota Estimada da 2ª Etapa P3 (/40,00 pts — mínimo eliminatório 20,00 pts)">🏆 NPD: — / 40</span>
         <span class="kpi-pill" id="pillProgressP3" onclick="quickFilterUnsolvedP3()" title="Toque para filtrar questões Não Resolvidas das 8 Fontes">📊 P3: 0/480 (0%)</span>
         <span class="kpi-pill fsrs" id="pillFsrsP3" onclick="toggleQuickFsrsP3()" title="Abrir Fila de Revisão às Cegas de Evocação Ativa (FSRS P3)">🧠 Evocação: 0</span>
-        <span class="kpi-pill gold" id="pillCasaReadyP3" onclick="openFilaEscritaCasaP3()" title="Fila de Discursivas Preparadas na Rua p/ Redigir à Mão em Casa">🏠 Casa: 0 prontas • 0 escritas</span>
+        <span class="kpi-pill gold" id="pillCasaReadyP3" onclick="openFilaEscritaCasaP3()" title="Fila de Discursivas Preparadas na Rua p/ Redigir à Mão em Casa">🏠 Casa: 0 prontas • 9 escritas</span>
         <span class="kpi-pill" id="pillGurujaP3" onclick="switchP3Tab('guruja')" title="Guia de Dicas Estratégicas &amp; Importador Guruja">🦉 Guruja: 0/42</span>
         <span class="kpi-pill contested hidden" id="pillContestedP3" onclick="openContestedAuditCenterP3()" title="Recursos P3 marcados com suspeita de erro para revisão e reauditoria">🚨 Contestadas: 0</span>
         <span class="kpi-pill" id="pillTodayP3" title="Questões estudadas hoje no Modo P3">🔥 Hoje: 0</span>
@@ -2047,10 +2057,10 @@
           <div id="p3SearchResultsDrawer" class="p3-search-results-drawer hidden"></div>
         </div>
 
-        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"></div>
-        <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 8 fontes de discursivas"></div>
-        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"></div>
-        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"></div>
+        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"><button type="button" class="quick-fonte-btn active" data-quick-disc="ALL" onclick="setQuickDiscFilterP3('ALL')"><span>📚 4 Mat.</span><span class="qf-cnt">(480q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="CD" onclick="setQuickDiscFilterP3('CD')"><span>📊 CD</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="AUD" onclick="setQuickDiscFilterP3('AUD')"><span>🔍 AUD</span><span class="qf-cnt">(132q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="RETRI" onclick="setQuickDiscFilterP3('RETRI')"><span>⚖️ RETRI</span><span class="qf-cnt">(92q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="FINP" onclick="setQuickDiscFilterP3('FINP')"><span>🏛️ FINP</span><span class="qf-cnt">(144q)</span></button></div>
+        <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 8 fontes de discursivas"><button type="button" class="quick-fonte-btn active" data-quick-fonte="ALL" onclick="setQuickFonteFilterP3('ALL')"><span>🌐 8 Fontes</span><span class="qf-cnt">(480q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CURSOS_NOVOS_5_8" onclick="setQuickFonteFilterP3('CURSOS_NOVOS_5_8')"><span>🎓 Cursos 5–8</span><span class="qf-cnt">(128q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ANTIGRAVITY" onclick="setQuickFonteFilterP3('ANTIGRAVITY')"><span>1) 🤖 Agy</span><span class="qf-cnt">(160q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_INEDITAS" onclick="setQuickFonteFilterP3('GURUJA_INEDITAS')"><span>2) 🦉 Inéd.</span><span class="qf-cnt">(52q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_ANTERIORES" onclick="setQuickFonteFilterP3('GURUJA_ANTERIORES')"><span>3) 🎯 Ant.</span><span class="qf-cnt">(32q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CESPE_AUDITOR_ANT" onclick="setQuickFonteFilterP3('CESPE_AUDITOR_ANT')"><span>4) 🏛️ Cespe</span><span class="qf-cnt">(108q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="DNP_DISCURSIVAS" onclick="setQuickFonteFilterP3('DNP_DISCURSIVAS')"><span>5) ✍️ DNP</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="SETE_FONTES" onclick="setQuickFonteFilterP3('SETE_FONTES')"><span>6) ⛲ 7Fontes</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="TI_DESCOMPLICADA" onclick="setQuickFonteFilterP3('TI_DESCOMPLICADA')"><span>7) 💻 TI Desc.</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="PROF_RAMON" onclick="setQuickFonteFilterP3('PROF_RAMON')"><span>8) 👨‍🏫 Ramon</span><span class="qf-cnt">(8q)</span></button></div>
+        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"><button type="button" class="quick-nivel-btn active" data-quick-nivel="ALL" onclick="setQuickNivelFilterP3('ALL')"><span>⚖️ Todos</span><span class="qn-cnt">(480)</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="1" onclick="setQuickNivelFilterP3('1')"><span>🟢 N1</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="2" onclick="setQuickNivelFilterP3('2')"><span>🩵 N2</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="3" onclick="setQuickNivelFilterP3('3')"><span>🟡 N3</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="4" onclick="setQuickNivelFilterP3('4')"><span>🟠 N4</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="5" onclick="setQuickNivelFilterP3('5')"><span>🔴 N5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnHardStreetPrepP3" onclick="toggleHardStreetPrepFilterP3()"><span>🔥 Prep. N4–5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnUnwrittenPriorityP3" onclick="toggleUnwrittenPriorityP3()"><span>🔥 Inéditos Folha</span><span class="qn-cnt">()</span></button></div>
+        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"><button type="button" class="quick-status-pill active" data-quick-status="UNSOLVED" onclick="setQuickStatusFilterP3('UNSOLVED')">☐ Não Resolv. (480)</button><button type="button" class="quick-status-pill" data-quick-status="ALL" onclick="setQuickStatusFilterP3('ALL')">📚 Todas (480)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS" onclick="setQuickStatusFilterP3('ERRORS')">❌ Erros (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS_2PLUS" onclick="setQuickStatusFilterP3('ERRORS_2PLUS')">🔁 2x+ (0)</button><button type="button" class="quick-status-pill" data-quick-status="FSRS_DUE" onclick="setQuickStatusFilterP3('FSRS_DUE')">🧠 FSRS (0)</button><button type="button" class="quick-status-pill" data-quick-status="HYPERCORRECTION" onclick="setQuickStatusFilterP3('HYPERCORRECTION')">⚡ Hiperc. (0)</button><button type="button" class="quick-status-pill" data-quick-status="FAV" onclick="setQuickStatusFilterP3('FAV')">⭐ Fav (0)</button></div>
         <div class="active-filter-chips hidden" id="p3ActiveFilterChips"></div>
 
         <div id="p3FilterBody">
@@ -2709,6 +2719,9 @@
     let p3CurrentConfidence = "CERTEZA";
     let p3QuestionRenderStartMs = Date.now();
     let p3LastShownQid = "";
+    let p3AttemptBaseFsrsByQid = {};
+    let p3PendingSprint60Sketches = {};
+    let p3Sprint60DebounceTimer = null;
     let p3ConfPairIdx = 0;
     let p3ConfPairReveal = false;
     let p3ConfPairStats = { hit: 0, swap: 0 };
@@ -2790,10 +2803,15 @@
     }
 
     function addDaysYmd(days, baseMs = Date.now()) {
-      const d = new Date(baseMs);
-      d.setDate(d.getDate() + days);
+      const safeMs = Number.isFinite(baseMs) ? baseMs : Date.now();
+      const baseYmd = ymdFromMsP3(safeMs);
+      const d = new Date(safeMs);
+      d.setDate(d.getDate() + Math.max(0, parseInt(days, 10) || 0));
       const ymd = ymdFromMsP3(d.getTime());
-      return ymd > P3_EXAM_EVE_ISO ? P3_EXAM_EVE_ISO : ymd;
+      if (baseYmd <= P3_EXAM_EVE_ISO) {
+        return ymd > P3_EXAM_EVE_ISO ? P3_EXAM_EVE_ISO : ymd;
+      }
+      return ymd;
     }
 
     function foldAccentsLowerP3(s) {
@@ -3115,33 +3133,99 @@
       idbSetP3("filters_v1", snap);
     }
 
+    function stableJsonP3(val) {
+      if (val === null || val === undefined) return "null";
+      if (typeof val !== "object") return JSON.stringify(val);
+      if (Array.isArray(val)) return "[" + val.map((x) => stableJsonP3(x)).join(",") + "]";
+      const keys = Object.keys(val).sort();
+      return "{" + keys.map((k) => JSON.stringify(k) + ":" + stableJsonP3(val[k])).join(",") + "}";
+    }
+
     function mergeP3ProgressObjects(a, b) {
-      if (!a) return b || createEmptyP3Progress();
-      if (!b) return a;
+      if (!a && !b) return createEmptyP3Progress();
+      if (!a) return mergeP3ProgressObjects(createEmptyP3Progress(), b);
+      if (!b) return mergeP3ProgressObjects(createEmptyP3Progress(), a);
       const out = createEmptyP3Progress();
-      out.updated_at = String(a.updated_at || "") >= String(b.updated_at || "") ? a.updated_at : b.updated_at;
+      const tsRootA = String(a.updated_at || "");
+      const tsRootB = String(b.updated_at || "");
+      out.updated_at = tsRootB >= tsRootA ? tsRootB : tsRootA;
+
       const allQids = new Set([...Object.keys(a.respostas || {}), ...Object.keys(b.respostas || {})]);
       for (const qid of allQids) {
         const ra = (a.respostas || {})[qid];
         const rb = (b.respostas || {})[qid];
-        if (!ra) { out.respostas[qid] = JSON.parse(JSON.stringify(rb)); continue; }
-        if (!rb) { out.respostas[qid] = JSON.parse(JSON.stringify(ra)); continue; }
-        const bNewer = String(rb.updated_at || "") >= String(ra.updated_at || "");
+        if (!ra) {
+          const cloned = JSON.parse(JSON.stringify(rb));
+          if (Array.isArray(cloned.historico)) cloned.historico = cloned.historico.slice(-40);
+          out.respostas[qid] = cloned;
+          continue;
+        }
+        if (!rb) {
+          const cloned = JSON.parse(JSON.stringify(ra));
+          if (Array.isArray(cloned.historico)) cloned.historico = cloned.historico.slice(-40);
+          out.respostas[qid] = cloned;
+          continue;
+        }
+        const tsA = String(ra.updated_at || "");
+        const tsB = String(rb.updated_at || "");
+        const bNewer = tsB !== tsA ? (tsB > tsA) : (stableJsonP3(rb) >= stableJsonP3(ra));
         const win = JSON.parse(JSON.stringify(bNewer ? { ...ra, ...rb } : { ...rb, ...ra }));
-        const elimBNewer = String(rb.eliminada_updated_at || "") >= String(ra.eliminada_updated_at || "");
-        const elimSrc = elimBNewer ? rb : ra;
-        if (elimSrc.eliminada !== undefined) {
+
+        const validFsrsA = (ra.fsrs && typeof ra.fsrs === "object" && !Array.isArray(ra.fsrs)) ? ra.fsrs : null;
+        const validFsrsB = (rb.fsrs && typeof rb.fsrs === "object" && !Array.isArray(rb.fsrs)) ? rb.fsrs : null;
+        if (!win.fsrs || typeof win.fsrs !== "object" || Array.isArray(win.fsrs)) {
+          if (validFsrsA && validFsrsB) {
+            const msA = Number(validFsrsA.last_review_ms || 0);
+            const msB = Number(validFsrsB.last_review_ms || 0);
+            const pickB = msB !== msA ? (msB > msA) : (stableJsonP3(validFsrsB) >= stableJsonP3(validFsrsA));
+            win.fsrs = JSON.parse(JSON.stringify(pickB ? validFsrsB : validFsrsA));
+          } else if (validFsrsA) {
+            win.fsrs = JSON.parse(JSON.stringify(validFsrsA));
+          } else if (validFsrsB) {
+            win.fsrs = JSON.parse(JSON.stringify(validFsrsB));
+          } else {
+            delete win.fsrs;
+          }
+        }
+
+        const hasElA = ra.eliminada !== undefined;
+        const hasElB = rb.eliminada !== undefined;
+        if (hasElA || hasElB) {
+          let elimSrc = rb;
+          if (hasElB && !hasElA) elimSrc = rb;
+          else if (hasElA && !hasElB) elimSrc = ra;
+          else {
+            const elTsA = String(ra.eliminada_updated_at || "");
+            const elTsB = String(rb.eliminada_updated_at || "");
+            if (elTsB !== elTsA) elimSrc = elTsB > elTsA ? rb : ra;
+            else {
+              const sigA = stableJsonP3({ e: !!ra.eliminada, c: ra.eliminada_motivo_cod || "", t: ra.eliminada_motivo_texto || "" });
+              const sigB = stableJsonP3({ e: !!rb.eliminada, c: rb.eliminada_motivo_cod || "", t: rb.eliminada_motivo_texto || "" });
+              elimSrc = sigB >= sigA ? rb : ra;
+            }
+          }
           win.eliminada = !!elimSrc.eliminada;
           win.eliminada_motivo_cod = elimSrc.eliminada_motivo_cod || "";
           win.eliminada_motivo_texto = elimSrc.eliminada_motivo_texto || "";
           win.eliminada_updated_at = elimSrc.eliminada_updated_at || "";
         }
-        const nivBNewer = String(rb.nivel_usuario_updated_at || "") >= String(ra.nivel_usuario_updated_at || "");
-        const nivSrc = nivBNewer ? rb : ra;
-        if (nivSrc.nivel_usuario !== undefined) {
+
+        const hasNivA = ra.nivel_usuario !== undefined;
+        const hasNivB = rb.nivel_usuario !== undefined;
+        if (hasNivA || hasNivB) {
+          let nivSrc = rb;
+          if (hasNivB && !hasNivA) nivSrc = rb;
+          else if (hasNivA && !hasNivB) nivSrc = ra;
+          else {
+            const nTsA = String(ra.nivel_usuario_updated_at || "");
+            const nTsB = String(rb.nivel_usuario_updated_at || "");
+            if (nTsB !== nTsA) nivSrc = nTsB > nTsA ? rb : ra;
+            else nivSrc = (Number(rb.nivel_usuario || 0) >= Number(ra.nivel_usuario || 0)) ? rb : ra;
+          }
           win.nivel_usuario = nivSrc.nivel_usuario;
           win.nivel_usuario_updated_at = nivSrc.nivel_usuario_updated_at || "";
         }
+
         const raHasContest = (ra.contestada !== undefined) || Boolean(ra.contestada_updated_at);
         const rbHasContest = (rb.contestada !== undefined) || Boolean(rb.contestada_updated_at);
         if (raHasContest || rbHasContest) {
@@ -3151,7 +3235,12 @@
           else {
             const cTsA = String(ra.contestada_updated_at || ra.contestada_em || ra.updated_at || "");
             const cTsB = String(rb.contestada_updated_at || rb.contestada_em || rb.updated_at || "");
-            contestSrc = cTsB >= cTsA ? rb : ra;
+            if (cTsB !== cTsA) contestSrc = cTsB > cTsA ? rb : ra;
+            else {
+              const sigA = stableJsonP3({ c: !!ra.contestada, m: ra.contestacao_motivo || "", d: ra.contestacao_detalhe || "", u: ra.contestada_updated_at || ra.contestada_em || "" });
+              const sigB = stableJsonP3({ c: !!rb.contestada, m: rb.contestacao_motivo || "", d: rb.contestacao_detalhe || "", u: rb.contestada_updated_at || rb.contestada_em || "" });
+              contestSrc = sigB >= sigA ? rb : ra;
+            }
           }
           win.contestada = !!contestSrc.contestada;
           win.contestacao_alvo = win.contestada ? (contestSrc.contestacao_alvo || "") : "";
@@ -3161,53 +3250,88 @@
           if (contestSrc.contestada_em) win.contestada_em = contestSrc.contestada_em;
           win.contestada_updated_at = contestSrc.contestada_updated_at || contestSrc.contestada_em || "";
         }
+
         const hMap = new Map();
-        for (const h of [...(ra.historico || []), ...(rb.historico || [])]) {
-          if (h && h.ts) hMap.set(h.ts, h);
+        const hCombined = [...(ra.historico || []), ...(rb.historico || [])]
+          .filter((h) => h && h.ts)
+          .sort((x, y) => stableJsonP3(x).localeCompare(stableJsonP3(y)));
+        for (const h of hCombined) {
+          const kTs = String(h.ts);
+          const prevH = hMap.get(kTs);
+          hMap.set(kTs, JSON.parse(JSON.stringify(prevH ? { ...prevH, ...h } : h)));
         }
-        win.historico = [...hMap.values()].sort((x, y) => String(x.ts).localeCompare(String(y.ts)));
+        win.historico = [...hMap.values()].sort((x, y) => String(x.ts).localeCompare(String(y.ts))).slice(-40);
         out.respostas[qid] = win;
       }
 
+      const mergeTwoTreinoCasos = (ca, cb) => {
+        if (!ca) return JSON.parse(JSON.stringify(cb));
+        if (!cb) return JSON.parse(JSON.stringify(ca));
+        const tsA = String(ca.updated_at || "");
+        const tsB = String(cb.updated_at || "");
+        const bNewer = tsB !== tsA ? (tsB > tsA) : (stableJsonP3(cb) >= stableJsonP3(ca));
+        const older = bNewer ? ca : cb;
+        const newer = bNewer ? cb : ca;
+        const mergedTc = JSON.parse(JSON.stringify({ ...older, ...newer }));
+        for (const mKey of ["barema_scores", "flash_checked", "dnp_padroes_checked", "sprint60_checks"]) {
+          const mOld = (older[mKey] && typeof older[mKey] === "object" && !Array.isArray(older[mKey])) ? older[mKey] : null;
+          const mNew = (newer[mKey] && typeof newer[mKey] === "object" && !Array.isArray(newer[mKey])) ? newer[mKey] : null;
+          if (mOld || mNew) {
+            mergedTc[mKey] = JSON.parse(JSON.stringify({ ...(mOld || {}), ...(mNew || {}) }));
+          }
+        }
+        return mergedTc;
+      };
       const tcA = a.treino_casos || {};
       const tcB = b.treino_casos || {};
-      const allCaseIds = new Set([...Object.keys(tcA), ...Object.keys(tcB)]);
-      for (const rawCid of allCaseIds) {
+      const allCaseEntries = [...Object.entries(tcA), ...Object.entries(tcB)].sort((x, y) => String(x[0]).localeCompare(String(y[0])));
+      for (const [rawCid, val] of allCaseEntries) {
+        if (!val || typeof val !== "object") continue;
         const safeCid = sanitizeGurujaCardIdP3(rawCid);
         if (!safeCid) continue;
-        const ca = tcA[rawCid];
-        const cb = tcB[rawCid];
-        if (!ca) { out.treino_casos[safeCid] = JSON.parse(JSON.stringify(cb)); continue; }
-        if (!cb) { out.treino_casos[safeCid] = JSON.parse(JSON.stringify(ca)); continue; }
-        const bNewer = String(cb.updated_at || "") >= String(ca.updated_at || "");
-        out.treino_casos[safeCid] = JSON.parse(JSON.stringify(bNewer ? { ...ca, ...cb } : { ...cb, ...ca }));
+        out.treino_casos[safeCid] = mergeTwoTreinoCasos(out.treino_casos[safeCid], val);
       }
 
       const eMap = new Map();
       for (const ev of [...(a.historico_eliminacoes || []), ...(b.historico_eliminacoes || [])]) {
-        if (ev && ev.ts) eMap.set(`${ev.qid}_${ev.ts}`, ev);
+        if (ev && ev.ts) {
+          const ek = `${ev.qid || ""}_${ev.ts}`;
+          const prevE = eMap.get(ek);
+          if (!prevE || stableJsonP3(ev) >= stableJsonP3(prevE)) eMap.set(ek, ev);
+        }
       }
-      out.historico_eliminacoes = [...eMap.values()].slice(-1000);
+      out.historico_eliminacoes = [...eMap.entries()]
+        .sort((x, y) => String(x[1].ts || "").localeCompare(String(y[1].ts || "")) || String(x[0]).localeCompare(String(y[0])))
+        .map((x) => x[1])
+        .slice(-1000);
 
       const hcMap = new Map();
       for (const ev of [...(a.historico_contestacoes || []), ...(b.historico_contestacoes || [])]) {
-        if (ev && ev.ts) hcMap.set(`${ev.key || ev.id || ""}_${ev.ts}`, ev);
+        if (ev && ev.ts) {
+          const hk = `${ev.key || ev.id || ""}_${ev.ts}`;
+          const prevHc = hcMap.get(hk);
+          if (!prevHc || stableJsonP3(ev) >= stableJsonP3(prevHc)) hcMap.set(hk, ev);
+        }
       }
-      out.historico_contestacoes = [...hcMap.values()].slice(-1000);
+      out.historico_contestacoes = [...hcMap.entries()]
+        .sort((x, y) => String(x[1].ts || "").localeCompare(String(y[1].ts || "")) || String(x[0]).localeCompare(String(y[0])))
+        .map((x) => x[1])
+        .slice(-1000);
 
+      const mergeTwoGurujaLidas = (ia, ib) => {
+        if (!ia) return ib;
+        if (!ib) return ia;
+        const tsA = (typeof ia === "object" && ia) ? String(ia.ts || "") : "";
+        const tsB = (typeof ib === "object" && ib) ? String(ib.ts || "") : "";
+        if (tsB !== tsA) return tsB > tsA ? ib : ia;
+        return stableJsonP3(ib) >= stableJsonP3(ia) ? ib : ia;
+      };
       const glA = a.guruja_lidas || {};
       const glB = b.guruja_lidas || {};
-      const allGids = new Set([...Object.keys(glA), ...Object.keys(glB)]);
-      for (const rawGid of allGids) {
+      for (const [rawGid, val] of [...Object.entries(glA), ...Object.entries(glB)].sort((x, y) => String(x[0]).localeCompare(String(y[0])))) {
         const gid = sanitizeGurujaCardIdP3(rawGid);
         if (!gid) continue;
-        const ia = glA[rawGid];
-        const ib = glB[rawGid];
-        if (!ia) { out.guruja_lidas[gid] = ib; continue; }
-        if (!ib) { out.guruja_lidas[gid] = ia; continue; }
-        const tsA = typeof ia === "object" ? String(ia.ts || "") : "";
-        const tsB = typeof ib === "object" ? String(ib.ts || "") : "";
-        out.guruja_lidas[gid] = tsB >= tsA ? ib : ia;
+        out.guruja_lidas[gid] = mergeTwoGurujaLidas(out.guruja_lidas[gid], val);
       }
 
       const cMap = new Map();
@@ -3215,32 +3339,58 @@
         if (cc && cc.id) {
           const safeId = sanitizeGurujaCardIdP3(cc.id);
           if (!safeId) continue;
+          const cand = { ...cc, id: safeId };
           const prev = cMap.get(safeId);
-          if (!prev || String(cc.updated_at || "") >= String(prev.updated_at || "")) {
-            cMap.set(safeId, { ...cc, id: safeId });
+          if (!prev) cMap.set(safeId, cand);
+          else {
+            const ctA = String(prev.updated_at || "");
+            const ctB = String(cand.updated_at || "");
+            if (ctB !== ctA ? (ctB > ctA) : (stableJsonP3(cand) >= stableJsonP3(prev))) cMap.set(safeId, cand);
           }
         }
       }
-      out.guruja_custom_cards = [...cMap.values()];
+      out.guruja_custom_cards = [...cMap.values()].sort((x, y) => String(x.id).localeCompare(String(y.id)));
 
       const gErrMap = new Map();
       for (const ge of [...(a.dnp_glossario_erros || []), ...(b.dnp_glossario_erros || [])]) {
         if (ge && typeof ge.termo === "string" && ge.termo.trim()) {
           const normKey = foldAccentsLowerP3(ge.termo.trim());
+          const cand = {
+            termo: ge.termo.trim().slice(0, 160),
+            caso_id: sanitizeGurujaCardIdP3(ge.caso_id || ""),
+            updated_at: String(ge.updated_at || "")
+          };
           const prev = gErrMap.get(normKey);
-          if (!prev || String(ge.updated_at || "") >= String(prev.updated_at || "")) {
-            gErrMap.set(normKey, {
-              termo: ge.termo.trim().slice(0, 160),
-              caso_id: sanitizeGurujaCardIdP3(ge.caso_id || ""),
-              updated_at: String(ge.updated_at || "")
-            });
+          if (!prev) gErrMap.set(normKey, cand);
+          else {
+            const gtA = String(prev.updated_at || "");
+            const gtB = String(cand.updated_at || "");
+            if (gtB !== gtA ? (gtB > gtA) : (stableJsonP3(cand) >= stableJsonP3(prev))) gErrMap.set(normKey, cand);
           }
         }
       }
-      out.dnp_glossario_erros = [...gErrMap.values()].sort((x, y) => String(y.updated_at || "").localeCompare(String(x.updated_at || "")));
+      out.dnp_glossario_erros = [...gErrMap.entries()]
+        .sort((x, y) => String(y[1].updated_at || "").localeCompare(String(x[1].updated_at || "")) || String(x[0]).localeCompare(String(y[0])))
+        .map((x) => x[1]);
 
-      const newerObj = String(b.updated_at || "") >= String(a.updated_at || "") ? b : a;
-      out.guruja_font_pct = Math.max(85, Math.min(130, parseInt(newerObj.guruja_font_pct || a.guruja_font_pct || b.guruja_font_pct || 100, 10) || 100));
+      const validFontA = (a.guruja_font_pct !== null && a.guruja_font_pct !== undefined && Number.isFinite(Number(a.guruja_font_pct)))
+        ? Math.max(85, Math.min(130, parseInt(a.guruja_font_pct, 10) || 100))
+        : null;
+      const validFontB = (b.guruja_font_pct !== null && b.guruja_font_pct !== undefined && Number.isFinite(Number(b.guruja_font_pct)))
+        ? Math.max(85, Math.min(130, parseInt(b.guruja_font_pct, 10) || 100))
+        : null;
+      const fontTsA = String(a.guruja_font_updated_at || a.updated_at || "");
+      const fontTsB = String(b.guruja_font_updated_at || b.updated_at || "");
+      if (validFontA !== null && validFontB !== null) {
+        if (fontTsB !== fontTsA) out.guruja_font_pct = fontTsB > fontTsA ? validFontB : validFontA;
+        else out.guruja_font_pct = Math.max(validFontA, validFontB);
+      } else if (validFontA !== null) {
+        out.guruja_font_pct = validFontA;
+      } else if (validFontB !== null) {
+        out.guruja_font_pct = validFontB;
+      } else {
+        out.guruja_font_pct = 100;
+      }
       return out;
     }
 
@@ -3329,12 +3479,18 @@
       const hiper = Boolean(options.hipercorrecao);
       const daysRemaining = Math.max(1, Math.ceil((P3_EXAM_DATE_UTC_MS - nowMs) / 86400000));
 
-      let stability = (prevFsrs && Number(prevFsrs.stability) > 0) ? Number(prevFsrs.stability) : 0;
-      let difficulty = (prevFsrs && Number(prevFsrs.difficulty) > 0) ? Number(prevFsrs.difficulty) : 5.0;
-      let reps = (prevFsrs && Number(prevFsrs.reps) > 0) ? Number(prevFsrs.reps) : 0;
-      let lapses = (prevFsrs && Number(prevFsrs.lapses) > 0) ? Number(prevFsrs.lapses) : 0;
+      const rawStab = prevFsrs ? Number(prevFsrs.stability) : NaN;
+      const hasValidPrevStab = Number.isFinite(rawStab) && rawStab >= 0.15;
+      let stability = hasValidPrevStab ? Math.max(0.45, Math.min(365, rawStab)) : 0;
+      const rawDiff = prevFsrs ? Number(prevFsrs.difficulty) : NaN;
+      let difficulty = Number.isFinite(rawDiff) ? Math.max(1, Math.min(10, rawDiff)) : 5.0;
+      const rawReps = prevFsrs ? Number(prevFsrs.reps) : NaN;
+      let reps = (Number.isFinite(rawReps) && rawReps >= 0) ? Math.floor(rawReps) : 0;
+      const rawLapses = prevFsrs ? Number(prevFsrs.lapses) : NaN;
+      let lapses = (Number.isFinite(rawLapses) && rawLapses >= 0) ? Math.floor(rawLapses) : 0;
 
-      const prevLastMs = (prevFsrs && Number(prevFsrs.last_review_ms) > 0) ? Number(prevFsrs.last_review_ms) : 0;
+      const rawLastMs = prevFsrs ? Number(prevFsrs.last_review_ms) : NaN;
+      const prevLastMs = (Number.isFinite(rawLastMs) && rawLastMs > 0) ? rawLastMs : 0;
       const prevElapsedDays = prevLastMs > 0 ? Math.max(0, (nowMs - prevLastMs) / 86400000) : 0;
       const prevR = stability > 0 ? computeFsrsRetrievabilityP3(stability, prevElapsedDays) : 0.9;
 
@@ -3348,15 +3504,23 @@
       } else if (grade === 1) {
         lapses += 1;
         difficulty = Math.min(10, difficulty + (hiper ? 1.4 : 1.0));
-        stability = Math.max(0.45, stability * (hiper ? 0.25 : 0.35));
+        stability = Math.max(0.45, Math.min(365, stability * (hiper ? 0.25 : 0.35)));
       } else {
         difficulty = Math.min(10, Math.max(1, difficulty - 0.3 * (grade - 2.4)));
-        const spacingBoost = 1 + 0.35 * Math.max(0, 1 - prevR);
-        const gradeFactor = grade === 2 ? 0.6 : (grade === 4 ? 1.35 : 1.0);
-        const growth = 1 + (1.75 * (11 - difficulty) * Math.pow(stability, -0.22)) * gradeFactor * spacingBoost;
-        stability = stability * growth;
+        const isSameDay = (prevLastMs > 0 && prevElapsedDays < 0.5) || (prevLastMs === 0 && prevFsrs && prevFsrs.last_review_ymd === nowYmd);
+        if (isSameDay) {
+          const sameDayMult = grade === 2 ? 1.05 : (grade === 4 ? 1.35 : 1.20);
+          stability = Math.min(365, Math.max(0.45, stability * sameDayMult));
+        } else {
+          const spacingBoost = 1 + 0.35 * Math.max(0, 1 - prevR);
+          const gradeFactor = grade === 2 ? 0.28 : (grade === 4 ? 1.35 : 1.0);
+          const growth = 1 + (1.75 * (11 - difficulty) * Math.pow(stability, -0.22)) * gradeFactor * spacingBoost;
+          stability = Math.min(365, Math.max(0.45, stability * growth));
+        }
       }
       reps += 1;
+      stability = Math.max(0.45, Math.min(365, stability));
+      difficulty = Math.max(1, Math.min(10, difficulty));
 
       const maxHorizonLag = Math.max(1, Math.ceil(daysRemaining * 0.35));
       const examDaysAhead = Math.max(0, (P3_EXAM_DATE_UTC_MS - nowMs) / 86400000);
@@ -3366,16 +3530,23 @@
       if (grade === 1 || hiper) {
         nextInterval = 1;
       } else if (grade === 2) {
-        nextInterval = Math.min(2, maxHorizonLag);
+        const g2Raw = Math.max(1, Math.round(stability * 0.6));
+        nextInterval = nowYmd < P3_EXAM_EVE_ISO ? Math.min(2, g2Raw, maxHorizonLag) : Math.min(2, g2Raw);
       } else {
         const rawInt = Math.max(1, Math.round(stability * (grade === 4 ? 0.9 : 0.75)));
         nextInterval = nowYmd < P3_EXAM_EVE_ISO ? Math.max(1, Math.min(rawInt, maxHorizonLag)) : rawInt;
         if (examRet < P3_EXAM_TARGET_R && nowYmd < P3_EXAM_EVE_ISO) {
-          nextInterval = Math.min(nextInterval, Math.max(1, Math.min(2, Math.floor(stability * 0.5) || 1)));
+          nextInterval = Math.min(nextInterval, Math.max(1, Math.min(3, Math.floor(stability * 0.6) || 1)));
         }
       }
 
       const nextDueYmd = addDaysYmd(nextInterval, nowMs);
+      if (nowYmd < P3_EXAM_EVE_ISO && nextDueYmd === P3_EXAM_EVE_ISO) {
+        const clampedDays = Math.round((Date.parse(`${nextDueYmd}T00:00:00Z`) - Date.parse(`${nowYmd}T00:00:00Z`)) / 86400000);
+        if (Number.isFinite(clampedDays) && clampedDays >= 1) nextInterval = Math.min(nextInterval, clampedDays);
+      } else if (nowYmd === P3_EXAM_EVE_ISO && nextDueYmd === P3_EXAM_EVE_ISO) {
+        nextInterval = 1;
+      }
       return {
         grade,
         stability: Number(stability.toFixed(2)),
@@ -3461,18 +3632,14 @@
       return { hits: r.acertou ? 1 : 0, misses: r.acertou ? 0 : 1, skips: 0, total: 1 };
     }
 
-    function isFsrsDueP3(q, r) {
+    function isFsrsDueP3(q, r, todayYmd) {
       if (!r || r.eliminada || !r.escolha) return false;
-      const today = todayLocalYmd();
+      const today = todayYmd || todayLocalYmd();
       if (r.fsrs_conquered_day === today && r.evocacao === "CABECA" && r.acertou) return false;
-      if (r.fsrs_due_ymd && r.fsrs_due_ymd <= today) return true;
-      if (r.fsrs && Number(r.fsrs.stability) > 0 && r.answered_ymd !== today) {
-        if (getLiveExamRetrievabilityP3(r) < 0.90) return true;
+      if (r.fsrs_due_ymd) {
+        return r.fsrs_due_ymd <= today;
       }
-      if (!r.fsrs_due_ymd) {
-        return !r.acertou || r.escolha === "PULAR" || r.evocacao === "RECONHECI";
-      }
-      return false;
+      return !r.acertou || r.escolha === "PULAR" || r.evocacao === "RECONHECI";
     }
 
     function isBlindRedoModeP3() {
@@ -4589,7 +4756,11 @@
 
     function toggleP3FiltersCollapse() {
       p3FiltersCollapsed = !p3FiltersCollapsed;
-      document.getElementById("p3FilterBody").classList.toggle("hidden", p3FiltersCollapsed);
+      const fb = document.getElementById("p3FilterBody");
+      if (fb) {
+        fb.classList.toggle("hidden", p3FiltersCollapsed);
+        fb.classList.toggle("p3-filters-open-mobile", !p3FiltersCollapsed);
+      }
       document.getElementById("lblFilterArrow").textContent = p3FiltersCollapsed ? "▼ Mais Filtros" : "▲ Recolher";
       persistP3FiltersState();
     }
@@ -4733,6 +4904,7 @@
       const q = p3Filtered[p3CurrentIndex];
       if (q.id_unico !== p3LastShownQid) {
         p3LastShownQid = q.id_unico;
+        p3AttemptBaseFsrsByQid = {};
         p3CurrentConfidence = "CERTEZA";
         p3QuestionRenderStartMs = Date.now();
       }
@@ -5152,7 +5324,9 @@
       else if (acertoFragil || tempoMs > 75000) fsrsGrade = 2;
       else if (prev.fsrs && Number(prev.fsrs.reps) >= 1 && Number(prev.fsrs.lapses || 0) === 0 && tempoMs <= 22000 && evocDefault === "CABECA") fsrsGrade = 4;
 
-      const fsrsObj = computeFsrsRetaFinalP3(prev.fsrs, fsrsGrade, { nowMs, nowYmd: today, hipercorrecao });
+      const baseFsrs = prev.fsrs ? JSON.parse(JSON.stringify(prev.fsrs)) : null;
+      p3AttemptBaseFsrsByQid[q.id_unico] = baseFsrs;
+      const fsrsObj = computeFsrsRetaFinalP3(baseFsrs, fsrsGrade, { nowMs, nowYmd: today, hipercorrecao });
 
       p3Progress.respostas[q.id_unico] = {
         ...prev,
@@ -5187,11 +5361,15 @@
       const r = p3Progress.respostas[qid];
       if (!r) return;
       const today = todayLocalYmd();
+      if (!Object.prototype.hasOwnProperty.call(p3AttemptBaseFsrsByQid, qid)) {
+        p3AttemptBaseFsrsByQid[qid] = r.fsrs ? JSON.parse(JSON.stringify(r.fsrs)) : null;
+      }
+      const baseFsrs = p3AttemptBaseFsrsByQid[qid];
       r.evocacao = rating;
       const grade = (rating === "CABECA" && r.acertou)
         ? (r.acerto_fragil ? 3 : 4)
         : (rating === "PARCIAL" && r.acertou ? 2 : 1);
-      r.fsrs = computeFsrsRetaFinalP3(r.fsrs, grade, { hipercorrecao: Boolean(r.hipercorrecao) && grade === 1 });
+      r.fsrs = computeFsrsRetaFinalP3(baseFsrs, grade, { nowYmd: today, hipercorrecao: Boolean(r.hipercorrecao) && grade === 1 });
       if (rating === "CABECA" && r.acertou) {
         r.fsrs_due_ymd = r.fsrs.next_due_ymd;
         r.fsrs_conquered_day = today;
@@ -5467,7 +5645,8 @@
       updateFilterOptionCountsP3();
       renderHeaderKpisP3();
       if (scope === "CASO_MODAL" && p3ActiveModalCasoId) {
-        renderCaseModalHtmlP3(p3ActiveModalCasoId);
+        if (p3Sprint60Active) renderSprint60sModalHtmlP3(p3ActiveModalCasoId);
+        else renderCaseModalHtmlP3(p3ActiveModalCasoId);
       }
       if (p3ActiveTab === "treino") {
         if (wasUncontest && document.getElementById("fltStatus").value === "CONTEST") {
@@ -5984,6 +6163,7 @@
       p3Progress.treino_casos[casoId] = next;
       saveP3Progress();
       renderHeaderKpisP3();
+      if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
       return next;
     }
 
@@ -5994,7 +6174,10 @@
       if (p3ActiveTab === "casos") renderCasosTab();
       else if (p3ActiveTab === "painel") renderPainelP3();
       else renderCurrentP3Question();
-      if (inModal && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (inModal && p3ActiveModalCasoId === casoId) {
+        if (p3Sprint60Active) renderSprint60sModalHtmlP3(casoId);
+        else renderCaseModalHtmlP3(casoId);
+      }
       const msgs = {
         RUA: "📱 Discursiva marcada em preparo de rua.",
         PRONTA_CASA: "🔥 Adicionada à Fila 'Pronta para Redigir à Mão em Casa'!",
@@ -6030,7 +6213,7 @@
         manuscrita_nq: nq
       });
       if (p3ActiveTab === "casos") renderCasosTab();
-      if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
       showP3Toast(`✍️ Nota Manuscrita salva: NQ = ${nq.toFixed(2).replace(".", ",")} / 10,00 pts!`);
     }
 
@@ -6084,12 +6267,27 @@
           saveP3Progress();
           updateFilterOptionCountsP3();
           renderHeaderKpisP3();
+          if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
         }
       }
 
       if (p3ActiveTab === "casos") renderCasosTab();
       else if (p3ActiveTab === "treino") renderCurrentP3Question();
-      if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) {
+        renderCaseModalHtmlP3(casoId);
+      } else if (p3Sprint60Active && p3ActiveModalCasoId === casoId) {
+        const scoreBadge = document.getElementById("lblSprint60BaremaScoreP3");
+        if (scoreBadge) scoreBadge.textContent = `Nota Mental: ${nc10.toFixed(2).replace(".", ",")} / 10,00`;
+        const row = (typeof document.querySelector === "function") ? document.querySelector(`[data-sprint60-barema-letra="${letra}"]`) : null;
+        if (row) {
+          row.querySelectorAll(".barema-sim-btn").forEach((btn) => {
+            const bw = Number(btn.getAttribute("data-barema-w"));
+            btn.classList.toggle("sel-full", bw === 1 && w === 1.0);
+            btn.classList.toggle("sel-half", bw === 0.5 && w === 0.5);
+            btn.classList.toggle("sel-zero", bw === 0 && w === 0.0);
+          });
+        }
+      }
       if (w < 1.0 && injectedFsrs > 0) {
         showP3Toast(`🧠 Quesito ${letra}) agendado na Fila FSRS Evocação (${injectedFsrs}q) p/ blindar na rua!`);
       }
@@ -6099,19 +6297,19 @@
       const cur = getCaseStreetRecordP3(casoId);
       const nextChecked = { ...cur.flash_checked, [idx]: !cur.flash_checked[idx] };
       upsertCaseStreetRecordP3(casoId, { flash_checked: nextChecked });
-      if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
     }
 
     function toggleStreetClozeGlobalP3(casoId) {
       p3StreetClozeActive = !p3StreetClozeActive;
       p3StreetClozeRevealed = {};
-      renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
     }
 
     function toggleSingleClozeItemP3(casoId, key) {
       if (!p3StreetClozeActive) return;
       p3StreetClozeRevealed[key] = !p3StreetClozeRevealed[key];
-      renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
     }
 
     function formatSecMmSsP3(sec) {
@@ -6132,7 +6330,7 @@
     function toggleMentalTimerP3(casoId) {
       if (p3MentalTimerRunning) {
         stopMentalTimerP3();
-        if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+        if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
         return;
       }
       if (p3MentalTimerSec <= 0) p3MentalTimerSec = 90;
@@ -6145,17 +6343,17 @@
           if (p3MentalTimerSec <= 0) {
             stopMentalTimerP3();
             showP3Toast("⏱️ 90s concluídos! Agora confira o Barema Oficial e pontue sua evocação.");
-            if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+            if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
           }
         }, 1000);
       }
-      if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
     }
 
     function resetMentalTimerP3(casoId, sec = 90) {
       stopMentalTimerP3();
       p3MentalTimerSec = sec;
-      if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
     }
 
     function stopCaseSpeechP3() {
@@ -6188,7 +6386,7 @@
     function cycleSpeechRateP3(casoId) {
       p3SpeechRate = p3SpeechRate === 1.0 ? 1.2 : (p3SpeechRate === 1.2 ? 1.45 : 1.0);
       stopCaseSpeechP3();
-      if (p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
     }
 
     /* ==================== KIT TRANSVERSAL DNP, CORRELATOS & SPRINT ESQUELETO 60S ==================== */
@@ -6303,6 +6501,7 @@
     }
 
     function revealSprint60sStage2P3(casoId) {
+      flushSprint60SketchP3();
       stopSprint60TimerP3();
       p3Sprint60Revealed = true;
       if (p3Sprint60Active && p3ActiveModalCasoId === casoId) renderSprint60sModalHtmlP3(casoId);
@@ -6334,6 +6533,7 @@
     }
 
     function finishSprint60AndNextUnwrittenP3(casoId) {
+      flushSprint60SketchP3();
       if (p3CasoById[casoId]) {
         const curSt = getCaseStreetRecordP3(casoId).status_escrita;
         if (curSt !== "ESCRITA_MAO") {
@@ -6415,8 +6615,33 @@
       upsertCaseStreetRecordP3(casoId, patch);
     }
 
+    function flushSprint60SketchP3() {
+      if (p3Sprint60DebounceTimer) {
+        clearTimeout(p3Sprint60DebounceTimer);
+        p3Sprint60DebounceTimer = null;
+      }
+      const entries = Object.entries(p3PendingSprint60Sketches || {});
+      p3PendingSprint60Sketches = {};
+      for (const [cid, patch] of entries) {
+        if (p3CasoById[cid] && patch && Object.keys(patch).length > 0) {
+          upsertCaseStreetRecordP3(cid, { ...patch, gerou_esqueleto_ativo: true });
+        }
+      }
+    }
+
+    function debouncedSaveSprint60SketchP3(casoId, field, value) {
+      if (!p3CasoById[casoId]) return;
+      if (!p3PendingSprint60Sketches[casoId]) p3PendingSprint60Sketches[casoId] = {};
+      p3PendingSprint60Sketches[casoId][field] = String(value || "").slice(0, 600);
+      if (p3Sprint60DebounceTimer) clearTimeout(p3Sprint60DebounceTimer);
+      p3Sprint60DebounceTimer = setTimeout(() => {
+        flushSprint60SketchP3();
+      }, 180);
+    }
+
     function toggleSprint60CheckP3(casoId, checkKey) {
       if (!p3CasoById[casoId]) return;
+      flushSprint60SketchP3();
       const cur = getCaseStreetRecordP3(casoId);
       const nextChecks = { ...(cur.sprint60_checks || {}), [checkKey]: !(cur.sprint60_checks || {})[checkKey] };
       upsertCaseStreetRecordP3(casoId, { sprint60_checks: nextChecks, gerou_esqueleto_ativo: true });
@@ -6500,17 +6725,17 @@
           <div style="margin-bottom:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:5px;">
               <strong style="font-size:0.82rem;">🎯 4. Autoavaliação Tátil dos Quesitos (Alimenta FSRS):</strong>
-              <span class="badge gold">Nota Mental: ${typeof rec.barema_nc10 === "number" ? `${rec.barema_nc10.toFixed(2).replace(".", ",")} / 10,00` : "Toque abaixo"}</span>
+              <span class="badge gold" id="lblSprint60BaremaScoreP3">Nota Mental: ${typeof rec.barema_nc10 === "number" ? `${rec.barema_nc10.toFixed(2).replace(".", ",")} / 10,00` : "Toque abaixo"}</span>
             </div>
             ${(c.quesitos_barema || []).map((b) => {
               const curW = typeof rec.barema_scores[b.letra] === "number" ? rec.barema_scores[b.letra] : null;
               return `
-                <div class="barema-sim-card">
+                <div class="barema-sim-card" data-sprint60-barema-letra="${dmEscapeHtml(b.letra)}">
                   <div style="font-size:0.81rem;"><strong>Quesito ${dmEscapeHtml(b.letra)}) [${Number(b.pontos).toFixed(2).replace(".", ",")} pts]:</strong> ${formatRichText(b.descricao)}</div>
                   <div class="barema-sim-btns">
-                    <button type="button" class="barema-sim-btn ${curW === 1.0 ? "sel-full" : ""}" onclick="scoreSprint60BaremaQuesitoP3('${c.caso_id}','${b.letra}',1)">🟢 Citei 100%</button>
-                    <button type="button" class="barema-sim-btn ${curW === 0.5 ? "sel-half" : ""}" onclick="scoreSprint60BaremaQuesitoP3('${c.caso_id}','${b.letra}',0.5)">🟡 Parcial 50%</button>
-                    <button type="button" class="barema-sim-btn ${curW === 0.0 ? "sel-zero" : ""}" onclick="scoreSprint60BaremaQuesitoP3('${c.caso_id}','${b.letra}',0)">🔴 Esqueci → FSRS</button>
+                    <button type="button" class="barema-sim-btn ${curW === 1.0 ? "sel-full" : ""}" data-barema-w="1" onclick="scoreSprint60BaremaQuesitoP3('${c.caso_id}','${b.letra}',1)">🟢 Citei 100%</button>
+                    <button type="button" class="barema-sim-btn ${curW === 0.5 ? "sel-half" : ""}" data-barema-w="0.5" onclick="scoreSprint60BaremaQuesitoP3('${c.caso_id}','${b.letra}',0.5)">🟡 Parcial 50%</button>
+                    <button type="button" class="barema-sim-btn ${curW === 0.0 ? "sel-zero" : ""}" data-barema-w="0" onclick="scoreSprint60BaremaQuesitoP3('${c.caso_id}','${b.letra}',0)">🔴 Esqueci → FSRS</button>
                   </div>
                 </div>`;
             }).join("")}
@@ -6528,9 +6753,9 @@
             <span>🧠 Evocação Ativa Pré-Espelho (Efeito Geração — Causas B/C/D)</span>
           </div>
           <label for="inpSprint60Sketch_${dmEscapeHtml(c.caso_id)}" style="display:block; font-size:0.75rem; color:var(--text-secondary); margin-bottom:4px;">1) Rascunho telegráfico (§1..§N + trava literal 3–7 pal. + norma + "para quê"):</label>
-          <textarea id="inpSprint60Sketch_${dmEscapeHtml(c.caso_id)}" class="sprint-sketch-area" placeholder="Ex: §1 Dif. conceito + art. ... | §2 Mecanismo + trava 'sem prejuízo...' | §3 Subsunção caso..." oninput="saveSprint60SketchP3('${c.caso_id}','sprint60_sketch',this.value)">${dmEscapeHtml(rec.sprint60_sketch)}</textarea>
+          <textarea id="inpSprint60Sketch_${dmEscapeHtml(c.caso_id)}" class="sprint-sketch-area" placeholder="Ex: §1 Dif. conceito + art. ... | §2 Mecanismo + trava 'sem prejuízo...' | §3 Subsunção caso..." oninput="debouncedSaveSprint60SketchP3('${c.caso_id}','sprint60_sketch',this.value)" onblur="flushSprint60SketchP3()" onchange="flushSprint60SketchP3()">${dmEscapeHtml(rec.sprint60_sketch)}</textarea>
           <label for="inpSprint60Closing_${dmEscapeHtml(c.caso_id)}" style="display:block; font-size:0.75rem; color:var(--text-secondary); margin:6px 0 4px;">2) Fecho L25–28 definido ANTES da L01 (anti-deriva):</label>
-          <input type="text" id="inpSprint60Closing_${dmEscapeHtml(c.caso_id)}" class="form-control" maxlength="240" placeholder="Ex: Medida fiscal cabível + sustentabilidade/glosa..." value="${dmEscapeHtml(rec.sprint60_closing)}" oninput="saveSprint60SketchP3('${c.caso_id}','sprint60_closing',this.value)" />
+          <input type="text" id="inpSprint60Closing_${dmEscapeHtml(c.caso_id)}" class="form-control" maxlength="240" placeholder="Ex: Medida fiscal cabível + sustentabilidade/glosa..." value="${dmEscapeHtml(rec.sprint60_closing)}" oninput="debouncedSaveSprint60SketchP3('${c.caso_id}','sprint60_closing',this.value)" onblur="flushSprint60SketchP3()" onchange="flushSprint60SketchP3()" />
           <div class="dnp-check-grid" style="margin-top:7px;">
             <button type="button" class="dnp-check-item ${spChecks.trava ? "checked" : ""}" onclick="toggleSprint60CheckP3('${c.caso_id}','trava')"><span>${spChecks.trava ? "✅" : "☐"}</span><span>Trava literal (3–7 pal.)</span></button>
             <button type="button" class="dnp-check-item ${spChecks.pecas ? "checked" : ""}" onclick="toggleSprint60CheckP3('${c.caso_id}','pecas')"><span>${spChecks.pecas ? "✅" : "☐"}</span><span>N peças enumeradas</span></button>
@@ -7016,6 +7241,7 @@
     }
 
     function closeP3Modal() {
+      flushSprint60SketchP3();
       stopMentalTimerP3();
       stopSprint60TimerP3();
       stopExam65TimerP3();
@@ -7757,11 +7983,13 @@
       { id: "N3", pat: "PAT-03", foco: "Regência 'direito em'", wrong: "O contribuinte detém direito em creditar o IBS destacado na operação.", culprit: "direito em creditar", tokens: ["O contribuinte", "detém", "direito em creditar", "o IBS destacado."], fix: "O contribuinte detém direito de creditar o IBS destacado na operação.", rule: "SE escrever 'direito/pretensão/dever' → ENTÃO use preposição 'DE' ou 'A', nunca 'EM'!" },
       { id: "N4", pat: "PAT-03", foco: "Vírgula Pós-Oração Final", wrong: "Para que a SEFAZ/AL figure como usuária do SPED é necessário convênio prévio.", culprit: "SPED é necessário", tokens: ["Para que a SEFAZ/AL", "figure como usuária do", "SPED é necessário", "convênio prévio."], fix: "Para que a SEFAZ/AL figure como usuária do SPED, é necessário convênio prévio.", rule: "SE abrir frase com oração adverbial final/condicional anteposta ('Para que...') → ENTÃO vírgula antes do verbo principal!" },
       { id: "N5", pat: "PAT-04", foco: "Paralelismo ('dos Estados, DF...')", wrong: "As administrações tributárias dos Estados, Distrito Federal e Municípios atuam integradas.", culprit: "Estados, Distrito Federal e Municípios", tokens: ["As administrações", "tributárias dos", "Estados, Distrito Federal e Municípios", "atuam integradas."], fix: "As administrações tributárias dos Estados, do Distrito Federal e dos Municípios atuam de forma integrada.", rule: "SE usar 'dos' ou 'à' no 1º núcleo coordenado → ENTÃO repita 'do / dos / à' em TODOS os núcleos!" },
-      { id: "N6", pat: "PAT-05", foco: "Acento Pós-Break & Haplografia", wrong: "A entrega persiste, indepentemente da imunidade, para bens meri- / torios.", culprit: "indepentemente / torios", tokens: ["A entrega", "persiste,", "indepentemente / torios", "da imunidade."], fix: "A obrigação persiste, independentemente da imunidade, para bens meri-/tórios.", rule: "SE quebrar palavra acentuada na borda ou escrever polissílabo (-temente) → ENTÃO acentue a 2ª metade e soletre sílaba a sílaba!" },
-      { id: "N7", pat: "PAT-06", foco: "Hífens Indevidos & Siglas", wrong: "A Diretoria-Executiva julga o Processo Administrativo-tributário das NF-e's.", culprit: "Diretoria-Executiva / NF-e's", tokens: ["A", "Diretoria-Executiva / NF-e's", "julga o processo", "administrativo tributário."], fix: "A Diretoria Executiva disciplina o processo administrativo tributário relativo às NF-es.", rule: "SE escrever cargo composto, 'subetapa' ou sigla plural → ENTÃO corte hífen inventado e jamais use apóstrofo!" },
-      { id: "N8", pat: "PAT-07", foco: "Concordância 'que têm' & Simetria", wrong: "Os benefícios fiscais que tem vigência até 2032 exigem compensação.", culprit: "que tem", tokens: ["Os benefícios fiscais", "que tem", "vigência até 2032", "exigem compensação."], fix: "Os benefícios fiscais que têm vigência até 2032 exigem compensação.", rule: "SE o antecedente de 'que' for plural → ENTÃO 'têm / vêm' leva circunflexo obrigatório!" },
-      { id: "N9", pat: "PAT-08", foco: "Lista Negra PV ('através de' / 'como... entre outras')", wrong: "A compensação ocorre através de fundo específico, como incentivos onerosos, entre outras.", culprit: "através de / entre outras", tokens: ["A compensação ocorre", "através de / entre outras", "fundo específico", "de incentivo."], fix: "A compensação ocorre por meio de fundo específico voltado a incentivos onerosos.", rule: "SE for instrumento/meio → 'por meio de / mediante'; se abriu com 'como' → proibido fechar com 'entre outras'!" },
-      { id: "N10", pat: "PAT-08", foco: "Inversão Normativa ('Em desacordo com...')", wrong: "Em desacordo com o Decreto 6.022/2007, a mera transmissão não torna o ente usuário.", culprit: "Em desacordo com", tokens: ["Em desacordo com", "o Decreto 6.022/2007,", "a mera transmissão", "não gera acesso."], fix: "Nos termos do Decreto nº 6.022/2007, contrariamente ao alegado, a mera transmissão não confere condição de usuária.", rule: "SE quiser invocar o amparo da norma contra tese errada → use 'Nos termos do..., contrariamente ao alegado'!" }
+      { id: "N6", pat: "PAT-05", foco: "Haplografia (-temente)", wrong: "A entrega persiste, indepentemente de eventual condição imune da entidade.", culprit: "indepentemente", tokens: ["A entrega", "persiste,", "indepentemente", "de eventual condição imune."], fix: "A obrigação persiste, independentemente de eventual condição imune da entidade.", rule: "SE escrever polissílabo com sílabas repetidas (-temente) → ENTÃO soletre sílaba a sílaba (in-de-pen-den-te-men-te)!" },
+      { id: "N7", pat: "PAT-06", foco: "Hífen & Apóstrofo em Siglas", wrong: "A Diretoria-Executiva disciplina a guarda das NF-e's transmitidas.", culprit: "das NF-e's", tokens: ["A Diretoria Executiva", "disciplina", "a guarda", "das NF-e's", "transmitidas."], fix: "A Diretoria Executiva disciplina a guarda das NF-es transmitidas.", rule: "SE pluralizar sigla no português formal → ENTÃO acrescente apenas '-s' sem apóstrofo ('NF-es', jamais 'NF-e\\'s')!" },
+      { id: "N8", pat: "PAT-07", foco: "Concordância 'que têm'", wrong: "Os benefícios fiscais que tem vigência até 2032 exigem compensação.", culprit: "que tem", tokens: ["Os benefícios fiscais", "que tem", "vigência até 2032", "exigem compensação."], fix: "Os benefícios fiscais que têm vigência até 2032 exigem compensação.", rule: "SE o antecedente de 'que' for plural → ENTÃO 'têm / vêm' leva circunflexo obrigatório!" },
+      { id: "N9", pat: "PAT-08", foco: "Lista Negra PV ('através de')", wrong: "A compensação financeira ocorre através de fundo específico da União.", culprit: "através de", tokens: ["A compensação", "financeira ocorre", "através de", "fundo específico."], fix: "A compensação financeira ocorre por meio de fundo específico da União.", rule: "SE indicar instrumento ou meio → ENTÃO troque 'através de' por 'por meio de' ou 'mediante'!" },
+      { id: "N10", pat: "PAT-08", foco: "Inversão Normativa ('Em desacordo com...')", wrong: "Em desacordo com o Decreto 6.022/2007, a mera transmissão não torna o ente usuário.", culprit: "Em desacordo com", tokens: ["Em desacordo com", "o Decreto 6.022/2007,", "a mera transmissão", "não gera acesso."], fix: "Nos termos do Decreto nº 6.022/2007, contrariamente ao alegado, a mera transmissão não confere condição de usuária.", rule: "SE quiser invocar o amparo da norma contra tese errada → ENTÃO use 'Nos termos do..., contrariamente ao alegado'!" },
+      { id: "N11", pat: "PAT-05", foco: "Acento Indevido em Conjunção ('é' por 'e')", wrong: "A integração abrange os Estados, os Municípios e os órgãos é entidades federais.", culprit: "é entidades", tokens: ["A integração abrange", "os Estados,", "os Municípios e", "os órgãos", "é entidades federais."], fix: "A integração abrange os Estados, os Municípios e os órgãos e as entidades federais.", rule: "SE coordenar dois substantivos → ENTÃO use conjunção 'e' sem acento (nunca 'é' do verbo ser)!" },
+      { id: "N12", pat: "PAT-07", foco: "Vírgula Isolando Advérbio do Complemento", wrong: "A associação mantém a guarda dos documentos pelo prazo, comumente, de cinco anos.", culprit: ", comumente, de", tokens: ["A associação mantém", "a guarda dos documentos", "pelo prazo", ", comumente, de", "cinco anos."], fix: "A associação mantém a guarda dos documentos na forma e nos prazos previstos na legislação aplicável.", rule: "SE o advérbio modificar diretamente o adjunto seguinte → ENTÃO não o isole com par de vírgulas antes da preposição!" }
     ];
 
     const P3_REVERSE_180_PHASES = [
@@ -7843,23 +8071,96 @@
       stepConfPairP3(1);
     }
 
-    function maskTravaLiteralHtmlP3(rawText, triggers) {
+    function maskTravaLiteralHtmlP3(rawText, triggers, maxMasks = 3) {
       const baseHtml = formatRichText(rawText || "");
       if (!p3FlashcardClozeTrava || !Array.isArray(triggers) || !triggers.length) return baseHtml;
-      let masked = baseHtml;
-      let count = 0;
+      const unique = [];
+      const seen = new Set();
       for (const rawT of triggers) {
-        if (count >= 3) break;
         const cleanT = String(rawT || "").trim();
         if (cleanT.length < 4) continue;
-        const escT = dmEscapeHtml(cleanT).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        const rx = new RegExp(escT, "i");
-        if (rx.test(masked)) {
-          masked = masked.replace(rx, `<span class="cloze-trava-mask" title="Trava Literal ocultada (toque no card para revelar)">[ ____ (${cleanT.split(/\s+/).length} pal.) ]</span>`);
+        const escHtml = dmEscapeHtml(cleanT);
+        const key = escHtml.toLowerCase();
+        if (seen.has(key)) continue;
+        seen.add(key);
+        unique.push({ escHtml, words: cleanT.split(/\s+/).filter(Boolean).length || 1 });
+      }
+      if (!unique.length) return baseHtml;
+      unique.sort((a, b) => b.escHtml.length - a.escHtml.length);
+      const wordCountByLower = new Map(unique.map((u) => [u.escHtml.toLowerCase(), u.words]));
+      const pattern = unique.map((u) => u.escHtml.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+      const rx = new RegExp(pattern, "gi");
+      const segments = String(baseHtml).split(/(<[^>]+>)/g);
+      let count = 0;
+      const out = segments.map((seg, idx) => {
+        if (idx % 2 === 1 || !seg || count >= maxMasks) return seg;
+        return seg.replace(rx, (match) => {
+          if (count >= maxMasks) return match;
           count++;
+          const wc = wordCountByLower.get(match.toLowerCase()) || match.split(/\s+/).filter(Boolean).length || 1;
+          return `<span class="cloze-trava-mask" title="Trava Literal ocultada (toque no card para revelar)">[ ____ (${wc} pal.) ]</span>`;
+        });
+      });
+      return out.join("");
+    }
+
+    function buildExpandedClozeTriggersP3(triggers) {
+      const out = [];
+      const seen = new Set();
+      const pushTrig = (s) => {
+        const clean = String(s || "").trim();
+        if (clean.length < 4) return;
+        const k = clean.toLowerCase();
+        if (seen.has(k)) return;
+        seen.add(k);
+        out.push(clean);
+      };
+      for (const rawT of (triggers || [])) {
+        pushTrig(rawT);
+        for (const part of String(rawT || "").split(/[\/;,()–—:]+/)) {
+          pushTrig(part);
+          for (const w of part.trim().split(/\s+/)) {
+            if (w.length >= 5) pushTrig(w);
+          }
         }
       }
-      return masked;
+      return out;
+    }
+
+    function buildFlashcardClozeFrontHtmlP3(q) {
+      const esp = (q && q.espelho_p3) || {};
+      const triggers = Array.isArray(esp.palavras_gatilho) ? esp.palavras_gatilho : [];
+      const enun = (q && q.enunciado) || "";
+      if (!p3FlashcardClozeTrava) return formatRichText(enun);
+      const primaryMasked = maskTravaLiteralHtmlP3(enun, triggers, 3);
+      if (primaryMasked.includes("cloze-trava-mask")) return primaryMasked;
+      const expanded = buildExpandedClozeTriggersP3(triggers);
+      const expandedMasked = maskTravaLiteralHtmlP3(enun, expanded, 3);
+      if (expandedMasked.includes("cloze-trava-mask")) return expandedMasked;
+      const modelSrc = String((q && q.mapa_30_linhas && q.mapa_30_linhas.paragrafo_modelo_nota10) || "").trim();
+      const kitSrc = Array.isArray(q && q.kit_citacao_memoria) ? q.kit_citacao_memoria.join(" • ") : "";
+      const candidates = [modelSrc, kitSrc].filter(Boolean);
+      for (const src of candidates) {
+        const lowerSrc = src.toLowerCase();
+        let bestIdx = -1;
+        for (const tr of expanded.sort((a, b) => b.length - a.length)) {
+          const idx = lowerSrc.indexOf(tr.toLowerCase());
+          if (idx >= 0) { bestIdx = idx; break; }
+        }
+        if (bestIdx >= 0) {
+          const start = Math.max(0, bestIdx - 60);
+          const end = Math.min(src.length, start + 210);
+          const prefix = start > 0 ? "..." : "";
+          const suffix = end < src.length ? "..." : "";
+          const excerpt = `${prefix}${src.slice(start, end).trim()}${suffix}`;
+          const maskedExcerpt = maskTravaLiteralHtmlP3(excerpt, expanded, 3);
+          if (maskedExcerpt.includes("cloze-trava-mask")) {
+            return `${formatRichText(enun)}<div class="p3-mod-box" style="margin-top:9px; font-size:0.84rem; text-align:left;"><strong>🎯 Complete a Trava Literal (Causa C):</strong><br>${maskedExcerpt}</div>`;
+          }
+        }
+      }
+      const fallbackWord = enun.split(/\s+/).find((w) => w.replace(/[^A-Za-zÀ-ÿ0-9]/g, "").length >= 6) || "";
+      return fallbackWord ? maskTravaLiteralHtmlP3(enun, [fallbackWord.replace(/[^A-Za-zÀ-ÿ0-9-]/g, "")], 1) : primaryMasked;
     }
 
     function launchRandomCaseStreetLabP3() {
@@ -8007,7 +8308,7 @@
       const neiDrill = P3_VACINA_ANTI_NEI_DRILLS[p3NeiDrillIdx % P3_VACINA_ANTI_NEI_DRILLS.length];
       const revPhase = P3_REVERSE_180_PHASES[p3Rev180PhaseIdx] || P3_REVERSE_180_PHASES[0];
 
-      const fcFrontHtml = `🤔 Tente evocar de cabeça as palavras-gatilho e artigos/registros para:<br><br><span style="font-weight:500;">${maskTravaLiteralHtmlP3(q.enunciado, esp.palavras_gatilho)}</span>`;
+      const fcFrontHtml = `🤔 Tente evocar de cabeça as palavras-gatilho e artigos/registros para:<br><br><span style="font-weight:500;">${buildFlashcardClozeFrontHtmlP3(q)}</span>`;
       const fcBackHtml = `
         <div class="trigger-chips">${(esp.palavras_gatilho || []).map((w) => `<span class="trigger-chip">🔑 ${dmEscapeHtml(w)}</span>`).join("")}</div>
         <ul class="citation-list" style="margin-top:8px;">${(q.kit_citacao_memoria || []).map((k) => `<li>⚖️ ${formatRichText(k)}</li>`).join("")}</ul>
@@ -8834,7 +9135,8 @@
       const tg = document.getElementById("tabBtnGuruja");
       if (tg) tg.classList.toggle("active", tab === "guruja");
 
-      if (tab === "casos") renderCasosTab();
+      if (tab === "treino") p3QuestionRenderStartMs = Date.now();
+      else if (tab === "casos") renderCasosTab();
       else if (tab === "painel") renderPainelP3();
       else if (tab === "kits") renderKitsP3();
       else if (tab === "guruja") renderGurujaP3();
@@ -8920,6 +9222,14 @@
         if (paramGas && paramGas.startsWith("https://script.google.com/")) {
           const cleanGas = paramGas.replace(/\/execc?$/i, "/exec");
           try { localStorage.setItem(P3_GAS_LS_KEY, cleanGas); } catch (_) {}
+          try {
+            if (window.history && typeof window.history.replaceState === "function") {
+              const cleanSp = new URLSearchParams(window.location.search || "");
+              cleanSp.delete("gas");
+              const cleanQs = cleanSp.toString();
+              window.history.replaceState(null, "", (window.location.pathname || "./") + (cleanQs ? `?${cleanQs}` : "") + (window.location.hash || ""));
+            }
+          } catch (_) {}
           return cleanGas;
         }
       } catch (_) {}
@@ -9110,7 +9420,7 @@
         }
         return;
       }
-      if (ev.key && ev.key.toUpperCase() === "Z") {
+      if (ev.key && ev.key.toUpperCase() === "Z" && !ev.ctrlKey && !ev.metaKey && !ev.altKey) {
         ev.preventDefault();
         toggleP3ZenMode();
         return;
@@ -9148,6 +9458,7 @@
 
     window.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "hidden") persistP3FiltersState();
+      else if (document.visibilityState === "visible") p3QuestionRenderStartMs = Date.now();
     });
     window.addEventListener("pagehide", () => persistP3FiltersState());
 
@@ -9271,7 +9582,11 @@
           }
         }
 
-        document.getElementById("p3FilterBody").classList.toggle("hidden", p3FiltersCollapsed);
+        const fbBoot = document.getElementById("p3FilterBody");
+        if (fbBoot) {
+          fbBoot.classList.toggle("hidden", p3FiltersCollapsed);
+          fbBoot.classList.toggle("p3-filters-open-mobile", !p3FiltersCollapsed);
+        }
         document.getElementById("lblFilterArrow").textContent = p3FiltersCollapsed ? "▼ Mais Filtros" : "▲ Recolher";
 
         applyP3Filters(restoredQid);
@@ -9356,7 +9671,13 @@
         }
         navigator.serviceWorker.register("./sw_p3.js", { scope: "./", updateViaCache: "none" })
           .then((reg) => {
-            if (reg && typeof reg.update === "function") reg.update().catch(() => {});
+            if (!reg || typeof reg.update !== "function") return;
+            window.addEventListener("online", () => {
+              if (navigator.onLine !== false) reg.update().catch(() => {});
+            });
+            document.addEventListener("visibilitychange", () => {
+              if (document.visibilityState === "visible" && navigator.onLine !== false) reg.update().catch(() => {});
+            });
           })
           .catch(() => {});
       }

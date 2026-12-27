@@ -8,7 +8,7 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v16-77b69acd";
+const CACHE_NAME = "davi-sefaz-interior-v16-2e58951b";
 
 const CORE_ASSETS = [
   "./",
@@ -94,12 +94,13 @@ self.addEventListener("fetch", (event) => {
 
       // Para navegação HTML (./, index.html, app_davi_sefaz.html), normaliza na chave canônica "./"
       const isNav = req.mode === "navigate" || urlObj.pathname.endsWith(".html") || urlObj.pathname.endsWith("/");
+      const isStaticIconOrManifest = /\.(?:png|svg|ico|webmanifest)$/i.test(urlObj.pathname);
       let cached = isNav
         ? ((await cache.match("./", { ignoreSearch: true })) || (await cache.match(req, { ignoreSearch: true })))
-        : (await cache.match(req, { ignoreSearch: false }));
+        : ((await cache.match(req, { ignoreSearch: false })) || (isStaticIconOrManifest ? (await cache.match(req, { ignoreSearch: true })) : null));
 
       const fetchFresh = () =>
-        fetch(req, { cache: "no-cache" })
+        fetch(isNav ? "./" : req, { cache: "no-cache" })
           .then((netRes) => {
             if (netRes && netRes.ok && netRes.type === "basic") {
               const cacheKey = isNav ? "./" : req;

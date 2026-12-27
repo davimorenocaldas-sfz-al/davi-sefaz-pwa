@@ -5,7 +5,7 @@
  * "davi-sefaz-interior-*" do PWA principal para coexistência sem interferência).
  * ============================================================================ */
 
-const CACHE_NAME = "futuroafe-p3-v1-036713b2";
+const CACHE_NAME = "futuroafe-p3-v1-a1b7029e";
 
 const CORE_ASSETS = [
   "./",
@@ -87,12 +87,13 @@ self.addEventListener("fetch", (event) => {
     (async () => {
       const cache = await caches.open(CACHE_NAME);
       const isNav = req.mode === "navigate" || urlObj.pathname.endsWith(".html") || urlObj.pathname.endsWith("/") || urlObj.pathname.endsWith("/p3");
+      const isStaticIconOrManifest = /\.(?:png|svg|ico|webmanifest)$/i.test(urlObj.pathname);
       let cached = isNav
         ? ((await cache.match("./", { ignoreSearch: true })) || (await cache.match(req, { ignoreSearch: true })))
-        : (await cache.match(req, { ignoreSearch: false }));
+        : ((await cache.match(req, { ignoreSearch: false })) || (isStaticIconOrManifest ? (await cache.match(req, { ignoreSearch: true })) : null));
 
       const fetchFresh = () =>
-        fetch(req, { cache: "no-cache" })
+        fetch(isNav ? "./" : req, { cache: "no-cache" })
           .then((netRes) => {
             if (netRes && netRes.ok && netRes.type === "basic") {
               const cacheKey = isNav ? "./" : req;
