@@ -4857,8 +4857,8 @@
         <div class="conf-toggle-row" id="p3ConfidenceBar">
           <span style="font-size:0.73rem; font-weight:800; color:var(--text-muted);">Metacognição (1 toque • padrão ⚡ Certeza):</span>
           <div class="conf-pills-group">
-            <button type="button" class="conf-pill ${p3CurrentConfidence === "CERTEZA" ? "active-certeza" : ""}" data-conf="CERTEZA" onclick="setP3Confidence('CERTEZA')">⚡ Certeza</button>
-            <button type="button" class="conf-pill ${p3CurrentConfidence === "DUVIDA" ? "active-duvida" : ""}" data-conf="DUVIDA" onclick="setP3Confidence('DUVIDA')">🤔 Dúvida</button>
+            <button type="button" id="btnP3ConfCerteza" class="conf-pill ${p3CurrentConfidence === "CERTEZA" ? "active-certeza" : ""}" data-conf="CERTEZA" onclick="setP3Confidence('CERTEZA')">⚡ Certeza</button>
+            <button type="button" id="btnP3ConfDuvida" class="conf-pill ${p3CurrentConfidence === "DUVIDA" ? "active-duvida" : ""}" data-conf="DUVIDA" onclick="setP3Confidence('DUVIDA')">🤔 Dúvida</button>
           </div>
         </div>` : "";
 
@@ -5107,15 +5107,10 @@
     /* ==================== AÇÕES DE RESPOSTA, RISCO ✂️, FSRS & ELIMINAÇÃO ==================== */
     function setP3Confidence(conf) {
       p3CurrentConfidence = conf === "DUVIDA" ? "DUVIDA" : "CERTEZA";
-      const bar = document.getElementById("p3ConfidenceBar");
-      if (bar) {
-        const btns = bar.querySelectorAll(".conf-pill");
-        for (const b of btns) {
-          const c = b.getAttribute("data-conf");
-          b.classList.toggle("active-certeza", c === "CERTEZA" && p3CurrentConfidence === "CERTEZA");
-          b.classList.toggle("active-duvida", c === "DUVIDA" && p3CurrentConfidence === "DUVIDA");
-        }
-      }
+      const btnC = document.getElementById("btnP3ConfCerteza");
+      const btnD = document.getElementById("btnP3ConfDuvida");
+      if (btnC && btnC.classList) btnC.classList.toggle("active-certeza", p3CurrentConfidence === "CERTEZA");
+      if (btnD && btnD.classList) btnD.classList.toggle("active-duvida", p3CurrentConfidence === "DUVIDA");
     }
 
     function onSelectP3Choice(choice) {
