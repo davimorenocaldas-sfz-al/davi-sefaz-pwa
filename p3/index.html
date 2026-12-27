@@ -3147,7 +3147,7 @@
         num = rawVal;
       } else if (typeof rawVal === "string") {
         const trimmed = rawVal.trim();
-        if (!trimmed) return null;
+        if (!trimmed || !/^[+-]?\d+(?:\.\d+)?$/.test(trimmed)) return null;
         num = Number(trimmed);
       } else {
         return null;
@@ -3189,6 +3189,14 @@
         cloned.eliminada_updated_at = String(cloned.eliminada_updated_at || "");
       }
       if (cloned.nivel_usuario !== undefined || Boolean(cloned.nivel_usuario_updated_at)) {
+        const rawNiv = cloned.nivel_usuario;
+        let normNiv = null;
+        if (typeof rawNiv === "number" && Number.isInteger(rawNiv) && rawNiv >= 1 && rawNiv <= 5) {
+          normNiv = rawNiv;
+        } else if (typeof rawNiv === "string" && /^[1-5]$/.test(rawNiv.trim())) {
+          normNiv = Number(rawNiv.trim());
+        }
+        cloned.nivel_usuario = normNiv;
         cloned.nivel_usuario_updated_at = String(cloned.nivel_usuario_updated_at || "");
       }
       if (cloned.contestada !== undefined || Boolean(cloned.contestada_updated_at)) {
@@ -3303,8 +3311,24 @@
             const cTsB = String(rb.contestada_updated_at || rb.contestada_em || rb.updated_at || "");
             if (cTsB !== cTsA) contestSrc = cmpCodepointP3(cTsB, cTsA) > 0 ? rb : ra;
             else {
-              const sigA = stableJsonP3({ c: !!ra.contestada, m: ra.contestacao_motivo || "", d: ra.contestacao_detalhe || "", u: cTsA });
-              const sigB = stableJsonP3({ c: !!rb.contestada, m: rb.contestacao_motivo || "", d: rb.contestacao_detalhe || "", u: cTsB });
+              const sigA = stableJsonP3({
+                c: !!ra.contestada,
+                m: ra.contestacao_motivo || "",
+                d: ra.contestacao_detalhe || "",
+                a: ra.contestacao_alvo || "",
+                k: ra.contestacao_categoria || "",
+                e: ra.contestada_em || "",
+                u: cTsA
+              });
+              const sigB = stableJsonP3({
+                c: !!rb.contestada,
+                m: rb.contestacao_motivo || "",
+                d: rb.contestacao_detalhe || "",
+                a: rb.contestacao_alvo || "",
+                k: rb.contestacao_categoria || "",
+                e: rb.contestada_em || "",
+                u: cTsB
+              });
               contestSrc = cmpCodepointP3(sigB, sigA) >= 0 ? rb : ra;
             }
           }
@@ -3314,6 +3338,7 @@
           win.contestacao_detalhe = win.contestada ? String(contestSrc.contestacao_detalhe || "") : "";
           win.contestacao_motivo = win.contestada ? String(contestSrc.contestacao_motivo || "") : "";
           if (contestSrc.contestada_em) win.contestada_em = contestSrc.contestada_em;
+          else delete win.contestada_em;
           win.contestada_updated_at = String(contestSrc.contestada_updated_at || contestSrc.contestada_em || contestSrc.updated_at || "");
         }
 
@@ -3452,15 +3477,18 @@
 
       const validFontA = parseGurujaFontPctP3(a.guruja_font_pct);
       const validFontB = parseGurujaFontPctP3(b.guruja_font_pct);
-      const fontTsA = (a.guruja_font_updated_at !== undefined) ? String(a.guruja_font_updated_at || "") : String(a.updated_at || "");
-      const fontTsB = (b.guruja_font_updated_at !== undefined) ? String(b.guruja_font_updated_at || "") : String(b.updated_at || "");
+      const fontTsA = (a.guruja_font_updated_at !== undefined && a.guruja_font_updated_at !== null) ? String(a.guruja_font_updated_at || "") : String(a.updated_at || "");
+      const fontTsB = (b.guruja_font_updated_at !== undefined && b.guruja_font_updated_at !== null) ? String(b.guruja_font_updated_at || "") : String(b.updated_at || "");
       if (validFontA !== null && validFontB !== null) {
         if (fontTsB !== fontTsA) {
           const bWins = cmpCodepointP3(fontTsB, fontTsA) > 0;
           out.guruja_font_pct = bWins ? validFontB : validFontA;
           out.guruja_font_updated_at = bWins ? fontTsB : fontTsA;
         } else {
-          out.guruja_font_pct = Math.max(validFontA, validFontB);
+          const prioA = (fontTsA === "" && validFontA === 100) ? -1 : validFontA;
+          const prioB = (fontTsB === "" && validFontB === 100) ? -1 : validFontB;
+          const bWins = prioB >= prioA;
+          out.guruja_font_pct = bWins ? validFontB : validFontA;
           out.guruja_font_updated_at = fontTsB;
         }
       } else if (validFontA !== null) {
@@ -6340,8 +6368,12 @@
           const bKey = `${casoId}::${qid}`;
           if (!Object.prototype.hasOwnProperty.call(p3BaremaBaseFsrsByKey, bKey)) {
             p3BaremaBaseFsrsByKey[bKey] = {
+              existed: Boolean(p3Progress.respostas[qid]),
               fsrs: prev.fsrs ? JSON.parse(JSON.stringify(prev.fsrs)) : null,
-              evocacao: prev.evocacao || ""
+              evocacao: prev.evocacao || "",
+              fsrs_due_ymd: prev.fsrs_due_ymd || "",
+              fsrs_conquered_day: prev.fsrs_conquered_day || "",
+              updated_at: prev.updated_at || ""
             };
           }
           const baseSnap = p3BaremaBaseFsrsByKey[bKey];
@@ -6362,6 +6394,39 @@
           injectedFsrs++;
         }
         if (injectedFsrs > 0) {
+          saveP3Progress();
+          updateFilterOptionCountsP3();
+          renderHeaderKpisP3();
+          if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
+        }
+      } else {
+        const linked = (targetQuesito && Array.isArray(targetQuesito.qids_vinculados) && targetQuesito.qids_vinculados.length)
+          ? targetQuesito.qids_vinculados
+          : p3Db.questoes.filter((q) => q.caso_id === casoId).map((q) => q.id_unico).slice(0, 2);
+        let restored = 0;
+        for (const qid of linked) {
+          const bKey = `${casoId}::${qid}`;
+          if (!Object.prototype.hasOwnProperty.call(p3BaremaBaseFsrsByKey, bKey)) continue;
+          const baseSnap = p3BaremaBaseFsrsByKey[bKey];
+          const curResp = p3Progress.respostas[qid];
+          if (!baseSnap.existed && curResp && curResp.escolha === "PULAR") {
+            delete p3Progress.respostas[qid];
+            restored++;
+          } else if (curResp) {
+            const nextResp = {
+              ...curResp,
+              evocacao: baseSnap.evocacao,
+              fsrs_due_ymd: baseSnap.fsrs_due_ymd,
+              fsrs_conquered_day: baseSnap.fsrs_conquered_day,
+              updated_at: baseSnap.updated_at || curResp.updated_at
+            };
+            if (baseSnap.fsrs) nextResp.fsrs = JSON.parse(JSON.stringify(baseSnap.fsrs));
+            else delete nextResp.fsrs;
+            p3Progress.respostas[qid] = nextResp;
+            restored++;
+          }
+        }
+        if (restored > 0) {
           saveP3Progress();
           updateFilterOptionCountsP3();
           renderHeaderKpisP3();
