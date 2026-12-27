@@ -8,38 +8,17 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v16-1f255118";
+const CACHE_NAME = "davi-sefaz-interior-v16-248fc56e";
 
 const CORE_ASSETS = [
   "./",
-  "./index.html",
-  "./app_davi_sefaz.html",
   "./manifest.webmanifest",
   "./pwa_icon.svg",
   "./pwa_icon_192.png",
   "./pwa_icon_512.png"
 ];
 
-const OPTIONAL_DATA_ASSETS = [
-  "./questoes_db.js",
-  "./dados_sync/questoes_db.js",
-  "./questoes_db.json",
-  "./dados_sync/questoes_db.json",
-  "./viz_shards_v2/manifest_v2.json",
-  "./viz_shards_v2/piloto_10q_v2.json",
-  "./viz_shards_v2/lote2_20q_lulu_tec_v32.json",
-  "./viz_shards_v2/lote3_20q_lulu_poco_v33.json",
-  "./viz_shards_v2/lote4_20q_lulu_poco_v34.json",
-  "./viz_shards_v2/a2plus_s1_reforma_trib_v40.json",
-  "./viz_shards_v2/a2plus_s2_lteal_aud_v40.json",
-  "./viz_shards_v2/a2plus_s3_dirpub_fin_casp_v40.json",
-  "./viz_shards_v2/a2plus_s4_econ_matfin_v40.json",
-  "./viz_shards_v2/a2plus_s5_dados_estat_v40.json",
-  "./viz_shards_v2/a2plus_s6_ia_dev_infra_v40.json",
-  "./viz_shards_v2/a3plus_s1_ref_aud_v50.json",
-  "./viz_shards_v2/a3plus_s2_lte_fin_econ_dev_v50.json",
-  "./viz_shards_v2/a3plus_s3_dados_ia_infra_v50.json"
-];
+const OPTIONAL_DATA_ASSETS = [];
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
@@ -47,18 +26,12 @@ self.addEventListener("install", (event) => {
     (async () => {
       const cache = await caches.open(CACHE_NAME);
       await Promise.allSettled(
-        CORE_ASSETS.map((url) =>
-          fetch(url, { cache: "no-cache" }).then((res) => {
-            if (res && res.ok) return cache.put(url, res.clone());
-          })
-        )
-      );
-      await Promise.allSettled(
-        OPTIONAL_DATA_ASSETS.map((url) =>
-          fetch(url, { cache: "no-cache" }).then((res) => {
-            if (res && res.ok) return cache.put(url, res.clone());
-          })
-        )
+        CORE_ASSETS.map(async (url) => {
+          const hit = await cache.match(url, { ignoreSearch: url === "./" });
+          if (hit) return;
+          const res = await fetch(url, { cache: "no-cache" });
+          if (res && res.ok) await cache.put(url, res.clone());
+        })
       );
     })()
   );
@@ -67,6 +40,9 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
+      if (self.registration && self.registration.navigationPreload) {
+        try { await self.registration.navigationPreload.enable(); } catch (_) {}
+      }
       const keys = await caches.keys();
       await Promise.all(
         keys.map((k) => {
@@ -116,41 +92,37 @@ self.addEventListener("fetch", (event) => {
     (async () => {
       const cache = await caches.open(CACHE_NAME);
 
-      // Para navegação HTML (ex.: /app_davi_sefaz.html?gas=...), ignora querystring na busca do cache
+      // Para navegação HTML (./, index.html, app_davi_sefaz.html), normaliza na chave canônica "./"
       const isNav = req.mode === "navigate" || urlObj.pathname.endsWith(".html") || urlObj.pathname.endsWith("/");
-      let cached = await cache.match(req, { ignoreSearch: isNav });
-
-      if (!cached && isNav) {
-        cached =
-          (await cache.match("./app_davi_sefaz.html", { ignoreSearch: true })) ||
-          (await cache.match("./index.html", { ignoreSearch: true })) ||
-          (await cache.match("./", { ignoreSearch: true }));
-      }
+      let cached = isNav
+        ? ((await cache.match("./", { ignoreSearch: true })) || (await cache.match(req, { ignoreSearch: true })))
+        : (await cache.match(req, { ignoreSearch: false }));
 
       const fetchFresh = () =>
         fetch(req, { cache: "no-cache" })
           .then((netRes) => {
             if (netRes && netRes.ok && netRes.type === "basic") {
-              const cacheKey = isNav && urlObj.search ? urlObj.origin + urlObj.pathname : req;
+              const cacheKey = isNav ? "./" : req;
               cache.put(cacheKey, netRes.clone()).catch(() => {});
             }
             return netRes;
           })
           .catch(() => null);
 
-      // Para HTML principal: tenta rede fresca até 2,5s (atualiza UI na hora no 4G/5G/Wi-Fi); se sem sinal/lento, cai pro cache instantâneo!
-      if (isNav) {
-        const netOrTimeout = await Promise.race([
-          fetchFresh(),
-          new Promise((resolve) => setTimeout(() => resolve(null), 2500))
-        ]);
-        if (netOrTimeout) return netOrTimeout;
-        if (cached) return cached;
-      }
-
+      // Cache-First instantâneo (<30ms) + Stale-While-Revalidate em segundo plano (sem bloqueio de rede)
       if (cached) {
         event.waitUntil(fetchFresh());
         return cached;
+      }
+
+      if (isNav && event.preloadResponse) {
+        try {
+          const preloaded = await event.preloadResponse;
+          if (preloaded && preloaded.ok && preloaded.type === "basic") {
+            cache.put("./", preloaded.clone()).catch(() => {});
+            return preloaded;
+          }
+        } catch (_) {}
       }
 
       const netRes = await fetchFresh();
@@ -171,15 +143,19 @@ self.addEventListener("message", (event) => {
   if (event.data.type === "SKIP_WAITING") {
     self.skipWaiting();
   } else if (event.data.type === "WARM_CACHE") {
+    const force = Boolean(event.data && event.data.force);
     event.waitUntil(
       (async () => {
         const cache = await caches.open(CACHE_NAME);
         await Promise.allSettled(
-          CORE_ASSETS.concat(OPTIONAL_DATA_ASSETS).map((url) =>
-            fetch(url, { cache: "no-cache" }).then((res) => {
-              if (res && res.ok) return cache.put(url, res.clone());
-            })
-          )
+          CORE_ASSETS.concat(OPTIONAL_DATA_ASSETS).map(async (url) => {
+            if (!force) {
+              const hit = await cache.match(url, { ignoreSearch: url === "./" });
+              if (hit) return;
+            }
+            const res = await fetch(url, { cache: "no-cache" });
+            if (res && res.ok) return cache.put(url, res.clone());
+          })
         );
         if (event.source && event.source.postMessage) {
           event.source.postMessage({ type: "CACHE_WARMED", cacheName: CACHE_NAME });

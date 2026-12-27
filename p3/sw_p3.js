@@ -5,13 +5,12 @@
  * "davi-sefaz-interior-*" do PWA principal para coexistência sem interferência).
  * ============================================================================ */
 
-const CACHE_NAME = "futuroafe-p3-v1-54d5af69";
+const CACHE_NAME = "futuroafe-p3-v1-4cc721e6";
 
 const CORE_ASSETS = [
   "./",
-  "./index.html",
-  "./manifest.webmanifest",
   "./p3_db.js",
+  "./manifest.webmanifest",
   "./pwa_p3_icon.svg",
   "./pwa_p3_icon_192.png",
   "./pwa_p3_icon_512.png"
@@ -23,11 +22,12 @@ self.addEventListener("install", (event) => {
     (async () => {
       const cache = await caches.open(CACHE_NAME);
       await Promise.allSettled(
-        CORE_ASSETS.map((url) =>
-          fetch(url, { cache: "no-cache" }).then((res) => {
-            if (res && res.ok) return cache.put(url, res.clone());
-          })
-        )
+        CORE_ASSETS.map(async (url) => {
+          const hit = await cache.match(url, { ignoreSearch: url === "./" });
+          if (hit) return;
+          const res = await fetch(url, { cache: "no-cache" });
+          if (res && res.ok) await cache.put(url, res.clone());
+        })
       );
     })()
   );
@@ -36,6 +36,9 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
+      if (self.registration && self.registration.navigationPreload) {
+        try { await self.registration.navigationPreload.enable(); } catch (_) {}
+      }
       const keys = await caches.keys();
       await Promise.all(
         keys.map((k) => {
@@ -84,39 +87,35 @@ self.addEventListener("fetch", (event) => {
     (async () => {
       const cache = await caches.open(CACHE_NAME);
       const isNav = req.mode === "navigate" || urlObj.pathname.endsWith(".html") || urlObj.pathname.endsWith("/") || urlObj.pathname.endsWith("/p3");
-      let cached = await cache.match(req, { ignoreSearch: isNav });
-
-      if (!cached && isNav) {
-        cached = (await cache.match("./index.html", { ignoreSearch: true })) || (await cache.match("./", { ignoreSearch: true }));
-      }
+      let cached = isNav
+        ? ((await cache.match("./", { ignoreSearch: true })) || (await cache.match(req, { ignoreSearch: true })))
+        : (await cache.match(req, { ignoreSearch: false }));
 
       const fetchFresh = () =>
-        fetch(req, { cache: "no-store" })
+        fetch(req, { cache: "no-cache" })
           .then((netRes) => {
             if (netRes && netRes.ok && netRes.type === "basic") {
-              const cacheKey = isNav && urlObj.search ? urlObj.origin + urlObj.pathname : req;
+              const cacheKey = isNav ? "./" : req;
               cache.put(cacheKey, netRes.clone()).catch(() => {});
             }
             return netRes;
           })
           .catch(() => null);
 
-      if (isNav) {
-        const freshPromise = fetchFresh();
-        const netOrTimeout = await Promise.race([
-          freshPromise,
-          new Promise((resolve) => setTimeout(() => resolve(null), 5500))
-        ]);
-        if (netOrTimeout) return netOrTimeout;
-        if (cached) {
-          event.waitUntil(freshPromise);
-          return cached;
-        }
-      }
-
+      // Instant Cache-First (<30ms) + background Stale-While-Revalidate (ETag/304)
       if (cached) {
         event.waitUntil(fetchFresh());
         return cached;
+      }
+
+      if (isNav && event.preloadResponse) {
+        try {
+          const preloaded = await event.preloadResponse;
+          if (preloaded && preloaded.ok && preloaded.type === "basic") {
+            cache.put("./", preloaded.clone()).catch(() => {});
+            return preloaded;
+          }
+        } catch (_) {}
       }
 
       const netRes = await fetchFresh();
@@ -137,15 +136,19 @@ self.addEventListener("message", (event) => {
   if (event.data.type === "SKIP_WAITING") {
     self.skipWaiting();
   } else if (event.data.type === "WARM_CACHE_P3") {
+    const force = Boolean(event.data && event.data.force);
     event.waitUntil(
       (async () => {
         const cache = await caches.open(CACHE_NAME);
         await Promise.allSettled(
-          CORE_ASSETS.map((url) =>
-            fetch(url, { cache: "no-cache" }).then((res) => {
-              if (res && res.ok) return cache.put(url, res.clone());
-            })
-          )
+          CORE_ASSETS.map(async (url) => {
+            if (!force) {
+              const hit = await cache.match(url, { ignoreSearch: url === "./" });
+              if (hit) return;
+            }
+            const res = await fetch(url, { cache: "no-cache" });
+            if (res && res.ok) return cache.put(url, res.clone());
+          })
         );
         if (event.source && event.source.postMessage) {
           event.source.postMessage({ type: "P3_CACHE_WARMED", cacheName: CACHE_NAME });
