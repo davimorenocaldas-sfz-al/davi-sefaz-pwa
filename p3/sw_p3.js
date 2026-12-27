@@ -5,7 +5,7 @@
  * "davi-sefaz-interior-*" do PWA principal para coexistência sem interferência).
  * ============================================================================ */
 
-const CACHE_NAME = "futuroafe-p3-v1-c55b35e2";
+const CACHE_NAME = "futuroafe-p3-v1-036713b2";
 
 const CORE_ASSETS = [
   "./",
@@ -37,7 +37,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
       if (self.registration && self.registration.navigationPreload) {
-        try { await self.registration.navigationPreload.enable(); } catch (_) {}
+        try { await self.registration.navigationPreload.disable(); } catch (_) {}
       }
       const keys = await caches.keys();
       await Promise.all(

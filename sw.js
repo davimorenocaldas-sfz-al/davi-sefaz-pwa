@@ -8,7 +8,7 @@
  *      para que a Fila Automática controle o envio real sem falso positivo de cache.
  * ============================================================================ */
 
-const CACHE_NAME = "davi-sefaz-interior-v16-8d0340a4";
+const CACHE_NAME = "davi-sefaz-interior-v16-77b69acd";
 
 const CORE_ASSETS = [
   "./",
@@ -41,7 +41,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
       if (self.registration && self.registration.navigationPreload) {
-        try { await self.registration.navigationPreload.enable(); } catch (_) {}
+        try { await self.registration.navigationPreload.disable(); } catch (_) {}
       }
       const keys = await caches.keys();
       await Promise.all(
