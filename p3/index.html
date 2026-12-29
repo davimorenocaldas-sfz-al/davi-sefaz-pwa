@@ -704,6 +704,29 @@
       color: var(--danger);
       background: var(--danger-bg);
     }
+    .p3-blind-prep-lock-bar {
+      margin-top: 8px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px dashed var(--p3-gold);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      line-height: 1.42;
+    }
+    .p3-post-prep-hints-box {
+      margin-top: 9px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--success);
+      background: var(--bg-subtle);
+    }
+    .p3-post-prep-hints-title {
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: var(--success);
+      margin-bottom: 5px;
+    }
 
     /* Inline Contest Drawer & Status Banner (All P3 Discursive Resources) */
     .badge.contested {
@@ -2843,6 +2866,83 @@
       return { solved, hits, headHits, totalQs, rec, isDominioRua };
     }
 
+    function getCasePrepLockStateP3(c) {
+      if (!c || !c.caso_id) {
+        return { solvedActive: 0, totalActive: 0, isPrepCompleted: true, hintsUnlocked: true };
+      }
+      const allCaseQs = (p3Db.questoes || []).filter((q) => q.caso_id === c.caso_id);
+      const activeQs = allCaseQs.filter((q) => !evalQuestionFlagsP3(q).isEliminated);
+      const pool = activeQs.length ? activeQs : allCaseQs;
+      const blindMode = typeof isBlindRedoModeP3 === "function" && isBlindRedoModeP3();
+      let solvedActive = 0;
+      for (const cq of pool) {
+        const cfl = evalQuestionFlagsP3(cq);
+        const blindPending = blindMode && typeof isBlindUnansweredInSession === "function" && isBlindUnansweredInSession(cq.id_unico);
+        if (cfl.hasAnswer && !blindPending) solvedActive++;
+      }
+      const totalActive = pool.length;
+      const rec = getCaseStreetRecordP3(c.caso_id);
+      const isWritten = !blindMode && (Boolean(c.ja_escrita_folha_real) || rec.status_escrita === "ESCRITA_MAO");
+      const isPrepCompleted = totalActive === 0 || solvedActive >= totalActive;
+      const hintsUnlocked = isPrepCompleted || isWritten;
+      return { solvedActive, totalActive, isPrepCompleted, hintsUnlocked };
+    }
+
+    function getDisplayCaseTituloP3(c) {
+      if (!c) return "";
+      const st = getCasePrepLockStateP3(c);
+      if (st.hintsUnlocked) return c.titulo || c.titulo_prova_cega || "";
+      return c.titulo_prova_cega || c.titulo || "";
+    }
+
+    function renderCasePostPrepHintsHtmlP3(c) {
+      if (!c) return "";
+      const st = getCasePrepLockStateP3(c);
+      if (!st.hintsUnlocked) {
+        return `
+          <div class="p3-blind-prep-lock-bar" data-p3-blind-prep-lock="1">
+            🧠 <strong>Modo Prova Real (Sem Dicas):</strong> pense primeiro na estrutura dos quesitos e tente responder às questões preparatórias (<strong>${st.solvedActive}/${st.totalActive}</strong>) — o direcionamento normativo e as dicas do barema serão liberados automaticamente após sua tentativa.
+          </div>`;
+      }
+      const dicas = Array.isArray(c.dicas_pos_preparo) ? c.dicas_pos_preparo : [];
+      if (!dicas.length) return "";
+      return `
+        <div class="p3-post-prep-hints-box" data-p3-post-prep-hints="1">
+          <div class="p3-post-prep-hints-title">💡 Direcionamento &amp; Dicas Pós-Preparo (${st.solvedActive}/${st.totalActive} preparatórias concluídas)</div>
+          <ul class="citation-list" style="margin:0;">
+            ${dicas.map((h) => `<li style="font-size:0.79rem;">${formatRichText(h)}</li>`).join("")}
+          </ul>
+        </div>`;
+    }
+
+    function getPreAnswerQuesitoBadgeP3(q) {
+      const raw = String((q && q.quesito_foco) || "").trim();
+      if (!raw) return "Questão Preparatória";
+      if (/^[a-e]$/i.test(raw)) return `Quesito ${raw.toLowerCase()}`;
+      if (/^tiro\s+r[áa]pido/i.test(raw)) return "Tiro Rápido P3";
+      if (/^arsenal\s+curado/i.test(raw)) return "Arsenal Curado P2→P3";
+      const head = raw.split(/\s*[—–:\-]\s*/)[0].trim();
+      if (/^(?:quesitos?|item|itens|t[óo]pico)/i.test(head) && head.length <= 28) return head;
+      return q && q.caso_id ? "Questão Preparatória" : "Treino P3";
+    }
+
+    function getPreAnswerTopicoLabelP3(q) {
+      if (!q) return "";
+      const discNome = q.disciplina_nome || (DISC_META_P3[q.disciplina_cod] || {}).nome || "Discursiva P3";
+      if (q.caso_id && p3CasoById[q.caso_id]) {
+        return `${discNome} • ${getDisplayCaseTituloP3(p3CasoById[q.caso_id])}`;
+      }
+      const rawTop = String(q.topico_edital || "").replace(/`?\[🎯[^\]]*\]`?/g, "").trim();
+      const numMatch = rawTop.match(/^(?:Item\s+\d+(?:\s+e\s+\d+)?|\d+(?:\.\d+)?)/i);
+      return numMatch ? `${discNome} (${numMatch[0]})` : discNome;
+    }
+
+    function getPreAnswerAncoraLabelP3(ancora) {
+      const raw = String(ancora || "").trim();
+      if (!raw) return "Padrão Cebraspe P3";
+      return raw.replace(/\s*\([^)]*\)/g, "").split(/\s*[—–:]\s*/)[0].trim() || "Padrão Cebraspe P3";
+    }
+
     function ymdFromMsP3(ms) {
       const d = new Date(Number.isFinite(ms) ? ms : Date.now());
       const m = String(d.getMonth() + 1).padStart(2, "0");
@@ -4242,7 +4342,8 @@
         const cElim = isCaseEliminatedP3(c.caso_id);
         const wMark = cElim ? "🗑️ " : ((c.ja_escrita_folha_real || stEsc === "ESCRITA_MAO") ? "✍️ " : (stEsc === "PRONTA_CASA" ? "🏠 " : ""));
         const pendSuffix = (!isElimView && st.matching === 0 && isCasePendingSendToCasaP3(c)) ? " ⏳ falta Enviar p/ Casa" : "";
-        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${wMark}${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/${totalInCase}${pendSuffix}) — ${dmEscapeHtml(c.titulo.slice(0, 36))}</option>`;
+        const dispTit = getDisplayCaseTituloP3(c);
+        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${wMark}${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/${totalInCase}${pendSuffix}) — ${dmEscapeHtml(dispTit.slice(0, 42))}</option>`;
       }
       sel.innerHTML = html;
       if ([...sel.options].some((o) => o.value === curVal)) sel.value = curVal;
@@ -5034,7 +5135,10 @@
         const casaMetaTag = fl.isCasaEnviada
           ? `<span>• 🏠 Casa✓</span>`
           : (fl.isCasaEscrita ? `<span>• ✍️ Papel</span>` : (fl.isCasaPendente ? `<span>• ⏳ Pend.Casa</span>` : ""));
-        const prefixTitle = q.caso_titulo ? `[${q.caso_id}] ${q.caso_titulo} — ` : (q.topico_edital ? `${q.topico_edital} — ` : "");
+        const parentC = q.caso_id ? p3CasoById[q.caso_id] : null;
+        const safeCasoTit = parentC ? getDisplayCaseTituloP3(parentC) : q.caso_titulo;
+        const safeTopTit = (!fl.hasAnswer || blindMode) ? getPreAnswerTopicoLabelP3(q) : (q.topico_edital || "");
+        const prefixTitle = safeCasoTit ? `[${q.caso_id}] ${safeCasoTit} — ` : (safeTopTit ? `${safeTopTit} — ` : "");
         const snipHtml = highlightSearchSnippetP3(`${prefixTitle}${q.enunciado || ""}`, trimQuery, 155);
         return `
           <button type="button" class="p3-search-result-item ${idx === p3CurrentIndex ? "is-current" : ""}" data-jump-qid="${dmEscapeHtml(q.id_unico)}" onclick="jumpToSearchedQuestionP3('${q.id_unico}')">
@@ -5558,6 +5662,10 @@
         const bannerElimBtnHtml = !cElim.eliminada
           ? `<button type="button" class="btn-sm btn-elim-case-p3 ${cElimBannerOpen ? "open" : ""}" id="btnEliminateCaseBannerP3" onclick="toggleCaseElimDrawerP3('CASO_BANNER','${c.caso_id}')" title="Eliminar TODA esta discursiva (expurga o caso 30L e todas as ${caseQs.length} questões de apoio do treino, NPD e FSRS)">🗑️ Eliminar Discursiva</button>`
           : `<button type="button" class="btn-sm primary" id="btnRestoreCaseBannerP3" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_BANNER')">↺ Restaurar Discursiva</button>`;
+        const casePrepLock = getCasePrepLockStateP3(c);
+        const prepLockBadge = casePrepLock.hintsUnlocked
+          ? `<span class="badge" style="color:var(--success); border-color:var(--success);" title="Você já tentou as questões preparatórias — direcionamento e dicas normativas liberados">💡 Dicas Liberadas</span>`
+          : `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);" title="Modo Prova Real: pense primeiro sem dicas e responda às questões preparatórias para liberar o direcionamento">🧠 Prova Real (Sem Dicas)</span>`;
         caseBox.innerHTML = `
           <div class="case-banner">
             <div class="case-banner-head">
@@ -5565,12 +5673,13 @@
                 <div style="display:flex; gap:5px; flex-wrap:wrap; margin-bottom:4px;">
                   ${renderFonteBadgeHtmlP3(c)}
                   ${streetProgBadge}
+                  ${prepLockBadge}
                   ${hwMiniBadge}
                   ${typeof cRec.barema_nc10 === "number" ? `<span class="badge">🎯 Barema: ${cRec.barema_nc10.toFixed(2).replace(".", ",")}/10</span>` : ""}
                   ${cContest.contestada ? `<span class="badge contested">🚨 Caso Contestado</span>` : ""}
                   ${cElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
                 </div>
-                <div class="case-banner-title">📄 ${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</div>
+                <div class="case-banner-title">📄 ${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(getDisplayCaseTituloP3(c))}</div>
                 ${renderCorrelatosChipsHtmlP3(c, "treino")}
               </div>
               <div style="display:flex; gap:5px; flex-wrap:wrap;">
@@ -5581,7 +5690,7 @@
                 <button type="button" class="btn-sm" onclick="toggleCaseComandoBox()">${p3CaseCmdExpanded ? "▲ Ocultar Comando" : "▼ Comando 30L"}</button>
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
                 ${streetToCasaBtnHtml}
-                <button type="button" class="btn-sm gold" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Espelho 30L</button>
+                <button type="button" class="btn-sm gold" onclick="openFullCaseEspelhoModal('${c.caso_id}')" title="${casePrepLock.hintsUnlocked ? "Abrir espelho completo de 30 linhas" : "Inicia oculto (Tap-to-Reveal) enquanto restarem questões preparatórias não tentadas"}">${casePrepLock.hintsUnlocked ? "📖 Espelho 30L" : "🔒 Espelho 30L"}</button>
               </div>
             </div>
             ${bannerCaseNivelOpen ? `
@@ -5595,7 +5704,7 @@
             ${!cElim.eliminada ? renderContestWidgetHtmlP3("CASO_BANNER", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true) : ""}
             ${renderCaseElimWidgetHtmlP3("CASO_BANNER", c.caso_id, true)}
             <div class="case-steps-row">${stepsHtml}</div>
-            ${p3CaseCmdExpanded ? `<div class="case-comando-box">${formatRichText(c.comando_30l)}</div>` : ""}
+            ${p3CaseCmdExpanded ? `<div class="case-comando-box">${formatRichText(c.comando_30l)}${renderCasePostPrepHintsHtmlP3(c)}</div>` : ""}
           </div>`;
       } else {
         caseBox.innerHTML = "";
@@ -5881,8 +5990,8 @@
               ${renderFonteBadgeHtmlP3(q)}
               <span class="badge disc">${discInfo.icon} ${dmEscapeHtml(q.disciplina_nome)}</span>
               <span class="badge ${q.modalidade === "MC" ? "mod-mc" : "mod-ce"}">${q.modalidade === "MC" ? "🅰️ Múltipla Escolha" : "⚖️ Certo/Errado"}</span>
-              <button type="button" class="badge badge-btn-nivel lvl-${effHeaderNiv.num}" id="btnHeaderNivelBadgeP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Toque para alterar o nível desta questão (${dmEscapeHtml(effHeaderNiv.ancora)})">${effHeaderNiv.isCustom ? "⚖️ " : ""}Nível ${effHeaderNiv.num}/5 — ${dmEscapeHtml(effHeaderNiv.label)} ▾</button>
-              <span class="badge">${dmEscapeHtml(q.quesito_foco || "")}</span>
+              <button type="button" class="badge badge-btn-nivel lvl-${effHeaderNiv.num}" id="btnHeaderNivelBadgeP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Toque para alterar o nível desta questão (${dmEscapeHtml(isRevealed ? effHeaderNiv.ancora : getPreAnswerAncoraLabelP3(effHeaderNiv.ancora))})">${effHeaderNiv.isCustom ? "⚖️ " : ""}Nível ${effHeaderNiv.num}/5 — ${dmEscapeHtml(effHeaderNiv.label)} ▾</button>
+              <span class="badge">${dmEscapeHtml(isRevealed ? (q.quesito_foco || "") : getPreAnswerQuesitoBadgeP3(q))}</span>
               ${fl.isContested ? `<span class="badge contested">🚨 Contestada</span>` : ""}
             </div>
             <div class="q-actions">
@@ -5902,7 +6011,7 @@
           ${preNivelDrawerHtml}
           ${contestQuestionHtml}
           ${elimBannerHtml}
-          <div class="q-topico-line">📌 ${dmEscapeHtml(q.topico_edital || "")} • 🏛️ ${dmEscapeHtml(effHeaderNiv.ancora)}</div>
+          <div class="q-topico-line">📌 ${isRevealed ? `${dmEscapeHtml(q.topico_edital || "")} • 🏛️ ${dmEscapeHtml(effHeaderNiv.ancora)}` : `${dmEscapeHtml(getPreAnswerTopicoLabelP3(q))} • 🏛️ ${dmEscapeHtml(getPreAnswerAncoraLabelP3(effHeaderNiv.ancora))}`}</div>
           <div class="q-enunciado">${formatRichText(q.enunciado)}</div>
           ${confBarHtml}
           ${optionsHtml}
@@ -7801,7 +7910,7 @@
               ${c.ja_escrita_folha_real ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Já Escrita (${dmEscapeHtml(c.nota_folha_real_davi)})</span>` : `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">🔥 Inédita na Folha</span>`}
               ${spElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
             </div>
-            <h3 style="font-size:0.97rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
+            <h3 style="font-size:0.97rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(p3Sprint60Revealed ? c.titulo : getDisplayCaseTituloP3(c))}</h3>
             ${c.professor_autor ? `<div style="font-size:0.73rem; color:var(--text-muted);">👨‍🏫 ${dmEscapeHtml(c.professor_autor)} • ${dmEscapeHtml(c.banca_orgao_ano || "")}</div>` : ""}
             ${renderCorrelatosChipsHtmlP3(c, "sprint60")}
           </div>
@@ -7831,6 +7940,7 @@
             <span class="badge">${dmEscapeHtml(esqBadgeTxt)}</span>
           </div>
           <div style="font-size:0.85rem;">${formatRichText(c.comando_30l)}</div>
+          ${p3Sprint60Revealed ? renderCasePostPrepHintsHtmlP3(c) : (!getCasePrepLockStateP3(c).hintsUnlocked ? renderCasePostPrepHintsHtmlP3(c) : "")}
           ${verbLadder.length ? `<div style="margin-top:7px; padding-top:6px; border-top:1px dashed var(--border); font-size:0.76rem; color:var(--text-secondary);"><strong>🪜 Escada dos Verbos (Mód. 14):</strong> ${verbLadder.map((v) => dmEscapeHtml(v)).join(" • ")}</div>` : ""}
         </div>
 
@@ -7972,7 +8082,8 @@
       stopExam65TimerP3();
       p3BaremaBaseFsrsByKey = {};
       p3Sprint60Active = false;
-      p3StreetClozeActive = false;
+      const lockSt = getCasePrepLockStateP3(p3CasoById[casoId]);
+      p3StreetClozeActive = !lockSt.hintsUnlocked;
       p3StreetClozeRevealed = {};
       p3ActiveModalCasoId = casoId;
       renderCaseModalHtmlP3(casoId);
@@ -7986,6 +8097,7 @@
       const effCaseNiv = getEffectiveCaseNivelP3(c);
       const mastery = getCaseMasteryMetricsP3(c);
       const rec = mastery.rec;
+      const caseModalLock = getCasePrepLockStateP3(c);
 
       const flashList = Array.isArray(c.perguntas_flash_mental) ? c.perguntas_flash_mental : [];
       const flashHtml = flashList.length ? `
@@ -8067,6 +8179,7 @@
       const kd = c.kit_transversal_dnp || {};
       const kdTerms = Array.isArray(kd.termos_aderencia_direta) ? kd.termos_aderencia_direta : [];
       const kdVerbs = Array.isArray(kd.escada_verbos) ? kd.escada_verbos : [];
+      const dnpClozeHid = p3StreetClozeActive && !p3StreetClozeRevealed["dnp_strat"];
       const dnpCaseBoxHtml = (kdTerms.length || kd.citacao_ascendente_modelo) ? `
         <div class="p3-mod-box citacao" style="margin-bottom:10px;" id="p3CaseDnpStrategyBox">
           <div class="p3-mod-title" style="color:var(--p3-gold);">
@@ -8074,8 +8187,12 @@
             <span class="badge">${dmEscapeHtml(kd.esqueleto_tipo || "MOLDE_30L")}</span>
           </div>
           ${kdVerbs.length ? `<div style="font-size:0.78rem; color:var(--text-secondary); margin-bottom:5px;"><strong>🪜 Escada dos Verbos:</strong> ${kdVerbs.map((v) => dmEscapeHtml(v)).join(" • ")}</div>` : ""}
-          ${kdTerms.length ? `<div class="trigger-chips" style="margin-bottom:6px;">${kdTerms.map((t) => `<span class="trigger-chip">🔑 ${dmEscapeHtml(t)}</span>`).join("")}</div>` : ""}
-          ${kd.citacao_ascendente_modelo ? `<div style="font-size:0.79rem;"><strong>⚖️ Citação Ascendente Blindada:</strong> <code>nos termos do ${dmEscapeHtml(kd.citacao_ascendente_modelo)}</code></div>` : ""}
+          <div class="cloze-reveal-box ${dnpClozeHid ? "is-hidden" : ""}" onclick="toggleSingleClozeItemP3('${c.caso_id}','dnp_strat')">
+            <div class="cloze-secret">
+              ${kdTerms.length ? `<div class="trigger-chips" style="margin-bottom:6px;">${kdTerms.map((t) => `<span class="trigger-chip">🔑 ${dmEscapeHtml(t)}</span>`).join("")}</div>` : ""}
+              ${kd.citacao_ascendente_modelo ? `<div style="font-size:0.79rem;"><strong>⚖️ Citação Ascendente Blindada:</strong> <code>nos termos do ${dmEscapeHtml(kd.citacao_ascendente_modelo)}</code></div>` : ""}
+            </div>
+          </div>
         </div>` : "";
 
       const modelClozeHid = p3StreetClozeActive && !p3StreetClozeRevealed["modelo_30l"];
@@ -8107,6 +8224,12 @@
       const modalContestOpen = p3ContestDrawerOpenKey === `CASO_MODAL:${c.caso_id}`;
       const modalElim = getCaseElimStateP3(c.caso_id);
       const modalElimOpen = p3CaseElimDrawerOpenKey === `CASO_MODAL:${c.caso_id}`;
+      const modalTitleStr = (!caseModalLock.hintsUnlocked && p3StreetClozeActive) ? getDisplayCaseTituloP3(c) : c.titulo;
+      const modalPostHintsHtml = (caseModalLock.hintsUnlocked && !p3StreetClozeActive)
+        ? renderCasePostPrepHintsHtmlP3(c)
+        : (!caseModalLock.hintsUnlocked && !p3StreetClozeActive && Array.isArray(c.dicas_pos_preparo) && c.dicas_pos_preparo.length
+          ? `<div class="p3-post-prep-hints-box" data-p3-post-prep-hints="1"><div class="p3-post-prep-hints-title">💡 Direcionamento &amp; Dicas do Barema (Revelado manualmente)</div><ul class="citation-list" style="margin:0;">${c.dicas_pos_preparo.map((h) => `<li style="font-size:0.79rem;">${formatRichText(h)}</li>`).join("")}</ul></div>`
+          : renderCasePostPrepHintsHtmlP3(c));
       const modal = document.getElementById("p3ModalContent");
       modal.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:10px;">
@@ -8120,7 +8243,7 @@
               ${modalContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
               ${modalElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
             </div>
-            <h3 style="font-size:1rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
+            <h3 style="font-size:1rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(modalTitleStr)}</h3>
             <div style="font-size:0.73rem; color:var(--text-muted); margin-top:2px;">
               🏛️ ${dmEscapeHtml(c.banca_orgao_ano || effCaseNiv.ancora || "")}
               ${c.professor_autor ? ` • 👨‍🏫 ${dmEscapeHtml(c.professor_autor)}` : ""}
@@ -8160,6 +8283,7 @@
         <div class="p3-mod-box" style="margin-bottom:10px;">
           <div class="p3-mod-title">📄 Comando Oficial Cebraspe (Até 30 Linhas)</div>
           <div style="font-size:0.86rem;">${formatRichText(c.comando_30l)}</div>
+          ${modalPostHintsHtml}
         </div>
 
         ${flashHtml}
@@ -8628,8 +8752,8 @@
                   ${cContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
                   ${cElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
                 </div>
-                <h3 style="font-size:0.93rem; font-weight:900; margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
-                <div style="font-size:0.75rem; color:var(--text-muted);">📌 ${dmEscapeHtml(c.topico_edital)}${c.professor_autor ? ` • 👨‍🏫 ${dmEscapeHtml(c.professor_autor)}` : ""}${effCaseNiv.ancora ? ` • 🏛️ ${dmEscapeHtml(effCaseNiv.ancora)}` : ""}</div>
+                <h3 style="font-size:0.93rem; font-weight:900; margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(getDisplayCaseTituloP3(c))}</h3>
+                <div style="font-size:0.75rem; color:var(--text-muted);">📌 ${dmEscapeHtml(getCasePrepLockStateP3(c).hintsUnlocked ? c.topico_edital : c.disciplina_nome)}${c.professor_autor ? ` • 👨‍🏫 ${dmEscapeHtml(c.professor_autor)}` : ""}${effCaseNiv.ancora ? ` • 🏛️ ${dmEscapeHtml(getCasePrepLockStateP3(c).hintsUnlocked ? effCaseNiv.ancora : getPreAnswerAncoraLabelP3(effCaseNiv.ancora))}` : ""}</div>
                 ${renderCorrelatosChipsHtmlP3(c, "espelho")}
               </div>
               <div style="display:flex; gap:6px; flex-wrap:wrap;">
@@ -9886,13 +10010,19 @@
           ${renderContestWidgetHtmlP3("GURUJA", "GURUJA", safeCid, `Cartão Guruja ${safeCid}`, true)}
           ${linkedCaso ? renderCaseElimWidgetHtmlP3("GURUJA_CARD", safeCid, true) : ""}
 
-          ${triggersHtml}
           ${cenarioHtml}
-          ${modelHtml}
-
-          <div style="margin-top:8px;">
-            ${renderGurujaDocxBlocksHtmlP3(card.blocos)}
-          </div>
+          ${(linkedCaso && !getCasePrepLockStateP3(linkedCaso).hintsUnlocked)
+            ? `<details class="p3-orig-mirror-accordion" data-guruja-prep-lock="1" style="margin-top:8px;">
+                 <summary>🔒 Espelho, Gatilhos &amp; Comentários Guruja (${getCasePrepLockStateP3(linkedCaso).solvedActive}/${getCasePrepLockStateP3(linkedCaso).totalActive} preparatórias respondidas — pense primeiro e treine as 4 questões antes de abrir)</summary>
+                 <div class="orig-mirror-body">
+                   ${triggersHtml}
+                   ${modelHtml}
+                   <div style="margin-top:8px;">${renderGurujaDocxBlocksHtmlP3(card.blocos)}</div>
+                 </div>
+               </details>`
+            : `${triggersHtml}
+               ${modelHtml}
+               <div style="margin-top:8px;">${renderGurujaDocxBlocksHtmlP3(card.blocos)}</div>`}
 
           <div style="display:flex; gap:7px; flex-wrap:wrap; margin-top:12px; padding-top:10px; border-top:1px solid var(--border);">
             ${linkedCaso
