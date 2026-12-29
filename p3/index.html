@@ -660,19 +660,49 @@
       overflow-wrap: anywhere;
     }
 
-    /* Inline Eliminate Drawer (3 Chips) */
+    /* Inline Eliminate Drawer (Questão de Apoio vs. Discursiva Inteira) */
     .elim-drawer {
       background: var(--danger-bg);
       border: 1px solid var(--danger);
       border-radius: 8px;
       padding: 9px 10px;
-      margin-bottom: 10px;
+      margin: 7px 0 10px;
     }
     .elim-chips-row {
       display: flex;
       gap: 6px;
       flex-wrap: wrap;
       margin-top: 6px;
+    }
+    .elim-scope-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 6px 0 4px;
+    }
+    .elim-scope-tab {
+      flex: 1 1 170px;
+      min-width: 0;
+      padding: 6px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: left;
+    }
+    .elim-scope-tab.active {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+    .btn-elim-case-p3.open,
+    .btn-elim-case-p3.is-eliminated {
+      border-color: var(--danger);
+      color: var(--danger);
+      background: var(--danger-bg);
     }
 
     /* Inline Contest Drawer & Status Banner (All P3 Discursive Resources) */
@@ -2009,6 +2039,7 @@
         <span class="kpi-pill gold" id="pillCasaReadyP3" onclick="openFilaEscritaCasaP3()" title="Fila de Discursivas Preparadas na Rua p/ Redigir à Mão em Casa">🏠 Casa: 0 prontas • 9 escritas</span>
         <span class="kpi-pill" id="pillGurujaP3" onclick="switchP3Tab('guruja')" title="Guia de Dicas Estratégicas &amp; Importador Guruja">🦉 Guruja: 0/42</span>
         <span class="kpi-pill contested hidden" id="pillContestedP3" onclick="openContestedAuditCenterP3()" title="Recursos P3 marcados com suspeita de erro para revisão e reauditoria">🚨 Contestadas: 0</span>
+        <span class="kpi-pill contested hidden" id="pillEliminatedP3" onclick="openEliminatedAuditCenterP3()" title="Discursivas inteiras e questões de apoio eliminadas (toque p/ revisar ou restaurar)">🗑️ Eliminadas: 0</span>
         <span class="kpi-pill" id="pillTodayP3" title="Questões estudadas hoje no Modo P3">🔥 Hoje: 0</span>
         <button type="button" class="kpi-pill gold hidden" id="btnInstallP3Pwa" onclick="triggerInstallP3Pwa()">📲 Instalar App P3</button>
         <button type="button" class="kpi-pill" id="btnOfflineInfoP3" onclick="openP3OfflineModal()" title="Status Offline, Instalação de 2º Ícone e Backup">📡 Offline &amp; Sync</button>
@@ -2141,6 +2172,7 @@
               <select id="fltCaso" class="form-control" onchange="onP3FilterChange(true)">
                 <option value="ALL">📄 Todas as 104 Discursivas</option>
               </select>
+              <div id="p3SelectedCasoActionRow" class="hidden" style="margin-top:6px;"></div>
             </div>
 
             <div class="form-group">
@@ -2158,7 +2190,9 @@
                 <option value="FAV">⭐ Favoritas</option>
                 <option value="HITS">✅ Acertadas</option>
                 <option value="CONTEST">🚨 Contestadas</option>
-                <option value="ELIMINATED">🗑️ Eliminadas</option>
+                <option value="ELIMINATED">🗑️ Eliminadas (Todas)</option>
+                <option value="ELIMINATED_CASO">🗑️📄 Discursivas Eliminadas (Caso Inteiro)</option>
+                <option value="ELIMINATED_APOIO">🗑️📝 Só Questões de Apoio Eliminadas</option>
               </select>
             </div>
 
@@ -2270,6 +2304,7 @@
               <option value="RUA">📱 Em Preparo na Rua (Inéditas)</option>
               <option value="ESCRITA_MAO">✍️ Já Redigidas à Mão (30L)</option>
               <option value="CONTEST">🚨 Contestadas (erro/revisão)</option>
+              <option value="ELIMINATED">🗑️ Discursivas Eliminadas</option>
             </select>
           </div>
           <div class="form-group span-2">
@@ -2677,6 +2712,8 @@
     let p3CurrentIndex = 0;
     let p3DraftChoice = null;
     let p3ElimDrawerOpenFor = "";
+    let p3QuestionElimScope = "QUESTAO";
+    let p3CaseElimDrawerOpenKey = "";
     let p3ContestDrawerOpenKey = "";
     let p3QuestionNivelDrawerOpenFor = "";
     let p3CaseNivelDrawerOpenFor = "";
@@ -3764,8 +3801,33 @@
       return { hits: r.acertou ? 1 : 0, misses: r.acertou ? 0 : 1, skips: 0, total: 1 };
     }
 
+    function getCaseElimStorageKeyP3(casoId) {
+      const safeId = String(casoId || "").trim().replace(/[^A-Za-z0-9_.:-]/g, "_").replace(/_+/g, "_").slice(0, 96);
+      return safeId ? `__caso__${safeId}` : "";
+    }
+
+    function getCaseElimStateP3(casoId) {
+      const safeId = String(casoId || "").trim().replace(/[^A-Za-z0-9_.:-]/g, "_").replace(/_+/g, "_").slice(0, 96);
+      const key = safeId ? `__caso__${safeId}` : "";
+      const r = (key && p3Progress && p3Progress.respostas && p3Progress.respostas[key]) || null;
+      const isElim = !!(r && r.eliminada);
+      return {
+        key,
+        safeId,
+        eliminada: isElim,
+        cod: isElim ? String(r.eliminada_motivo_cod || "OUTRO") : "",
+        texto: isElim ? String(r.eliminada_motivo_texto || "") : "",
+        updated_at: (r && r.eliminada_updated_at) || ""
+      };
+    }
+
+    function isCaseEliminatedP3(casoId) {
+      return !!(casoId && getCaseElimStateP3(casoId).eliminada);
+    }
+
     function isFsrsDueP3(q, r, todayYmd) {
       if (!r || r.eliminada || !r.escolha) return false;
+      if (q && q.caso_id && isCaseEliminatedP3(q.caso_id)) return false;
       const today = todayYmd || todayLocalYmd();
       if (r.fsrs_conquered_day === today && r.evocacao === "CABECA" && r.acertou) return false;
       if (r.fsrs_due_ymd) {
@@ -3787,7 +3849,10 @@
 
     function evalQuestionFlagsP3(q) {
       const r = p3Progress.respostas[q.id_unico] || null;
-      const isEliminated = !!(r && r.eliminada);
+      const isQuestionEliminated = !!(r && r.eliminada);
+      const caseElimState = (q && q.caso_id) ? getCaseElimStateP3(q.caso_id) : null;
+      const isCaseEliminated = !!(caseElimState && caseElimState.eliminada);
+      const isEliminated = isQuestionEliminated || isCaseEliminated;
       const isContested = !isEliminated && !!(r && r.contestada);
       const hasAnswer = !!(r && r.escolha);
       const isHit = hasAnswer && r.escolha !== "PULAR" && !!r.acertou;
@@ -3808,6 +3873,9 @@
       const isCasaEscrita = hasCasaStage && (casaStatusEscrita === "ESCRITA_MAO" || !!parentCaso.ja_escrita_folha_real);
       return {
         r,
+        isQuestionEliminated,
+        isCaseEliminated,
+        caseElimState,
         isEliminated,
         isContested,
         hasAnswer,
@@ -3880,6 +3948,8 @@
 
     function matchesStatusP3(flags, st) {
       if (st === "ELIMINATED") return flags.isEliminated;
+      if (st === "ELIMINATED_CASO") return flags.isCaseEliminated;
+      if (st === "ELIMINATED_APOIO") return flags.isQuestionEliminated && !flags.isCaseEliminated;
       if (flags.isEliminated) return false;
       if (st === "CASA_PENDENTE") return flags.isCasaPendente;
       if (st === "CASA_ENVIADA") return flags.isCasaEnviada;
@@ -3913,6 +3983,7 @@
         byFonte[fcod] = { cod: fcod, total: 0, solved: 0, hits: 0, casos: 0, prontasCasa: 0, escritasMao: 0, folhaReal: 0 };
       }
       for (const c of p3Db.casos) {
+        if (isCaseEliminatedP3(c.caso_id)) continue;
         const fc = c.fonte_p3 || "ANTIGRAVITY";
         if (byFonte[fc]) {
           byFonte[fc].casos++;
@@ -3985,15 +4056,52 @@
       populateCasosDropdownP3();
     }
 
+    function renderSelectedCasoActionRowP3() {
+      const rowEl = document.getElementById("p3SelectedCasoActionRow");
+      const sel = document.getElementById("fltCaso");
+      if (!rowEl || !sel) return;
+      const cid = sel.value || "ALL";
+      const c = cid !== "ALL" ? p3CasoById[cid] : null;
+      if (!c) {
+        rowEl.innerHTML = "";
+        rowEl.classList.add("hidden");
+        return;
+      }
+      rowEl.classList.remove("hidden");
+      const cElim = getCaseElimStateP3(c.caso_id);
+      const qCnt = p3Db.questoes.filter((q) => q.caso_id === c.caso_id).length || 4;
+      if (cElim.eliminada) {
+        rowEl.innerHTML = `
+          <div class="elim-drawer" style="margin:0; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+            <span style="font-size:0.77rem; font-weight:800;">🗑️📄 Discursiva <strong>${dmEscapeHtml(c.caso_id)}</strong> eliminada (${dmEscapeHtml(cElim.cod)}${cElim.texto ? ": " + dmEscapeHtml(cElim.texto) : ""})</span>
+            <button type="button" class="btn-sm primary" id="btnRestoreSelectedCasoP3" onclick="restoreEliminatedCaseP3('${c.caso_id}','FLT_CASO')">↺ Restaurar Toda a Discursiva (${qCnt}q)</button>
+          </div>`;
+        return;
+      }
+      const isDrawerOpen = p3CaseElimDrawerOpenKey === `FLT_CASO:${c.caso_id}`;
+      rowEl.innerHTML = `
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap; padding:6px 8px; border-radius:7px; background:var(--bg-subtle); border:1px solid var(--border);">
+          <span style="font-size:0.75rem; color:var(--text-secondary);">📄 Filtrando <strong>${dmEscapeHtml(c.caso_id)}</strong> (${qCnt} questões de apoio)</span>
+          <button type="button" class="btn-sm btn-elim-case-p3 ${isDrawerOpen ? "open" : ""}" id="btnEliminateSelectedCasoP3" onclick="toggleCaseElimDrawerP3('FLT_CASO','${c.caso_id}')">🗑️ Eliminar Toda esta Discursiva (${qCnt}q)</button>
+        </div>
+        ${typeof renderCaseElimWidgetHtmlP3 === "function" ? renderCaseElimWidgetHtmlP3("FLT_CASO", c.caso_id, false) : ""}`;
+    }
+
     function populateCasosDropdownP3() {
       const sel = document.getElementById("fltCaso");
       if (!sel) return;
       const disc = document.getElementById("fltDisciplina").value;
       const fonteEl = document.getElementById("fltFonteP3");
       const fonte = fonteEl ? fonteEl.value : "ALL";
+      const stVal = (document.getElementById("fltStatus") || {}).value || "UNSOLVED";
+      const showElimCases = stVal === "ELIMINATED" || stVal === "ELIMINATED_CASO";
+      const onlyElimCases = stVal === "ELIMINATED_CASO";
       const curVal = sel.value || "ALL";
       const casoFilterTokens = parseSearchTokensP3(p3CasoDropdownFilter);
       const baseCasos = p3Db.casos.filter((c) => {
+        const cElim = isCaseEliminatedP3(c.caso_id);
+        if (onlyElimCases && !cElim) return false;
+        if (!showElimCases && cElim) return false;
         if (fonte !== "ALL" && !matchesFonteP3(c, fonte)) return false;
         if (disc !== "ALL" && c.disciplina_cod !== disc) return false;
         return true;
@@ -4003,25 +4111,29 @@
         : baseCasos;
       const allLbl = casoFilterTokens.length
         ? `🔎 Discursivas filtradas (${casos.length}/${baseCasos.length})`
-        : `📄 Todas as Discursivas (${casos.length})`;
+        : (onlyElimCases ? `🗑️📄 Discursivas Eliminadas (${casos.length})` : `📄 Todas as Discursivas (${casos.length})`);
       let html = `<option value="ALL">${dmEscapeHtml(allLbl)}</option>`;
       for (const c of casos) {
         let solvedInCase = 0;
+        let totalInCase = 0;
         for (const q of p3Db.questoes) {
           if (q.caso_id === c.caso_id) {
+            totalInCase++;
             const fl = evalQuestionFlagsP3(q);
-            if (!fl.isEliminated && fl.hasAnswer) solvedInCase++;
+            if ((!fl.isEliminated || showElimCases) && fl.hasAnswer) solvedInCase++;
           }
         }
         const effCaseNiv = getEffectiveCaseNivelP3(c);
         const fMeta = FONTE_META_P3[c.fonte_p3] || FONTE_META_P3.ANTIGRAVITY;
         const stEsc = getCaseStreetRecordP3(c.caso_id).status_escrita;
-        const wMark = (c.ja_escrita_folha_real || stEsc === "ESCRITA_MAO") ? "✍️ " : (stEsc === "PRONTA_CASA" ? "🏠 " : "");
-        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${wMark}${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/4) — ${dmEscapeHtml(c.titulo.slice(0, 36))}</option>`;
+        const cElim = isCaseEliminatedP3(c.caso_id);
+        const wMark = cElim ? "🗑️ " : ((c.ja_escrita_folha_real || stEsc === "ESCRITA_MAO") ? "✍️ " : (stEsc === "PRONTA_CASA" ? "🏠 " : ""));
+        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${wMark}${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/${totalInCase || 4}) — ${dmEscapeHtml(c.titulo.slice(0, 36))}</option>`;
       }
       sel.innerHTML = html;
       if ([...sel.options].some((o) => o.value === curVal)) sel.value = curVal;
       else sel.value = "ALL";
+      renderSelectedCasoActionRowP3();
     }
 
     function updateFilterOptionCountsP3() {
@@ -4038,6 +4150,7 @@
       const etapaCasa = etapaCasaEl ? etapaCasaEl.value : "ALL";
       const qTokens = parseSearchTokensP3(document.getElementById("inpSearchP3").value);
       if (qTokens.length > 0) ensureAllSearchHaysP3();
+      renderSelectedCasoActionRowP3();
 
       const matchesBase = (q, ignoreField) => {
         if (ignoreField !== "unwritten" && !matchesUnwrittenQuestionP3(q)) return false;
@@ -4067,7 +4180,9 @@
         FAV: "⭐ Favoritas",
         HITS: "✅ Acertadas",
         CONTEST: "🚨 Contestadas",
-        ELIMINATED: "🗑️ Eliminadas"
+        ELIMINATED: "🗑️ Eliminadas (Todas)",
+        ELIMINATED_CASO: "🗑️📄 Discursivas Eliminadas (Caso Inteiro)",
+        ELIMINATED_APOIO: "🗑️📝 Só Questões de Apoio Eliminadas"
       };
       const statusCounts = {};
       for (const opt of stSel.options) {
@@ -4261,6 +4376,14 @@
         { val: "HYPERCORRECTION", lbl: "⚡ Hiperc." },
         { val: "FAV", lbl: "⭐ Fav" }
       ];
+      const elimCaseCnt = (statusCounts && typeof statusCounts.ELIMINATED_CASO === "number") ? statusCounts.ELIMINATED_CASO : 0;
+      const elimAllCnt = (statusCounts && typeof statusCounts.ELIMINATED === "number") ? statusCounts.ELIMINATED : 0;
+      if (elimCaseCnt > 0 || curSt === "ELIMINATED_CASO") {
+        items.push({ val: "ELIMINATED_CASO", lbl: "🗑️📄 Disc. Elim." });
+      }
+      if (elimAllCnt > 0 || curSt === "ELIMINATED" || curSt === "ELIMINATED_APOIO") {
+        items.push({ val: "ELIMINATED", lbl: "🗑️ Eliminadas" });
+      }
       stripEl.innerHTML = items.map((it) => {
         const isAct = curSt === it.val || ((it.val === "CASA_PENDENTE" || it.val === "CASA_ENVIADA") && etapaCasa === it.val);
         const cnt = (statusCounts && typeof statusCounts[it.val] === "number") ? statusCounts[it.val] : 0;
@@ -4282,6 +4405,7 @@
       if ((nextSt === "CASA_PENDENTE" || nextSt === "CASA_ENVIADA") && etapaCasaEl && etapaCasaEl.value !== "ALL" && etapaCasaEl.value !== nextSt) {
         etapaCasaEl.value = "ALL";
       }
+      populateCasosDropdownP3();
       onP3FilterChange(true);
     }
 
@@ -4382,7 +4506,9 @@
         FAV: "⭐ Favoritas",
         HITS: "✅ Acertadas",
         CONTEST: "🚨 Contestadas",
-        ELIMINATED: "🗑️ Eliminadas"
+        ELIMINATED: "🗑️ Eliminadas (Todas)",
+        ELIMINATED_CASO: "🗑️📄 Discursivas Eliminadas",
+        ELIMINATED_APOIO: "🗑️📝 Só Questões de Apoio Eliminadas"
       };
       const etapaCasaChipNames = {
         CASA_PENDENTE: "⏳ Etapa: Pendentes Enviar p/ Casa",
@@ -4465,7 +4591,7 @@
       else if (key === "formato") document.getElementById("fltFormato").value = "ALL";
       else if (key === "mod") document.getElementById("fltModalidade").value = "ALL";
       else if (key === "escopo") document.getElementById("fltEscopo").value = "INEDITAS_160";
-      else if (key === "status") document.getElementById("fltStatus").value = "UNSOLVED";
+      else if (key === "status") { document.getElementById("fltStatus").value = "UNSOLVED"; populateCasosDropdownP3(); }
       else if (key === "etapaCasa") { const el = document.getElementById("fltEtapaCasaP3"); if (el) el.value = "ALL"; }
       else if (key === "search") {
         document.getElementById("inpSearchP3").value = "";
@@ -4488,7 +4614,7 @@
       p3CircuitoQids = [];
       const chosenCases = {};
       for (const d of P3_INTERLEAVE_DISC_ORDER) {
-        const candidates = (p3Db.casos || []).filter((c) => c.disciplina_cod === d);
+        const candidates = (p3Db.casos || []).filter((c) => c.disciplina_cod === d && !isCaseEliminatedP3(c.caso_id));
         if (!candidates.length) continue;
         candidates.sort((a, b) => {
           const aw = isCaseAlreadyWrittenOnSheetP3(a) ? 1 : 0;
@@ -4914,6 +5040,7 @@
 
       p3DraftChoice = null;
       p3ElimDrawerOpenFor = "";
+      p3CaseElimDrawerOpenKey = "";
       p3ContestDrawerOpenKey = "";
       renderHeaderKpisP3();
       renderSearchAssistAndResultsP3();
@@ -4937,6 +5064,7 @@
       if (stEl && etapaCasaEl && (stEl.value === "CASA_PENDENTE" || stEl.value === "CASA_ENVIADA") && etapaCasaEl.value !== "ALL" && etapaCasaEl.value !== stEl.value) {
         etapaCasaEl.value = "ALL";
       }
+      populateCasosDropdownP3();
       onP3FilterChange(true);
     }
 
@@ -4987,9 +5115,9 @@
       p3CasoDropdownFilter = "";
       const casoInp = document.getElementById("inpFilterCasoSelectP3");
       if (casoInp) casoInp.value = "";
+      document.getElementById("fltStatus").value = "UNSOLVED";
       populateCasosDropdownP3();
       document.getElementById("fltCaso").value = "ALL";
-      document.getElementById("fltStatus").value = "UNSOLVED";
       const etapaCasaEl = document.getElementById("fltEtapaCasaP3");
       if (etapaCasaEl) etapaCasaEl.value = "ALL";
       document.getElementById("inpSearchP3").value = "";
@@ -5018,6 +5146,7 @@
     function quickFilterUnsolvedP3() {
       switchP3Tab("treino");
       document.getElementById("fltStatus").value = "UNSOLVED";
+      populateCasosDropdownP3();
       onP3FilterChange(true);
     }
 
@@ -5027,6 +5156,7 @@
       if (escSel) {
         let readyCnt = 0;
         for (const c of p3Db.casos) {
+          if (isCaseEliminatedP3(c.caso_id)) continue;
           if (getCaseStreetRecordP3(c.caso_id).status_escrita === "PRONTA_CASA") readyCnt++;
         }
         escSel.value = readyCnt > 0 ? "PRONTA_CASA" : "ALL";
@@ -5047,6 +5177,7 @@
         stEl.value = "FSRS_DUE";
       }
       p3BlindRedoDoneSession = {};
+      populateCasosDropdownP3();
       applyP3Filters("");
     }
 
@@ -5073,6 +5204,7 @@
       if (pillCasaEl) {
         let prontas = 0, escritas = 0;
         for (const c of p3Db.casos) {
+          if (isCaseEliminatedP3(c.caso_id)) continue;
           const stEsc = getCaseStreetRecordP3(c.caso_id).status_escrita;
           if (stEsc === "PRONTA_CASA") prontas++;
           else if (stEsc === "ESCRITA_MAO") escritas++;
@@ -5082,7 +5214,10 @@
 
       const pillGurujaEl = document.getElementById("pillGurujaP3");
       if (pillGurujaEl) {
-        const allGCards = getAllGurujaCardsP3();
+        const allGCards = getAllGurujaCardsP3().filter((gc) => {
+          const sId = sanitizeGurujaCardIdP3(gc.id);
+          return !(p3CasoById[sId] && isCaseEliminatedP3(sId));
+        });
         let gRead = 0;
         for (const gc of allGCards) {
           if (isGurujaCardReadP3(gc.id)) gRead++;
@@ -5100,6 +5235,16 @@
       if (btnExpContestEl) {
         btnExpContestEl.textContent = contestedInfo.total > 0 ? `🚨 Contestadas (${contestedInfo.total}) .md` : "🚨 Contestadas (.md)";
         btnExpContestEl.classList.toggle("is-contested", contestedInfo.total > 0);
+      }
+
+      const elimInfo = typeof countAllEliminatedP3 === "function" ? countAllEliminatedP3() : { casos: [], questoesApoio: [], totalQuestoesEliminadas: 0, any: false };
+      const pillElimEl = document.getElementById("pillEliminatedP3");
+      if (pillElimEl) {
+        const elimLabel = elimInfo.casos.length > 0
+          ? `🗑️ Eliminadas: ${elimInfo.casos.length} disc. • ${elimInfo.totalQuestoesEliminadas}q`
+          : `🗑️ Eliminadas: ${elimInfo.totalQuestoesEliminadas}q`;
+        pillElimEl.textContent = elimLabel;
+        pillElimEl.classList.toggle("hidden", !elimInfo.any);
       }
 
       const npdInfo = computeEstimatedNpd40();
@@ -5144,11 +5289,17 @@
           ? "Você ainda não acionou o botão '🔥 Enviar p/ Casa' em nenhuma questão deste recorte!"
           : (st === "CASA_PENDENTE" || etapaCasa === "CASA_PENDENTE")
             ? "Todas as questões deste recorte já foram enviadas p/ Casa ou redigidas!"
-            : st === "UNSOLVED"
-              ? "Você concluiu todas as questões não resolvidas deste recorte!"
-              : st === "FSRS_DUE"
-                ? "Fila FSRS de Evocação Ativa 100% em dia hoje!"
-                : "Ajuste ou limpe os filtros para continuar treinando na rua.";
+            : st === "ELIMINATED_CASO"
+              ? "Nenhuma discursiva inteira foi eliminada neste recorte!"
+              : st === "ELIMINATED_APOIO"
+                ? "Nenhuma questão de apoio isolada foi eliminada neste recorte!"
+                : st === "ELIMINATED"
+                  ? "Nenhuma discursiva ou questão eliminada neste recorte!"
+                  : st === "UNSOLVED"
+                    ? "Você concluiu todas as questões não resolvidas deste recorte!"
+                    : st === "FSRS_DUE"
+                      ? "Fila FSRS de Evocação Ativa 100% em dia hoje!"
+                      : "Ajuste ou limpe os filtros para continuar treinando na rua.";
         qBox.innerHTML = `
           <div class="card" style="text-align:center; padding:24px 14px;">
             <div style="font-size:1.8rem; margin-bottom:6px;">🎯</div>
@@ -5158,7 +5309,7 @@
             </p>
             <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
               <button type="button" class="btn-sm gold" onclick="resetAllP3Filters()">🧹 Limpar Filtros</button>
-              <button type="button" class="btn-sm primary" onclick="document.getElementById('fltStatus').value='ALL'; if(document.getElementById('fltEtapaCasaP3'))document.getElementById('fltEtapaCasaP3').value='ALL'; onP3FilterChange(true);">📚 Ver Todas deste Recorte</button>
+              <button type="button" class="btn-sm primary" onclick="document.getElementById('fltStatus').value='ALL'; if(document.getElementById('fltEtapaCasaP3'))document.getElementById('fltEtapaCasaP3').value='ALL'; populateCasosDropdownP3(); onP3FilterChange(true);">📚 Ver Todas deste Recorte</button>
             </div>
           </div>`;
         return;
@@ -5209,6 +5360,8 @@
         const cRec = getCaseStreetRecordP3(c.caso_id);
         const cContest = getContestStateP3("CASO", c.caso_id);
         const cBannerDrawerOpen = p3ContestDrawerOpenKey === `CASO_BANNER:${c.caso_id}`;
+        const cElim = getCaseElimStateP3(c.caso_id);
+        const cElimBannerOpen = p3CaseElimDrawerOpenKey === `CASO_BANNER:${c.caso_id}`;
         const hwMiniBadge = cRec.status_escrita === "ESCRITA_MAO"
           ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Redigida à Mão</span>`
           : c.ja_escrita_folha_real
@@ -5217,9 +5370,12 @@
               ? `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">🔥 Pronta p/ Casa</span>`
               : "";
         const streetProgBadge = `<span class="badge" data-case-street-prog="${caseSolvedCnt}/${caseQs.length}" title="Progresso na trilha preparatória de rua desta discursiva">🏃 Rua: ${caseSolvedCnt}/${caseQs.length}${caseSolvedCnt ? ` (${caseHitCnt}✓)` : ""}</span>`;
-        const streetToCasaBtnHtml = cRec.status_escrita !== "ESCRITA_MAO"
+        const streetToCasaBtnHtml = (!cElim.eliminada && cRec.status_escrita !== "ESCRITA_MAO")
           ? `<button type="button" class="btn-sm ${cRec.status_escrita === "PRONTA_CASA" ? "gold" : ""}" id="btnStreetToCasaBannerP3" onclick="toggleCaseReadyForHomeFromStreetP3('${c.caso_id}')" title="1 toque: enviar/remover esta discursiva da Fila Pronta p/ Redigir à Mão em Casa">${cRec.status_escrita === "PRONTA_CASA" ? "🏠 Na Fila Casa ✓" : "🔥 Enviar p/ Casa"}</button>`
           : "";
+        const bannerElimBtnHtml = !cElim.eliminada
+          ? `<button type="button" class="btn-sm btn-elim-case-p3 ${cElimBannerOpen ? "open" : ""}" id="btnEliminateCaseBannerP3" onclick="toggleCaseElimDrawerP3('CASO_BANNER','${c.caso_id}')" title="Eliminar TODA esta discursiva (expurga o caso 30L e todas as ${caseQs.length} questões de apoio do treino, NPD e FSRS)">🗑️ Eliminar Discursiva</button>`
+          : `<button type="button" class="btn-sm primary" id="btnRestoreCaseBannerP3" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_BANNER')">↺ Restaurar Discursiva</button>`;
         caseBox.innerHTML = `
           <div class="case-banner">
             <div class="case-banner-head">
@@ -5230,6 +5386,7 @@
                   ${hwMiniBadge}
                   ${typeof cRec.barema_nc10 === "number" ? `<span class="badge">🎯 Barema: ${cRec.barema_nc10.toFixed(2).replace(".", ",")}/10</span>` : ""}
                   ${cContest.contestada ? `<span class="badge contested">🚨 Caso Contestado</span>` : ""}
+                  ${cElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
                 </div>
                 <div class="case-banner-title">📄 ${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</div>
                 ${renderCorrelatosChipsHtmlP3(c, "treino")}
@@ -5237,7 +5394,8 @@
               <div style="display:flex; gap:5px; flex-wrap:wrap;">
                 <button type="button" class="btn-sm gold" id="btnBannerSprint60P3" onclick="openSprint60sModalP3('${c.caso_id}')" title="Estruturar esta discursiva em 60 segundos na rua">⚡ Sprint 60s</button>
                 <button type="button" class="btn-sm" onclick="toggleCaseNivelBannerDrawerP3('${c.caso_id}')" title="Alterar nível desta questão discursiva de 30 linhas">⚖️ Caso N${effBannerCaseNiv.num}/5 ▾</button>
-                <button type="button" class="btn-sm btn-contest-p3 ${cContest.contestada ? "is-contested" : ""} ${cBannerDrawerOpen ? "open" : ""}" onclick="toggleContestDrawerP3('CASO_BANNER','CASO','${c.caso_id}')" title="Contestar erro no comando, barema ou espelho desta questão discursiva">${cContest.contestada ? "🚨 Caso Contestado" : "🚨 Contestar Caso"}</button>
+                ${!cElim.eliminada ? `<button type="button" class="btn-sm btn-contest-p3 ${cContest.contestada ? "is-contested" : ""} ${cBannerDrawerOpen ? "open" : ""}" onclick="toggleContestDrawerP3('CASO_BANNER','CASO','${c.caso_id}')" title="Contestar erro no comando, barema ou espelho desta questão discursiva">${cContest.contestada ? "🚨 Caso Contestado" : "🚨 Contestar Caso"}</button>` : ""}
+                ${bannerElimBtnHtml}
                 <button type="button" class="btn-sm" onclick="toggleCaseComandoBox()">${p3CaseCmdExpanded ? "▲ Ocultar Comando" : "▼ Comando 30L"}</button>
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
                 ${streetToCasaBtnHtml}
@@ -5252,7 +5410,8 @@
                 </div>
                 <div class="nivel-calibrator-row">${renderCaseNivelButtonsHtmlP3(c.caso_id, effBannerCaseNiv, false)}</div>
               </div>` : ""}
-            ${renderContestWidgetHtmlP3("CASO_BANNER", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true)}
+            ${!cElim.eliminada ? renderContestWidgetHtmlP3("CASO_BANNER", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true) : ""}
+            ${renderCaseElimWidgetHtmlP3("CASO_BANNER", c.caso_id, true)}
             <div class="case-steps-row">${stepsHtml}</div>
             ${p3CaseCmdExpanded ? `<div class="case-comando-box">${formatRichText(c.comando_30l)}</div>` : ""}
           </div>`;
@@ -5264,27 +5423,56 @@
       const discInfo = DISC_META_P3[q.disciplina_cod] || { icon: "📘", nome: q.disciplina_nome };
       const strikedMap = (r && r.striked_alts) ? r.striked_alts : {};
       const touchMode = document.getElementById("selTouchMode").value;
+      const hasLinkedCaso = Boolean(q.caso_id && p3CasoById[q.caso_id]);
+      const linkedCaseQsCount = hasLinkedCaso ? p3Db.questoes.filter((item) => item.caso_id === q.caso_id).length : 0;
 
       let elimBannerHtml = "";
-      if (fl.isEliminated) {
+      if (fl.isCaseEliminated) {
+        const ce = fl.caseElimState || { cod: "OUTRO", texto: "" };
         elimBannerHtml = `
           <div class="elim-drawer" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
-            <span style="font-size:0.8rem; font-weight:800;">🗑️ Eliminada (${dmEscapeHtml(r.eliminada_motivo_cod || "OUTRO")}${r.eliminada_motivo_texto ? ": " + dmEscapeHtml(r.eliminada_motivo_texto) : ""})</span>
-            <button type="button" class="btn-sm primary" onclick="restoreEliminatedP3('${q.id_unico}')">↺ Restaurar Questão</button>
+            <span style="font-size:0.8rem; font-weight:800;">🗑️📄 Discursiva Inteira Eliminada (${dmEscapeHtml(q.caso_id)} • ${dmEscapeHtml(ce.cod || "OUTRO")}${ce.texto ? ": " + dmEscapeHtml(ce.texto) : ""})</span>
+            <button type="button" class="btn-sm primary" onclick="restoreEliminatedCaseP3('${q.caso_id}','QUESTAO_CARD')">↺ Restaurar Toda a Discursiva (${linkedCaseQsCount || 4}q)</button>
+          </div>`;
+      } else if (fl.isQuestionEliminated) {
+        elimBannerHtml = `
+          <div class="elim-drawer" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+            <span style="font-size:0.8rem; font-weight:800;">🗑️${hasLinkedCaso ? "📝 Questão de Apoio Eliminada" : " Eliminada"} (${dmEscapeHtml((r && r.eliminada_motivo_cod) || "OUTRO")}${(r && r.eliminada_motivo_texto) ? ": " + dmEscapeHtml(r.eliminada_motivo_texto) : ""})</span>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              ${hasLinkedCaso ? `<button type="button" class="btn-sm btn-elim-case-p3" onclick="confirmEliminateCaseP3('${q.caso_id}','${dmEscapeHtml((r && r.eliminada_motivo_cod) || "FORA_EDITAL")}','','QUESTAO_CARD')" title="Estender eliminação para a discursiva inteira (${dmEscapeHtml(q.caso_id)}) e todas as suas ${linkedCaseQsCount} questões">🗑️📄 Eliminar Toda a Discursiva</button>` : ""}
+              <button type="button" class="btn-sm primary" onclick="restoreEliminatedP3('${q.id_unico}')">↺ Restaurar Questão</button>
+            </div>
           </div>`;
       } else if (p3ElimDrawerOpenFor === q.id_unico) {
+        const effScope = (hasLinkedCaso && p3QuestionElimScope === "CASO") ? "CASO" : "QUESTAO";
+        const isCaseScope = effScope === "CASO";
+        const scopeTabsHtml = hasLinkedCaso ? `
+          <div class="elim-scope-tabs" role="tablist" aria-label="Escopo da eliminação">
+            <button type="button" class="elim-scope-tab ${isCaseScope ? "active" : ""}" id="btnElimScopeCasoP3" onclick="setQuestionElimScopeP3('CASO')">📄 Toda a Discursiva (${dmEscapeHtml(q.caso_id)} + ${linkedCaseQsCount}q)</button>
+            <button type="button" class="elim-scope-tab ${!isCaseScope ? "active" : ""}" id="btnElimScopeQuestaoP3" onclick="setQuestionElimScopeP3('QUESTAO')">📝 Só esta questão de apoio</button>
+          </div>` : "";
+        const actionFnPrefix = isCaseScope
+          ? `confirmEliminateCaseP3('${q.caso_id}'`
+          : `confirmEliminateP3('${q.id_unico}'`;
+        const actionFnSuffix = isCaseScope ? `,'QUESTAO_CARD')` : `)`;
         elimBannerHtml = `
           <div class="elim-drawer" id="p3EliminateDrawer">
-            <div style="font-size:0.78rem; font-weight:800;">🗑️ Eliminar questão do treino P3 (expurga do placar NPD e FSRS):</div>
+            <div style="font-size:0.78rem; font-weight:800;">
+              ${isCaseScope
+                ? `🗑️📄 Eliminar TODA a Discursiva ${dmEscapeHtml(q.caso_id)} (expurga o caso 30L + todas as ${linkedCaseQsCount} questões de apoio do treino, NPD e FSRS):`
+                : `🗑️ Eliminar apenas esta questão do treino P3 (expurga do placar NPD e FSRS):`}
+            </div>
+            ${scopeTabsHtml}
             <div class="elim-chips-row">
-              <button type="button" class="btn-sm" onclick="confirmEliminateP3('${q.id_unico}','FORA_EDITAL','')">🚫 Fora do Edital</button>
-              <button type="button" class="btn-sm" onclick="confirmEliminateP3('${q.id_unico}','RODAPE_ZEBRA','')">🦓 Rodapé / Zebra</button>
+              <button type="button" class="btn-sm" onclick="${actionFnPrefix},'FORA_EDITAL',''${actionFnSuffix}">🚫 Fora do Edital</button>
+              <button type="button" class="btn-sm" onclick="${actionFnPrefix},'RODAPE_ZEBRA',''${actionFnSuffix}">🦓 Rodapé / Zebra</button>
+              <button type="button" class="btn-sm" onclick="${actionFnPrefix},'BAIXO_ROI_P3',''${actionFnSuffix}">📉 Baixo ROI 10/01</button>
               <button type="button" class="btn-sm" onclick="document.getElementById('p3ElimCustomRow').classList.remove('hidden'); document.getElementById('p3ElimCustomInp').focus();">✏️ Outro motivo</button>
               <button type="button" class="btn-sm" onclick="p3ElimDrawerOpenFor=''; renderCurrentP3Question();">Cancelar</button>
             </div>
             <div id="p3ElimCustomRow" class="search-row hidden" style="margin-top:7px;">
-              <input type="text" id="p3ElimCustomInp" class="form-control" maxlength="160" placeholder="Motivo (ex.: ambígua, prolixa...)" onkeydown="if(event.key==='Enter')confirmEliminateP3('${q.id_unico}','OUTRO',this.value)" />
-              <button type="button" class="btn-sm gold" onclick="confirmEliminateP3('${q.id_unico}','OUTRO',document.getElementById('p3ElimCustomInp').value)">Confirmar</button>
+              <input type="text" id="p3ElimCustomInp" class="form-control" maxlength="160" placeholder="Motivo (ex.: fora do foco, repetida, ambígua...)" onkeydown="if(event.key==='Enter')${actionFnPrefix},'OUTRO',this.value${actionFnSuffix}" />
+              <button type="button" class="btn-sm gold" onclick="${actionFnPrefix},'OUTRO',document.getElementById('p3ElimCustomInp').value${actionFnSuffix}">Confirmar</button>
             </div>
           </div>`;
       }
@@ -5523,8 +5711,10 @@
                 ? `<button type="button" class="btn-sm btn-contest-p3 ${fl.isContested ? "is-contested" : ""} ${qTopContestOpen ? "open" : ""}" id="btnContestQuestionP3" onclick="toggleContestDrawerP3('QUESTAO','QUESTAO','${q.id_unico}')" title="Suspeita de erro no enunciado, gabarito, dispositivo legal ou espelho? Marque para revisão e reauditoria">${fl.isContested ? "🚨 Contestada" : "🚨 Contestar"}</button>`
                 : ""}
               ${!fl.isEliminated
-                ? `<button type="button" class="btn-sm" id="btnEliminateP3" onclick="toggleElimDrawerP3('${q.id_unico}')" title="Eliminar questão ruim">🗑️ Eliminar</button>`
-                : `<button type="button" class="btn-sm primary" onclick="restoreEliminatedP3('${q.id_unico}')">↺ Restaurar</button>`}
+                ? `<button type="button" class="btn-sm" id="btnEliminateP3" onclick="toggleElimDrawerP3('${q.id_unico}')" title="${hasLinkedCaso ? "Eliminar toda a discursiva ou apenas esta questão de apoio" : "Eliminar questão do treino P3"}">🗑️ Eliminar</button>`
+                : (fl.isCaseEliminated
+                  ? `<button type="button" class="btn-sm primary" onclick="restoreEliminatedCaseP3('${q.caso_id}','QUESTAO_CARD')">↺ Restaurar Discursiva</button>`
+                  : `<button type="button" class="btn-sm primary" onclick="restoreEliminatedP3('${q.id_unico}')">↺ Restaurar</button>`)}
             </div>
           </div>
           ${preNivelDrawerHtml}
@@ -5726,9 +5916,26 @@
       renderCurrentP3Question();
     }
 
-    function toggleElimDrawerP3(qid) {
+    function toggleElimDrawerP3(qid, preferredScope = "") {
       p3ContestDrawerOpenKey = "";
-      p3ElimDrawerOpenFor = (p3ElimDrawerOpenFor === qid) ? "" : qid;
+      p3CaseElimDrawerOpenKey = "";
+      if (p3ElimDrawerOpenFor === qid) {
+        p3ElimDrawerOpenFor = "";
+      } else {
+        p3ElimDrawerOpenFor = qid;
+        const q = p3QuestionById[qid];
+        const hasCase = Boolean(q && q.caso_id && p3CasoById[q.caso_id]);
+        if (preferredScope === "CASO" || preferredScope === "QUESTAO") {
+          p3QuestionElimScope = hasCase ? preferredScope : "QUESTAO";
+        } else {
+          p3QuestionElimScope = hasCase ? "CASO" : "QUESTAO";
+        }
+      }
+      renderCurrentP3Question();
+    }
+
+    function setQuestionElimScopeP3(scopeVal) {
+      p3QuestionElimScope = scopeVal === "CASO" ? "CASO" : "QUESTAO";
       renderCurrentP3Question();
     }
 
@@ -5751,7 +5958,8 @@
       p3CurrentIndex = Math.min(prevIdx, Math.max(0, p3Filtered.length - 1));
       renderCurrentP3Question();
       persistP3FiltersState();
-      showP3Toast("🗑️ Questão eliminada e expurgada do placar NPD e FSRS P3.");
+      if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
+      showP3Toast("🗑️ Questão de apoio eliminada e expurgada do placar NPD e FSRS P3.");
     }
 
     function restoreEliminatedP3(qid) {
@@ -5768,11 +5976,261 @@
       p3Progress.historico_eliminacoes.push({ qid, action: "RESTORE", ts: nowIso });
       const prevIdx = p3CurrentIndex;
       saveP3Progress();
-      applyP3Filters("");
-      p3CurrentIndex = Math.min(prevIdx, Math.max(0, p3Filtered.length - 1));
-      renderCurrentP3Question();
-      persistP3FiltersState();
+      populateCasosDropdownP3();
+      if (p3ActiveTab === "treino") {
+        applyP3Filters("");
+        p3CurrentIndex = Math.min(prevIdx, Math.max(0, p3Filtered.length - 1));
+        renderCurrentP3Question();
+        persistP3FiltersState();
+      } else {
+        updateFilterOptionCountsP3();
+        renderHeaderKpisP3();
+        if (p3ActiveTab === "casos") renderCasosTab();
+        else if (p3ActiveTab === "painel") renderPainelP3();
+        else if (p3ActiveTab === "kits") renderKitsP3();
+        else if (p3ActiveTab === "guruja") renderGurujaP3();
+      }
+      if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
       showP3Toast("↺ Questão restaurada aos cadernos P3.");
+    }
+
+    /* ==================== MOTOR DE ELIMINAÇÃO INTEGRAL DA DISCURSIVA (CASO 30L + QUESTÕES DE APOIO) ==================== */
+    function countAllEliminatedP3() {
+      const casos = [];
+      const questoesApoio = [];
+      let totalQuestoesEliminadas = 0;
+      for (const c of (p3Db.casos || [])) {
+        const st = getCaseElimStateP3(c.caso_id);
+        if (st.eliminada) {
+          const qCount = (p3Db.questoes || []).filter((q) => q.caso_id === c.caso_id).length;
+          casos.push({ item: c, state: st, qCount });
+        }
+      }
+      for (const q of (p3Db.questoes || [])) {
+        const fl = evalQuestionFlagsP3(q);
+        if (fl.isEliminated) totalQuestoesEliminadas++;
+        if (fl.isQuestionEliminated && !fl.isCaseEliminated) {
+          questoesApoio.push({ item: q, r: fl.r });
+        }
+      }
+      return {
+        casos,
+        questoesApoio,
+        totalQuestoesEliminadas,
+        any: casos.length > 0 || totalQuestoesEliminadas > 0
+      };
+    }
+
+    function renderCaseElimWidgetHtmlP3(scope, casoId, showBannerWhenClosed = true) {
+      const st = getCaseElimStateP3(casoId);
+      if (!st.safeId) return "";
+      const drawerKey = `${scope}:${st.safeId}`;
+      const domSuffix = `${scope}_${st.safeId}`.replace(/[^A-Za-z0-9_-]/g, "_");
+      const qCnt = (p3Db.questoes || []).filter((q) => q.caso_id === st.safeId).length || 4;
+
+      if (p3CaseElimDrawerOpenKey === drawerKey && !st.eliminada) {
+        return `
+          <div class="elim-drawer" id="p3CaseElimDrawer_${domSuffix}" onclick="event.stopPropagation()">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+              <span style="font-size:0.78rem; font-weight:800;">🗑️📄 Eliminar TODA a Discursiva ${dmEscapeHtml(st.safeId)} (Caso 30L + ${qCnt} questões de apoio):</span>
+              <button type="button" class="btn-sm" onclick="toggleCaseElimDrawerP3('${scope}','${st.safeId}')">✕</button>
+            </div>
+            <div style="font-size:0.72rem; color:var(--text-secondary); margin-top:2px;">Expurga a discursiva de 104 Discursivas, Sprint 60s, Circuito 4×P3, Fila Casa e todas as ${qCnt} questões de apoio do treino, NPD e FSRS (restaurável a qualquer momento):</div>
+            <div class="elim-chips-row">
+              <button type="button" class="btn-sm" data-elim-case-chip="FORA_EDITAL" onclick="confirmEliminateCaseP3('${st.safeId}','FORA_EDITAL','','${scope}')">🚫 Fora do Edital</button>
+              <button type="button" class="btn-sm" data-elim-case-chip="RODAPE_ZEBRA" onclick="confirmEliminateCaseP3('${st.safeId}','RODAPE_ZEBRA','','${scope}')">🦓 Rodapé / Zebra</button>
+              <button type="button" class="btn-sm" data-elim-case-chip="BAIXO_ROI_P3" onclick="confirmEliminateCaseP3('${st.safeId}','BAIXO_ROI_P3','','${scope}')">📉 Baixo ROI 10/01</button>
+              <button type="button" class="btn-sm" onclick="document.getElementById('p3CaseElimCustomRow_${domSuffix}').classList.remove('hidden'); document.getElementById('p3CaseElimInp_${domSuffix}').focus();">✏️ Outro motivo</button>
+              <button type="button" class="btn-sm" onclick="toggleCaseElimDrawerP3('${scope}','${st.safeId}')">Cancelar</button>
+            </div>
+            <div id="p3CaseElimCustomRow_${domSuffix}" class="search-row hidden" style="margin-top:7px;">
+              <input type="text" id="p3CaseElimInp_${domSuffix}" class="form-control" maxlength="160" placeholder="Motivo (ex.: fora do foco, repetida, já dominada)..." onkeydown="if(event.key==='Enter')confirmEliminateCaseP3('${st.safeId}','OUTRO',this.value,'${scope}')" />
+              <button type="button" class="btn-sm gold" onclick="confirmEliminateCaseP3('${st.safeId}','OUTRO',document.getElementById('p3CaseElimInp_${domSuffix}').value,'${scope}')">🗑️ Confirmar Eliminação</button>
+            </div>
+          </div>`;
+      }
+
+      if (st.eliminada && showBannerWhenClosed) {
+        return `
+          <div class="elim-drawer" data-case-elim-banner="${dmEscapeHtml(st.safeId)}" onclick="event.stopPropagation()" style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+            <span style="font-size:0.79rem; font-weight:800;">🗑️📄 DISCURSIVA ELIMINADA (${dmEscapeHtml(st.cod || "OUTRO")}${st.texto ? ": " + dmEscapeHtml(st.texto) : ""}) — ${qCnt} questões de apoio ocultadas</span>
+            <button type="button" class="btn-sm primary" onclick="restoreEliminatedCaseP3('${st.safeId}','${scope}')">↺ Restaurar Discursiva (${qCnt}q)</button>
+          </div>`;
+      }
+      return "";
+    }
+
+    function refreshActiveViewsAfterCaseElimP3(scope, safeId, wasEliminated) {
+      const stEl = document.getElementById("fltStatus");
+      const casoEl = document.getElementById("fltCaso");
+      const stVal = stEl ? stEl.value : "UNSOLVED";
+      const isElimStatus = stVal === "ELIMINATED" || stVal === "ELIMINATED_CASO";
+      if (wasEliminated && casoEl && casoEl.value === safeId && !isElimStatus) {
+        casoEl.value = "ALL";
+      }
+      populateCasosDropdownP3();
+      const prevIdx = p3CurrentIndex;
+      updateFilterOptionCountsP3();
+      p3Filtered = buildFilteredListP3();
+      p3CurrentIndex = Math.min(prevIdx, Math.max(0, p3Filtered.length - 1));
+      renderHeaderKpisP3();
+      renderSearchAssistAndResultsP3();
+
+      if (p3ActiveModalCasoId === safeId) {
+        if (wasEliminated && scope === "CASO_MODAL") {
+          renderCaseModalHtmlP3(safeId);
+        } else if (wasEliminated && scope === "SPRINT60_MODAL") {
+          renderSprint60sModalHtmlP3(safeId);
+        } else if (p3Sprint60Active) {
+          renderSprint60sModalHtmlP3(safeId);
+        } else {
+          renderCaseModalHtmlP3(safeId);
+        }
+      }
+
+      if (p3ActiveTab === "treino") {
+        renderCurrentP3Question();
+        persistP3FiltersState();
+      } else if (p3ActiveTab === "casos") {
+        renderCasosTab();
+      } else if (p3ActiveTab === "painel") {
+        renderPainelP3();
+      } else if (p3ActiveTab === "kits") {
+        renderKitsP3();
+      } else if (p3ActiveTab === "guruja") {
+        renderGurujaP3();
+      }
+    }
+
+    function toggleCaseElimDrawerP3(scope, casoId) {
+      const st = getCaseElimStateP3(casoId);
+      if (!st.safeId) return;
+      p3ElimDrawerOpenFor = "";
+      p3ContestDrawerOpenKey = "";
+      const targetKey = `${scope}:${st.safeId}`;
+      p3CaseElimDrawerOpenKey = (p3CaseElimDrawerOpenKey === targetKey) ? "" : targetKey;
+      renderSelectedCasoActionRowP3();
+      if (scope === "CASO_MODAL" && p3ActiveModalCasoId === st.safeId) {
+        renderCaseModalHtmlP3(st.safeId);
+      } else if (scope === "SPRINT60_MODAL" && p3ActiveModalCasoId === st.safeId) {
+        renderSprint60sModalHtmlP3(st.safeId);
+      } else if (p3ActiveTab === "casos") {
+        renderCasosTab();
+      } else if (p3ActiveTab === "guruja") {
+        renderGurujaP3();
+      } else if (p3ActiveTab === "treino") {
+        renderCurrentP3Question();
+      }
+    }
+
+    function confirmEliminateCaseP3(casoId, motivoCod, motivoTexto, scope = "") {
+      const st = getCaseElimStateP3(casoId);
+      if (!st.key) return;
+      const nowIso = new Date().toISOString();
+      const prev = p3Progress.respostas[st.key] || {};
+      const cleanCod = String(motivoCod || "OUTRO").trim() || "OUTRO";
+      const cleanTxt = String(motivoTexto || "").trim();
+      p3Progress.respostas[st.key] = {
+        ...prev,
+        eliminada: true,
+        eliminada_motivo_cod: cleanCod,
+        eliminada_motivo_texto: cleanTxt,
+        eliminada_updated_at: nowIso,
+        updated_at: nowIso
+      };
+      if (!Array.isArray(p3Progress.historico_eliminacoes)) p3Progress.historico_eliminacoes = [];
+      p3Progress.historico_eliminacoes.push({
+        qid: st.key,
+        alvo: "CASO",
+        caso_id: st.safeId,
+        action: "ELIMINATE",
+        cod: cleanCod,
+        texto: cleanTxt,
+        ts: nowIso
+      });
+      p3ElimDrawerOpenFor = "";
+      p3CaseElimDrawerOpenKey = "";
+      p3ContestDrawerOpenKey = "";
+      const qCnt = (p3Db.questoes || []).filter((q) => q.caso_id === st.safeId).length || 4;
+      saveP3Progress();
+      refreshActiveViewsAfterCaseElimP3(scope, st.safeId, true);
+      if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
+      showP3Toast(`🗑️📄 Discursiva ${st.safeId} e suas ${qCnt} questões de apoio eliminadas do treino P3!`);
+    }
+
+    function restoreEliminatedCaseP3(casoId, scope = "") {
+      const st = getCaseElimStateP3(casoId);
+      if (!st.key) return;
+      const nowIso = new Date().toISOString();
+      const prev = p3Progress.respostas[st.key] || {};
+      p3Progress.respostas[st.key] = {
+        ...prev,
+        eliminada: false,
+        eliminada_motivo_cod: "",
+        eliminada_motivo_texto: "",
+        eliminada_updated_at: nowIso,
+        updated_at: nowIso
+      };
+      if (!Array.isArray(p3Progress.historico_eliminacoes)) p3Progress.historico_eliminacoes = [];
+      p3Progress.historico_eliminacoes.push({
+        qid: st.key,
+        alvo: "CASO",
+        caso_id: st.safeId,
+        action: "RESTORE",
+        ts: nowIso
+      });
+      p3ElimDrawerOpenFor = "";
+      p3CaseElimDrawerOpenKey = "";
+      const qCnt = (p3Db.questoes || []).filter((q) => q.caso_id === st.safeId).length || 4;
+      saveP3Progress();
+      refreshActiveViewsAfterCaseElimP3(scope, st.safeId, false);
+      if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
+      showP3Toast(`↺ Discursiva ${st.safeId} e suas ${qCnt} questões de apoio restauradas ao treino P3!`);
+    }
+
+    function openEliminatedAuditCenterP3() {
+      const info = countAllEliminatedP3();
+      if (info.casos.length > 0 && p3ActiveTab === "casos") {
+        const escSel = document.getElementById("fltCasosTabEscrita");
+        if (escSel) escSel.value = "ELIMINATED";
+        renderCasosTab();
+        return;
+      }
+      switchP3Tab("painel");
+      const card = document.getElementById("p3EliminatedAuditCard");
+      if (card && typeof card.scrollIntoView === "function") {
+        try { card.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (_) {}
+      }
+    }
+
+    function openEliminatedResourceP3(alvo, rawId) {
+      if (alvo === "CASO") {
+        closeP3Modal();
+        switchP3Tab("casos");
+        resetCasosTabFiltersP3();
+        const escSel = document.getElementById("fltCasosTabEscrita");
+        if (escSel) escSel.value = "ELIMINATED";
+        renderCasosTab();
+        openFullCaseEspelhoModal(rawId);
+      } else {
+        closeP3Modal();
+        switchP3Tab("treino");
+        const q = p3QuestionById[rawId];
+        if (!q) return;
+        const fonteEl = document.getElementById("fltFonteP3");
+        if (fonteEl) fonteEl.value = "ALL";
+        document.getElementById("fltEscopo").value = q.origem_camada === "P3_ARSENAL_CURADO_0TOK" ? "ALL_240" : "INEDITAS_160";
+        document.getElementById("fltFormato").value = "ALL";
+        document.getElementById("fltDisciplina").value = "ALL";
+        document.getElementById("fltModalidade").value = "ALL";
+        const nivEl = document.getElementById("fltNivel");
+        if (nivEl) nivEl.value = "ALL";
+        document.getElementById("fltStatus").value = "ELIMINATED";
+        populateCasosDropdownP3();
+        document.getElementById("fltCaso").value = "ALL";
+        document.getElementById("inpSearchP3").value = "";
+        applyP3Filters(rawId);
+      }
     }
 
     /* ==================== MOTOR UNIFICADO DE CONTESTAÇÃO DE RECURSOS P3 ==================== */
@@ -5834,6 +6292,8 @@
     }
 
     function isQuestionContestedP3(qid) {
+      const q = p3QuestionById[qid];
+      if (q && q.caso_id && isCaseEliminatedP3(q.caso_id)) return false;
       return getContestStateP3("QUESTAO", qid).contestada;
     }
 
@@ -5842,6 +6302,8 @@
     }
 
     function isGurujaCardContestedP3(cardId) {
+      const sId = sanitizeGurujaCardIdP3(cardId);
+      if (sId && p3CasoById[sId] && isCaseEliminatedP3(sId)) return false;
       return getContestStateP3("GURUJA", cardId).contestada;
     }
 
@@ -5850,6 +6312,7 @@
       const casos = [];
       const guruja = [];
       for (const q of (p3Db.questoes || [])) {
+        if (q.caso_id && isCaseEliminatedP3(q.caso_id)) continue;
         const st = getContestStateP3("QUESTAO", q.id_unico);
         if (st.contestada) questoes.push({ item: q, state: st });
       }
@@ -5858,6 +6321,8 @@
         if (st.contestada) casos.push({ item: c, state: st });
       }
       for (const gc of getAllGurujaCardsP3()) {
+        const sId = sanitizeGurujaCardIdP3(gc.id);
+        if (sId && p3CasoById[sId] && isCaseEliminatedP3(sId)) continue;
         const st = getContestStateP3("GURUJA", gc.id);
         if (st.contestada) guruja.push({ item: gc, state: st });
       }
@@ -6750,7 +7215,7 @@
 
     function renderCorrelatosChipsHtmlP3(c, contextMode = "espelho") {
       if (!c || !Array.isArray(c.casos_correlatos_ids) || !c.casos_correlatos_ids.length) return "";
-      const peers = c.casos_correlatos_ids.map((id) => p3CasoById[id]).filter(Boolean);
+      const peers = c.casos_correlatos_ids.map((id) => p3CasoById[id]).filter((peer) => peer && !isCaseEliminatedP3(peer.caso_id));
       if (!peers.length) return "";
       const chips = peers.map((peer) => {
         const fMeta = FONTE_META_P3[peer.fonte_p3] || FONTE_META_P3.ANTIGRAVITY;
@@ -6840,15 +7305,16 @@
     }
 
     function pickNextUnwrittenCaseForSprint60P3(excludeCasoId = "", discHint = "ALL", fonteHint = "ALL") {
-      const unwritten = p3Db.casos.filter((c) => c.caso_id !== excludeCasoId && !isCaseAlreadyWrittenOnSheetP3(c));
+      const activeCasos = p3Db.casos.filter((c) => !isCaseEliminatedP3(c.caso_id));
+      const unwritten = activeCasos.filter((c) => c.caso_id !== excludeCasoId && !isCaseAlreadyWrittenOnSheetP3(c));
       let pool = unwritten.filter((c) => {
         if (fonteHint && fonteHint !== "ALL" && !matchesFonteP3(c, fonteHint)) return false;
         if (discHint && discHint !== "ALL" && c.disciplina_cod !== discHint) return false;
         return true;
       });
       if (!pool.length) pool = unwritten;
-      if (!pool.length) pool = p3Db.casos.filter((c) => c.caso_id !== excludeCasoId);
-      if (!pool.length) return p3CasoById[excludeCasoId] || p3Db.casos[0] || null;
+      if (!pool.length) pool = activeCasos.filter((c) => c.caso_id !== excludeCasoId);
+      if (!pool.length) return activeCasos[0] || p3CasoById[excludeCasoId] || p3Db.casos[0] || null;
       pool.sort((a, b) => {
         const pa = Number(a.ordem_prioridade_10_01 || a.ordem_prioridade || 500);
         const pb = Number(b.ordem_prioridade_10_01 || b.ordem_prioridade || 500);
@@ -6883,14 +7349,15 @@
     }
 
     function launchRandomUnwrittenSprint60sP3() {
-      const unwritten = p3Db.casos.filter((c) => {
+      const activeCasos = p3Db.casos.filter((c) => !isCaseEliminatedP3(c.caso_id));
+      const unwritten = activeCasos.filter((c) => {
         if (isCaseAlreadyWrittenOnSheetP3(c)) return false;
         if (p3FlashcardFonte !== "ALL" && !matchesFonteP3(c, p3FlashcardFonte)) return false;
         if (p3FlashcardDisc !== "ALL" && c.disciplina_cod !== p3FlashcardDisc) return false;
         return true;
       });
-      const fallback = p3Db.casos.filter((c) => !isCaseAlreadyWrittenOnSheetP3(c));
-      const pool = unwritten.length ? unwritten : (fallback.length ? fallback : p3Db.casos);
+      const fallback = activeCasos.filter((c) => !isCaseAlreadyWrittenOnSheetP3(c));
+      const pool = unwritten.length ? unwritten : (fallback.length ? fallback : activeCasos);
       if (!pool.length) return;
       const topSlice = [...pool].sort((a, b) => Number(a.ordem_prioridade_10_01 || 500) - Number(b.ordem_prioridade_10_01 || 500)).slice(0, Math.min(18, pool.length));
       const pick = topSlice[Math.floor(Math.random() * topSlice.length)];
@@ -7093,6 +7560,8 @@
           <button type="button" class="confirm-main-btn" id="btnRevealSprint60Stage2P3" onclick="revealSprint60sStage2P3('${c.caso_id}')">⚡ Já Estruturei os Parágrafos — Revelar Esqueleto &amp; Pontuar</button>
         </div>`;
 
+      const spElim = getCaseElimStateP3(c.caso_id);
+      const spElimOpen = p3CaseElimDrawerOpenKey === `SPRINT60_MODAL:${c.caso_id}`;
       const modal = document.getElementById("p3ModalContent");
       modal.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:8px;">
@@ -7103,6 +7572,7 @@
               <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)}</span>
               <span class="badge lvl-${effCaseNiv.num}">N${effCaseNiv.num}/5</span>
               ${c.ja_escrita_folha_real ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Já Escrita (${dmEscapeHtml(c.nota_folha_real_davi)})</span>` : `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">🔥 Inédita na Folha</span>`}
+              ${spElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
             </div>
             <h3 style="font-size:0.97rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
             ${c.professor_autor ? `<div style="font-size:0.73rem; color:var(--text-muted);">👨‍🏫 ${dmEscapeHtml(c.professor_autor)} • ${dmEscapeHtml(c.banca_orgao_ano || "")}</div>` : ""}
@@ -7120,8 +7590,13 @@
             <button type="button" class="btn-sm ${p3Sprint60Running ? "" : "gold"}" onclick="toggleSprint60TimerP3('${c.caso_id}')">${p3Sprint60Running ? "⏸️ Pausar" : "▶️ Retomar"}</button>
             <button type="button" class="btn-sm" onclick="addSprint60TimeP3('${c.caso_id}', 30)">+30s</button>
             <button type="button" class="btn-sm" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Espelho Completo</button>
+            ${!spElim.eliminada
+              ? `<button type="button" class="btn-sm btn-elim-case-p3 ${spElimOpen ? "open" : ""}" id="btnEliminateSprint60ModalP3" onclick="toggleCaseElimDrawerP3('SPRINT60_MODAL','${c.caso_id}')">🗑️ Eliminar Discursiva</button>`
+              : `<button type="button" class="btn-sm primary" onclick="restoreEliminatedCaseP3('${c.caso_id}','SPRINT60_MODAL')">↺ Restaurar Discursiva</button>`}
           </div>
         </div>
+
+        ${renderCaseElimWidgetHtmlP3("SPRINT60_MODAL", c.caso_id, true)}
 
         <div class="p3-mod-box" style="margin-bottom:8px;">
           <div class="p3-mod-title">
@@ -7403,6 +7878,8 @@
 
       const modalContest = getContestStateP3("CASO", c.caso_id);
       const modalContestOpen = p3ContestDrawerOpenKey === `CASO_MODAL:${c.caso_id}`;
+      const modalElim = getCaseElimStateP3(c.caso_id);
+      const modalElimOpen = p3CaseElimDrawerOpenKey === `CASO_MODAL:${c.caso_id}`;
       const modal = document.getElementById("p3ModalContent");
       modal.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin-bottom:10px;">
@@ -7414,6 +7891,7 @@
               <span class="badge">${mastery.hits}/4 questões acertadas</span>
               ${c.ja_escrita_folha_real ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Já Escrita na Folha (${dmEscapeHtml(c.nota_folha_real_davi)})</span>` : ""}
               ${modalContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
+              ${modalElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
             </div>
             <h3 style="font-size:1rem; font-weight:900; color:var(--p3-gold); margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
             <div style="font-size:0.73rem; color:var(--text-muted); margin-top:2px;">
@@ -7433,14 +7911,19 @@
             <button type="button" class="btn-sm ${p3StreetClozeActive ? "gold" : ""}" id="btnToggleClozeModalP3" onclick="toggleStreetClozeGlobalP3('${c.caso_id}')">
               ${p3StreetClozeActive ? "👁️ Revelar Todo o Espelho" : "🙈 Ocultar p/ Evocação Ativa na Rua (Tap-to-Reveal)"}
             </button>
-            <button type="button" class="btn-sm btn-contest-p3 ${modalContest.contestada ? "is-contested" : ""} ${modalContestOpen ? "open" : ""}" id="btnContestCaseModalP3" onclick="toggleContestDrawerP3('CASO_MODAL','CASO','${c.caso_id}')" title="Contestar erro no comando, barema, dispositivos legais ou redação-modelo 30L">
-              ${modalContest.contestada ? "🚨 Discursiva Contestada" : "🚨 Contestar Espelho / Barema"}
-            </button>
+            ${!modalElim.eliminada ? `
+              <button type="button" class="btn-sm btn-contest-p3 ${modalContest.contestada ? "is-contested" : ""} ${modalContestOpen ? "open" : ""}" id="btnContestCaseModalP3" onclick="toggleContestDrawerP3('CASO_MODAL','CASO','${c.caso_id}')" title="Contestar erro no comando, barema, dispositivos legais ou redação-modelo 30L">
+                ${modalContest.contestada ? "🚨 Discursiva Contestada" : "🚨 Contestar Espelho / Barema"}
+              </button>` : ""}
+            ${!modalElim.eliminada
+              ? `<button type="button" class="btn-sm btn-elim-case-p3 ${modalElimOpen ? "open" : ""}" id="btnEliminateCaseModalP3" onclick="toggleCaseElimDrawerP3('CASO_MODAL','${c.caso_id}')" title="Eliminar TODA esta discursiva (Caso 30L + todas as questões de apoio)">🗑️ Eliminar Discursiva</button>`
+              : `<button type="button" class="btn-sm primary" id="btnRestoreCaseModalP3" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_MODAL')">↺ Restaurar Discursiva</button>`}
           </div>
-          <button type="button" class="btn-sm primary" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Resolver as 4 Questões de Rua →</button>
+          ${!modalElim.eliminada ? `<button type="button" class="btn-sm primary" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Resolver as 4 Questões de Rua →</button>` : ""}
         </div>
 
-        ${renderContestWidgetHtmlP3("CASO_MODAL", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true)}
+        ${!modalElim.eliminada ? renderContestWidgetHtmlP3("CASO_MODAL", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true) : ""}
+        ${renderCaseElimWidgetHtmlP3("CASO_MODAL", c.caso_id, true)}
 
         <div class="inline-nivel-drawer" id="p3CaseModalNivelCalibrator">
           <div style="font-size:0.75rem; font-weight:800; color:var(--text-secondary);">⚖️ Alterar Nível desta Questão Discursiva (1 a 5):</div>
@@ -7564,7 +8047,9 @@
         </div>
 
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button type="button" class="btn-sm gold" style="flex:1; padding:10px;" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar as 4 Questões deste Caso →</button>
+          ${!modalElim.eliminada
+            ? `<button type="button" class="btn-sm gold" style="flex:1; padding:10px;" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar as 4 Questões deste Caso →</button>`
+            : `<button type="button" class="btn-sm primary" style="flex:1; padding:10px;" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_MODAL')">↺ Restaurar Toda a Discursiva (Caso + 4q)</button>`}
           <button type="button" class="btn-sm" onclick="closeP3Modal()">Fechar</button>
         </div>`;
     }
@@ -7576,6 +8061,7 @@
       stopExam65TimerP3();
       stopCaseSpeechP3();
       p3Sprint60Active = false;
+      p3CaseElimDrawerOpenKey = "";
       p3ActiveModalCasoId = "";
       document.getElementById("p3ModalBackdrop").classList.add("hidden");
     }
@@ -7640,6 +8126,9 @@
     }
 
     function matchesCasoEscritaFilterP3(mastery, escFilter, casoId) {
+      const isElim = isCaseEliminatedP3(casoId);
+      if (escFilter === "ELIMINATED") return isElim;
+      if (isElim) return false;
       if (!escFilter || escFilter === "ALL") return true;
       if (escFilter === "CONTEST") return isCaseContestedP3(casoId);
       const cObj = p3CasoById[casoId];
@@ -7756,7 +8245,7 @@
           { val: "FINP", lbl: "🏛️ FINP" }
         ];
         const preInedCnt = p3Db.casos.filter((c) =>
-          matchesFonteP3(c, fonteFilter) && (disc === "ALL" || c.disciplina_cod === disc) && (nivFilter === "ALL" || String(getEffectiveCaseNivelP3(c).num) === nivFilter) && matchesSearch(c) && !isCaseAlreadyWrittenOnSheetP3(c)
+          !isCaseEliminatedP3(c.caso_id) && matchesFonteP3(c, fonteFilter) && (disc === "ALL" || c.disciplina_cod === disc) && (nivFilter === "ALL" || String(getEffectiveCaseNivelP3(c).num) === nivFilter) && matchesSearch(c) && !isCaseAlreadyWrittenOnSheetP3(c)
         ).length;
         const inedBtnHtml = `<button type="button" class="quick-fonte-btn ${escFilter === "INEDITOS_FOLHA" ? "active" : ""}" id="btnCasosQuickIneditosFolhaP3" onclick="toggleCasosQuickIneditosFolhaP3()" title="Oculta as discursivas já escritas na folha real e ordena pela prioridade máxima até 10/01/2027"><span>🔥 Inéditos Folha</span><span class="qf-cnt">(${preInedCnt})</span></button>`;
         casosDiscStripEl.innerHTML = dStripItems.map((it) =>
@@ -7796,7 +8285,8 @@
           DOMINIO_RUA: "✨ Domínio Rua (≥3/4 ou Barema ≥7,5)",
           RUA: "📱 Em Preparo na Rua (Inéditas)",
           ESCRITA_MAO: "✍️ Já Redigidas à Mão (30L)",
-          CONTEST: "🚨 Contestadas (erro/revisão)"
+          CONTEST: "🚨 Contestadas (erro/revisão)",
+          ELIMINATED: "🗑️ Discursivas Eliminadas"
         };
         for (const opt of escSel.options) {
           const cnt = preEsc.filter((c) => matchesCasoEscritaFilterP3(getCaseMasteryMetricsP3(c), opt.value, c.caso_id)).length;
@@ -7811,7 +8301,8 @@
           { val: "ALL", lbl: "🏠 Todas" },
           { val: "PENDENTE_CASA", lbl: "⏳ Pend. Enviar p/ Casa" },
           { val: "PRONTA_CASA", lbl: "🏠 Já Enviadas p/ Casa" },
-          { val: "ESCRITA_MAO", lbl: "✍️ Redigidas à Mão" }
+          { val: "ESCRITA_MAO", lbl: "✍️ Redigidas à Mão" },
+          { val: "ELIMINATED", lbl: "🗑️ Eliminadas" }
         ];
         casosCasaStripEl.innerHTML = casaStripItems.map((it) =>
           `<button type="button" class="quick-status-pill ${escFilter === it.val ? "active" : ""}" data-casos-quick-casa="${it.val}" onclick="setCasosQuickEscritaP3('${it.val}')">${it.lbl} (${escCounts[it.val] || 0})</button>`
@@ -7828,7 +8319,8 @@
           DOMINIO_RUA: "✨ Domínio Rua",
           RUA: "📱 Em Preparo na Rua",
           ESCRITA_MAO: "✍️ Já Redigidas à Mão",
-          CONTEST: "🚨 Contestadas"
+          CONTEST: "🚨 Contestadas",
+          ELIMINATED: "🗑️ Discursivas Eliminadas"
         };
         if (fonteFilter !== "ALL") cChips.push({ k: "fonte", t: (FONTE_META_P3[fonteFilter] || {}).shortChip || fonteFilter });
         if (disc !== "ALL") cChips.push({ k: "disc", t: `${(DISC_META_P3[disc] || {}).icon || "📘"} ${disc}` });
@@ -7856,9 +8348,12 @@
         });
       }
       if (!list.length) {
+        const emptyCasosMsg = escFilter === "ELIMINATED"
+          ? "Nenhuma discursiva inteira eliminada neste recorte."
+          : "Nenhuma questão discursiva encontrada neste recorte.";
         document.getElementById("casosListContainer").innerHTML = `
           <div class="p3-mod-box" style="text-align:center; padding:18px 12px;">
-            <div style="font-size:0.88rem; font-weight:800; margin-bottom:8px;">Nenhuma questão discursiva encontrada neste recorte.</div>
+            <div style="font-size:0.88rem; font-weight:800; margin-bottom:8px;">${emptyCasosMsg}</div>
             <button type="button" class="btn-sm gold" onclick="resetCasosTabFiltersP3()">🧹 Limpar Filtros de Discursivas</button>
           </div>`;
         return;
@@ -7872,6 +8367,8 @@
         const drawerOpen = p3CaseNivelDrawerOpenFor === c.caso_id;
         const cContest = getContestStateP3("CASO", c.caso_id);
         const cContestDrawerOpen = p3ContestDrawerOpenKey === `CASO_CARD:${c.caso_id}`;
+        const cElim = getCaseElimStateP3(c.caso_id);
+        const cElimDrawerOpen = p3CaseElimDrawerOpenKey === `CASO_CARD:${c.caso_id}`;
         return `
           <div class="p3-mod-box" style="margin-bottom:9px;" data-caso-card="${dmEscapeHtml(c.caso_id)}" data-caso-fonte="${dmEscapeHtml(c.fonte_p3 || "ANTIGRAVITY")}" data-caso-nivel="${effCaseNiv.num}">
             <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
@@ -7884,8 +8381,9 @@
                   ${c.ja_escrita_folha_real ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Já Escrita na Folha (${dmEscapeHtml(c.nota_folha_real_davi)})</span>` : ""}
                   ${typeof rec.barema_nc10 === "number" ? `<span class="badge gold">🎯 Barema: ${rec.barema_nc10.toFixed(2).replace(".", ",")}/10</span>` : ""}
                   ${typeof rec.manuscrita_nq === "number" ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Papel NQ: ${rec.manuscrita_nq.toFixed(2).replace(".", ",")}/10</span>` : ""}
-                  ${mastery.isDominioRua && rec.status_escrita === "RUA" && !c.ja_escrita_folha_real ? `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">✨ Domínio Rua</span>` : ""}
+                  ${mastery.isDominioRua && rec.status_escrita === "RUA" && !c.ja_escrita_folha_real && !cElim.eliminada ? `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">✨ Domínio Rua</span>` : ""}
                   ${cContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
+                  ${cElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
                 </div>
                 <h3 style="font-size:0.93rem; font-weight:900; margin-top:5px;">${dmEscapeHtml(c.caso_id)} — ${dmEscapeHtml(c.titulo)}</h3>
                 <div style="font-size:0.75rem; color:var(--text-muted);">📌 ${dmEscapeHtml(c.topico_edital)}${c.professor_autor ? ` • 👨‍🏫 ${dmEscapeHtml(c.professor_autor)}` : ""}${effCaseNiv.ancora ? ` • 🏛️ ${dmEscapeHtml(effCaseNiv.ancora)}` : ""}</div>
@@ -7894,18 +8392,23 @@
               <div style="display:flex; gap:6px; flex-wrap:wrap;">
                 <button type="button" class="btn-sm gold" data-btn-sprint60-caso="${dmEscapeHtml(c.caso_id)}" onclick="openSprint60sModalP3('${c.caso_id}')">⚡ Sprint 60s</button>
                 <button type="button" class="btn-sm" data-btn-alterar-nivel-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleCaseNivelDrawerP3('${c.caso_id}')">⚖️ Alterar Nível</button>
-                <button type="button" class="btn-sm btn-contest-p3 ${cContest.contestada ? "is-contested" : ""} ${cContestDrawerOpen ? "open" : ""}" data-btn-contestar-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleContestDrawerP3('CASO_CARD','CASO','${c.caso_id}')" title="Contestar erro no comando, barema, dispositivos ou redação-modelo desta discursiva">${cContest.contestada ? "🚨 Contestada" : "🚨 Contestar"}</button>
+                ${!cElim.eliminada ? `<button type="button" class="btn-sm btn-contest-p3 ${cContest.contestada ? "is-contested" : ""} ${cContestDrawerOpen ? "open" : ""}" data-btn-contestar-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleContestDrawerP3('CASO_CARD','CASO','${c.caso_id}')" title="Contestar erro no comando, barema, dispositivos ou redação-modelo desta discursiva">${cContest.contestada ? "🚨 Contestada" : "🚨 Contestar"}</button>` : ""}
+                ${!cElim.eliminada
+                  ? `<button type="button" class="btn-sm btn-elim-case-p3 ${cElimDrawerOpen ? "open" : ""}" data-btn-eliminar-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleCaseElimDrawerP3('CASO_CARD','${c.caso_id}')" title="Eliminar TODA esta discursiva (Caso 30L + todas as ${mastery.totalQs} questões de apoio)">🗑️ Eliminar Discursiva</button>`
+                  : `<button type="button" class="btn-sm primary" data-btn-restaurar-caso="${dmEscapeHtml(c.caso_id)}" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_CARD')">↺ Restaurar Discursiva</button>`}
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
                 <button type="button" class="btn-sm" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Ler Espelho 30L</button>
-                <button type="button" class="btn-sm gold" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar (4q) →</button>
+                ${!cElim.eliminada ? `<button type="button" class="btn-sm gold" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar (4q) →</button>` : ""}
               </div>
             </div>
-            <div class="handwrite-strip">
-              <button type="button" class="hw-btn ${rec.status_escrita === "RUA" ? "active-rua" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','RUA',false)">📱 Na Rua</button>
-              <button type="button" class="hw-btn ${rec.status_escrita === "PRONTA_CASA" ? "active-pronta" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','PRONTA_CASA',false)">🔥 Pronta p/ Casa</button>
-              <button type="button" class="hw-btn ${rec.status_escrita === "ESCRITA_MAO" ? "active-escrita" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','ESCRITA_MAO',false)">✍️ Redigida à Mão</button>
-            </div>
-            ${renderContestWidgetHtmlP3("CASO_CARD", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true)}
+            ${!cElim.eliminada ? `
+              <div class="handwrite-strip">
+                <button type="button" class="hw-btn ${rec.status_escrita === "RUA" ? "active-rua" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','RUA',false)">📱 Na Rua</button>
+                <button type="button" class="hw-btn ${rec.status_escrita === "PRONTA_CASA" ? "active-pronta" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','PRONTA_CASA',false)">🔥 Pronta p/ Casa</button>
+                <button type="button" class="hw-btn ${rec.status_escrita === "ESCRITA_MAO" ? "active-escrita" : ""}" onclick="setCaseHandwritingStatusP3('${c.caso_id}','ESCRITA_MAO',false)">✍️ Redigida à Mão</button>
+              </div>` : ""}
+            ${!cElim.eliminada ? renderContestWidgetHtmlP3("CASO_CARD", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true) : ""}
+            ${renderCaseElimWidgetHtmlP3("CASO_CARD", c.caso_id, true)}
             ${drawerOpen ? `
               <div class="inline-nivel-drawer" id="caseNivelDrawer_${dmEscapeHtml(c.caso_id)}">
                 <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
@@ -8203,17 +8706,72 @@
             : `<div style="font-size:0.8rem; color:var(--text-secondary);">Nenhum item contestado no momento. Use o botão <strong>🚨 Contestar</strong> em qualquer Questão de Rua, Discursiva 30L, Barema, Flashcard ou Cartão Guruja quando encontrar suspeita de erro.</div>`}
         </div>`;
 
+      const elimInfo = countAllEliminatedP3();
+      const elimRows = [
+        ...elimInfo.casos.map(({ item: c, state: st, qCount }) => ({
+          alvo: "CASO",
+          safeId: st.safeId,
+          badge: `📄 Discursiva Inteira (${qCount}q)`,
+          disc: c.disciplina_nome,
+          title: `${c.caso_id} — ${c.titulo}`,
+          motivo: `${st.cod || "OUTRO"}${st.texto ? ": " + st.texto : ""}`,
+          restoreJs: `restoreEliminatedCaseP3('${st.safeId}','PAINEL')`
+        })),
+        ...elimInfo.questoesApoio.map(({ item: q, r }) => ({
+          alvo: "QUESTAO",
+          safeId: q.id_unico,
+          badge: `📝 Só Questão de Apoio (${q.modalidade})`,
+          disc: q.disciplina_nome,
+          title: `${q.id_unico} — ${q.topico_edital || ""}`,
+          motivo: `${(r && r.eliminada_motivo_cod) || "OUTRO"}${(r && r.eliminada_motivo_texto) ? ": " + r.eliminada_motivo_texto : ""}`,
+          restoreJs: `restoreEliminatedP3('${q.id_unico}')`
+        }))
+      ];
+      const eliminatedAuditHtml = `
+        <div class="card" id="p3EliminatedAuditCard">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <div>
+              <h3 style="font-size:0.96rem; font-weight:900; color:var(--text-main); margin-bottom:3px;">🗑️ Central de Eliminadas P3 (${elimInfo.casos.length} Discursivas • ${elimInfo.questoesApoio.length} Questões Isoladas • ${elimInfo.totalQuestoesEliminadas}q expurgadas)</h3>
+              <p style="font-size:0.77rem; color:var(--text-muted);">Discursivas eliminadas expurgam automaticamente o caso 30L + todas as 4 questões de apoio do treino, NPD, FSRS, Sprint 60s e Circuito 4×P3.</p>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button type="button" class="btn-sm" onclick="switchP3Tab('casos'); resetCasosTabFiltersP3(); document.getElementById('fltCasosTabEscrita').value='ELIMINATED'; renderCasosTab();">📄 Ver Discursivas Eliminadas (${elimInfo.casos.length})</button>
+              <button type="button" class="btn-sm" onclick="switchP3Tab('treino'); resetAllP3Filters(); document.getElementById('fltEscopo').value='ALL_240'; document.getElementById('fltStatus').value='ELIMINATED'; populateCasosDropdownP3(); onP3FilterChange(true);">✍️ Ver Questões Eliminadas (${elimInfo.totalQuestoesEliminadas})</button>
+            </div>
+          </div>
+          ${elimRows.length
+            ? elimRows.map((row) => `
+              <div class="contest-audit-item" data-elim-audit-row="${dmEscapeHtml(row.safeId)}">
+                <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                  <div style="min-width:0; flex:1 1 210px;">
+                    <div style="display:flex; gap:5px; flex-wrap:wrap; margin-bottom:3px;">
+                      <span class="badge">${dmEscapeHtml(row.badge)}</span>
+                      <span class="badge disc">${dmEscapeHtml(row.disc)}</span>
+                    </div>
+                    <div style="font-size:0.84rem; font-weight:800;">${dmEscapeHtml(row.title)}</div>
+                    <div style="font-size:0.78rem; color:var(--text-secondary); margin-top:2px; overflow-wrap:anywhere;">Motivo: ${dmEscapeHtml(row.motivo)}</div>
+                  </div>
+                  <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                    <button type="button" class="btn-sm gold" onclick="openEliminatedResourceP3('${row.alvo}','${row.safeId}')">Abrir →</button>
+                    <button type="button" class="btn-sm primary" onclick="${row.restoreJs}">↺ Restaurar</button>
+                  </div>
+                </div>
+              </div>`).join("")
+            : `<div style="font-size:0.8rem; color:var(--text-secondary);">Nenhuma discursiva ou questão de apoio eliminada no momento. Use <strong>🗑️ Eliminar</strong> (escolhendo <em>Toda a Discursiva</em> ou <em>Só esta questão de apoio</em>) para expurgar itens fora do foco de 10/01/2027.</div>`}
+        </div>`;
+
       const kitGlobal = getKitTransversalDnpGlobalP3();
       const lossCauses = kitGlobal.cinco_causas_recurso_mod14 || [];
       const lossTallies = {};
       for (const lc of lossCauses) lossTallies[lc.cod] = 0;
       for (const cid of Object.keys((p3Progress && p3Progress.treino_casos) || {})) {
+        if (isCaseEliminatedP3(cid)) continue;
         const arr = (p3Progress.treino_casos[cid] && p3Progress.treino_casos[cid].causas_perda_dnp) || [];
         for (const cod of arr) {
           if (lossTallies[cod] !== undefined) lossTallies[cod]++;
         }
       }
-      const unwrittenCnt = p3Db.casos.filter((c) => !isCaseAlreadyWrittenOnSheetP3(c)).length;
+      const unwrittenCnt = p3Db.casos.filter((c) => !isCaseEliminatedP3(c.caso_id) && !isCaseAlreadyWrittenOnSheetP3(c)).length;
 
       document.getElementById("painelP3Container").innerHTML = `
         ${realNpdHtml}
@@ -8235,6 +8793,7 @@
         </div>
 
         ${contestedAuditHtml}
+        ${eliminatedAuditHtml}
 
         <div class="card" id="p3FourSourcesPanelCard">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
@@ -8534,12 +9093,13 @@
     }
 
     function launchRandomCaseStreetLabP3() {
-      const poolCasos = p3Db.casos.filter((c) => {
+      const activeCasos = p3Db.casos.filter((c) => !isCaseEliminatedP3(c.caso_id));
+      const poolCasos = activeCasos.filter((c) => {
         if (p3FlashcardFonte !== "ALL" && !matchesFonteP3(c, p3FlashcardFonte)) return false;
         if (p3FlashcardDisc !== "ALL" && c.disciplina_cod !== p3FlashcardDisc) return false;
         return true;
       });
-      const list = poolCasos.length ? poolCasos : p3Db.casos;
+      const list = poolCasos.length ? poolCasos : activeCasos;
       if (!list.length) return;
       const pick = list[Math.floor(Math.random() * list.length)];
       openStreetPrepLabModal(pick.caso_id);
@@ -8657,10 +9217,14 @@
         return !fl.isEliminated;
       });
       if (!basePool.length) {
-        p3FlashcardFonte = "ALL";
-        p3FlashcardDisc = "ALL";
-        p3FlashcardOnlyContested = false;
-        return renderKitsP3();
+        if (p3FlashcardFonte !== "ALL" || p3FlashcardDisc !== "ALL" || p3FlashcardOnlyContested) {
+          p3FlashcardFonte = "ALL";
+          p3FlashcardDisc = "ALL";
+          p3FlashcardOnlyContested = false;
+          return renderKitsP3();
+        }
+        document.getElementById("kitsP3Container").innerHTML = `<div class="card">Nenhuma questão ativa disponível nos flashcards no momento.</div>`;
+        return;
       }
       const contestedInBase = basePool.filter((q) => isQuestionContestedP3(q.id_unico));
       if (p3FlashcardOnlyContested && !contestedInBase.length) {
@@ -8672,7 +9236,7 @@
       const esp = q.espelho_p3 || {};
       const fcContest = getContestStateP3("QUESTAO", q.id_unico);
       const fcDrawerOpen = p3ContestDrawerOpenKey === `FLASHCARD:${q.id_unico}`;
-      const unwrittenCnt = p3Db.casos.filter((c) => !isCaseAlreadyWrittenOnSheetP3(c)).length;
+      const unwrittenCnt = p3Db.casos.filter((c) => !isCaseEliminatedP3(c.caso_id) && !isCaseAlreadyWrittenOnSheetP3(c)).length;
 
       const pair = P3_14_CONFUSABLE_PAIRS[p3ConfPairIdx % P3_14_CONFUSABLE_PAIRS.length];
       const neiDrill = P3_VACINA_ANTI_NEI_DRILLS[p3NeiDrillIdx % P3_VACINA_ANTI_NEI_DRILLS.length];
@@ -8870,6 +9434,10 @@
     }
 
     function matchesGurujaFilterP3(card, flt) {
+      const sId = sanitizeGurujaCardIdP3(card.id);
+      const isLinkedCaseElim = Boolean(sId && p3CasoById[sId] && isCaseEliminatedP3(sId));
+      if (flt === "ELIMINATED") return isLinkedCaseElim;
+      if (isLinkedCaseElim) return false;
       if (flt === "ALL") return true;
       if (flt === "CONTEST") return isGurujaCardContestedP3(card.id);
       if (flt === "DICAS") return card.tipo === "DICA_ESTRATEGICA";
@@ -9033,6 +9601,8 @@
       const gContest = getContestStateP3("GURUJA", safeCid);
       const gContestOpen = p3ContestDrawerOpenKey === `GURUJA:${safeCid}`;
       const linkedCaso = p3CasoById[safeCid] || null;
+      const linkedElim = linkedCaso ? getCaseElimStateP3(safeCid) : { eliminada: false };
+      const linkedElimOpen = linkedCaso ? (p3CaseElimDrawerOpenKey === `GURUJA_CARD:${safeCid}`) : false;
       const triggersHtml = (card.gatilhos_memoria || []).length
         ? `<div class="trigger-chips" style="margin:8px 0;">${card.gatilhos_memoria.map((g) => `<span class="trigger-chip">🔑 ${dmEscapeHtml(g)}</span>`).join("")}</div>`
         : "";
@@ -9062,6 +9632,7 @@
               <span class="badge">⏱️ ~${Number(card.tempo_leitura_min || 2)} min</span>
               ${isRead ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✅ Lida</span>` : ""}
               ${gContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
+              ${linkedElim.eliminada ? `<span class="badge">🗑️ Discursiva Eliminada</span>` : ""}
             </div>
             <span style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">${dmEscapeHtml(posLabel)}</span>
           </div>
@@ -9070,6 +9641,7 @@
           <div style="font-size:0.76rem; color:var(--text-muted); margin-bottom:6px;">${dmEscapeHtml(card.subtitulo || "")}</div>
 
           ${renderContestWidgetHtmlP3("GURUJA", "GURUJA", safeCid, `Cartão Guruja ${safeCid}`, true)}
+          ${linkedCaso ? renderCaseElimWidgetHtmlP3("GURUJA_CARD", safeCid, true) : ""}
 
           ${triggersHtml}
           ${cenarioHtml}
@@ -9093,6 +9665,11 @@
             <button type="button" class="btn-sm btn-contest-p3 ${gContest.contestada ? "is-contested" : ""} ${gContestOpen ? "open" : ""}" data-gid="${safeCid}" data-btn-contestar-guruja="${safeCid}" onclick="toggleContestDrawerP3('GURUJA','GURUJA',this.getAttribute('data-gid'))" title="Contestar erro em transcrição, dispositivo legal ou bizu deste cartão Guruja">
               ${gContest.contestada ? "🚨 Contestada" : "🚨 Contestar"}
             </button>
+            ${linkedCaso
+              ? `<button type="button" class="btn-sm btn-elim-case-p3 ${linkedElim.eliminada ? "is-eliminated" : ""} ${linkedElimOpen ? "open" : ""}" data-gid="${safeCid}" data-btn-eliminar-guruja-caso="${safeCid}" onclick="${linkedElim.eliminada ? "restoreEliminatedCaseP3(this.getAttribute('data-gid'),'GURUJA_CARD')" : "toggleCaseElimDrawerP3('GURUJA_CARD',this.getAttribute('data-gid'))"}" title="Eliminar ou restaurar toda a Discursiva vinculada e suas 4 questões de apoio">
+                   ${linkedElim.eliminada ? "↺ Restaurar Discursiva" : "🗑️ Eliminar Discursiva"}
+                 </button>`
+              : ""}
             ${card.is_custom
               ? `<button type="button" class="btn-sm" style="color:var(--danger);" data-gid="${safeCid}" onclick="deleteCustomGurujaCardP3(this.getAttribute('data-gid'))">🗑️ Remover</button>`
               : ""}
@@ -9135,6 +9712,7 @@
           const safeCid = sanitizeGurujaCardIdP3(c.id);
           const isRead = isGurujaCardReadP3(safeCid);
           const isGContested = isGurujaCardContestedP3(safeCid);
+          const isLinkedElim = Boolean(p3CasoById[safeCid] && isCaseEliminatedP3(safeCid));
           return `
             <div class="card" style="cursor:pointer; border-color:${isGContested ? "var(--danger)" : (isRead ? "rgba(106,168,132,0.42)" : "var(--border-strong)")};" data-gid="${safeCid}" onclick="jumpToGurujaCardP3(this.getAttribute('data-gid'))">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px;">
@@ -9143,6 +9721,7 @@
                   <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)}</span>
                   <span class="badge">${dmEscapeHtml(c.meta_origem || "")}</span>
                   ${isGContested ? `<span class="badge contested">🚨 Contestada</span>` : ""}
+                  ${isLinkedElim ? `<span class="badge">🗑️ Discursiva Eliminada</span>` : ""}
                 </div>
                 <span style="font-size:0.75rem; font-weight:800; color:${isRead ? "var(--success)" : "var(--p3-gold)"};">${isRead ? "✅ Lida" : `Abrir #${idx + 1} →`}</span>
               </div>
@@ -9158,8 +9737,14 @@
       if (!box) return;
       const all = getAllGurujaCardsP3();
       let readCnt = 0;
-      const counts = { ALL: all.length, DICAS: 0, INEDITAS: 0, ANTERIORES: 0, CUSTOM: 0, CD: 0, AUD: 0, RETRI: 0, FINP: 0, UNREAD: 0, CONTEST: 0 };
+      const counts = { ALL: 0, DICAS: 0, INEDITAS: 0, ANTERIORES: 0, CUSTOM: 0, CD: 0, AUD: 0, RETRI: 0, FINP: 0, UNREAD: 0, CONTEST: 0, ELIMINATED: 0 };
       for (const c of all) {
+        const sId = sanitizeGurujaCardIdP3(c.id);
+        if (sId && p3CasoById[sId] && isCaseEliminatedP3(sId)) {
+          counts.ELIMINATED++;
+          continue;
+        }
+        counts.ALL++;
         if (isGurujaCardReadP3(c.id)) readCnt++; else counts.UNREAD++;
         if (isGurujaCardContestedP3(c.id)) counts.CONTEST++;
         if (c.tipo === "DICA_ESTRATEGICA") counts.DICAS++;
@@ -9181,8 +9766,11 @@
         { k: "FINP", l: `🏛️ FINP (${counts.FINP})` }
       ];
       if (counts.CUSTOM > 0) chips.splice(4, 0, { k: "CUSTOM", l: `➕ Pós-20/12 (${counts.CUSTOM})` });
+      if (counts.ELIMINATED > 0 || p3GurujaFilter === "ELIMINATED") {
+        chips.push({ k: "ELIMINATED", l: `🗑️ Eliminadas (${counts.ELIMINATED})` });
+      }
 
-      const pct = all.length > 0 ? Math.round((readCnt / all.length) * 100) : 0;
+      const pct = counts.ALL > 0 ? Math.round((readCnt / counts.ALL) * 100) : 0;
       const fontPct = parseInt(p3Progress.guruja_font_pct || 100, 10) || 100;
 
       box.innerHTML = `
@@ -9190,7 +9778,7 @@
           <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap;">
             <div>
               <h2 style="font-size:1rem; font-weight:900; color:var(--p3-gold);">🦉 Metas de Discursivas &amp; Dicas Guruja (On-The-Go)</h2>
-              <p style="font-size:0.77rem; color:var(--text-muted);">100% offline p/ smartphone: ${counts.DICAS} Dicas Estratégicas + ${counts.INEDITAS} Inéditas c/ Redações Manuscritas &amp; Espelhos + ${counts.ANTERIORES} Espelhos Anteriores (${readCnt}/${all.length} lidas • ${pct}%).</p>
+              <p style="font-size:0.77rem; color:var(--text-muted);">100% offline p/ smartphone: ${counts.DICAS} Dicas Estratégicas + ${counts.INEDITAS} Inéditas c/ Redações Manuscritas &amp; Espelhos + ${counts.ANTERIORES} Espelhos Anteriores (${readCnt}/${counts.ALL} lidas • ${pct}%).</p>
             </div>
             <div style="display:flex; gap:5px; flex-wrap:wrap;">
               <button type="button" class="btn-sm gold" id="btnOpenGurujaImport" onclick="openGurujaImportModalP3()">➕ Nova Meta Pós-20/12</button>
@@ -9881,7 +10469,7 @@
         populateCasosDropdownP3();
 
         const params = new URLSearchParams(window.location.search);
-        const hasDeepLink = params.has("disc") || params.has("caso") || params.has("nivel") || params.has("fonte") || params.has("status") || params.has("casa") || params.has("search") || params.has("ineditos");
+        const hasDeepLink = params.has("disc") || params.has("caso") || params.has("nivel") || params.has("fonte") || params.has("status") || params.has("casa") || params.has("escrita") || params.has("search") || params.has("ineditos");
         let restoredQid = "";
 
         if (savedFltObj && !hasDeepLink) {
@@ -9908,11 +10496,11 @@
           setIfValid("fltEscopo", savedFltObj.escopo);
           setIfValid("fltFormato", savedFltObj.formato);
           setIfValid("fltDisciplina", savedFltObj.disciplina);
+          setIfValid("fltStatus", savedFltObj.status);
           populateCasosDropdownP3();
           setIfValid("fltModalidade", savedFltObj.modalidade);
           setIfValid("fltNivel", savedFltObj.nivel);
           setIfValid("fltCaso", savedFltObj.caso);
-          setIfValid("fltStatus", savedFltObj.status);
           setIfValid("fltEtapaCasaP3", savedFltObj.etapaCasa);
           setIfValid("selTouchMode", savedFltObj.touchMode);
           if (typeof savedFltObj.search === "string") document.getElementById("inpSearchP3").value = savedFltObj.search;
@@ -9946,14 +10534,21 @@
             const nv = params.get("nivel").toUpperCase();
             if (nivEl && [...nivEl.options].some((o) => o.value === nv)) nivEl.value = nv;
           }
-          if (params.get("caso")) {
-            document.getElementById("fltCaso").value = params.get("caso").toUpperCase();
-            document.getElementById("fltStatus").value = "ALL";
-          }
           if (params.get("status")) {
             const stEl = document.getElementById("fltStatus");
             const sv = params.get("status").toUpperCase();
-            if (stEl && [...stEl.options].some((o) => o.value === sv)) stEl.value = sv;
+            if (stEl && [...stEl.options].some((o) => o.value === sv)) {
+              stEl.value = sv;
+              populateCasosDropdownP3();
+            }
+          }
+          if (params.get("caso")) {
+            const casoParam = params.get("caso").toUpperCase();
+            if (!params.get("status")) {
+              document.getElementById("fltStatus").value = isCaseEliminatedP3(casoParam) ? "ELIMINATED_CASO" : "ALL";
+              populateCasosDropdownP3();
+            }
+            document.getElementById("fltCaso").value = casoParam;
           }
           if (params.get("casa")) {
             const ecEl = document.getElementById("fltEtapaCasaP3");
@@ -9983,6 +10578,11 @@
         persistP3FiltersState();
 
         if (!isReconcile) {
+          if (params.get("escrita")) {
+            const escSel = document.getElementById("fltCasosTabEscrita");
+            const ev = params.get("escrita").toUpperCase();
+            if (escSel && [...escSel.options].some((o) => o.value === ev)) escSel.value = ev;
+          }
           const reqTab = (params.get("tab") || "").toLowerCase();
           if (["treino", "casos", "painel", "kits", "guruja"].includes(reqTab) && reqTab !== "treino") {
             if (params.get("guruja")) p3GurujaFilter = params.get("guruja").toUpperCase();
