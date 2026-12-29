@@ -3810,19 +3810,63 @@
       const safeId = String(casoId || "").trim().replace(/[^A-Za-z0-9_.:-]/g, "_").replace(/_+/g, "_").slice(0, 96);
       const key = safeId ? `__caso__${safeId}` : "";
       const r = (key && p3Progress && p3Progress.respostas && p3Progress.respostas[key]) || null;
-      const isElim = !!(r && r.eliminada);
+      if (r && r.eliminada) {
+        return {
+          key,
+          safeId,
+          eliminada: true,
+          inferredFromAllQuestions: false,
+          cod: String(r.eliminada_motivo_cod || "OUTRO"),
+          texto: String(r.eliminada_motivo_texto || ""),
+          updated_at: r.eliminada_updated_at || ""
+        };
+      }
+      if (safeId && p3CasoById && p3CasoById[safeId] && p3Db && Array.isArray(p3Db.questoes)) {
+        const caseQs = p3Db.questoes.filter((q) => q.caso_id === safeId);
+        if (caseQs.length > 0 && caseQs.every((q) => Boolean(p3Progress && p3Progress.respostas && p3Progress.respostas[q.id_unico] && p3Progress.respostas[q.id_unico].eliminada))) {
+          let bestCod = "OUTRO";
+          let bestTxt = "Todas as questões de apoio eliminadas";
+          let bestTs = "";
+          for (const q of caseQs) {
+            const qr = p3Progress.respostas[q.id_unico] || {};
+            const qTs = String(qr.eliminada_updated_at || qr.updated_at || "");
+            if (qTs >= bestTs) {
+              bestTs = qTs;
+              bestCod = String(qr.eliminada_motivo_cod || "OUTRO");
+              bestTxt = String(qr.eliminada_motivo_texto || "");
+            }
+          }
+          return {
+            key,
+            safeId,
+            eliminada: true,
+            inferredFromAllQuestions: true,
+            cod: bestCod,
+            texto: bestTxt,
+            updated_at: bestTs
+          };
+        }
+      }
       return {
         key,
         safeId,
-        eliminada: isElim,
-        cod: isElim ? String(r.eliminada_motivo_cod || "OUTRO") : "",
-        texto: isElim ? String(r.eliminada_motivo_texto || "") : "",
+        eliminada: false,
+        inferredFromAllQuestions: false,
+        cod: "",
+        texto: "",
         updated_at: (r && r.eliminada_updated_at) || ""
       };
     }
 
     function isCaseEliminatedP3(casoId) {
       return !!(casoId && getCaseElimStateP3(casoId).eliminada);
+    }
+
+    function isCasePendingSendToCasaP3(casoObjOrId) {
+      const c = typeof casoObjOrId === "string" ? p3CasoById[casoObjOrId] : casoObjOrId;
+      if (!c || isCaseEliminatedP3(c.caso_id)) return false;
+      const stEsc = getCaseStreetRecordP3(c.caso_id).status_escrita;
+      return stEsc === "RUA" && !c.ja_escrita_folha_real;
     }
 
     function isFsrsDueP3(q, r, todayYmd) {
@@ -4069,7 +4113,8 @@
       }
       rowEl.classList.remove("hidden");
       const cElim = getCaseElimStateP3(c.caso_id);
-      const qCnt = p3Db.questoes.filter((q) => q.caso_id === c.caso_id).length || 4;
+      const activeQs = p3Db.questoes.filter((q) => q.caso_id === c.caso_id && !evalQuestionFlagsP3(q).isEliminated);
+      const qCnt = activeQs.length || p3Db.questoes.filter((q) => q.caso_id === c.caso_id).length || 4;
       if (cElim.eliminada) {
         rowEl.innerHTML = `
           <div class="elim-drawer" style="margin:0; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
@@ -4079,33 +4124,107 @@
         return;
       }
       const isDrawerOpen = p3CaseElimDrawerOpenKey === `FLT_CASO:${c.caso_id}`;
+      const cRec = getCaseStreetRecordP3(c.caso_id);
+      const sendCasaBtn = (cRec.status_escrita !== "ESCRITA_MAO" && !c.ja_escrita_folha_real)
+        ? `<button type="button" class="btn-sm ${cRec.status_escrita === "PRONTA_CASA" ? "gold" : ""}" id="btnSendCasaSelectedCasoP3" onclick="toggleCaseReadyForHomeFromStreetP3('${c.caso_id}')">${cRec.status_escrita === "PRONTA_CASA" ? "🏠 Na Fila Casa ✓" : "🔥 Enviar p/ Casa"}</button>`
+        : "";
       rowEl.innerHTML = `
         <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap; padding:6px 8px; border-radius:7px; background:var(--bg-subtle); border:1px solid var(--border);">
-          <span style="font-size:0.75rem; color:var(--text-secondary);">📄 Filtrando <strong>${dmEscapeHtml(c.caso_id)}</strong> (${qCnt} questões de apoio)</span>
-          <button type="button" class="btn-sm btn-elim-case-p3 ${isDrawerOpen ? "open" : ""}" id="btnEliminateSelectedCasoP3" onclick="toggleCaseElimDrawerP3('FLT_CASO','${c.caso_id}')">🗑️ Eliminar Toda esta Discursiva (${qCnt}q)</button>
+          <span style="font-size:0.75rem; color:var(--text-secondary);">📄 Filtrando <strong>${dmEscapeHtml(c.caso_id)}</strong> (${qCnt} questões ativas)</span>
+          <div style="display:flex; gap:5px; flex-wrap:wrap;">
+            ${sendCasaBtn}
+            <button type="button" class="btn-sm btn-elim-case-p3 ${isDrawerOpen ? "open" : ""}" id="btnEliminateSelectedCasoP3" onclick="toggleCaseElimDrawerP3('FLT_CASO','${c.caso_id}')">🗑️ Eliminar Toda esta Discursiva (${qCnt}q)</button>
+          </div>
         </div>
         ${typeof renderCaseElimWidgetHtmlP3 === "function" ? renderCaseElimWidgetHtmlP3("FLT_CASO", c.caso_id, false) : ""}`;
     }
 
-    function populateCasosDropdownP3() {
+    function populateCasosDropdownP3(opts = {}) {
       const sel = document.getElementById("fltCaso");
       if (!sel) return;
-      const disc = document.getElementById("fltDisciplina").value;
+      const keepCurrentSelection = Boolean(opts && opts.keepCurrentSelection);
+      const disc = (document.getElementById("fltDisciplina") || {}).value || "ALL";
       const fonteEl = document.getElementById("fltFonteP3");
       const fonte = fonteEl ? fonteEl.value : "ALL";
+      const escopo = (document.getElementById("fltEscopo") || {}).value || "INEDITAS_160";
+      const fmt = (document.getElementById("fltFormato") || {}).value || "ALL";
+      const mod = (document.getElementById("fltModalidade") || {}).value || "ALL";
+      const niv = (document.getElementById("fltNivel") || {}).value || "ALL";
       const stVal = (document.getElementById("fltStatus") || {}).value || "UNSOLVED";
+      const etapaCasa = (document.getElementById("fltEtapaCasaP3") || {}).value || "ALL";
+
+      const isElimView = stVal === "ELIMINATED" || stVal === "ELIMINATED_CASO" || stVal === "ELIMINATED_APOIO";
       const showElimCases = stVal === "ELIMINATED" || stVal === "ELIMINATED_CASO";
       const onlyElimCases = stVal === "ELIMINATED_CASO";
       const curVal = sel.value || "ALL";
+
+      const caseStatsMap = {};
+      for (const c of (p3Db.casos || [])) {
+        caseStatsMap[c.caso_id] = { totalAll: 0, activeTotal: 0, solvedActive: 0, solvedAll: 0, elimApoio: 0, matching: 0 };
+      }
+      for (const q of (p3Db.questoes || [])) {
+        if (!q.caso_id || !caseStatsMap[q.caso_id]) continue;
+        const st = caseStatsMap[q.caso_id];
+        st.totalAll++;
+        const fl = evalQuestionFlagsP3(q);
+        if (fl.hasAnswer) st.solvedAll++;
+        if (!fl.isEliminated) {
+          st.activeTotal++;
+          if (fl.hasAnswer) st.solvedActive++;
+        }
+        if (fl.isQuestionEliminated && !fl.isCaseEliminated) {
+          st.elimApoio++;
+        }
+        const matchesOther =
+          matchesUnwrittenQuestionP3(q) &&
+          matchesFonteP3(q, fonte) &&
+          matchesEscopoP3(q, escopo) &&
+          matchesFormatoP3(q, fmt) &&
+          (disc === "ALL" || q.disciplina_cod === disc) &&
+          (mod === "ALL" || q.modalidade === mod) &&
+          matchesNivelP3(q, niv) &&
+          (etapaCasa === "ALL" || matchesEtapaCasaP3(fl, etapaCasa)) &&
+          matchesStatusP3(fl, stVal);
+        if (matchesOther) st.matching++;
+      }
+
       const casoFilterTokens = parseSearchTokensP3(p3CasoDropdownFilter);
-      const baseCasos = p3Db.casos.filter((c) => {
+      const baseCasos = (p3Db.casos || []).filter((c) => {
         const cElim = isCaseEliminatedP3(c.caso_id);
-        if (onlyElimCases && !cElim) return false;
-        if (!showElimCases && cElim) return false;
+        const st = caseStatsMap[c.caso_id] || { totalAll: 0, activeTotal: 0, solvedActive: 0, solvedAll: 0, elimApoio: 0, matching: 0 };
+        if (onlyElimCases) {
+          if (!cElim) return false;
+          if (fonte !== "ALL" && !matchesFonteP3(c, fonte)) return false;
+          if (disc !== "ALL" && c.disciplina_cod !== disc) return false;
+          return true;
+        }
+        if (stVal === "ELIMINATED_APOIO") {
+          return !cElim && st.elimApoio > 0 && st.matching > 0;
+        }
+        if (stVal === "ELIMINATED") {
+          if (!cElim && st.elimApoio === 0) return false;
+          if (fonte !== "ALL" && !matchesFonteP3(c, fonte)) return false;
+          if (disc !== "ALL" && c.disciplina_cod !== disc) return false;
+          return cElim || st.matching > 0;
+        }
+
+        // Vistas ativas: ocultar sempre discursivas eliminadas ou sem questões ativas
+        if (cElim || st.activeTotal === 0) return false;
+        if (p3OnlyUnwrittenOnSheet && isCaseAlreadyWrittenOnSheetP3(c)) return false;
         if (fonte !== "ALL" && !matchesFonteP3(c, fonte)) return false;
         if (disc !== "ALL" && c.disciplina_cod !== disc) return false;
-        return true;
+        if (fmt === "FAST" || escopo === "CURADAS_80") return false;
+        if (keepCurrentSelection && c.caso_id === curVal) return true;
+        if (st.matching > 0) return true;
+
+        // Se st.matching === 0: só permanece em UNSOLVED se AINDA estiver pendente de enviar para casa (sem filtro restritivo extra)
+        const isPendingCasa = isCasePendingSendToCasaP3(c);
+        if (stVal === "UNSOLVED" && (etapaCasa === "ALL" || etapaCasa === "CASA_PENDENTE") && niv === "ALL" && mod === "ALL" && isPendingCasa) {
+          return true;
+        }
+        return false;
       });
+
       const casos = casoFilterTokens.length
         ? baseCasos.filter((c) => c.caso_id === curVal || matchesSearchHayP3(ensureCaseSelectHayP3(c), casoFilterTokens))
         : baseCasos;
@@ -4114,21 +4233,16 @@
         : (onlyElimCases ? `🗑️📄 Discursivas Eliminadas (${casos.length})` : `📄 Todas as Discursivas (${casos.length})`);
       let html = `<option value="ALL">${dmEscapeHtml(allLbl)}</option>`;
       for (const c of casos) {
-        let solvedInCase = 0;
-        let totalInCase = 0;
-        for (const q of p3Db.questoes) {
-          if (q.caso_id === c.caso_id) {
-            totalInCase++;
-            const fl = evalQuestionFlagsP3(q);
-            if ((!fl.isEliminated || showElimCases) && fl.hasAnswer) solvedInCase++;
-          }
-        }
+        const st = caseStatsMap[c.caso_id] || { totalAll: 4, activeTotal: 4, solvedActive: 0, solvedAll: 0, matching: 0 };
+        const solvedInCase = isElimView ? st.solvedAll : st.solvedActive;
+        const totalInCase = isElimView ? (st.totalAll || 4) : (st.activeTotal || 4);
         const effCaseNiv = getEffectiveCaseNivelP3(c);
         const fMeta = FONTE_META_P3[c.fonte_p3] || FONTE_META_P3.ANTIGRAVITY;
         const stEsc = getCaseStreetRecordP3(c.caso_id).status_escrita;
         const cElim = isCaseEliminatedP3(c.caso_id);
         const wMark = cElim ? "🗑️ " : ((c.ja_escrita_folha_real || stEsc === "ESCRITA_MAO") ? "✍️ " : (stEsc === "PRONTA_CASA" ? "🏠 " : ""));
-        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${wMark}${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/${totalInCase || 4}) — ${dmEscapeHtml(c.titulo.slice(0, 36))}</option>`;
+        const pendSuffix = (!isElimView && st.matching === 0 && isCasePendingSendToCasaP3(c)) ? " ⏳ falta Enviar p/ Casa" : "";
+        html += `<option value="${dmEscapeHtml(c.caso_id)}">${fMeta.num} ${wMark}${dmEscapeHtml(c.caso_id)} [N${effCaseNiv.num}/5] (${solvedInCase}/${totalInCase}${pendSuffix}) — ${dmEscapeHtml(c.titulo.slice(0, 36))}</option>`;
       }
       sel.innerHTML = html;
       if ([...sel.options].some((o) => o.value === curVal)) sel.value = curVal;
@@ -4136,7 +4250,8 @@
       renderSelectedCasoActionRowP3();
     }
 
-    function updateFilterOptionCountsP3() {
+    function updateFilterOptionCountsP3(opts = {}) {
+      const keepCurrentSelection = Boolean(opts && opts.keepCurrentSelection);
       const fonteEl = document.getElementById("fltFonteP3");
       const fonte = fonteEl ? fonteEl.value : "ALL";
       const escopo = document.getElementById("fltEscopo").value;
@@ -4220,6 +4335,9 @@
       }
 
       const fonteCounts = {};
+      const fontePendingCasaCounts = {};
+      const fonteGlobalActiveWork = {};
+      const fonteHiddenMap = {};
       if (fonteEl) {
         const fonteBaseLabels = {
           ALL: "🌐 Todas as 8 Fontes",
@@ -4234,6 +4352,46 @@
           PROF_RAMON: "8) 👨‍🏫 Prof. Ramon Souza"
         };
         for (const opt of fonteEl.options) {
+          fontePendingCasaCounts[opt.value] = 0;
+          fonteGlobalActiveWork[opt.value] = 0;
+        }
+        for (const q of p3Db.questoes) {
+          if (q.origem_camada === "P3_ARSENAL_CURADO_0TOK") continue;
+          const fl = evalQuestionFlagsP3(q);
+          if (!fl.isEliminated && !fl.hasAnswer) {
+            const fc = q.fonte_p3 || "ANTIGRAVITY";
+            fonteGlobalActiveWork[fc] = (fonteGlobalActiveWork[fc] || 0) + 1;
+            if (matchesFonteP3(q, "CURSOS_NOVOS_5_8")) {
+              fonteGlobalActiveWork.CURSOS_NOVOS_5_8 = (fonteGlobalActiveWork.CURSOS_NOVOS_5_8 || 0) + 1;
+            }
+          }
+        }
+        const allowPendingCasaCarry =
+          (curSt === "UNSOLVED" || curSt === "CASA_PENDENTE") &&
+          (etapaCasa === "ALL" || etapaCasa === "CASA_PENDENTE") &&
+          fmt !== "FAST" &&
+          escopo !== "CURADAS_80";
+        for (const c of (p3Db.casos || [])) {
+          if (isCaseEliminatedP3(c.caso_id)) continue;
+          const fc = c.fonte_p3 || "ANTIGRAVITY";
+          const isPend = isCasePendingSendToCasaP3(c);
+          if (isPend) {
+            fonteGlobalActiveWork[fc] = (fonteGlobalActiveWork[fc] || 0) + 1;
+            if (matchesFonteP3(c, "CURSOS_NOVOS_5_8")) {
+              fonteGlobalActiveWork.CURSOS_NOVOS_5_8 = (fonteGlobalActiveWork.CURSOS_NOVOS_5_8 || 0) + 1;
+            }
+          }
+          if (allowPendingCasaCarry && isPend) {
+            if (p3OnlyUnwrittenOnSheet && isCaseAlreadyWrittenOnSheetP3(c)) continue;
+            if (disc !== "ALL" && c.disciplina_cod !== disc) continue;
+            if (caso !== "ALL" && c.caso_id !== caso) continue;
+            fontePendingCasaCounts[fc] = (fontePendingCasaCounts[fc] || 0) + 1;
+            if (matchesFonteP3(c, "CURSOS_NOVOS_5_8")) {
+              fontePendingCasaCounts.CURSOS_NOVOS_5_8 = (fontePendingCasaCounts.CURSOS_NOVOS_5_8 || 0) + 1;
+            }
+          }
+        }
+        for (const opt of fonteEl.options) {
           let cnt = 0;
           for (const q of p3Db.questoes) {
             if (!matchesBase(q, "fonte")) continue;
@@ -4241,10 +4399,31 @@
             if (matchesStatusP3(evalQuestionFlagsP3(q), curSt)) cnt++;
           }
           fonteCounts[opt.value] = cnt;
+        }
+        if (
+          !keepCurrentSelection &&
+          fonte !== "ALL" &&
+          !["ALL", "HITS", "CASA_ENVIADA", "ELIMINATED", "ELIMINATED_CASO", "ELIMINATED_APOIO"].includes(curSt) &&
+          (fonteCounts[fonte] || 0) === 0 &&
+          (fontePendingCasaCounts[fonte] || 0) === 0 &&
+          (fonteGlobalActiveWork[fonte] || 0) === 0
+        ) {
+          fonteEl.value = "ALL";
+          populateCasosDropdownP3();
+          return updateFilterOptionCountsP3({ keepCurrentSelection: true });
+        }
+        for (const opt of fonteEl.options) {
+          const cnt = fonteCounts[opt.value] || 0;
           opt.textContent = `${fonteBaseLabels[opt.value] || opt.value} (${cnt})`;
+          if (opt.value !== "ALL") {
+            const shouldHide = cnt === 0 && (fontePendingCasaCounts[opt.value] || 0) === 0 && fonteEl.value !== opt.value;
+            fonteHiddenMap[opt.value] = shouldHide;
+            opt.hidden = shouldHide;
+            opt.disabled = shouldHide;
+          }
         }
       }
-      renderQuickFonteStripP3(fonteCounts);
+      renderQuickFonteStripP3(fonteCounts, fonteHiddenMap);
 
       const discSel = document.getElementById("fltDisciplina");
       const discBaseLabels = {
@@ -4409,7 +4588,7 @@
       onP3FilterChange(true);
     }
 
-    function renderQuickFonteStripP3(fonteCounts) {
+    function renderQuickFonteStripP3(fonteCounts, fonteHiddenMap = {}) {
       const stripEl = document.getElementById("p3QuickFonteStrip");
       const fonteEl = document.getElementById("fltFonteP3");
       const curFonte = fonteEl ? fonteEl.value : "ALL";
@@ -4426,11 +4605,13 @@
         { val: "TI_DESCOMPLICADA", lbl: "7) 💻 TI Desc." },
         { val: "PROF_RAMON", lbl: "8) 👨‍🏫 Ramon" }
       ];
-      stripEl.innerHTML = items.map((it) => {
-        const isAct = curFonte === it.val;
-        const cnt = (fonteCounts && typeof fonteCounts[it.val] === "number") ? fonteCounts[it.val] : "";
-        return `<button type="button" class="quick-fonte-btn ${isAct ? "active" : ""}" data-quick-fonte="${it.val}" onclick="setQuickFonteFilterP3('${it.val}')"><span>${it.lbl}</span><span class="qf-cnt">(${cnt}q)</span></button>`;
-      }).join("");
+      stripEl.innerHTML = items
+        .filter((it) => it.val === "ALL" || !fonteHiddenMap || !fonteHiddenMap[it.val] || curFonte === it.val)
+        .map((it) => {
+          const isAct = curFonte === it.val;
+          const cnt = (fonteCounts && typeof fonteCounts[it.val] === "number") ? fonteCounts[it.val] : "";
+          return `<button type="button" class="quick-fonte-btn ${isAct ? "active" : ""}" data-quick-fonte="${it.val}" onclick="setQuickFonteFilterP3('${it.val}')"><span>${it.lbl}</span><span class="qf-cnt">(${cnt}q)</span></button>`;
+        }).join("");
     }
 
     function setQuickFonteFilterP3(val) {
@@ -5023,6 +5204,7 @@
     }
 
     function applyP3Filters(preserveCurrentQid = "", excludePrevQid = "") {
+      populateCasosDropdownP3();
       updateFilterOptionCountsP3();
       const sig = getCurrentFilterSigP3();
       p3Filtered = buildFilteredListP3();
@@ -5806,7 +5988,8 @@
 
       p3DraftChoice = null;
       saveP3Progress();
-      updateFilterOptionCountsP3();
+      populateCasosDropdownP3({ keepCurrentSelection: true });
+      updateFilterOptionCountsP3({ keepCurrentSelection: true });
       renderHeaderKpisP3();
       renderCurrentP3Question();
       if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
@@ -6179,9 +6362,24 @@
         action: "RESTORE",
         ts: nowIso
       });
+      const linkedQs = (p3Db.questoes || []).filter((q) => q.caso_id === st.safeId);
+      for (const q of linkedQs) {
+        const qr = p3Progress.respostas[q.id_unico];
+        if (qr && qr.eliminada) {
+          p3Progress.respostas[q.id_unico] = {
+            ...qr,
+            eliminada: false,
+            eliminada_motivo_cod: "",
+            eliminada_motivo_texto: "",
+            eliminada_updated_at: nowIso,
+            updated_at: nowIso
+          };
+          p3Progress.historico_eliminacoes.push({ qid: q.id_unico, action: "RESTORE", ts: nowIso });
+        }
+      }
       p3ElimDrawerOpenFor = "";
       p3CaseElimDrawerOpenKey = "";
-      const qCnt = (p3Db.questoes || []).filter((q) => q.caso_id === st.safeId).length || 4;
+      const qCnt = linkedQs.length || 4;
       saveP3Progress();
       refreshActiveViewsAfterCaseElimP3(scope, st.safeId, false);
       if (typeof scheduleP3AutoGasSync === "function") scheduleP3AutoGasSync();
@@ -6843,8 +7041,6 @@
       document.getElementById("fltEscopo").value = "INEDITAS_160";
       document.getElementById("fltFormato").value = "CASO";
       document.getElementById("fltDisciplina").value = c.disciplina_cod;
-      populateCasosDropdownP3();
-      document.getElementById("fltCaso").value = casoId;
       document.getElementById("fltModalidade").value = "ALL";
       const nivEl = document.getElementById("fltNivel");
       if (nivEl) nivEl.value = "ALL";
@@ -6855,8 +7051,10 @@
         const fl = evalQuestionFlagsP3(q);
         return !fl.isEliminated && !fl.hasAnswer;
       });
-      document.getElementById("fltStatus").value = hasUnsolvedInCase ? "UNSOLVED" : "ALL";
+      document.getElementById("fltStatus").value = isCaseEliminatedP3(casoId) ? "ELIMINATED_CASO" : (hasUnsolvedInCase ? "UNSOLVED" : "ALL");
       document.getElementById("inpSearchP3").value = "";
+      populateCasosDropdownP3();
+      document.getElementById("fltCaso").value = casoId;
       p3CaseCmdExpanded = true;
       closeP3Modal();
       applyP3Filters("");
@@ -6915,10 +7113,26 @@
     function setCaseHandwritingStatusP3(casoId, nextStatus, inModal = false) {
       if (!p3CasoById[casoId]) return;
       const valid = ["RUA", "PRONTA_CASA", "ESCRITA_MAO"].includes(nextStatus) ? nextStatus : "RUA";
+      const prevCasoSel = (document.getElementById("fltCaso") || {}).value || "ALL";
+      const prevFonteSel = (document.getElementById("fltFonteP3") || {}).value || "ALL";
       upsertCaseStreetRecordP3(casoId, { status_escrita: valid });
-      if (p3ActiveTab === "casos") renderCasosTab();
-      else if (p3ActiveTab === "painel") renderPainelP3();
-      else renderCurrentP3Question();
+      if (p3ActiveTab === "casos") {
+        renderCasosTab();
+      } else if (p3ActiveTab === "painel") {
+        renderPainelP3();
+      } else {
+        const stVal = (document.getElementById("fltStatus") || {}).value || "UNSOLVED";
+        const etapaVal = (document.getElementById("fltEtapaCasaP3") || {}).value || "ALL";
+        const nowCasoSel = (document.getElementById("fltCaso") || {}).value || "ALL";
+        const nowFonteSel = (document.getElementById("fltFonteP3") || {}).value || "ALL";
+        const selectionWasPruned = (prevCasoSel === casoId && nowCasoSel !== casoId) || (prevFonteSel !== "ALL" && nowFonteSel !== prevFonteSel);
+        const isCasaQueueActive = stVal === "CASA_PENDENTE" || stVal === "CASA_ENVIADA" || etapaVal !== "ALL";
+        if (isCasaQueueActive || selectionWasPruned) {
+          applyP3Filters("");
+        } else {
+          renderCurrentP3Question();
+        }
+      }
       if (inModal && p3ActiveModalCasoId === casoId) {
         if (p3Sprint60Active) renderSprint60sModalHtmlP3(casoId);
         else renderCaseModalHtmlP3(casoId);
@@ -6950,6 +7164,8 @@
       const ne = Number.isFinite(neRaw) ? Math.max(0, Math.min(30, neRaw)) : 2;
       const tl = Number.isFinite(tlRaw) ? Math.max(10, Math.min(30, tlRaw)) : 29;
       const nq = Math.max(0, Math.round((nc - (2 * ne) / tl) * 100) / 100);
+      const prevCasoSel = (document.getElementById("fltCaso") || {}).value || "ALL";
+      const prevFonteSel = (document.getElementById("fltFonteP3") || {}).value || "ALL";
       upsertCaseStreetRecordP3(casoId, {
         status_escrita: "ESCRITA_MAO",
         manuscrita_nc: nc,
@@ -6958,6 +7174,17 @@
         manuscrita_nq: nq
       });
       if (p3ActiveTab === "casos") renderCasosTab();
+      else if (p3ActiveTab === "treino") {
+        const stVal = (document.getElementById("fltStatus") || {}).value || "UNSOLVED";
+        const etapaVal = (document.getElementById("fltEtapaCasaP3") || {}).value || "ALL";
+        const nowCasoSel = (document.getElementById("fltCaso") || {}).value || "ALL";
+        const nowFonteSel = (document.getElementById("fltFonteP3") || {}).value || "ALL";
+        if (stVal === "CASA_PENDENTE" || stVal === "CASA_ENVIADA" || etapaVal !== "ALL" || (prevCasoSel === casoId && nowCasoSel !== casoId) || (prevFonteSel !== "ALL" && nowFonteSel !== prevFonteSel)) {
+          applyP3Filters("");
+        } else {
+          renderCurrentP3Question();
+        }
+      }
       if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
       showP3Toast(`✍️ Nota Manuscrita salva: NQ = ${nq.toFixed(2).replace(".", ",")} / 10,00 pts!`);
     }
@@ -8183,6 +8410,14 @@
         if (matchesFonteP3(c, "CURSOS_NOVOS_5_8")) fonteCounts.CURSOS_NOVOS_5_8++;
       }
 
+      if (fonteSel && fonteFilter !== "ALL" && (fonteCounts[fonteFilter] || 0) === 0) {
+        const anyActiveInFonte = (p3Db.casos || []).some((c) => !isCaseEliminatedP3(c.caso_id) && matchesFonteP3(c, fonteFilter));
+        if (!anyActiveInFonte || (escFilter === "PENDENTE_CASA" && disc === "ALL" && nivFilter === "ALL" && !rawSearchVal)) {
+          fonteSel.value = "ALL";
+          return renderCasosTab();
+        }
+      }
+
       if (fonteSel) {
         const fLabels = {
           ALL: "🌐 Todas as 8 Fontes",
@@ -8197,7 +8432,13 @@
           PROF_RAMON: "8) 👨‍🏫 Prof. Ramon Souza"
         };
         for (const opt of fonteSel.options) {
-          opt.textContent = `${fLabels[opt.value] || opt.value} (${fonteCounts[opt.value] || 0})`;
+          const cnt = fonteCounts[opt.value] || 0;
+          opt.textContent = `${fLabels[opt.value] || opt.value} (${cnt})`;
+          if (opt.value !== "ALL") {
+            const shouldHide = cnt === 0 && fonteFilter !== opt.value;
+            opt.hidden = shouldHide;
+            opt.disabled = shouldHide;
+          }
         }
       }
 
@@ -8215,9 +8456,11 @@
           { val: "TI_DESCOMPLICADA", lbl: "7) 💻 TI Desc." },
           { val: "PROF_RAMON", lbl: "8) 👨‍🏫 Ramon" }
         ];
-        casosStripEl.innerHTML = stripItems.map((it) =>
-          `<button type="button" class="quick-fonte-btn ${fonteFilter === it.val ? "active" : ""}" data-casos-quick-fonte="${it.val}" onclick="setCasosQuickFonteP3('${it.val}')"><span>${it.lbl}</span><span class="qf-cnt">(${fonteCounts[it.val] || 0})</span></button>`
-        ).join("");
+        casosStripEl.innerHTML = stripItems
+          .filter((it) => it.val === "ALL" || (fonteCounts[it.val] || 0) > 0 || fonteFilter === it.val)
+          .map((it) =>
+            `<button type="button" class="quick-fonte-btn ${fonteFilter === it.val ? "active" : ""}" data-casos-quick-fonte="${it.val}" onclick="setCasosQuickFonteP3('${it.val}')"><span>${it.lbl}</span><span class="qf-cnt">(${fonteCounts[it.val] || 0})</span></button>`
+          ).join("");
       }
 
       const fonteAndSearchMatched = p3Db.casos.filter((c) =>
@@ -10496,15 +10739,15 @@
           setIfValid("fltEscopo", savedFltObj.escopo);
           setIfValid("fltFormato", savedFltObj.formato);
           setIfValid("fltDisciplina", savedFltObj.disciplina);
-          setIfValid("fltStatus", savedFltObj.status);
-          populateCasosDropdownP3();
           setIfValid("fltModalidade", savedFltObj.modalidade);
           setIfValid("fltNivel", savedFltObj.nivel);
-          setIfValid("fltCaso", savedFltObj.caso);
+          setIfValid("fltStatus", savedFltObj.status);
           setIfValid("fltEtapaCasaP3", savedFltObj.etapaCasa);
           setIfValid("selTouchMode", savedFltObj.touchMode);
           if (typeof savedFltObj.search === "string") document.getElementById("inpSearchP3").value = savedFltObj.search;
           p3OnlyUnwrittenOnSheet = !!savedFltObj.onlyUnwrittenOnSheet;
+          populateCasosDropdownP3();
+          setIfValid("fltCaso", savedFltObj.caso);
           p3InterleaveActive = !!savedFltObj.interleaveActive;
           p3FiltersCollapsed = !!savedFltObj.filtersCollapsed;
           p3CaseCmdExpanded = !!savedFltObj.caseCmdExpanded;
