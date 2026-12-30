@@ -2178,7 +2178,7 @@
 
       <div class="kpi-strip">
         <span class="kpi-pill gold" id="pillNpdEstimate" onclick="switchP3Tab('painel')" title="Nota Estimada da 2ª Etapa P3 (/40,00 pts — mínimo eliminatório 20,00 pts)">🏆 NPD: — / 40</span>
-        <span class="kpi-pill" id="pillProgressP3" onclick="quickFilterUnsolvedP3()" title="Toque para filtrar questões Não Resolvidas das 9 Fontes">📊 P3: 0/776 (0%)</span>
+        <span class="kpi-pill" id="pillProgressP3" onclick="quickFilterUnsolvedP3()" title="Toque para filtrar questões Não Resolvidas das 9 Fontes">📊 P3: 0/836 (0%)</span>
         <span class="kpi-pill fsrs" id="pillFsrsP3" onclick="toggleQuickFsrsP3()" title="Abrir Fila de Revisão às Cegas de Evocação Ativa (FSRS P3)">🧠 Evocação: 0</span>
         <span class="kpi-pill gold" id="pillCasaReadyP3" onclick="openFilaEscritaCasaP3()" title="Fila de Discursivas Preparadas na Rua p/ Redigir à Mão em Casa">🏠 Casa: 0 prontas • 9 escritas</span>
         <span class="kpi-pill" id="pillGurujaP3" onclick="switchP3Tab('guruja')" title="Guia de Dicas Estratégicas &amp; Importador Guruja">🦉 Guruja: 0/52</span>
@@ -2193,7 +2193,7 @@
     <div class="nav-tabs-wrap">
       <div class="nav-tabs" role="tablist">
         <button type="button" class="tab-btn active" id="tabBtnTreino" onclick="switchP3Tab('treino')">✍️ Rua</button>
-        <button type="button" class="tab-btn" id="tabBtnCasos" onclick="switchP3Tab('casos')">📄 148 Discursivas</button>
+        <button type="button" class="tab-btn" id="tabBtnCasos" onclick="switchP3Tab('casos')">📄 151 Discursivas</button>
         <button type="button" class="tab-btn" id="tabBtnPainel" onclick="switchP3Tab('painel')">📈 40 Pts</button>
         <button type="button" class="tab-btn" id="tabBtnKits" onclick="switchP3Tab('kits')">🧠 Lab &amp; Kits</button>
         <button type="button" class="tab-btn" id="tabBtnGuruja" onclick="switchP3Tab('guruja')">🦉 Dicas Guruja</button>
@@ -2232,10 +2232,10 @@
           <div id="p3SearchResultsDrawer" class="p3-search-results-drawer hidden"></div>
         </div>
 
-        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"><button type="button" class="quick-fonte-btn active" data-quick-disc="ALL" onclick="setQuickDiscFilterP3('ALL')"><span>📚 4 Mat.</span><span class="qf-cnt">(776q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="CD" onclick="setQuickDiscFilterP3('CD')"><span>📊 CD</span><span class="qf-cnt">(176q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="AUD" onclick="setQuickDiscFilterP3('AUD')"><span>🔍 AUD</span><span class="qf-cnt">(192q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="RETRI" onclick="setQuickDiscFilterP3('RETRI')"><span>⚖️ RETRI</span><span class="qf-cnt">(192q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="FINP" onclick="setQuickDiscFilterP3('FINP')"><span>🏛️ FINP</span><span class="qf-cnt">(216q)</span></button></div>
-        <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 9 fontes de discursivas"><button type="button" class="quick-fonte-btn active" data-quick-fonte="ALL" onclick="setQuickFonteFilterP3('ALL')"><span>🌐 9 Fontes</span><span class="qf-cnt">(776q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CURSOS_NOVOS_5_8" onclick="setQuickFonteFilterP3('CURSOS_NOVOS_5_8')"><span>🎓 Cursos 5–8</span><span class="qf-cnt">(128q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ANTIGRAVITY" onclick="setQuickFonteFilterP3('ANTIGRAVITY')"><span>1) 🤖 Agy</span><span class="qf-cnt">(160q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_INEDITAS" onclick="setQuickFonteFilterP3('GURUJA_INEDITAS')"><span>2) 🦉 Inéd.</span><span class="qf-cnt">(180q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_ANTERIORES" onclick="setQuickFonteFilterP3('GURUJA_ANTERIORES')"><span>3) 🎯 Ant.</span><span class="qf-cnt">(64q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CESPE_AUDITOR_ANT" onclick="setQuickFonteFilterP3('CESPE_AUDITOR_ANT')"><span>4) 🏛️ Cespe</span><span class="qf-cnt">(108q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="DNP_DISCURSIVAS" onclick="setQuickFonteFilterP3('DNP_DISCURSIVAS')"><span>5) ✍️ DNP</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="SETE_FONTES" onclick="setQuickFonteFilterP3('SETE_FONTES')"><span>6) ⛲ 7Fontes</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="TI_DESCOMPLICADA" onclick="setQuickFonteFilterP3('TI_DESCOMPLICADA')"><span>7) 💻 TI Desc.</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="PROF_RAMON" onclick="setQuickFonteFilterP3('PROF_RAMON')"><span>8) 👨‍🏫 Ramon</span><span class="qf-cnt">(8q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ESTRATEGIA_DISCURSIVAS" onclick="setQuickFonteFilterP3('ESTRATEGIA_DISCURSIVAS')"><span>9) 🎯 Estrat.</span><span class="qf-cnt">(136q)</span></button></div>
-        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"><button type="button" class="quick-nivel-btn active" data-quick-nivel="ALL" onclick="setQuickNivelFilterP3('ALL')"><span>⚖️ Todos</span><span class="qn-cnt">(776)</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="1" onclick="setQuickNivelFilterP3('1')"><span>🟢 N1</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="2" onclick="setQuickNivelFilterP3('2')"><span>🩵 N2</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="3" onclick="setQuickNivelFilterP3('3')"><span>🟡 N3</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="4" onclick="setQuickNivelFilterP3('4')"><span>🟠 N4</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="5" onclick="setQuickNivelFilterP3('5')"><span>🔴 N5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnHardStreetPrepP3" onclick="toggleHardStreetPrepFilterP3()"><span>🔥 Prep. N4–5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnUnwrittenPriorityP3" onclick="toggleUnwrittenPriorityP3()"><span>🔥 Inéditos Folha</span><span class="qn-cnt">()</span></button></div>
-        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"><button type="button" class="quick-status-pill active" data-quick-status="UNSOLVED" onclick="setQuickStatusFilterP3('UNSOLVED')">☐ Não Resolv. (776)</button><button type="button" class="quick-status-pill" data-quick-status="ALL" onclick="setQuickStatusFilterP3('ALL')">📚 Todas (776)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_PENDENTE" onclick="setQuickStatusFilterP3('CASA_PENDENTE')">⏳ Pend. Casa (712)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_ENVIADA" onclick="setQuickStatusFilterP3('CASA_ENVIADA')">🏠 Env. Casa (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS" onclick="setQuickStatusFilterP3('ERRORS')">❌ Erros (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS_2PLUS" onclick="setQuickStatusFilterP3('ERRORS_2PLUS')">🔁 2x+ (0)</button><button type="button" class="quick-status-pill" data-quick-status="FSRS_DUE" onclick="setQuickStatusFilterP3('FSRS_DUE')">🧠 FSRS (0)</button><button type="button" class="quick-status-pill" data-quick-status="HYPERCORRECTION" onclick="setQuickStatusFilterP3('HYPERCORRECTION')">⚡ Hiperc. (0)</button><button type="button" class="quick-status-pill" data-quick-status="FAV" onclick="setQuickStatusFilterP3('FAV')">⭐ Fav (0)</button></div>
+        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"><button type="button" class="quick-fonte-btn active" data-quick-disc="ALL" onclick="setQuickDiscFilterP3('ALL')"><span>📚 4 Mat.</span><span class="qf-cnt">(836q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="CD" onclick="setQuickDiscFilterP3('CD')"><span>📊 CD</span><span class="qf-cnt">(192q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="AUD" onclick="setQuickDiscFilterP3('AUD')"><span>🔍 AUD</span><span class="qf-cnt">(204q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="RETRI" onclick="setQuickDiscFilterP3('RETRI')"><span>⚖️ RETRI</span><span class="qf-cnt">(208q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="FINP" onclick="setQuickDiscFilterP3('FINP')"><span>🏛️ FINP</span><span class="qf-cnt">(232q)</span></button></div>
+        <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 9 fontes de discursivas"><button type="button" class="quick-fonte-btn active" data-quick-fonte="ALL" onclick="setQuickFonteFilterP3('ALL')"><span>🌐 9 Fontes</span><span class="qf-cnt">(836q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CURSOS_NOVOS_5_8" onclick="setQuickFonteFilterP3('CURSOS_NOVOS_5_8')"><span>🎓 Cursos 5–8</span><span class="qf-cnt">(188q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ANTIGRAVITY" onclick="setQuickFonteFilterP3('ANTIGRAVITY')"><span>1) 🤖 Agy</span><span class="qf-cnt">(160q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_INEDITAS" onclick="setQuickFonteFilterP3('GURUJA_INEDITAS')"><span>2) 🦉 Inéd.</span><span class="qf-cnt">(180q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_ANTERIORES" onclick="setQuickFonteFilterP3('GURUJA_ANTERIORES')"><span>3) 🎯 Ant.</span><span class="qf-cnt">(64q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CESPE_AUDITOR_ANT" onclick="setQuickFonteFilterP3('CESPE_AUDITOR_ANT')"><span>4) 🏛️ Cespe</span><span class="qf-cnt">(108q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="DNP_DISCURSIVAS" onclick="setQuickFonteFilterP3('DNP_DISCURSIVAS')"><span>5) ✍️ DNP</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="SETE_FONTES" onclick="setQuickFonteFilterP3('SETE_FONTES')"><span>6) ⛲ 7Fontes</span><span class="qf-cnt">(64q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="TI_DESCOMPLICADA" onclick="setQuickFonteFilterP3('TI_DESCOMPLICADA')"><span>7) 💻 TI Desc.</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="PROF_RAMON" onclick="setQuickFonteFilterP3('PROF_RAMON')"><span>8) 👨‍🏫 Ramon</span><span class="qf-cnt">(8q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ESTRATEGIA_DISCURSIVAS" onclick="setQuickFonteFilterP3('ESTRATEGIA_DISCURSIVAS')"><span>9) 🎯 Estrat.</span><span class="qf-cnt">(136q)</span></button></div>
+        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"><button type="button" class="quick-nivel-btn active" data-quick-nivel="ALL" onclick="setQuickNivelFilterP3('ALL')"><span>⚖️ Todos</span><span class="qn-cnt">(836)</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="1" onclick="setQuickNivelFilterP3('1')"><span>🟢 N1</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="2" onclick="setQuickNivelFilterP3('2')"><span>🩵 N2</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="3" onclick="setQuickNivelFilterP3('3')"><span>🟡 N3</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="4" onclick="setQuickNivelFilterP3('4')"><span>🟠 N4</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="5" onclick="setQuickNivelFilterP3('5')"><span>🔴 N5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnHardStreetPrepP3" onclick="toggleHardStreetPrepFilterP3()"><span>🔥 Prep. N4–5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnUnwrittenPriorityP3" onclick="toggleUnwrittenPriorityP3()"><span>🔥 Inéditos Folha</span><span class="qn-cnt">()</span></button></div>
+        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"><button type="button" class="quick-status-pill active" data-quick-status="UNSOLVED" onclick="setQuickStatusFilterP3('UNSOLVED')">☐ Não Resolv. (836)</button><button type="button" class="quick-status-pill" data-quick-status="ALL" onclick="setQuickStatusFilterP3('ALL')">📚 Todas (836)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_PENDENTE" onclick="setQuickStatusFilterP3('CASA_PENDENTE')">⏳ Pend. Casa (772)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_ENVIADA" onclick="setQuickStatusFilterP3('CASA_ENVIADA')">🏠 Env. Casa (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS" onclick="setQuickStatusFilterP3('ERRORS')">❌ Erros (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS_2PLUS" onclick="setQuickStatusFilterP3('ERRORS_2PLUS')">🔁 2x+ (0)</button><button type="button" class="quick-status-pill" data-quick-status="FSRS_DUE" onclick="setQuickStatusFilterP3('FSRS_DUE')">🧠 FSRS (0)</button><button type="button" class="quick-status-pill" data-quick-status="HYPERCORRECTION" onclick="setQuickStatusFilterP3('HYPERCORRECTION')">⚡ Hiperc. (0)</button><button type="button" class="quick-status-pill" data-quick-status="FAV" onclick="setQuickStatusFilterP3('FAV')">⭐ Fav (0)</button></div>
         <div class="active-filter-chips hidden" id="p3ActiveFilterChips"></div>
 
         <div id="p3FilterBody">
@@ -2243,14 +2243,14 @@
             <div class="form-group">
               <label for="fltFonteP3">Fonte da Discursiva (1 a 9)</label>
               <select id="fltFonteP3" class="form-control" onchange="onP3FonteChange()">
-                <option value="ALL">🌐 Todas as 9 Fontes (776)</option>
-                <option value="CURSOS_NOVOS_5_8">🎓 Novos Cursos (5 a 8) (32 • 128q)</option>
+                <option value="ALL">🌐 Todas as 9 Fontes (836)</option>
+                <option value="CURSOS_NOVOS_5_8">🎓 Novos Cursos (5 a 8) (35 • 188q)</option>
                 <option value="ANTIGRAVITY">1) 🤖 Feitas pelo Antigravity (24 • 160q)</option>
                 <option value="GURUJA_INEDITAS">2) 🦉 Inéditas Guruja (21 • 180q)</option>
                 <option value="GURUJA_ANTERIORES">3) 🦉🎯 Selecionadas pelo Guruja (10 • 64q)</option>
                 <option value="CESPE_AUDITOR_ANT">4) 🏛️ Provas Auditor Cebraspe (27 • 108q)</option>
                 <option value="DNP_DISCURSIVAS">5) ✍️ DNP — Discursiva na Prática (28 • 112q)</option>
-                <option value="SETE_FONTES">6) ⛲ 7Fontes (Prof. Arthur Leone) (1 • 4q)</option>
+                <option value="SETE_FONTES">6) ⛲ 7Fontes (4 Matérias) (4 • 64q)</option>
                 <option value="TI_DESCOMPLICADA">7) 💻 TI Descomplicada (Prof. Felipe Mathias) (1 • 4q)</option>
                 <option value="PROF_RAMON">8) 👨‍🏫 Prof. Ramon Souza (2 • 8q)</option>
                 <option value="ESTRATEGIA_DISCURSIVAS">9) 🎯 Estratégia Concursos (34 • 136q)</option>
@@ -2260,8 +2260,8 @@
             <div class="form-group">
               <label for="fltEscopo">Escopo do Banco</label>
               <select id="fltEscopo" class="form-control" onchange="onP3FilterChange(true)">
-                <option value="INEDITAS_160">✍️ 9 Fontes Discursivas P3 (776)</option>
-                <option value="ALL_240">🌐 9 Fontes + Extra 0-Tok (856)</option>
+                <option value="INEDITAS_160">✍️ 9 Fontes Discursivas P3 (836)</option>
+                <option value="ALL_240">🌐 9 Fontes + Extra 0-Tok (916)</option>
                 <option value="CURADAS_80">🔥 Só Extra P2→P3 0-Tok (80)</option>
               </select>
             </div>
@@ -2317,7 +2317,7 @@
                 placeholder="🔎 Filtrar discursivas no seletor (ex: dnp, leone, al 2021, massagueira, ciap)..."
                 oninput="onCasoDropdownFilterInputP3(this.value)" />
               <select id="fltCaso" class="form-control" onchange="onP3FilterChange(true)">
-                <option value="ALL">📄 Todas as 148 Discursivas</option>
+                <option value="ALL">📄 Todas as 151 Discursivas</option>
               </select>
               <div id="p3SelectedCasoActionRow" class="hidden" style="margin-top:6px;"></div>
             </div>
@@ -2391,13 +2391,13 @@
       <div id="questionCardContainer"></div>
     </section>
 
-    <!-- ==================== ABA 2: 148 DISCURSIVAS NAS 9 FONTES & PONTE RUA -> CASA ==================== -->
+    <!-- ==================== ABA 2: 151 DISCURSIVAS NAS 9 FONTES & PONTE RUA -> CASA ==================== -->
     <section id="viewCasosP3" class="hidden">
       <div class="card">
         <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
           <div>
-            <h2 id="hdrCasosTabTitleP3" style="font-size:1rem; font-weight:900; color:var(--p3-gold);">📄 148 Discursivas Unificadas (9 Fontes • Dupla Camada 30L • Arsenal 360° → Casa)</h2>
-            <p style="font-size:0.78rem; color:var(--text-muted);">1) 24 Antigravity • 2) 21 Inéditas Guruja • 3) 10 Anteriores Guruja • 4) 27 Provas Auditor Cebraspe • 5) 28 DNP • 6) 1 7Fontes • 7) 1 TI Desc. • 8) 2 Prof. Ramon • 9) 34 Estratégia Concursos. Estruture em <strong>⚡ Sprint 60s</strong>, domine com <strong>Anel 1 Core + Anel 2 Correlatas 360°</strong> e redija à mão com o <strong>Arsenal Anti-Perda P3</strong>.</p>
+            <h2 id="hdrCasosTabTitleP3" style="font-size:1rem; font-weight:900; color:var(--p3-gold);">📄 151 Discursivas Unificadas (9 Fontes • Dupla Camada 30L • Arsenal 360° → Casa)</h2>
+            <p style="font-size:0.78rem; color:var(--text-muted);">1) 24 Antigravity • 2) 21 Inéditas Guruja • 3) 10 Anteriores Guruja • 4) 27 Provas Auditor Cebraspe • 5) 28 DNP • 6) 4 7Fontes • 7) 1 TI Desc. • 8) 2 Prof. Ramon • 9) 34 Estratégia Concursos. Estruture em <strong>⚡ Sprint 60s</strong>, domine com <strong>Anel 1 Core + Anel 2 Correlatas 360°</strong> e redija à mão com o <strong>Arsenal Anti-Perda P3</strong>.</p>
           </div>
         </div>
 
@@ -2409,14 +2409,14 @@
           <div class="form-group">
             <label for="fltCasosTabFonte">Fonte da Discursiva (1 a 9)</label>
             <select id="fltCasosTabFonte" class="form-control" onchange="renderCasosTab()">
-              <option value="ALL">🌐 Todas as 9 Fontes (148)</option>
-              <option value="CURSOS_NOVOS_5_8">🎓 Novos Cursos (5 a 8) (32)</option>
+              <option value="ALL">🌐 Todas as 9 Fontes (151)</option>
+              <option value="CURSOS_NOVOS_5_8">🎓 Novos Cursos (5 a 8) (35)</option>
               <option value="ANTIGRAVITY">1) 🤖 Feitas pelo Antigravity (24)</option>
               <option value="GURUJA_INEDITAS">2) 🦉 Inéditas Guruja (21)</option>
               <option value="GURUJA_ANTERIORES">3) 🦉🎯 Selecionadas pelo Guruja (10)</option>
               <option value="CESPE_AUDITOR_ANT">4) 🏛️ Provas Auditor Cebraspe (27)</option>
               <option value="DNP_DISCURSIVAS">5) ✍️ DNP — Discursiva na Prática (28)</option>
-              <option value="SETE_FONTES">6) ⛲ 7Fontes (Prof. Arthur Leone) (1)</option>
+              <option value="SETE_FONTES">6) ⛲ 7Fontes (4 Matérias) (4)</option>
               <option value="TI_DESCOMPLICADA">7) 💻 TI Descomplicada (Prof. Felipe Mathias) (1)</option>
               <option value="PROF_RAMON">8) 👨‍🏫 Prof. Ramon Souza (2)</option>
               <option value="ESTRATEGIA_DISCURSIVAS">9) 🎯 Estratégia Concursos (34)</option>
@@ -2425,7 +2425,7 @@
           <div class="form-group">
             <label for="fltCasosTabDisc">Disciplina P3</label>
             <select id="fltCasosTabDisc" class="form-control" onchange="renderCasosTab()">
-              <option value="ALL">📚 Todas as 4 Matérias (148)</option>
+              <option value="ALL">📚 Todas as 4 Matérias (151)</option>
               <option value="CD">📊 Ciência de Dados</option>
               <option value="AUD">🔍 Auditoria Fiscal</option>
               <option value="RETRI">⚖️ Reforma Tributária</option>
@@ -2435,7 +2435,7 @@
           <div class="form-group">
             <label for="fltCasosTabNivel">Nível (1 a 5)</label>
             <select id="fltCasosTabNivel" class="form-control" onchange="renderCasosTab()">
-              <option value="ALL">⚖️ Todos os Níveis (148)</option>
+              <option value="ALL">⚖️ Todos os Níveis (151)</option>
               <option value="5">🔴 Nível 5/5</option>
               <option value="4">🟠 Nível 4/5</option>
               <option value="3">🟡 Nível 3/5</option>
@@ -2800,9 +2800,9 @@
         cod: "SETE_FONTES",
         num: "6)",
         shortChip: "6) ⛲ 7Fontes",
-        selectLabel: "6) ⛲ 7Fontes (Prof. Arthur Leone)",
+        selectLabel: "6) ⛲ 7Fontes (4 Matérias)",
         badgeCls: "fonte-7fontes",
-        defaultBadge: "6) ⛲ 7Fontes (Prof. Arthur Leone)"
+        defaultBadge: "6) ⛲ 7Fontes (4 Matérias)"
       },
       TI_DESCOMPLICADA: {
         cod: "TI_DESCOMPLICADA",
@@ -4637,7 +4637,7 @@
           GURUJA_ANTERIORES: "3) 🦉🎯 Selecionadas pelo Guruja",
           CESPE_AUDITOR_ANT: "4) 🏛️ Provas Auditor Cebraspe",
           DNP_DISCURSIVAS: "5) ✍️ DNP — Discursiva na Prática",
-          SETE_FONTES: "6) ⛲ 7Fontes (Prof. Arthur Leone)",
+          SETE_FONTES: "6) ⛲ 7Fontes (4 Matérias)",
           TI_DESCOMPLICADA: "7) 💻 TI Descomplicada (Prof. Felipe Mathias)",
           PROF_RAMON: "8) 👨‍🏫 Prof. Ramon Souza",
           ESTRATEGIA_DISCURSIVAS: "9) 🎯 Estratégia Concursos"
@@ -5205,8 +5205,8 @@
       p3VisitedBySig[sig].add(qid);
       p3RecentVisitedQids = p3RecentVisitedQids.filter((id) => id !== qid);
       p3RecentVisitedQids.push(qid);
-      if (p3RecentVisitedQids.length > 776) {
-        p3RecentVisitedQids = p3RecentVisitedQids.slice(-776);
+      if (p3RecentVisitedQids.length > 836) {
+        p3RecentVisitedQids = p3RecentVisitedQids.slice(-836);
       }
     }
 
@@ -5516,7 +5516,7 @@
       if (!list || list.length <= 1) return 0;
       if (!p3VisitedBySig[sig]) p3VisitedBySig[sig] = new Set();
       let visited = p3VisitedBySig[sig];
-      const recentWindow = Math.min(776, Math.max(1, list.length - 1));
+      const recentWindow = Math.min(836, Math.max(1, list.length - 1));
       const recentSet = new Set(p3RecentVisitedQids.slice(-recentWindow));
 
       let strictPool = [];
@@ -5894,8 +5894,9 @@
           const lbl = isCorrRing
             ? `🕸️ ${ordNum}/${caseQs.length} [N${cqNiv}]`
             : (corrCaseQs.length > 0 ? `🎯 ${idx + 1}/${coreCaseQs.length} [N${cqNiv}]` : `${stepLabels[idx] || `${idx + 1}/${coreCaseQs.length}`} [N${cqNiv}]`);
+          const showSubt = !isBlindRedoModeP3() && cfl.hasAnswer && cq.subtema_correlato;
           const tit = isCorrRing
-            ? `Correlata ${ordNum}/${caseQs.length}${cq.subtema_correlato ? " • " + cq.subtema_correlato : ""} • Nível ${cqNiv}/5`
+            ? `Correlata ${ordNum}/${caseQs.length}${showSubt ? " • " + cq.subtema_correlato : ""} • Nível ${cqNiv}/5`
             : `Core ${idx + 1}/${coreCaseQs.length} • Nível ${cqNiv}/5`;
           return `<button type="button" class="${cls}" onclick="jumpToP3QuestionId('${cq.id_unico}')" title="${dmEscapeHtml(tit)}">${lbl}</button>`;
         };
@@ -6263,7 +6264,7 @@
 
       const prepTierBadgeHtml = hasLinkedCaso
         ? (isCorrelataQuestionP3(q)
-          ? `<span class="badge tier-corr" data-prep-tier="CORRELATA">🕸️ CORRELATA P3${q.subtema_correlato ? ` • ${dmEscapeHtml(q.subtema_correlato)}` : ""}</span>`
+          ? `<span class="badge tier-corr" data-prep-tier="CORRELATA">🕸️ CORRELATA P3${(isRevealed && q.subtema_correlato) ? ` • ${dmEscapeHtml(q.subtema_correlato)}` : ""}</span>`
           : `<span class="badge tier-core" data-prep-tier="CORE">🎯 CORE DO CASO</span>`)
         : "";
 
@@ -8414,7 +8415,8 @@
         const curW = typeof rec.barema_scores[b.letra] === "number" ? rec.barema_scores[b.letra] : null;
         const clozeKey = `bar_${idxB}`;
         const isClozeHidden = p3StreetClozeActive && !p3StreetClozeRevealed[clozeKey];
-        const origPtsBadge = b.pontos_originais ? ` • orig. ${Number(b.pontos_originais).toFixed(2).replace(".", ",")} pts` : "";
+        const nOrig = (b.pontos_originais !== null && b.pontos_originais !== undefined && b.pontos_originais !== "") ? Number(b.pontos_originais) : NaN;
+        const origPtsBadge = Number.isFinite(nOrig) && nOrig > 0 ? ` • orig. ${nOrig.toFixed(2).replace(".", ",")} pts` : "";
         return `
           <div class="barema-sim-card">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
@@ -8485,8 +8487,10 @@
       const mWords = String(c.resposta_modelo_30l || "").trim().split(/\s+/).filter(Boolean).length;
       const estLines = Math.min(30, Math.max(22, Math.round(mWords / 9.2)));
       const origMirrorRaw = String(c.espelho_apostila_original || "").trim();
+      const origRefPlain = extractOrigRefPlainTextP3(c.espelho_original_referencia);
+      const showApostilaAccordion = Boolean(origMirrorRaw && origMirrorRaw !== origRefPlain);
       const origMirrorWords = origMirrorRaw ? origMirrorRaw.split(/\s+/).filter(Boolean).length : 0;
-      const camada2ApostilaHtml = origMirrorRaw ? `
+      const camada2ApostilaHtml = showApostilaAccordion ? `
         <details class="p3-orig-mirror-accordion" id="p3Camada2OriginalAccordion">
           <summary>📚 Camada 2 — Ver Espelho &amp; Comentários Originais Completos do Curso (${origMirrorWords} palavras)</summary>
           <div class="orig-mirror-body">
@@ -9041,7 +9045,7 @@
           GURUJA_ANTERIORES: "3) 🦉🎯 Anteriores Guruja",
           CESPE_AUDITOR_ANT: "4) 🏛️ Provas Auditor Cebraspe",
           DNP_DISCURSIVAS: "5) ✍️ DNP — Discursiva na Prática",
-          SETE_FONTES: "6) ⛲ 7Fontes (Prof. Arthur Leone)",
+          SETE_FONTES: "6) ⛲ 7Fontes (4 Matérias)",
           TI_DESCOMPLICADA: "7) 💻 TI Descomplicada (Prof. Felipe Mathias)",
           PROF_RAMON: "8) 👨‍🏫 Prof. Ramon Souza",
           ESTRATEGIA_DISCURSIVAS: "9) 🎯 Estratégia Concursos"
@@ -10219,7 +10223,7 @@
                 <option value="GURUJA_ANTERIORES" ${p3FlashcardFonte === "GURUJA_ANTERIORES" ? "selected" : ""}>3) 🎯 Anteriores Guruja</option>
                 <option value="CESPE_AUDITOR_ANT" ${p3FlashcardFonte === "CESPE_AUDITOR_ANT" ? "selected" : ""}>4) 🏛️ Auditor Cebraspe</option>
                 <option value="DNP_DISCURSIVAS" ${p3FlashcardFonte === "DNP_DISCURSIVAS" ? "selected" : ""}>5) ✍️ DNP — Discursiva na Prática</option>
-                <option value="SETE_FONTES" ${p3FlashcardFonte === "SETE_FONTES" ? "selected" : ""}>6) ⛲ 7Fontes (Arthur Leone)</option>
+                <option value="SETE_FONTES" ${p3FlashcardFonte === "SETE_FONTES" ? "selected" : ""}>6) ⛲ 7Fontes (4 Matérias)</option>
                 <option value="TI_DESCOMPLICADA" ${p3FlashcardFonte === "TI_DESCOMPLICADA" ? "selected" : ""}>7) 💻 TI Descomplicada</option>
                 <option value="PROF_RAMON" ${p3FlashcardFonte === "PROF_RAMON" ? "selected" : ""}>8) 👨‍🏫 Prof. Ramon Souza</option>
                 <option value="ESTRATEGIA_DISCURSIVAS" ${p3FlashcardFonte === "ESTRATEGIA_DISCURSIVAS" ? "selected" : ""}>9) 🎯 Estratégia Concursos</option>
