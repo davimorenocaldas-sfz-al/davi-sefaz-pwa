@@ -2032,6 +2032,121 @@
       background: var(--success-bg);
       color: var(--success);
     }
+    .badge.tier-core {
+      background: var(--p3-gold-soft);
+      color: var(--p3-gold);
+      border-color: var(--p3-gold);
+    }
+    .badge.tier-corr {
+      background: var(--purple-bg);
+      color: var(--purple);
+      border-color: rgba(169, 136, 184, 0.55);
+    }
+    html[data-theme="kindle"] .badge.tier-corr {
+      color: #5b2e7a;
+      background: rgba(91, 46, 122, 0.11);
+      border-color: rgba(91, 46, 122, 0.38);
+    }
+    .case-corr-steps-details {
+      margin-top: 6px;
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      min-width: 0;
+      max-width: 100%;
+    }
+    .case-corr-steps-details > summary {
+      cursor: pointer;
+      padding: 5px 8px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--purple);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    html[data-theme="kindle"] .case-corr-steps-details > summary { color: #5b2e7a; }
+    .case-corr-steps-details > summary::-webkit-details-marker { display: none; }
+    .case-corr-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px;
+      padding: 0 7px 7px;
+      min-width: 0;
+    }
+    .p3-camada2-details { margin-top: 8px; }
+    .arsenal360-shell {
+      border: 1.5px solid var(--p3-gold-border);
+      background: linear-gradient(180deg, var(--bg-subtle), var(--bg-card));
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 10px;
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .arsenal360-subbox {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      border-radius: 8px;
+      padding: 8px 9px;
+      margin-top: 8px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .arsenal360-pair-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 6px;
+      min-width: 0;
+    }
+    @media (max-width: 580px) {
+      .arsenal360-pair-grid { grid-template-columns: 1fr; }
+    }
+    .arsenal360-trava-card {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      border-radius: 7px;
+      padding: 7px 8px;
+      margin-top: 6px;
+      cursor: pointer;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .cirurgia-bad {
+      padding: 7px 9px;
+      border-radius: 7px;
+      border: 1px solid rgba(217, 108, 108, 0.48);
+      background: var(--danger-bg);
+      font-size: 0.81rem;
+      line-height: 1.5;
+      margin-top: 6px;
+      overflow-wrap: anywhere;
+    }
+    .cirurgia-diag {
+      padding: 7px 9px;
+      border-radius: 7px;
+      border: 1px dashed var(--p3-gold);
+      background: var(--p3-gold-soft);
+      font-size: 0.79rem;
+      line-height: 1.46;
+      margin-top: 6px;
+      overflow-wrap: anywhere;
+    }
+    .cirurgia-good {
+      padding: 7px 9px;
+      border-radius: 7px;
+      border: 1px solid rgba(106, 168, 132, 0.52);
+      background: var(--success-bg);
+      font-size: 0.81rem;
+      line-height: 1.5;
+      margin-top: 6px;
+      overflow-wrap: anywhere;
+    }
   </style>
   <!-- P3_INLINE_BUNDLE_SLOT -->
   <script src="./p3_db.js" defer></script>
@@ -2057,10 +2172,10 @@
 
       <div class="kpi-strip">
         <span class="kpi-pill gold" id="pillNpdEstimate" onclick="switchP3Tab('painel')" title="Nota Estimada da 2ª Etapa P3 (/40,00 pts — mínimo eliminatório 20,00 pts)">🏆 NPD: — / 40</span>
-        <span class="kpi-pill" id="pillProgressP3" onclick="quickFilterUnsolvedP3()" title="Toque para filtrar questões Não Resolvidas das 8 Fontes">📊 P3: 0/480 (0%)</span>
+        <span class="kpi-pill" id="pillProgressP3" onclick="quickFilterUnsolvedP3()" title="Toque para filtrar questões Não Resolvidas das 8 Fontes">📊 P3: 0/640 (0%)</span>
         <span class="kpi-pill fsrs" id="pillFsrsP3" onclick="toggleQuickFsrsP3()" title="Abrir Fila de Revisão às Cegas de Evocação Ativa (FSRS P3)">🧠 Evocação: 0</span>
         <span class="kpi-pill gold" id="pillCasaReadyP3" onclick="openFilaEscritaCasaP3()" title="Fila de Discursivas Preparadas na Rua p/ Redigir à Mão em Casa">🏠 Casa: 0 prontas • 9 escritas</span>
-        <span class="kpi-pill" id="pillGurujaP3" onclick="switchP3Tab('guruja')" title="Guia de Dicas Estratégicas &amp; Importador Guruja">🦉 Guruja: 0/42</span>
+        <span class="kpi-pill" id="pillGurujaP3" onclick="switchP3Tab('guruja')" title="Guia de Dicas Estratégicas &amp; Importador Guruja">🦉 Guruja: 0/52</span>
         <span class="kpi-pill contested hidden" id="pillContestedP3" onclick="openContestedAuditCenterP3()" title="Recursos P3 marcados com suspeita de erro para revisão e reauditoria">🚨 Contestadas: 0</span>
         <span class="kpi-pill contested hidden" id="pillEliminatedP3" onclick="openEliminatedAuditCenterP3()" title="Discursivas inteiras e questões de apoio eliminadas (toque p/ revisar ou restaurar)">🗑️ Eliminadas: 0</span>
         <span class="kpi-pill" id="pillTodayP3" title="Questões estudadas hoje no Modo P3">🔥 Hoje: 0</span>
@@ -2072,7 +2187,7 @@
     <div class="nav-tabs-wrap">
       <div class="nav-tabs" role="tablist">
         <button type="button" class="tab-btn active" id="tabBtnTreino" onclick="switchP3Tab('treino')">✍️ Rua</button>
-        <button type="button" class="tab-btn" id="tabBtnCasos" onclick="switchP3Tab('casos')">📄 104 Discursivas</button>
+        <button type="button" class="tab-btn" id="tabBtnCasos" onclick="switchP3Tab('casos')">📄 114 Discursivas</button>
         <button type="button" class="tab-btn" id="tabBtnPainel" onclick="switchP3Tab('painel')">📈 40 Pts</button>
         <button type="button" class="tab-btn" id="tabBtnKits" onclick="switchP3Tab('kits')">🧠 Lab &amp; Kits</button>
         <button type="button" class="tab-btn" id="tabBtnGuruja" onclick="switchP3Tab('guruja')">🦉 Dicas Guruja</button>
@@ -2111,10 +2226,10 @@
           <div id="p3SearchResultsDrawer" class="p3-search-results-drawer hidden"></div>
         </div>
 
-        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"><button type="button" class="quick-fonte-btn active" data-quick-disc="ALL" onclick="setQuickDiscFilterP3('ALL')"><span>📚 4 Mat.</span><span class="qf-cnt">(480q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="CD" onclick="setQuickDiscFilterP3('CD')"><span>📊 CD</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="AUD" onclick="setQuickDiscFilterP3('AUD')"><span>🔍 AUD</span><span class="qf-cnt">(132q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="RETRI" onclick="setQuickDiscFilterP3('RETRI')"><span>⚖️ RETRI</span><span class="qf-cnt">(92q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="FINP" onclick="setQuickDiscFilterP3('FINP')"><span>🏛️ FINP</span><span class="qf-cnt">(144q)</span></button></div>
-        <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 8 fontes de discursivas"><button type="button" class="quick-fonte-btn active" data-quick-fonte="ALL" onclick="setQuickFonteFilterP3('ALL')"><span>🌐 8 Fontes</span><span class="qf-cnt">(480q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CURSOS_NOVOS_5_8" onclick="setQuickFonteFilterP3('CURSOS_NOVOS_5_8')"><span>🎓 Cursos 5–8</span><span class="qf-cnt">(128q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ANTIGRAVITY" onclick="setQuickFonteFilterP3('ANTIGRAVITY')"><span>1) 🤖 Agy</span><span class="qf-cnt">(160q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_INEDITAS" onclick="setQuickFonteFilterP3('GURUJA_INEDITAS')"><span>2) 🦉 Inéd.</span><span class="qf-cnt">(52q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_ANTERIORES" onclick="setQuickFonteFilterP3('GURUJA_ANTERIORES')"><span>3) 🎯 Ant.</span><span class="qf-cnt">(32q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CESPE_AUDITOR_ANT" onclick="setQuickFonteFilterP3('CESPE_AUDITOR_ANT')"><span>4) 🏛️ Cespe</span><span class="qf-cnt">(108q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="DNP_DISCURSIVAS" onclick="setQuickFonteFilterP3('DNP_DISCURSIVAS')"><span>5) ✍️ DNP</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="SETE_FONTES" onclick="setQuickFonteFilterP3('SETE_FONTES')"><span>6) ⛲ 7Fontes</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="TI_DESCOMPLICADA" onclick="setQuickFonteFilterP3('TI_DESCOMPLICADA')"><span>7) 💻 TI Desc.</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="PROF_RAMON" onclick="setQuickFonteFilterP3('PROF_RAMON')"><span>8) 👨‍🏫 Ramon</span><span class="qf-cnt">(8q)</span></button></div>
-        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"><button type="button" class="quick-nivel-btn active" data-quick-nivel="ALL" onclick="setQuickNivelFilterP3('ALL')"><span>⚖️ Todos</span><span class="qn-cnt">(480)</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="1" onclick="setQuickNivelFilterP3('1')"><span>🟢 N1</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="2" onclick="setQuickNivelFilterP3('2')"><span>🩵 N2</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="3" onclick="setQuickNivelFilterP3('3')"><span>🟡 N3</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="4" onclick="setQuickNivelFilterP3('4')"><span>🟠 N4</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="5" onclick="setQuickNivelFilterP3('5')"><span>🔴 N5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnHardStreetPrepP3" onclick="toggleHardStreetPrepFilterP3()"><span>🔥 Prep. N4–5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnUnwrittenPriorityP3" onclick="toggleUnwrittenPriorityP3()"><span>🔥 Inéditos Folha</span><span class="qn-cnt">()</span></button></div>
-        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"><button type="button" class="quick-status-pill active" data-quick-status="UNSOLVED" onclick="setQuickStatusFilterP3('UNSOLVED')">☐ Não Resolv. (480)</button><button type="button" class="quick-status-pill" data-quick-status="ALL" onclick="setQuickStatusFilterP3('ALL')">📚 Todas (480)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_PENDENTE" onclick="setQuickStatusFilterP3('CASA_PENDENTE')">⏳ Pend. Casa (416)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_ENVIADA" onclick="setQuickStatusFilterP3('CASA_ENVIADA')">🏠 Env. Casa (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS" onclick="setQuickStatusFilterP3('ERRORS')">❌ Erros (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS_2PLUS" onclick="setQuickStatusFilterP3('ERRORS_2PLUS')">🔁 2x+ (0)</button><button type="button" class="quick-status-pill" data-quick-status="FSRS_DUE" onclick="setQuickStatusFilterP3('FSRS_DUE')">🧠 FSRS (0)</button><button type="button" class="quick-status-pill" data-quick-status="HYPERCORRECTION" onclick="setQuickStatusFilterP3('HYPERCORRECTION')">⚡ Hiperc. (0)</button><button type="button" class="quick-status-pill" data-quick-status="FAV" onclick="setQuickStatusFilterP3('FAV')">⭐ Fav (0)</button></div>
+        <div class="quick-disc-strip" id="p3QuickDiscStrip" role="group" aria-label="Filtro rápido das 4 disciplinas da P3"><button type="button" class="quick-fonte-btn active" data-quick-disc="ALL" onclick="setQuickDiscFilterP3('ALL')"><span>📚 4 Mat.</span><span class="qf-cnt">(640q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="CD" onclick="setQuickDiscFilterP3('CD')"><span>📊 CD</span><span class="qf-cnt">(160q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="AUD" onclick="setQuickDiscFilterP3('AUD')"><span>🔍 AUD</span><span class="qf-cnt">(164q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="RETRI" onclick="setQuickDiscFilterP3('RETRI')"><span>⚖️ RETRI</span><span class="qf-cnt">(124q)</span></button><button type="button" class="quick-fonte-btn" data-quick-disc="FINP" onclick="setQuickDiscFilterP3('FINP')"><span>🏛️ FINP</span><span class="qf-cnt">(192q)</span></button></div>
+        <div class="quick-fonte-strip" id="p3QuickFonteStrip" role="group" aria-label="Filtro rápido das 8 fontes de discursivas"><button type="button" class="quick-fonte-btn active" data-quick-fonte="ALL" onclick="setQuickFonteFilterP3('ALL')"><span>🌐 8 Fontes</span><span class="qf-cnt">(640q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CURSOS_NOVOS_5_8" onclick="setQuickFonteFilterP3('CURSOS_NOVOS_5_8')"><span>🎓 Cursos 5–8</span><span class="qf-cnt">(128q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="ANTIGRAVITY" onclick="setQuickFonteFilterP3('ANTIGRAVITY')"><span>1) 🤖 Agy</span><span class="qf-cnt">(160q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_INEDITAS" onclick="setQuickFonteFilterP3('GURUJA_INEDITAS')"><span>2) 🦉 Inéd.</span><span class="qf-cnt">(180q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="GURUJA_ANTERIORES" onclick="setQuickFonteFilterP3('GURUJA_ANTERIORES')"><span>3) 🎯 Ant.</span><span class="qf-cnt">(64q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="CESPE_AUDITOR_ANT" onclick="setQuickFonteFilterP3('CESPE_AUDITOR_ANT')"><span>4) 🏛️ Cespe</span><span class="qf-cnt">(108q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="DNP_DISCURSIVAS" onclick="setQuickFonteFilterP3('DNP_DISCURSIVAS')"><span>5) ✍️ DNP</span><span class="qf-cnt">(112q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="SETE_FONTES" onclick="setQuickFonteFilterP3('SETE_FONTES')"><span>6) ⛲ 7Fontes</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="TI_DESCOMPLICADA" onclick="setQuickFonteFilterP3('TI_DESCOMPLICADA')"><span>7) 💻 TI Desc.</span><span class="qf-cnt">(4q)</span></button><button type="button" class="quick-fonte-btn" data-quick-fonte="PROF_RAMON" onclick="setQuickFonteFilterP3('PROF_RAMON')"><span>8) 👨‍🏫 Ramon</span><span class="qf-cnt">(8q)</span></button></div>
+        <div class="quick-nivel-strip" id="p3QuickNivelStrip" role="group" aria-label="Filtro rápido de nível Cebraspe 1 a 5"><button type="button" class="quick-nivel-btn active" data-quick-nivel="ALL" onclick="setQuickNivelFilterP3('ALL')"><span>⚖️ Todos</span><span class="qn-cnt">(640)</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="1" onclick="setQuickNivelFilterP3('1')"><span>🟢 N1</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="2" onclick="setQuickNivelFilterP3('2')"><span>🩵 N2</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="3" onclick="setQuickNivelFilterP3('3')"><span>🟡 N3</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="4" onclick="setQuickNivelFilterP3('4')"><span>🟠 N4</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" data-quick-nivel="5" onclick="setQuickNivelFilterP3('5')"><span>🔴 N5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnHardStreetPrepP3" onclick="toggleHardStreetPrepFilterP3()"><span>🔥 Prep. N4–5</span><span class="qn-cnt">()</span></button><button type="button" class="quick-nivel-btn" id="btnUnwrittenPriorityP3" onclick="toggleUnwrittenPriorityP3()"><span>🔥 Inéditos Folha</span><span class="qn-cnt">()</span></button></div>
+        <div class="quick-status-strip" id="p3QuickStatusStrip" role="group" aria-label="Filtro rápido de caderno e status"><button type="button" class="quick-status-pill active" data-quick-status="UNSOLVED" onclick="setQuickStatusFilterP3('UNSOLVED')">☐ Não Resolv. (640)</button><button type="button" class="quick-status-pill" data-quick-status="ALL" onclick="setQuickStatusFilterP3('ALL')">📚 Todas (640)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_PENDENTE" onclick="setQuickStatusFilterP3('CASA_PENDENTE')">⏳ Pend. Casa (576)</button><button type="button" class="quick-status-pill" data-quick-status="CASA_ENVIADA" onclick="setQuickStatusFilterP3('CASA_ENVIADA')">🏠 Env. Casa (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS" onclick="setQuickStatusFilterP3('ERRORS')">❌ Erros (0)</button><button type="button" class="quick-status-pill" data-quick-status="ERRORS_2PLUS" onclick="setQuickStatusFilterP3('ERRORS_2PLUS')">🔁 2x+ (0)</button><button type="button" class="quick-status-pill" data-quick-status="FSRS_DUE" onclick="setQuickStatusFilterP3('FSRS_DUE')">🧠 FSRS (0)</button><button type="button" class="quick-status-pill" data-quick-status="HYPERCORRECTION" onclick="setQuickStatusFilterP3('HYPERCORRECTION')">⚡ Hiperc. (0)</button><button type="button" class="quick-status-pill" data-quick-status="FAV" onclick="setQuickStatusFilterP3('FAV')">⭐ Fav (0)</button></div>
         <div class="active-filter-chips hidden" id="p3ActiveFilterChips"></div>
 
         <div id="p3FilterBody">
@@ -2122,11 +2237,11 @@
             <div class="form-group">
               <label for="fltFonteP3">Fonte da Discursiva (1 a 8)</label>
               <select id="fltFonteP3" class="form-control" onchange="onP3FonteChange()">
-                <option value="ALL">🌐 Todas as 8 Fontes (480)</option>
+                <option value="ALL">🌐 Todas as 8 Fontes (640)</option>
                 <option value="CURSOS_NOVOS_5_8">🎓 Novos Cursos (5 a 8) (32 • 128q)</option>
                 <option value="ANTIGRAVITY">1) 🤖 Feitas pelo Antigravity (24 • 160q)</option>
-                <option value="GURUJA_INEDITAS">2) 🦉 Inéditas Guruja (13 • 52q)</option>
-                <option value="GURUJA_ANTERIORES">3) 🦉🎯 Selecionadas pelo Guruja (8 • 32q)</option>
+                <option value="GURUJA_INEDITAS">2) 🦉 Inéditas Guruja (21 • 180q)</option>
+                <option value="GURUJA_ANTERIORES">3) 🦉🎯 Selecionadas pelo Guruja (10 • 64q)</option>
                 <option value="CESPE_AUDITOR_ANT">4) 🏛️ Provas Auditor Cebraspe (27 • 108q)</option>
                 <option value="DNP_DISCURSIVAS">5) ✍️ DNP — Discursiva na Prática (28 • 112q)</option>
                 <option value="SETE_FONTES">6) ⛲ 7Fontes (Prof. Arthur Leone) (1 • 4q)</option>
@@ -2138,17 +2253,19 @@
             <div class="form-group">
               <label for="fltEscopo">Escopo do Banco</label>
               <select id="fltEscopo" class="form-control" onchange="onP3FilterChange(true)">
-                <option value="INEDITAS_160">✍️ 8 Fontes Discursivas P3 (480)</option>
-                <option value="ALL_240">🌐 8 Fontes + Extra 0-Tok (560)</option>
+                <option value="INEDITAS_160">✍️ 8 Fontes Discursivas P3 (640)</option>
+                <option value="ALL_240">🌐 8 Fontes + Extra 0-Tok (720)</option>
                 <option value="CURADAS_80">🔥 Só Extra P2→P3 0-Tok (80)</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="fltFormato">Formato de Rua</label>
+              <label for="fltFormato">Formato &amp; Anel de Rua</label>
               <select id="fltFormato" class="form-control" onchange="onP3FilterChange(true)">
                 <option value="ALL">⚡ Todos os Formatos</option>
-                <option value="CASO">📄 Trilhas de Discursiva (4q/caso)</option>
+                <option value="CASO">📄 Trilhas de Discursiva (Core + Correlatas)</option>
+                <option value="TIER_CORE">🎯 Só Core do Caso (Anel 1)</option>
+                <option value="TIER_CORRELATA">🕸️ Só Correlatas 360° (Anel 2)</option>
                 <option value="FAST">🏃 Tiro Rápido (15–25s)</option>
               </select>
             </div>
@@ -2193,7 +2310,7 @@
                 placeholder="🔎 Filtrar discursivas no seletor (ex: dnp, leone, al 2021, massagueira, ciap)..."
                 oninput="onCasoDropdownFilterInputP3(this.value)" />
               <select id="fltCaso" class="form-control" onchange="onP3FilterChange(true)">
-                <option value="ALL">📄 Todas as 104 Discursivas</option>
+                <option value="ALL">📄 Todas as 114 Discursivas</option>
               </select>
               <div id="p3SelectedCasoActionRow" class="hidden" style="margin-top:6px;"></div>
             </div>
@@ -2256,22 +2373,24 @@
         <button type="button" class="street-nav-btn" id="btnQuickFsrsNav" onclick="toggleQuickFsrsP3()" title="Alternar Fila FSRS Evocação às Cegas (J)">🧠 FSRS</button>
         <button type="button" class="street-nav-btn" onclick="nextP3Question()" title="Próxima na lista (→)">Próx. ▶</button>
       </div>
-      <div class="street-neuro-row">
+      <div class="street-neuro-row" style="flex-wrap:wrap;">
         <button type="button" class="street-neuro-btn" id="btnInterleaveP3" onclick="toggleInterleaveP3()" title="Intercalar as 4 disciplinas (CD → AUD → FINP → RETRI) quebrando o bloqueio de 95,3% (Rohrer &amp; Taylor 2007)">🔀 Intercalar: OFF</button>
-        <button type="button" class="street-neuro-btn circuit" id="btnCircuito4xP3" onclick="launchCircuito4xP3()" title="Montar circuito realista 4×P3 (1 CD + 1 AUD + 1 FINP + 1 RETRI = 16 questões intercaladas)">🏛️ Circuito 4×P3</button>
+        <button type="button" class="street-neuro-btn circuit" id="btnCircuito4xP3" onclick="launchCircuito4xP3()" title="Montar circuito realista 4×P3 (1 CD + 1 AUD + 1 FINP + 1 RETRI = 16 questões Core intercaladas)">🏛️ Circuito 4×P3</button>
+        <button type="button" class="street-neuro-btn" id="btnQuickTierCoreP3" onclick="setQuickFormatoFilterP3('TIER_CORE')" title="1 toque: filtrar apenas o Anel 1 (Questões Core diretas dos quesitos de cada discursiva)">🎯 Core</button>
+        <button type="button" class="street-neuro-btn" id="btnQuickTierCorrelataP3" onclick="setQuickFormatoFilterP3('TIER_CORRELATA')" title="1 toque: filtrar apenas o Anel 2 (Constelação 360° de temas correlatos de alta incidência na P3)">🕸️ Correlatas 360°</button>
       </div>
 
       <div id="caseTrackContainer"></div>
       <div id="questionCardContainer"></div>
     </section>
 
-    <!-- ==================== ABA 2: 104 DISCURSIVAS NAS 8 FONTES & PONTE RUA -> CASA ==================== -->
+    <!-- ==================== ABA 2: 114 DISCURSIVAS NAS 8 FONTES & PONTE RUA -> CASA ==================== -->
     <section id="viewCasosP3" class="hidden">
       <div class="card">
         <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
           <div>
-            <h2 style="font-size:1rem; font-weight:900; color:var(--p3-gold);">📄 104 Discursivas Unificadas (8 Fontes • Dupla Camada 30L • Sprint 60s → Casa)</h2>
-            <p style="font-size:0.78rem; color:var(--text-muted);">1) 24 Antigravity • 2) 13 Inéditas Guruja • 3) 8 Anteriores Guruja • 4) 27 Provas Auditor Cebraspe • 5) 28 DNP • 6) 1 7Fontes • 7) 1 TI Desc. • 8) 2 Prof. Ramon. Estruture em <strong>⚡ Sprint 60s</strong>, domine com <strong>4 questões N4–N5</strong> e redija à mão com o <strong>Kit Transversal DNP</strong>.</p>
+            <h2 id="hdrCasosTabTitleP3" style="font-size:1rem; font-weight:900; color:var(--p3-gold);">📄 114 Discursivas Unificadas (8 Fontes • Dupla Camada 30L • Arsenal 360° → Casa)</h2>
+            <p style="font-size:0.78rem; color:var(--text-muted);">1) 24 Antigravity • 2) 21 Inéditas Guruja • 3) 10 Anteriores Guruja • 4) 27 Provas Auditor Cebraspe • 5) 28 DNP • 6) 1 7Fontes • 7) 1 TI Desc. • 8) 2 Prof. Ramon. Estruture em <strong>⚡ Sprint 60s</strong>, domine com <strong>Anel 1 Core + Anel 2 Correlatas 360°</strong> e redija à mão com o <strong>Arsenal Anti-Perda P3</strong>.</p>
           </div>
         </div>
 
@@ -2283,11 +2402,11 @@
           <div class="form-group">
             <label for="fltCasosTabFonte">Fonte da Discursiva (1 a 8)</label>
             <select id="fltCasosTabFonte" class="form-control" onchange="renderCasosTab()">
-              <option value="ALL">🌐 Todas as 8 Fontes (104)</option>
+              <option value="ALL">🌐 Todas as 8 Fontes (114)</option>
               <option value="CURSOS_NOVOS_5_8">🎓 Novos Cursos (5 a 8) (32)</option>
               <option value="ANTIGRAVITY">1) 🤖 Feitas pelo Antigravity (24)</option>
-              <option value="GURUJA_INEDITAS">2) 🦉 Inéditas Guruja (13)</option>
-              <option value="GURUJA_ANTERIORES">3) 🦉🎯 Selecionadas pelo Guruja (8)</option>
+              <option value="GURUJA_INEDITAS">2) 🦉 Inéditas Guruja (21)</option>
+              <option value="GURUJA_ANTERIORES">3) 🦉🎯 Selecionadas pelo Guruja (10)</option>
               <option value="CESPE_AUDITOR_ANT">4) 🏛️ Provas Auditor Cebraspe (27)</option>
               <option value="DNP_DISCURSIVAS">5) ✍️ DNP — Discursiva na Prática (28)</option>
               <option value="SETE_FONTES">6) ⛲ 7Fontes (Prof. Arthur Leone) (1)</option>
@@ -2298,7 +2417,7 @@
           <div class="form-group">
             <label for="fltCasosTabDisc">Disciplina P3</label>
             <select id="fltCasosTabDisc" class="form-control" onchange="renderCasosTab()">
-              <option value="ALL">📚 Todas as 4 Matérias (104)</option>
+              <option value="ALL">📚 Todas as 4 Matérias (114)</option>
               <option value="CD">📊 Ciência de Dados</option>
               <option value="AUD">🔍 Auditoria Fiscal</option>
               <option value="RETRI">⚖️ Reforma Tributária</option>
@@ -2308,7 +2427,7 @@
           <div class="form-group">
             <label for="fltCasosTabNivel">Nível (1 a 5)</label>
             <select id="fltCasosTabNivel" class="form-control" onchange="renderCasosTab()">
-              <option value="ALL">⚖️ Todos os Níveis (104)</option>
+              <option value="ALL">⚖️ Todos os Níveis (114)</option>
               <option value="5">🔴 Nível 5/5</option>
               <option value="4">🟠 Nível 4/5</option>
               <option value="3">🟡 Nível 3/5</option>
@@ -2323,7 +2442,7 @@
               <option value="PENDENTE_CASA">⏳ Pendentes de Enviar p/ Casa</option>
               <option value="PRONTA_CASA">🏠 Já Enviadas p/ Casa (Prontas p/ Redigir)</option>
               <option value="INEDITOS_FOLHA">🔥 Prioridade: Inéditos na Folha</option>
-              <option value="DOMINIO_RUA">✨ Domínio Rua (≥3/4 ou Barema ≥7,5)</option>
+              <option value="DOMINIO_RUA">✨ Domínio Rua (≥75% ou Barema ≥7,5)</option>
               <option value="RUA">📱 Em Preparo na Rua (Inéditas)</option>
               <option value="ESCRITA_MAO">✍️ Já Redigidas à Mão (30L)</option>
               <option value="CONTEST">🚨 Contestadas (erro/revisão)</option>
@@ -2847,45 +2966,90 @@
       };
     }
 
+    function isCorrelataQuestionP3(q) {
+      return Boolean(q && String(q.prep_tier || "").toUpperCase() === "CORRELATA");
+    }
+
+    function isCoreCaseQuestionP3(q) {
+      return Boolean(q && q.caso_id && !isCorrelataQuestionP3(q));
+    }
+
+    function extractOrigRefPlainTextP3(rawRef) {
+      if (!rawRef) return "";
+      if (typeof rawRef === "string") return rawRef.trim();
+      if (typeof rawRef === "object") {
+        const parts = [];
+        for (const k of ["texto", "transcricao", "conteudo", "espelho", "comentario"]) {
+          if (typeof rawRef[k] === "string" && rawRef[k].trim()) parts.push(rawRef[k].trim());
+        }
+        if (Array.isArray(rawRef.paragrafos)) parts.push(rawRef.paragrafos.filter(Boolean).join("\n\n"));
+        return parts.join("\n\n").trim();
+      }
+      return "";
+    }
+
     function getCaseMasteryMetricsP3(c) {
       const qs = p3Db.questoes.filter((q) => q.caso_id === c.caso_id);
       let solved = 0, hits = 0, headHits = 0;
+      let coreTotal = 0, coreSolved = 0, coreHits = 0;
+      let corrTotal = 0, corrSolved = 0, corrHits = 0;
       for (const q of qs) {
+        const isCorr = isCorrelataQuestionP3(q);
+        if (isCorr) corrTotal++; else coreTotal++;
         const fl = evalQuestionFlagsP3(q);
         if (fl.hasAnswer) {
           solved++;
+          if (isCorr) corrSolved++; else coreSolved++;
           if (fl.isHit) {
             hits++;
+            if (isCorr) corrHits++; else coreHits++;
             if (fl.r && fl.r.evocacao === "CABECA") headHits++;
           }
         }
       }
       const rec = getCaseStreetRecordP3(c.caso_id);
       const totalQs = Math.max(1, qs.length || 4);
-      const isDominioRua = hits >= 3 || (typeof rec.barema_nc10 === "number" && rec.barema_nc10 >= 7.5);
-      return { solved, hits, headHits, totalQs, rec, isDominioRua };
+      const minHitsDominio = Math.max(3, Math.ceil(0.75 * totalQs));
+      const isDominioRua = hits >= minHitsDominio || (typeof rec.barema_nc10 === "number" && rec.barema_nc10 >= 7.5);
+      return { solved, hits, headHits, totalQs, coreTotal, coreSolved, coreHits, corrTotal, corrSolved, corrHits, rec, isDominioRua };
     }
 
     function getCasePrepLockStateP3(c) {
       if (!c || !c.caso_id) {
-        return { solvedActive: 0, totalActive: 0, isPrepCompleted: true, hintsUnlocked: true };
+        return { solvedActive: 0, totalActive: 0, coreSolved: 0, coreTotal: 0, corrSolved: 0, corrTotal: 0, isPrepCompleted: true, hintsUnlocked: true };
       }
       const allCaseQs = (p3Db.questoes || []).filter((q) => q.caso_id === c.caso_id);
       const activeQs = allCaseQs.filter((q) => !evalQuestionFlagsP3(q).isEliminated);
       const pool = activeQs.length ? activeQs : allCaseQs;
+      const corePoolRaw = pool.filter((q) => !isCorrelataQuestionP3(q));
+      const corePool = corePoolRaw.length ? corePoolRaw : pool;
+      const corrPool = pool.filter((q) => isCorrelataQuestionP3(q));
       const blindMode = typeof isBlindRedoModeP3 === "function" && isBlindRedoModeP3();
-      let solvedActive = 0;
-      for (const cq of pool) {
+      let coreSolved = 0;
+      for (const cq of corePool) {
         const cfl = evalQuestionFlagsP3(cq);
         const blindPending = blindMode && typeof isBlindUnansweredInSession === "function" && isBlindUnansweredInSession(cq.id_unico);
-        if (cfl.hasAnswer && !blindPending) solvedActive++;
+        if (cfl.hasAnswer && !blindPending) coreSolved++;
       }
+      let corrSolved = 0;
+      for (const rq of corrPool) {
+        const rfl = evalQuestionFlagsP3(rq);
+        const blindPending = blindMode && typeof isBlindUnansweredInSession === "function" && isBlindUnansweredInSession(rq.id_unico);
+        if (rfl.hasAnswer && !blindPending) corrSolved++;
+      }
+      const coreTotal = corePool.length;
+      const corrTotal = corrPool.length;
+      const solvedActive = corePollHasCorrOverlap(pool, corePool, corrPool) ? (coreSolved + corrSolved) : coreSolved;
       const totalActive = pool.length;
       const rec = getCaseStreetRecordP3(c.caso_id);
       const isWritten = !blindMode && (Boolean(c.ja_escrita_folha_real) || rec.status_escrita === "ESCRITA_MAO");
-      const isPrepCompleted = totalActive === 0 || solvedActive >= totalActive;
+      const isPrepCompleted = coreTotal === 0 || coreSolved >= coreTotal;
       const hintsUnlocked = isPrepCompleted || isWritten;
-      return { solvedActive, totalActive, isPrepCompleted, hintsUnlocked };
+      return { solvedActive, totalActive, coreSolved, coreTotal, corrSolved, corrTotal, isPrepCompleted, hintsUnlocked };
+    }
+
+    function corePollHasCorrOverlap(pool, corePool, corrPool) {
+      return (corePool.length + corrPool.length) === pool.length;
     }
 
     function getDisplayCaseTituloP3(c) {
@@ -2898,17 +3062,21 @@
     function renderCasePostPrepHintsHtmlP3(c) {
       if (!c) return "";
       const st = getCasePrepLockStateP3(c);
+      const progLbl = st.corrTotal > 0 ? `${st.coreSolved}/${st.coreTotal} Core` : `${st.solvedActive}/${st.totalActive}`;
       if (!st.hintsUnlocked) {
         return `
           <div class="p3-blind-prep-lock-bar" data-p3-blind-prep-lock="1">
-            🧠 <strong>Modo Prova Real (Sem Dicas):</strong> pense primeiro na estrutura dos quesitos e tente responder às questões preparatórias (<strong>${st.solvedActive}/${st.totalActive}</strong>) — o direcionamento normativo e as dicas do barema serão liberados automaticamente após sua tentativa.
+            🧠 <strong>Modo Prova Real (Sem Dicas):</strong> pense primeiro na estrutura dos quesitos e tente responder às questões preparatórias (<strong>${progLbl}</strong>) — o direcionamento normativo, o Espelho 30L e o Arsenal 360° serão liberados automaticamente após sua tentativa.
           </div>`;
       }
       const dicas = Array.isArray(c.dicas_pos_preparo) ? c.dicas_pos_preparo : [];
       if (!dicas.length) return "";
+      const doneLbl = st.corrTotal > 0
+        ? `${st.coreSolved}/${st.coreTotal} Core concluídas • 🕸️ Correlatas: ${st.corrSolved}/${st.corrTotal}`
+        : `${st.solvedActive}/${st.totalActive} preparatórias concluídas`;
       return `
         <div class="p3-post-prep-hints-box" data-p3-post-prep-hints="1">
-          <div class="p3-post-prep-hints-title">💡 Direcionamento &amp; Dicas Pós-Preparo (${st.solvedActive}/${st.totalActive} preparatórias concluídas)</div>
+          <div class="p3-post-prep-hints-title">💡 Direcionamento &amp; Dicas Pós-Preparo (${doneLbl})</div>
           <ul class="citation-list" style="margin:0;">
             ${dicas.map((h) => `<li style="font-size:0.79rem;">${formatRichText(h)}</li>`).join("")}
           </ul>
@@ -3067,6 +3235,7 @@
         c.banca_orgao_ano || "", c.professor_autor || "", c.curso_origem || "",
         c.fonte_p3 || "", c.fonte_p3_badge || "", c.comando_30l || "",
         c.resposta_modelo_30l || "", c.espelho_apostila_original || "",
+        extractOrigRefPlainTextP3(c.espelho_original_referencia),
         kdTerms, baremaParts, (c.kit_citacao_caso || []).join(" ")
       ]);
       return c.__searchHay;
@@ -3080,7 +3249,8 @@
       const parentCaso = q.caso_id ? p3CasoById[q.caso_id] : null;
       q.__searchHay = buildRichSearchHaystackP3([
         q.id_unico, q.disciplina_cod, q.disciplina_nome, q.topico_edital,
-        q.quesito_foco || "", q.caso_id, q.caso_titulo,
+        q.quesito_foco || "", q.prep_tier || "", q.prep_tier_label || "", q.subtema_correlato || "",
+        q.caso_id, q.caso_titulo,
         parentCaso ? parentCaso.comando_30l : "",
         parentCaso ? (parentCaso.professor_autor || "") : "",
         q.fonte_p3 || "", q.fonte_p3_badge || "", q.fonte_p3_label || "",
@@ -4070,6 +4240,8 @@
 
     function matchesFormatoP3(q, fmt) {
       if (fmt === "CASO") return !!q.caso_id;
+      if (fmt === "TIER_CORE") return !!q.caso_id && !isCorrelataQuestionP3(q);
+      if (fmt === "TIER_CORRELATA") return !!q.caso_id && isCorrelataQuestionP3(q);
       if (fmt === "FAST") return !q.caso_id;
       return true;
     }
@@ -4319,7 +4491,7 @@
 
         // Se st.matching === 0: só permanece em UNSOLVED se AINDA estiver pendente de enviar para casa (sem filtro restritivo extra)
         const isPendingCasa = isCasePendingSendToCasaP3(c);
-        if (stVal === "UNSOLVED" && (etapaCasa === "ALL" || etapaCasa === "CASA_PENDENTE") && niv === "ALL" && mod === "ALL" && isPendingCasa) {
+        if (stVal === "UNSOLVED" && (etapaCasa === "ALL" || etapaCasa === "CASA_PENDENTE") && niv === "ALL" && mod === "ALL" && fmt !== "TIER_CORRELATA" && isPendingCasa) {
           return true;
         }
         return false;
@@ -4565,6 +4737,38 @@
         }
       }
 
+      const fmtSel = document.getElementById("fltFormato");
+      if (fmtSel) {
+        const fmtLabels = {
+          ALL: "⚡ Todos os Formatos",
+          CASO: "📄 Trilhas de Discursiva (Core + Correlatas)",
+          TIER_CORE: "🎯 Só Core do Caso (Anel 1)",
+          TIER_CORRELATA: "🕸️ Só Correlatas 360° (Anel 2)",
+          FAST: "🏃 Tiro Rápido (15–25s)"
+        };
+        const fmtCounts = {};
+        for (const opt of fmtSel.options) {
+          let cnt = 0;
+          for (const q of p3Db.questoes) {
+            if (!matchesBase(q, "formato")) continue;
+            if (!matchesFormatoP3(q, opt.value)) continue;
+            if (matchesStatusP3(evalQuestionFlagsP3(q), curSt)) cnt++;
+          }
+          fmtCounts[opt.value] = cnt;
+          opt.textContent = `${fmtLabels[opt.value] || opt.value} (${cnt})`;
+        }
+        const btnCore = document.getElementById("btnQuickTierCoreP3");
+        if (btnCore) {
+          btnCore.classList.toggle("active", fmt === "TIER_CORE");
+          btnCore.textContent = `🎯 Core (${fmtCounts.TIER_CORE || 0})`;
+        }
+        const btnCorr = document.getElementById("btnQuickTierCorrelataP3");
+        if (btnCorr) {
+          btnCorr.classList.toggle("active", fmt === "TIER_CORRELATA");
+          btnCorr.textContent = `🕸️ Correlatas 360° (${fmtCounts.TIER_CORRELATA || 0})`;
+        }
+      }
+
       if (nivEl) {
         const nivLabels = {
           ALL: "⚖️ Todos os Níveis",
@@ -4805,7 +5009,13 @@
       if (curNiv !== "ALL") chips.push({ key: "nivel", txt: nivChipNames[curNiv] || `Nível ${curNiv}` });
       if (disc !== "ALL") chips.push({ key: "disc", txt: `${(DISC_META_P3[disc] || {}).icon || "📘"} ${disc}` });
       if (caso !== "ALL") chips.push({ key: "caso", txt: `📄 ${caso}` });
-      if (fmt !== "ALL") chips.push({ key: "formato", txt: fmt === "CASO" ? "📄 Só Casos" : "🏃 Tiro Rápido" });
+      const fmtChipNames = {
+        CASO: "📄 Só Casos",
+        TIER_CORE: "🎯 Só Core do Caso",
+        TIER_CORRELATA: "🕸️ Só Correlatas 360°",
+        FAST: "🏃 Tiro Rápido"
+      };
+      if (fmt !== "ALL") chips.push({ key: "formato", txt: fmtChipNames[fmt] || fmt });
       if (mod !== "ALL") chips.push({ key: "mod", txt: mod === "MC" ? "🅰️ Múlt. Escolha" : "⚖️ C/E" });
       if (escopo !== "INEDITAS_160") chips.push({ key: "escopo", txt: escopo === "ALL_240" ? `🌐 ${p3Db.questoes.length}q` : "🔥 Extra 80q" });
       if (st !== "UNSOLVED") chips.push({ key: "status", txt: stChipNames[st] || st });
@@ -4854,6 +5064,21 @@
       onP3FilterChange(true);
     }
 
+    function setQuickFormatoFilterP3(val) {
+      const fmtEl = document.getElementById("fltFormato");
+      if (!fmtEl) return;
+      p3Circuito4Active = false;
+      p3CircuitoQids = [];
+      const nextVal = (fmtEl.value === val && val !== "ALL") ? "ALL" : val;
+      fmtEl.value = nextVal;
+      const escEl = document.getElementById("fltEscopo");
+      if (nextVal !== "ALL" && nextVal !== "FAST" && escEl && escEl.value === "CURADAS_80") {
+        escEl.value = "INEDITAS_160";
+      }
+      populateCasosDropdownP3();
+      onP3FilterChange(true);
+    }
+
     function setQuickNivelFilterP3(val) {
       const nivEl = document.getElementById("fltNivel");
       if (!nivEl) return;
@@ -4870,7 +5095,7 @@
       else if (key === "nivel") { const el = document.getElementById("fltNivel"); if (el) el.value = "ALL"; }
       else if (key === "disc") { document.getElementById("fltDisciplina").value = "ALL"; populateCasosDropdownP3(); }
       else if (key === "caso") document.getElementById("fltCaso").value = "ALL";
-      else if (key === "formato") document.getElementById("fltFormato").value = "ALL";
+      else if (key === "formato") { document.getElementById("fltFormato").value = "ALL"; populateCasosDropdownP3(); }
       else if (key === "mod") document.getElementById("fltModalidade").value = "ALL";
       else if (key === "escopo") document.getElementById("fltEscopo").value = "INEDITAS_160";
       else if (key === "status") { document.getElementById("fltStatus").value = "UNSOLVED"; populateCasosDropdownP3(); }
@@ -4902,8 +5127,8 @@
           const aw = isCaseAlreadyWrittenOnSheetP3(a) ? 1 : 0;
           const bw = isCaseAlreadyWrittenOnSheetP3(b) ? 1 : 0;
           if (aw !== bw) return aw - bw;
-          const qsA = p3Db.questoes.filter((q) => q.caso_id === a.caso_id);
-          const qsB = p3Db.questoes.filter((q) => q.caso_id === b.caso_id);
+          const qsA = p3Db.questoes.filter((q) => q.caso_id === a.caso_id && !isCorrelataQuestionP3(q));
+          const qsB = p3Db.questoes.filter((q) => q.caso_id === b.caso_id && !isCorrelataQuestionP3(q));
           const minRa = qsA.length ? Math.min(...qsA.map((q) => getLiveExamRetrievabilityP3(p3Progress.respostas[q.id_unico]))) : 1;
           const minRb = qsB.length ? Math.min(...qsB.map((q) => getLiveExamRetrievabilityP3(p3Progress.respostas[q.id_unico]))) : 1;
           if (Math.abs(minRa - minRb) > 0.01) return minRa - minRb;
@@ -4915,9 +5140,11 @@
       for (const d of P3_INTERLEAVE_DISC_ORDER) {
         const c = chosenCases[d];
         if (!c) { perDiscQs[d] = []; continue; }
-        perDiscQs[d] = p3Db.questoes
+        const allActive = p3Db.questoes
           .filter((q) => q.caso_id === c.caso_id && !evalQuestionFlagsP3(q).isEliminated)
           .sort((a, b) => Number(a.caso_ordem || 0) - Number(b.caso_ordem || 0));
+        const coreOnly = allActive.filter((q) => !isCorrelataQuestionP3(q));
+        perDiscQs[d] = coreOnly.length ? coreOnly : allActive;
       }
       const circuitIds = [];
       for (let step = 0; step < 4; step++) {
@@ -5622,15 +5849,21 @@
         const caseQs = p3Db.questoes
           .filter((item) => item.caso_id === c.caso_id)
           .sort((a, b) => (a.caso_ordem || 0) - (b.caso_ordem || 0));
+        const coreCaseQsRaw = caseQs.filter((item) => !isCorrelataQuestionP3(item));
+        const coreCaseQs = coreCaseQsRaw.length ? coreCaseQsRaw : caseQs;
+        const corrCaseQs = coreCaseQsRaw.length ? caseQs.filter((item) => isCorrelataQuestionP3(item)) : [];
         const stepLabels = ["1/4 Quesito a", "2/4 Fronteira b", "3/4 Fundamento", "4/4 Fechamento"];
         let caseSolvedCnt = 0;
         let caseHitCnt = 0;
-        const stepsHtml = caseQs.map((cq, idx) => {
+        for (const cq of caseQs) {
           const cfl = evalQuestionFlagsP3(cq);
           if (cfl.hasAnswer) {
             caseSolvedCnt++;
             if (cfl.isHit) caseHitCnt++;
           }
+        }
+        const buildStepPill = (cq, idx, isCorrRing) => {
+          const cfl = evalQuestionFlagsP3(cq);
           const cqNiv = getEffectiveNivelP3(cq).num;
           const isCur = cq.id_unico === q.id_unico;
           const outsideNivel = !isCur && activeNivFilter !== "ALL" && !matchesNivelP3(cq, activeNivFilter);
@@ -5638,8 +5871,16 @@
           if (isCur) cls += " current";
           else if (!isBlindRedoModeP3() && cfl.hasAnswer) cls += cfl.isHit ? " done-hit" : " done-miss";
           if (outsideNivel) cls += " outside-nivel";
-          return `<button type="button" class="${cls}" onclick="jumpToP3QuestionId('${cq.id_unico}')" title="Passo ${idx + 1}/4 • Nível ${cqNiv}/5">${stepLabels[idx] || `${idx + 1}/4`} [N${cqNiv}]</button>`;
-        }).join("");
+          const ordNum = cq.caso_ordem || (isCorrRing ? coreCaseQs.length + idx + 1 : idx + 1);
+          const lbl = isCorrRing
+            ? `🕸️ ${ordNum}/${caseQs.length} [N${cqNiv}]`
+            : (corrCaseQs.length > 0 ? `🎯 ${idx + 1}/${coreCaseQs.length} [N${cqNiv}]` : `${stepLabels[idx] || `${idx + 1}/${coreCaseQs.length}`} [N${cqNiv}]`);
+          const tit = isCorrRing
+            ? `Correlata ${ordNum}/${caseQs.length}${cq.subtema_correlato ? " • " + cq.subtema_correlato : ""} • Nível ${cqNiv}/5`
+            : `Core ${idx + 1}/${coreCaseQs.length} • Nível ${cqNiv}/5`;
+          return `<button type="button" class="${cls}" onclick="jumpToP3QuestionId('${cq.id_unico}')" title="${dmEscapeHtml(tit)}">${lbl}</button>`;
+        };
+        const stepsHtml = coreCaseQs.map((cq, idx) => buildStepPill(cq, idx, false)).join("");
 
         const effBannerCaseNiv = getEffectiveCaseNivelP3(c);
         const bannerCaseNivelOpen = p3CaseBannerNivelOpenFor === c.caso_id;
@@ -5655,7 +5896,7 @@
             : cRec.status_escrita === "PRONTA_CASA"
               ? `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);">🔥 Pronta p/ Casa</span>`
               : "";
-        const streetProgBadge = `<span class="badge" data-case-street-prog="${caseSolvedCnt}/${caseQs.length}" title="Progresso na trilha preparatória de rua desta discursiva">🏃 Rua: ${caseSolvedCnt}/${caseQs.length}${caseSolvedCnt ? ` (${caseHitCnt}✓)` : ""}</span>`;
+        const streetProgBadge = `<span class="badge" data-case-street-prog="${caseSolvedCnt}/${caseQs.length}" title="Progresso total na trilha preparatória de rua desta discursiva">🏃 Rua: ${caseSolvedCnt}/${caseQs.length}${caseSolvedCnt ? ` (${caseHitCnt}✓)` : ""}</span>`;
         const streetToCasaBtnHtml = (!cElim.eliminada && cRec.status_escrita !== "ESCRITA_MAO")
           ? `<button type="button" class="btn-sm ${cRec.status_escrita === "PRONTA_CASA" ? "gold" : ""}" id="btnStreetToCasaBannerP3" onclick="toggleCaseReadyForHomeFromStreetP3('${c.caso_id}')" title="1 toque: enviar/remover esta discursiva da Fila Pronta p/ Redigir à Mão em Casa">${cRec.status_escrita === "PRONTA_CASA" ? "🏠 Na Fila Casa ✓" : "🔥 Enviar p/ Casa"}</button>`
           : "";
@@ -5663,9 +5904,24 @@
           ? `<button type="button" class="btn-sm btn-elim-case-p3 ${cElimBannerOpen ? "open" : ""}" id="btnEliminateCaseBannerP3" onclick="toggleCaseElimDrawerP3('CASO_BANNER','${c.caso_id}')" title="Eliminar TODA esta discursiva (expurga o caso 30L e todas as ${caseQs.length} questões de apoio do treino, NPD e FSRS)">🗑️ Eliminar Discursiva</button>`
           : `<button type="button" class="btn-sm primary" id="btnRestoreCaseBannerP3" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_BANNER')">↺ Restaurar Discursiva</button>`;
         const casePrepLock = getCasePrepLockStateP3(c);
+        const coreProgBadge = `<span class="badge tier-core" data-case-core-prog="${casePrepLock.coreSolved}/${casePrepLock.coreTotal}" title="Anel 1 — Questões Core diretas dos subcomandos (destravam o Espelho 30L e o Arsenal 360°)">🎯 Core: ${casePrepLock.coreSolved}/${casePrepLock.coreTotal}</span>`;
+        const corrProgBadge = casePrepLock.corrTotal > 0
+          ? `<span class="badge tier-corr" data-case-corr-prog="${casePrepLock.corrSolved}/${casePrepLock.corrTotal}" title="Anel 2 — Constelação 360° de temas correlatos de alta incidência na P3">🕸️ Correlatas: ${casePrepLock.corrSolved}/${casePrepLock.corrTotal}</span>`
+          : "";
+        const corrStepsBlockHtml = corrCaseQs.length > 0 ? `
+          <details class="case-corr-steps-details" data-case-corr-details="1" ${isCorrelataQuestionP3(q) ? "open" : ""}>
+            <summary>
+              <span>🕸️ Anel 2 — Correlatas 360° (${casePrepLock.corrSolved}/${casePrepLock.corrTotal} respondidas)</span>
+              <span>▾</span>
+            </summary>
+            <div class="case-corr-steps-grid">${corrCaseQs.map((rq, idx) => buildStepPill(rq, idx, true)).join("")}</div>
+          </details>` : "";
+        const arsenalBannerBtnHtml = c.kit_dominio_p3
+          ? `<button type="button" class="btn-sm ${casePrepLock.hintsUnlocked ? "gold" : ""}" id="btnBannerArsenal360P3" onclick="openCaseArsenal360ModalP3('${c.caso_id}')" title="${casePrepLock.hintsUnlocked ? "Abrir Arsenal 360° & Anti-Perda P3 desta discursiva" : "Responda às 4 questões Core para liberar o Arsenal 360° sem spoilers"}">${casePrepLock.hintsUnlocked ? "🧬 Arsenal 360°" : "🔒 Arsenal 360°"}</button>`
+          : "";
         const prepLockBadge = casePrepLock.hintsUnlocked
-          ? `<span class="badge" style="color:var(--success); border-color:var(--success);" title="Você já tentou as questões preparatórias — direcionamento e dicas normativas liberados">💡 Dicas Liberadas</span>`
-          : `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);" title="Modo Prova Real: pense primeiro sem dicas e responda às questões preparatórias para liberar o direcionamento">🧠 Prova Real (Sem Dicas)</span>`;
+          ? `<span class="badge" style="color:var(--success); border-color:var(--success);" title="Você já tentou as questões Core preparatórias — direcionamento, Espelho 30L e Arsenal 360° liberados">💡 Dicas Liberadas</span>`
+          : `<span class="badge" style="color:var(--p3-gold); border-color:var(--p3-gold);" title="Modo Prova Real: pense primeiro sem dicas e responda às questões Core preparatórias para liberar o direcionamento">🧠 Prova Real (Sem Dicas)</span>`;
         caseBox.innerHTML = `
           <div class="case-banner">
             <div class="case-banner-head">
@@ -5673,6 +5929,8 @@
                 <div style="display:flex; gap:5px; flex-wrap:wrap; margin-bottom:4px;">
                   ${renderFonteBadgeHtmlP3(c)}
                   ${streetProgBadge}
+                  ${coreProgBadge}
+                  ${corrProgBadge}
                   ${prepLockBadge}
                   ${hwMiniBadge}
                   ${typeof cRec.barema_nc10 === "number" ? `<span class="badge">🎯 Barema: ${cRec.barema_nc10.toFixed(2).replace(".", ",")}/10</span>` : ""}
@@ -5689,8 +5947,9 @@
                 ${bannerElimBtnHtml}
                 <button type="button" class="btn-sm" onclick="toggleCaseComandoBox()">${p3CaseCmdExpanded ? "▲ Ocultar Comando" : "▼ Comando 30L"}</button>
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
+                ${arsenalBannerBtnHtml}
                 ${streetToCasaBtnHtml}
-                <button type="button" class="btn-sm gold" onclick="openFullCaseEspelhoModal('${c.caso_id}')" title="${casePrepLock.hintsUnlocked ? "Abrir espelho completo de 30 linhas" : "Inicia oculto (Tap-to-Reveal) enquanto restarem questões preparatórias não tentadas"}">${casePrepLock.hintsUnlocked ? "📖 Espelho 30L" : "🔒 Espelho 30L"}</button>
+                <button type="button" class="btn-sm gold" onclick="openFullCaseEspelhoModal('${c.caso_id}')" title="${casePrepLock.hintsUnlocked ? "Abrir espelho completo de 30 linhas" : "Inicia oculto (Tap-to-Reveal) enquanto restarem questões Core não tentadas"}">${casePrepLock.hintsUnlocked ? "📖 Espelho 30L" : "🔒 Espelho 30L"}</button>
               </div>
             </div>
             ${bannerCaseNivelOpen ? `
@@ -5704,6 +5963,7 @@
             ${!cElim.eliminada ? renderContestWidgetHtmlP3("CASO_BANNER", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true) : ""}
             ${renderCaseElimWidgetHtmlP3("CASO_BANNER", c.caso_id, true)}
             <div class="case-steps-row">${stepsHtml}</div>
+            ${corrStepsBlockHtml}
             ${p3CaseCmdExpanded ? `<div class="case-comando-box">${formatRichText(c.comando_30l)}${renderCasePostPrepHintsHtmlP3(c)}</div>` : ""}
           </div>`;
       } else {
@@ -5982,12 +6242,19 @@
         ? renderContestWidgetHtmlP3("QUESTAO", "QUESTAO", q.id_unico, `Questão ${q.id_unico}`, true)
         : "";
 
+      const prepTierBadgeHtml = hasLinkedCaso
+        ? (isCorrelataQuestionP3(q)
+          ? `<span class="badge tier-corr" data-prep-tier="CORRELATA">🕸️ CORRELATA P3${q.subtema_correlato ? ` • ${dmEscapeHtml(q.subtema_correlato)}` : ""}</span>`
+          : `<span class="badge tier-core" data-prep-tier="CORE">🎯 CORE DO CASO</span>`)
+        : "";
+
       qBox.innerHTML = `
-        <article class="card" id="p3QuestionArticle" data-qid="${dmEscapeHtml(q.id_unico)}" data-fonte="${dmEscapeHtml(q.fonte_p3 || "ANTIGRAVITY")}" data-nivel="${effHeaderNiv.num}">
+        <article class="card" id="p3QuestionArticle" data-qid="${dmEscapeHtml(q.id_unico)}" data-fonte="${dmEscapeHtml(q.fonte_p3 || "ANTIGRAVITY")}" data-nivel="${effHeaderNiv.num}" data-tier="${hasLinkedCaso ? (isCorrelataQuestionP3(q) ? "CORRELATA" : "CORE") : "FAST"}">
           <div class="q-header">
             <div class="q-badges">
               <span class="badge">#${p3CurrentIndex + 1}/${p3Filtered.length}</span>
               ${renderFonteBadgeHtmlP3(q)}
+              ${prepTierBadgeHtml}
               <span class="badge disc">${discInfo.icon} ${dmEscapeHtml(q.disciplina_nome)}</span>
               <span class="badge ${q.modalidade === "MC" ? "mod-mc" : "mod-ce"}">${q.modalidade === "MC" ? "🅰️ Múltipla Escolha" : "⚖️ Certo/Errado"}</span>
               <button type="button" class="badge badge-btn-nivel lvl-${effHeaderNiv.num}" id="btnHeaderNivelBadgeP3" onclick="toggleQuestionNivelDrawerP3('${q.id_unico}')" title="Toque para alterar o nível desta questão (${dmEscapeHtml(isRevealed ? effHeaderNiv.ancora : getPreAnswerAncoraLabelP3(effHeaderNiv.ancora))})">${effHeaderNiv.isCustom ? "⚖️ " : ""}Nível ${effHeaderNiv.num}/5 — ${dmEscapeHtml(effHeaderNiv.label)} ▾</button>
@@ -7874,7 +8141,7 @@
           <div style="display:flex; gap:7px; flex-wrap:wrap;">
             <button type="button" class="btn-sm gold" id="btnFinishSprint60NextP3" style="flex:1 1 240px; padding:10px;" onclick="finishSprint60AndNextUnwrittenP3('${c.caso_id}')">🏠 Marcar "Pronta p/ Casa" &amp; Próximo Sprint 60s ▶</button>
             <button type="button" class="btn-sm primary" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Ler Dupla Camada 30L</button>
-            <button type="button" class="btn-sm" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 4 Questões →</button>
+            <button type="button" class="btn-sm" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 ${p3Db.questoes.filter((q) => q.caso_id === c.caso_id).length || 4} Questões →</button>
           </div>
         </div>` : `
         ${budget28Html}
@@ -8200,7 +8467,7 @@
       const estLines = Math.min(30, Math.max(22, Math.round(mWords / 9.2)));
       const origMirrorRaw = String(c.espelho_apostila_original || "").trim();
       const origMirrorWords = origMirrorRaw ? origMirrorRaw.split(/\s+/).filter(Boolean).length : 0;
-      const camada2Html = origMirrorRaw ? `
+      const camada2ApostilaHtml = origMirrorRaw ? `
         <details class="p3-orig-mirror-accordion" id="p3Camada2OriginalAccordion">
           <summary>📚 Camada 2 — Ver Espelho &amp; Comentários Originais Completos do Curso (${origMirrorWords} palavras)</summary>
           <div class="orig-mirror-body">
@@ -8211,6 +8478,8 @@
             <div>${formatRichText(origMirrorRaw)}</div>
           </div>
         </details>` : "";
+      const camada2RefHtml = !modelClozeHid ? renderCamada2RefDetailsHtmlP3(c, "modal") : "";
+      const arsenal360Html = renderKitDominioArsenal360HtmlP3(c, p3StreetClozeActive && !p3StreetClozeRevealed["arsenal_360"]);
 
       const kitGlobal = getKitTransversalDnpGlobalP3();
       const fases65 = (kitGlobal.protocolo_65min_prova && kitGlobal.protocolo_65min_prova.fases) || [];
@@ -8238,7 +8507,8 @@
               ${renderFonteBadgeHtmlP3(c)}
               <span class="badge disc">${dmEscapeHtml(c.disciplina_nome)} • 10,00 pts</span>
               <span class="badge lvl-${effCaseNiv.num}">${effCaseNiv.isCustom ? "⚖️ " : ""}Nível ${effCaseNiv.num}/5 — ${dmEscapeHtml(effCaseNiv.label)}</span>
-              <span class="badge">${mastery.hits}/4 questões acertadas</span>
+              <span class="badge">${mastery.hits}/${mastery.totalQs} questões acertadas</span>
+              ${mastery.corrTotal > 0 ? `<span class="badge tier-core">🎯 Core ${mastery.coreSolved}/${mastery.coreTotal}</span><span class="badge tier-corr">🕸️ Correlatas ${mastery.corrSolved}/${mastery.corrTotal}</span>` : ""}
               ${c.ja_escrita_folha_real ? `<span class="badge" style="color:var(--success); border-color:var(--success);">✍️ Já Escrita na Folha (${dmEscapeHtml(c.nota_folha_real_davi)})</span>` : ""}
               ${modalContest.contestada ? `<span class="badge contested">🚨 Contestada</span>` : ""}
               ${modalElim.eliminada ? `<span class="badge contested">🗑️ Discursiva Eliminada</span>` : ""}
@@ -8269,7 +8539,7 @@
               ? `<button type="button" class="btn-sm btn-elim-case-p3 ${modalElimOpen ? "open" : ""}" id="btnEliminateCaseModalP3" onclick="toggleCaseElimDrawerP3('CASO_MODAL','${c.caso_id}')" title="Eliminar TODA esta discursiva (Caso 30L + todas as questões de apoio)">🗑️ Eliminar Discursiva</button>`
               : `<button type="button" class="btn-sm primary" id="btnRestoreCaseModalP3" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_MODAL')">↺ Restaurar Discursiva</button>`}
           </div>
-          ${!modalElim.eliminada ? `<button type="button" class="btn-sm primary" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Resolver as 4 Questões de Rua →</button>` : ""}
+          ${!modalElim.eliminada ? `<button type="button" class="btn-sm primary" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Resolver as ${mastery.totalQs} Questões de Rua →</button>` : ""}
         </div>
 
         ${!modalElim.eliminada ? renderContestWidgetHtmlP3("CASO_MODAL", "CASO", c.caso_id, `Discursiva ${c.caso_id}`, true) : ""}
@@ -8305,6 +8575,7 @@
 
         ${dnpCaseBoxHtml}
         ${trapsHtml}
+        ${arsenal360Html}
 
         <div class="p3-mod-box citacao" style="margin-bottom:10px;">
           <div class="p3-mod-title" style="color:var(--primary);">⚖️ Kit de Citação Obrigatória do Caso (Corte 25/08/2026)</div>
@@ -8323,7 +8594,8 @@
           <div class="cloze-reveal-box ${modelClozeHid ? "is-hidden" : ""}" onclick="toggleSingleClozeItemP3('${c.caso_id}','modelo_30l')">
             <div class="modelo-blockquote cloze-secret">${formatRichText(c.resposta_modelo_30l)}</div>
           </div>
-          ${camada2Html}
+          ${camada2ApostilaHtml}
+          ${camada2RefHtml}
         </div>
 
         <div class="p3-mod-box espelho" style="margin-bottom:12px;" id="p3HandwritingBridgeBox">
@@ -8399,10 +8671,208 @@
 
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           ${!modalElim.eliminada
-            ? `<button type="button" class="btn-sm gold" style="flex:1; padding:10px;" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar as 4 Questões deste Caso →</button>`
-            : `<button type="button" class="btn-sm primary" style="flex:1; padding:10px;" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_MODAL')">↺ Restaurar Toda a Discursiva (Caso + 4q)</button>`}
+            ? `<button type="button" class="btn-sm gold" style="flex:1; padding:10px;" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar as ${mastery.totalQs} Questões deste Caso →</button>`
+            : `<button type="button" class="btn-sm primary" style="flex:1; padding:10px;" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_MODAL')">↺ Restaurar Toda a Discursiva (Caso + ${mastery.totalQs}q)</button>`}
           <button type="button" class="btn-sm" onclick="closeP3Modal()">Fechar</button>
         </div>`;
+    }
+
+    let p3Arsenal360UiState = {};
+    function getArsenal360StateP3(casoId) {
+      if (!p3Arsenal360UiState[casoId]) {
+        p3Arsenal360UiState[casoId] = { decompOpen: true, flippedTravas: {}, allTravasOpen: false, cirurgiaOpen: true };
+      }
+      return p3Arsenal360UiState[casoId];
+    }
+
+    function openCaseArsenal360ModalP3(casoId) {
+      openFullCaseEspelhoModal(casoId);
+      const sec = document.getElementById("p3Arsenal360Section");
+      if (sec && typeof sec.scrollIntoView === "function") {
+        try { sec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (_) {}
+      }
+    }
+
+    function toggleArsenal360DecompP3(casoId) {
+      const st = getArsenal360StateP3(casoId);
+      st.decompOpen = !st.decompOpen;
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+    }
+
+    function toggleArsenal360TravaP3(casoId, idx) {
+      const st = getArsenal360StateP3(casoId);
+      st.flippedTravas[idx] = !st.flippedTravas[idx];
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+    }
+
+    function toggleAllArsenal360TravasP3(casoId) {
+      const st = getArsenal360StateP3(casoId);
+      st.allTravasOpen = !st.allTravasOpen;
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+    }
+
+    function toggleArsenal360CirurgiaP3(casoId) {
+      const st = getArsenal360StateP3(casoId);
+      st.cirurgiaOpen = !st.cirurgiaOpen;
+      if (!p3Sprint60Active && p3ActiveModalCasoId === casoId) renderCaseModalHtmlP3(casoId);
+    }
+
+    function renderCamada2RefDetailsHtmlP3(c, scopeTag) {
+      if (!c || !c.espelho_original_referencia) return "";
+      const rawRef = c.espelho_original_referencia;
+      const txt = extractOrigRefPlainTextP3(rawRef);
+      if (!txt) return "";
+      const lbl = (typeof rawRef === "object" && (rawRef.fonte || rawRef.titulo || rawRef.rotulo || rawRef.origem))
+        ? String(rawRef.fonte || rawRef.titulo || rawRef.rotulo || rawRef.origem)
+        : "Transcrição 1:1 / Espelho Original";
+      const wCnt = txt.split(/\s+/).filter(Boolean).length;
+      return `
+        <details class="p3-camada2-details p3-orig-mirror-accordion" data-p3-camada2-ref="1" id="p3Camada2Ref_${dmEscapeHtml(scopeTag)}_${dmEscapeHtml(c.caso_id)}">
+          <summary>📜 Camada 2 — Redação Manuscrita / Espelho Original de Referência (${wCnt} palavras)</summary>
+          <div class="p3-orig-mirror-body orig-mirror-body">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">📌 ${dmEscapeHtml(lbl)}:</span>
+              <button type="button" class="btn-sm" onclick="copyTextToClipboardP3(extractOrigRefPlainTextP3(p3CasoById['${c.caso_id}'].espelho_original_referencia), 'Camada 2 Original')">📋 Copiar Camada 2</button>
+            </div>
+            <div>${formatRichText(txt)}</div>
+          </div>
+        </details>`;
+    }
+
+    function renderKitDominioArsenal360HtmlP3(c, isClozeLocked) {
+      if (!c || !c.kit_dominio_p3 || typeof c.kit_dominio_p3 !== "object") return "";
+      const kd = c.kit_dominio_p3;
+      const lockSt = getCasePrepLockStateP3(c);
+      if (isClozeLocked) {
+        return `
+          <div class="arsenal360-shell" id="p3Arsenal360Section" data-p3-arsenal360="locked">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+              <strong style="font-size:0.86rem; color:var(--p3-gold);">🔒 🧬 Arsenal 360° &amp; Anti-Perda P3 (Protegido pré-Core)</strong>
+              <button type="button" class="btn-sm gold" onclick="toggleSingleClozeItemP3('${c.caso_id}','arsenal_360')">👁️ Revelar Arsenal 360°</button>
+            </div>
+            <div style="font-size:0.76rem; color:var(--text-secondary); margin-top:5px;">Responda às <strong>${lockSt.coreTotal} questões Core</strong> (${lockSt.coreSolved}/${lockSt.coreTotal} concluídas) para liberar automaticamente Decompositor 28L, Caça-Trava Literal, Constelação de Pares Confusos e Cirurgia Isométrica 7,5 → 10,0 sem spoilers!</div>
+          </div>`;
+      }
+
+      const ui = getArsenal360StateP3(c.caso_id);
+      const rawDecomp = kd.decompositor_orcamento_28l;
+      let decompList = [];
+      let globalFatAlert = "";
+      if (Array.isArray(rawDecomp)) {
+        decompList = rawDecomp;
+      } else if (rawDecomp && typeof rawDecomp === "object") {
+        decompList = rawDecomp.quesitos || rawDecomp.paragrafos || rawDecomp.itens || rawDecomp.blocos || [];
+        globalFatAlert = String(rawDecomp.gordura_zero_pt_cortar || rawDecomp.gordura_zero_pt || rawDecomp.alerta_gordura || "");
+        if (!decompList.length && Array.isArray(rawDecomp.microentregas_ocultas)) {
+          decompList = [rawDecomp];
+        }
+      }
+      const decompHtml = decompList.map((d, idx) => {
+        const qTitle = d.quesito || d.paragrafo || d.item || `Bloco ${idx + 1}`;
+        const lBud = d.orcamento_linhas || d.linhas || (d.linhas_alvo ? `~${d.linhas_alvo} linhas` : "");
+        const micros = Array.isArray(d.microentregas_ocultas) ? d.microentregas_ocultas : (Array.isArray(d.microentregas) ? d.microentregas : (Array.isArray(d.entregas) ? d.entregas : []));
+        const fat = d.gordura_zero_pt_cortar || d.gordura_zero_pt || d.gordura_cortar || "";
+        return `
+          <div style="padding:6px 8px; border-radius:7px; background:var(--bg-subtle); border:1px solid var(--border); margin-top:5px;">
+            <div style="display:flex; justify-content:space-between; gap:6px; flex-wrap:wrap; font-size:0.78rem; font-weight:800;">
+              <span>📌 ${dmEscapeHtml(String(qTitle))}</span>
+              ${lBud ? `<span class="badge gold">${dmEscapeHtml(String(lBud))}</span>` : ""}
+            </div>
+            ${ui.decompOpen ? `
+              ${micros.length ? `<ul style="margin:5px 0 0 16px; font-size:0.77rem; line-height:1.45;">${micros.map((m) => `<li>${formatRichText(String(m))}</li>`).join("")}</ul>` : ""}
+              ${fat ? `<div style="margin-top:5px; font-size:0.75rem; color:var(--danger);">✂️ <strong>Gordura 0-pt a cortar:</strong> ${formatRichText(String(fat))}</div>` : ""}
+            ` : ""}
+          </div>`;
+      }).join("");
+
+      const travas = Array.isArray(kd.travas_literais_causa_c) ? kd.travas_literais_causa_c : [];
+      const travasHtml = travas.map((tr, idx) => {
+        const isOpen = ui.allTravasOpen || !ui.flippedTravas[idx];
+        if (typeof tr === "string") {
+          return `<div class="arsenal360-trava-card">🔑 ${formatRichText(tr)}</div>`;
+        }
+        const ctx = tr.contexto || tr.quesito || tr.topico || `Trava #${idx + 1}`;
+        const exact = tr.trava_literal_barema || tr.trava_literal || tr.termo_exato || tr.ancora_barema || tr.correto || "";
+        const bad = tr.parafrase_perigosa_evitar || tr.parafrase_perigosa || tr.evite || tr.erro_comum || "";
+        const norm = tr.norma_ancora || tr.fundamento || tr.norma || "";
+        return `
+          <div class="arsenal360-trava-card" data-arsenal-trava="${idx}" onclick="toggleArsenal360TravaP3('${c.caso_id}', ${idx})">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; font-size:0.75rem; font-weight:800; color:var(--p3-gold);">
+              <span>🎯 ${dmEscapeHtml(String(ctx))}</span>
+              <span style="font-size:0.69rem; color:var(--text-muted);">${isOpen ? "🙈 Ocultar trava" : "👁️ Revelar trava"}</span>
+            </div>
+            ${bad ? `<div style="font-size:0.76rem; color:var(--danger); margin-top:3px;">⚠️ <strong>Paráfrase Perigosa:</strong> ${formatRichText(String(bad))}</div>` : ""}
+            ${isOpen
+              ? `<div style="font-size:0.79rem; color:var(--success); margin-top:4px;">✅ <strong>Trava Literal Exata:</strong> ${formatRichText(String(exact))}${norm ? ` <span style="color:var(--text-muted);">(${dmEscapeHtml(String(norm))})</span>` : ""}</div>`
+              : `<div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">🔒 Toque para conferir a locução literal de 3–7 palavras exigida no barema...</div>`}
+          </div>`;
+      }).join("");
+
+      const pairs = Array.isArray(kd.constelacao_pares_confusos) ? kd.constelacao_pares_confusos : [];
+      const pairsHtml = pairs.map((pr, idx) => {
+        const tit = pr.par_titulo || pr.par || pr.titulo || `Contraste #${idx + 1}`;
+        const sideA = pr.lado_a || pr.conceito_a || pr.termo_a || "";
+        const sideB = pr.lado_b || pr.conceito_b || pr.termo_b || "";
+        const trap = pr.pegadinha_cebraspe || pr.diferenca_chave || pr.armadilha || pr.contraste || "";
+        return `
+          <div style="padding:7px 8px; border-radius:7px; background:var(--bg-subtle); border:1px solid var(--border); margin-top:6px;">
+            <div style="font-size:0.78rem; font-weight:900; color:var(--purple);">⚖️ ${dmEscapeHtml(String(tit))}</div>
+            <div class="arsenal360-pair-grid">
+              <div class="dual-col-a"><strong>🅰️ Lado A:</strong> ${formatRichText(String(sideA))}</div>
+              <div class="dual-col-b"><strong>🅱️ Lado B:</strong> ${formatRichText(String(sideB))}</div>
+            </div>
+            ${trap ? `<div style="font-size:0.75rem; color:var(--warning); margin-top:5px;">🪤 <strong>Pegadinha Cebraspe:</strong> ${formatRichText(String(trap))}</div>` : ""}
+          </div>`;
+      }).join("");
+
+      const cir = (kd.cirurgia_isometrica && typeof kd.cirurgia_isometrica === "object") ? kd.cirurgia_isometrica : null;
+      const diagTxt = cir
+        ? (Array.isArray(cir.diagnostico_banca) ? cir.diagnostico_banca.join(" • ") : String(cir.diagnostico_banca || cir.diagnostico || ""))
+        : "";
+      const cirurgiaHtml = cir ? `
+        <div class="arsenal360-subbox" data-arsenal-cirurgia="1">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+            <strong style="font-size:0.81rem; color:var(--p3-gold);">🔬 4. Cirurgia Isométrica &lt;del&gt;7,5&lt;/del&gt; → &lt;ins&gt;10,0&lt;/ins&gt;</strong>
+            <button type="button" class="btn-sm" id="btnToggleArsenalCirurgiaP3" onclick="toggleArsenal360CirurgiaP3('${c.caso_id}')">${ui.cirurgiaOpen ? "🙈 Ocultar Cirurgia" : "👁️ Revelar Diagnóstico &amp; Nota 10"}</button>
+          </div>
+          <div class="cirurgia-bad"><strong>❌ Rascunho Quase Certo (Nota ~7,5):</strong> <del>${formatRichText(String(cir.paragrafo_quase_certo_7_5 || cir.paragrafo_7_5 || ""))}</del></div>
+          ${ui.cirurgiaOpen ? `
+            <div class="cirurgia-diag"><strong>🩺 Diagnóstico da Banca:</strong> ${formatRichText(diagTxt)}</div>
+            <div class="cirurgia-good"><strong>✅ Reescrita Cirúrgica Calibrada (Nota 10,0):</strong> <ins style="text-decoration:none;">${formatRichText(String(cir.paragrafo_cirurgico_10_0 || cir.paragrafo_10_0 || ""))}</ins></div>
+          ` : ""}
+        </div>` : "";
+
+      return `
+        <section class="arsenal360-shell" id="p3Arsenal360Section" data-p3-arsenal360="1">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+            <strong style="font-size:0.88rem; color:var(--p3-gold);">🧬 Arsenal 360° &amp; Anti-Perda P3 (Causas A/B/C/D Vacinadas)</strong>
+            <span class="badge tier-core">Anel 1 + Anel 2</span>
+          </div>
+
+          <div class="arsenal360-subbox" data-arsenal-decomp="1">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+              <strong style="font-size:0.81rem; color:var(--primary);">🧮 1. Decompositor [1..k] &amp; Orçamento 28L</strong>
+              <button type="button" class="btn-sm" id="btnToggleArsenalDecompP3" onclick="toggleArsenal360DecompP3('${c.caso_id}')">${ui.decompOpen ? "🙈 Ocultar Microentregas" : "👁️ Revelar Microentregas"}</button>
+            </div>
+            ${decompHtml}
+            ${ui.decompOpen && globalFatAlert ? `<div style="margin-top:6px; font-size:0.75rem; color:var(--danger);">✂️ <strong>Alerta Geral Corta-Gordura:</strong> ${formatRichText(globalFatAlert)}</div>` : ""}
+          </div>
+
+          <div class="arsenal360-subbox" data-arsenal-travas="1">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+              <strong style="font-size:0.81rem; color:var(--success);">🎯 2. Caça-Trava Literal 3–7 Palavras (Anti-Causa C • ${travas.length})</strong>
+              <button type="button" class="btn-sm" id="btnToggleAllArsenalTravasP3" onclick="toggleAllArsenal360TravasP3('${c.caso_id}')">🔁 Alternar Travas</button>
+            </div>
+            ${travasHtml}
+          </div>
+
+          <div class="arsenal360-subbox" data-arsenal-pares="1">
+            <strong style="font-size:0.81rem; color:var(--purple);">🕸️ 3. Constelação &amp; Pares Confusos P3 (${pairs.length})</strong>
+            ${pairsHtml}
+          </div>
+
+          ${cirurgiaHtml}
+        </section>`;
     }
 
     function closeP3Modal() {
@@ -8649,7 +9119,7 @@
           PENDENTE_CASA: "⏳ Pendentes de Enviar p/ Casa",
           PRONTA_CASA: "🏠 Já Enviadas p/ Casa (Prontas p/ Redigir)",
           INEDITOS_FOLHA: "🔥 Prioridade: Inéditos na Folha",
-          DOMINIO_RUA: "✨ Domínio Rua (≥3/4 ou Barema ≥7,5)",
+          DOMINIO_RUA: "✨ Domínio Rua (≥75% ou Barema ≥7,5)",
           RUA: "📱 Em Preparo na Rua (Inéditas)",
           ESCRITA_MAO: "✍️ Já Redigidas à Mão (30L)",
           CONTEST: "🚨 Contestadas (erro/revisão)",
@@ -8764,8 +9234,9 @@
                   ? `<button type="button" class="btn-sm btn-elim-case-p3 ${cElimDrawerOpen ? "open" : ""}" data-btn-eliminar-caso="${dmEscapeHtml(c.caso_id)}" onclick="toggleCaseElimDrawerP3('CASO_CARD','${c.caso_id}')" title="Eliminar TODA esta discursiva (Caso 30L + todas as ${mastery.totalQs} questões de apoio)">🗑️ Eliminar Discursiva</button>`
                   : `<button type="button" class="btn-sm primary" data-btn-restaurar-caso="${dmEscapeHtml(c.caso_id)}" onclick="restoreEliminatedCaseP3('${c.caso_id}','CASO_CARD')">↺ Restaurar Discursiva</button>`}
                 <button type="button" class="btn-sm primary" onclick="openStreetPrepLabModal('${c.caso_id}')">🧠 Lab Rua &amp; Barema</button>
+                ${c.kit_dominio_p3 ? `<button type="button" class="btn-sm" onclick="openCaseArsenal360ModalP3('${c.caso_id}')">🧬 Arsenal 360°</button>` : ""}
                 <button type="button" class="btn-sm" onclick="openFullCaseEspelhoModal('${c.caso_id}')">📖 Ler Espelho 30L</button>
-                ${!cElim.eliminada ? `<button type="button" class="btn-sm gold" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar (4q) →</button>` : ""}
+                ${!cElim.eliminada ? `<button type="button" class="btn-sm gold" onclick="trainFullCaseTrack('${c.caso_id}')">🎯 Treinar (${mastery.totalQs}q) →</button>` : ""}
               </div>
             </div>
             ${!cElim.eliminada ? `
@@ -9099,7 +9570,7 @@
           <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
             <div>
               <h3 style="font-size:0.96rem; font-weight:900; color:var(--text-main); margin-bottom:3px;">🗑️ Central de Eliminadas P3 (${elimInfo.casos.length} Discursivas • ${elimInfo.questoesApoio.length} Questões Isoladas • ${elimInfo.totalQuestoesEliminadas}q expurgadas)</h3>
-              <p style="font-size:0.77rem; color:var(--text-muted);">Discursivas eliminadas expurgam automaticamente o caso 30L + todas as 4 questões de apoio do treino, NPD, FSRS, Sprint 60s e Circuito 4×P3.</p>
+              <p style="font-size:0.77rem; color:var(--text-muted);">Discursivas eliminadas expurgam automaticamente o caso 30L + todas as questões de apoio do treino, NPD, FSRS, Sprint 60s e Circuito 4×P3.</p>
             </div>
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
               <button type="button" class="btn-sm" onclick="switchP3Tab('casos'); resetCasosTabFiltersP3(); document.getElementById('fltCasosTabEscrita').value='ELIMINATED'; renderCasosTab();">📄 Ver Discursivas Eliminadas (${elimInfo.casos.length})</button>
@@ -9164,7 +9635,7 @@
 
         <div class="card" id="p3FourSourcesPanelCard">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
-            <h3 style="font-size:0.96rem; font-weight:900; color:var(--p3-gold);">🗂️ Domínio pelas 8 Fontes Canônicas (${p3Db.casos.length} Discursivas • ${p3Db.total_ineditas_p3 || 480} Questões de Rua)</h3>
+            <h3 style="font-size:0.96rem; font-weight:900; color:var(--p3-gold);">🗂️ Domínio pelas 8 Fontes Canônicas (${p3Db.casos.length} Discursivas • ${p3Db.total_ineditas_p3 || 640} Questões de Rua)</h3>
             <button type="button" class="btn-sm gold" onclick="jumpToFonteTrainP3('CURSOS_NOVOS_5_8')">🎓 Treinar Cursos 5–8 (128q) →</button>
           </div>
           <p style="font-size:0.78rem; color:var(--text-muted); margin-bottom:10px;">Acompanhe separadamente as 8 origens oficiais (${unwrittenCnt} inéditas na folha prontas para Sprint 60s / escrita em casa).</p>
@@ -10011,24 +10482,34 @@
           ${linkedCaso ? renderCaseElimWidgetHtmlP3("GURUJA_CARD", safeCid, true) : ""}
 
           ${cenarioHtml}
-          ${(linkedCaso && !getCasePrepLockStateP3(linkedCaso).hintsUnlocked)
-            ? `<details class="p3-orig-mirror-accordion" data-guruja-prep-lock="1" style="margin-top:8px;">
-                 <summary>🔒 Espelho, Gatilhos &amp; Comentários Guruja (${getCasePrepLockStateP3(linkedCaso).solvedActive}/${getCasePrepLockStateP3(linkedCaso).totalActive} preparatórias respondidas — pense primeiro e treine as 4 questões antes de abrir)</summary>
+          ${(() => {
+            const gLock = linkedCaso ? getCasePrepLockStateP3(linkedCaso) : { hintsUnlocked: true, coreSolved: 0, coreTotal: 0 };
+            const gCamada2Html = linkedCaso ? renderCamada2RefDetailsHtmlP3(linkedCaso, "guruja") : "";
+            if (linkedCaso && !gLock.hintsUnlocked) {
+              return `<details class="p3-orig-mirror-accordion" data-guruja-prep-lock="1" style="margin-top:8px;">
+                 <summary>🔒 Espelho, Gatilhos &amp; Comentários Guruja (${gLock.coreSolved}/${gLock.coreTotal} Core respondidas — pense primeiro e treine as ${gLock.coreTotal} questões Core antes de abrir)</summary>
                  <div class="orig-mirror-body">
                    ${triggersHtml}
                    ${modelHtml}
+                   ${gCamada2Html}
                    <div style="margin-top:8px;">${renderGurujaDocxBlocksHtmlP3(card.blocos)}</div>
                  </div>
-               </details>`
-            : `${triggersHtml}
+               </details>`;
+            }
+            return `${triggersHtml}
                ${modelHtml}
-               <div style="margin-top:8px;">${renderGurujaDocxBlocksHtmlP3(card.blocos)}</div>`}
+               ${gCamada2Html}
+               <div style="margin-top:8px;">${renderGurujaDocxBlocksHtmlP3(card.blocos)}</div>`;
+          })()}
 
           <div style="display:flex; gap:7px; flex-wrap:wrap; margin-top:12px; padding-top:10px; border-top:1px solid var(--border);">
-            ${linkedCaso
-              ? `<button type="button" class="btn-sm gold" data-gid="${safeCid}" onclick="trainFullCaseTrack(this.getAttribute('data-gid'))">🎯 Treinar 4 Questões de Rua →</button>
-                 <button type="button" class="btn-sm primary" data-gid="${safeCid}" onclick="openStreetPrepLabModal(this.getAttribute('data-gid'))">🧠 Lab Rua &amp; Barema</button>`
-              : ""}
+            ${(() => {
+              if (!linkedCaso) return "";
+              const lqCnt = p3Db.questoes.filter((q) => q.caso_id === safeCid).length || 4;
+              return `<button type="button" class="btn-sm gold" data-gid="${safeCid}" onclick="trainFullCaseTrack(this.getAttribute('data-gid'))">🎯 Treinar ${lqCnt} Questões de Rua →</button>
+                 <button type="button" class="btn-sm primary" data-gid="${safeCid}" onclick="openStreetPrepLabModal(this.getAttribute('data-gid'))">🧠 Lab Rua &amp; Barema</button>
+                 ${linkedCaso.kit_dominio_p3 ? `<button type="button" class="btn-sm" data-gid="${safeCid}" onclick="openCaseArsenal360ModalP3(this.getAttribute('data-gid'))">🧬 Arsenal 360°</button>` : ""}`;
+            })()}
             <button type="button" class="btn-sm ${isRead ? "" : "primary"}" data-gid="${safeCid}" onclick="toggleGurujaCardReadP3(this.getAttribute('data-gid'), false)">
               ${isRead ? "↺ Desmarcar Lida" : "✅ Marcar como Lida"}
             </button>
@@ -10039,7 +10520,7 @@
               ${gContest.contestada ? "🚨 Contestada" : "🚨 Contestar"}
             </button>
             ${linkedCaso
-              ? `<button type="button" class="btn-sm btn-elim-case-p3 ${linkedElim.eliminada ? "is-eliminated" : ""} ${linkedElimOpen ? "open" : ""}" data-gid="${safeCid}" data-btn-eliminar-guruja-caso="${safeCid}" onclick="${linkedElim.eliminada ? "restoreEliminatedCaseP3(this.getAttribute('data-gid'),'GURUJA_CARD')" : "toggleCaseElimDrawerP3('GURUJA_CARD',this.getAttribute('data-gid'))"}" title="Eliminar ou restaurar toda a Discursiva vinculada e suas 4 questões de apoio">
+              ? `<button type="button" class="btn-sm btn-elim-case-p3 ${linkedElim.eliminada ? "is-eliminated" : ""} ${linkedElimOpen ? "open" : ""}" data-gid="${safeCid}" data-btn-eliminar-guruja-caso="${safeCid}" onclick="${linkedElim.eliminada ? "restoreEliminatedCaseP3(this.getAttribute('data-gid'),'GURUJA_CARD')" : "toggleCaseElimDrawerP3('GURUJA_CARD',this.getAttribute('data-gid'))"}" title="Eliminar ou restaurar toda a Discursiva vinculada e suas questões de apoio">
                    ${linkedElim.eliminada ? "↺ Restaurar Discursiva" : "🗑️ Eliminar Discursiva"}
                  </button>`
               : ""}
